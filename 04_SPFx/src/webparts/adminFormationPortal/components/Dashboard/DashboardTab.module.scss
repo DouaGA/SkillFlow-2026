@@ -1,0 +1,19 @@
+@import '../_designTokens.scss';
+@import '../../../../shared/styles/animations';
+
+.container {
+  padding: 0;
+  font-family: $sf-font-family;
+}
+
+.pageTitle {
+  margin: 0 0 $sf-space-8 0;
+  font-size: $sf-font-size-2xl;
+  font-weight: $sf-font-weight-bold;
+  color: $sf-text;
+  letter-spacing: -0.03em;
+}
+
+.section {
+  margin-top: $sf-space-8;
+}

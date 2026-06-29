@@ -1,0 +1,79 @@
+@import '../_designTokens.scss';
+
+// ─── New Design: Clean White sticky header (material 3 style) ──────────────
+
+.header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba($sf-border, 0.5);
+  padding: 0 $sf-space-8;
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: $sf-space-3;
+}
+
+.logoIcon {
+  font-size: 0.875rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, $sf-brand 0%, $sf-brand-dark 100%);
+  color: $sf-white;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: -0.5px;
+  box-shadow: 0 2px 6px rgba($sf-brand, 0.35);
+}
+
+.logoText {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #004277;
+  letter-spacing: -0.04em;
+}
+
+.userInfo {
+  display: flex;
+  align-items: center;
+  gap: $sf-space-3;
+}
+
+.userEmail {
+  font-size: $sf-font-size-sm;
+  color: $sf-text-muted;
+  font-weight: 500;
+
+  @media (max-width: 600px) {
+    display: none;
+  }
+}
+
+.userAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: $sf-radius-full;
+  background: linear-gradient(135deg, $sf-brand 0%, $sf-accent 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: $sf-white;
+  box-shadow: 0 2px 6px rgba($sf-brand, 0.3);
+  cursor: pointer;
+}

@@ -1,0 +1,70 @@
+@import '../../../../shared/styles/designTokens';
+@import '../../../../shared/styles/animations';
+
+.card {
+  background: $sf-white;
+  padding: $sf-space-8;
+  border-radius: $sf-radius-xl;
+  border: 1px solid $sf-border;
+  box-shadow: $sf-shadow-sm;
+  transition: all $sf-transition-base;
+  animation: fadeInUp 0.5s ease 0.2s backwards;
+
+  &:hover {
+    box-shadow: $sf-shadow-card-hover;
+  }
+}
+
+.title {
+  margin: 0 0 $sf-space-6 0;
+  color: $sf-text;
+  font-size: $sf-font-size-lg;
+  font-weight: 600;
+}
+
+.empty {
+  color: $sf-text-muted;
+  text-align: center;
+  padding: $sf-space-8;
+}
+
+.eventItem {
+  padding: $sf-space-4;
+  border-bottom: 1px solid $sf-border;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  &:last-child { border-bottom: none; }
+  &:hover { background: $sf-bg-hover; }
+}
+
+.eventTitle {
+  font-weight: 600;
+  color: $sf-text;
+}
+
+.eventMeta {
+  font-size: $sf-font-size-sm;
+  color: $sf-text-muted;
+  margin-top: 2px;
+}
+
+.viewButton {
+  padding: $sf-space-2 $sf-space-4;
+  background: $sf-light-pale-solid;
+  color: $sf-brand;
+  border: 1px solid $sf-light;
+  border-radius: $sf-radius-md;
+  cursor: pointer;
+  font-size: $sf-font-size-xs;
+  font-weight: 500;
+  transition: all $sf-transition-fast;
+
+  &:hover {
+    background: $sf-brand;
+    color: $sf-white;
+    border-color: $sf-brand;
+    transform: scale(1.02);
+  }
+}

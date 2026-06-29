@@ -1,0 +1,165 @@
+classDiagram
+    class ResponsableRH {
+        +id: int
+        +nom: String
+        +email: String
+        +validerBudgetGlobal(): void
+        +allouerBudgetTrimestre(): void
+        +approuverDemandeRH(): void
+        +rejeterDemandeRH(): void
+        +consulterKPI(): void
+        +genererRapport(): void
+    }
+
+    class TableauDeBordKPI {
+        +montant_restant: float
+        +taux_consommation: float
+        +nb_formations_approuvees: int
+        +niveau_risque: NiveauRisque
+        +periode: String
+        +departement_id: int
+        +calculerKPI(): Map
+        +genererAlerte(): void
+    }
+
+    class Departement {
+        +id_dept: int
+        +nom_pole: String
+        +responsable_id: int
+        +getHistoriqueDepenses(): List
+        +getMetriquesBudget(): List
+    }
+
+    class BudgetAnnuel {
+        +id_budget: int
+        +annee: int
+        +montant_initial: float
+        +solde_restant: float
+        +departement_id: int
+        +statut: StatutBudget
+        +calculerConsommation(): float
+        +verifierDisponibilite(montant): bool
+        +alerterSeuilCritique(): void
+    }
+
+    class Allocation {
+        +id_alloc: int
+        +trimestre: int
+        +montant_alloue: float
+        +montant_consomme: float
+        +statut: StatutBudget
+        +niveau_risque: NiveauRisque
+        +estimerRisque(): float
+        +ajusterMontant(montant): void
+        +calculerTauxConsommation(): float
+    }
+
+    class Manager {
+        +id: int
+        +nom: String
+        +email: String
+        +departement_id: int
+        +approuverDemande(): void
+        +rejeterDemande(): void
+        +consulterBudget(): void
+        +consulterKPI(): void
+        +recevoirAlerte(): void
+    }
+
+    class Employe {
+        +id: int
+        +nom: String
+        +email: String
+        +poste: String
+        +departement_id: int
+        +budget_annuel: float
+        +budget_consomme: float
+        +soumettreDemande(): void
+        +consulterBudgetRestant(): float
+        +consulterKPI(): void
+    }
+
+    class Approbation {
+        +id: int
+        +demande_formation_id: int
+        +formation_titre: String
+        +employe_id: int
+        +manager_id: int
+        +budget_demande: float
+        +priorite: String
+        +statut: StatutApprobation
+        +commentaire_manager: String
+        +commentaire_rh: String
+        +date_creation: Date
+        +approuverManager(commentaire): void
+        +rejeterManager(motif): void
+        +approuverRH(commentaire): void
+        +rejeterRH(motif): void
+    }
+
+    class IntegrationService {
+        +LIST_NAME: String
+        +logTransaction(action, module, details, data): void
+        +logSentinelCheck(status, action, details, count): void
+    }
+
+    %% --- Enumerations ---
+    class NiveauRisque {
+        <<enumeration>>
+        FAIBLE
+        MOYEN
+        ELEVE
+        CRITIQUE
+    }
+
+    class StatutBudget {
+        <<enumeration>>
+        EN_COURS
+        VALIDE
+        SUSPENDU
+        CLOTURE
+        DEPASSE
+    }
+
+    class StatutApprobation {
+        <<enumeration>>
+        EN_ATTENTE_MANAGER
+        EN_ATTENTE_RH
+        APPROUVEE_RH
+        REJETEE_MANAGER
+        REJETEE_RH
+        ANNULEE
+    }
+
+    class AuditAction {
+        <<enumeration>>
+        DEMANDE_APPROVED
+        DEMANDE_REJECTED
+        BUDGET_UPDATED
+        ALLOCATION_CREATED
+        SESSION_CREATED
+        SENTINEL_CHECK
+    }
+
+    %% --- Relations ---
+    ResponsableRH "1..*" -- "1..*" TableauDeBordKPI : consulte
+    Manager "1..*" -- "1..*" TableauDeBordKPI : consulte
+    Employe "1..*" -- "1..*" TableauDeBordKPI : consulte
+
+    ResponsableRH "1..*" -- "0..1" Approbation : valide
+    Manager "1" -- "0..1" Approbation : valide
+
+    ResponsableRH "1..*" -- "1..*" BudgetAnnuel : alimente
+    Departement "1" -- "0..1" BudgetAnnuel : gere
+
+    BudgetAnnuel "1" *-- "1..4" Allocation : contient
+    Approbation "0..*" -- "1" BudgetAnnuel : consomme
+    Employe "0..*" -- "1" Approbation : soumet
+
+    %% --- Dependances ---
+    TableauDeBordKPI ..> NiveauRisque : utilise
+    Allocation ..> NiveauRisque : utilise
+    BudgetAnnuel ..> StatutBudget : utilise
+    Allocation ..> StatutBudget : utilise
+    Approbation ..> StatutApprobation : utilise
+    IntegrationService ..> AuditAction : utilise

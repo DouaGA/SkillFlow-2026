@@ -1,0 +1,108 @@
+@import '../_beeExpertTokens.scss';
+@import '../../../../shared/styles/animations';
+
+.tabContainer {
+  animation: fadeUp 0.5s ease-out;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: $bee-ink;
+  letter-spacing: -0.02em;
+}
+
+.searchWrapper {
+  position: relative;
+  flex: 1;
+  min-width: 300px;
+  
+  .searchIcon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: $bee-gray-400;
+  }
+
+  .searchInput {
+    width: 100%;
+    padding: 14px 14px 14px 48px;
+    border-radius: $bee-radius-lg;
+    border: 1px solid $bee-border;
+    font-size: 14px;
+    font-family: $bee-font;
+    @include transition-premium;
+    background: white;
+
+    &:focus {
+      outline: none;
+      border-color: $bee-gold;
+      box-shadow: 0 0 0 4px rgba($bee-gold, 0.1);
+    }
+  }
+}
+
+.filterChips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: $bee-radius-full;
+  border: 1px solid $bee-border;
+  background: white;
+  color: $bee-gray-600;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  @include transition-premium;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  &:hover {
+    border-color: $bee-gold;
+    color: $bee-gold;
+  }
+
+  &.active {
+    background: $bee-gold;
+    border-color: $bee-gold;
+    color: white;
+    box-shadow: 0 4px 12px rgba($bee-gold, 0.2);
+  }
+}
+
+.createBtn {
+  background: $bee-navy;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: $bee-radius-full;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  @include transition-premium;
+  box-shadow: 0 4px 12px rgba($bee-navy, 0.2);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba($bee-navy, 0.3);
+  }
+}

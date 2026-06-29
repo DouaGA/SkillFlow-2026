@@ -1,0 +1,21 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "f6708e7d-439a-4b55-a890-9befec1755e1",
+  "alias": "EmployeePortalWebPart",
+  "componentType": "WebPart",
+  "version": "0.0.1",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart"],
+  "supportsThemeVariants": true,
+  "preconfiguredEntries": [{
+    "groupId": "f6708e7d-439a-4b55-a890-9befec1755e1",
+    "group": { "default": "SkillFlow" },
+    "title": { "default": "SkillFlow - Employee Portal" },
+    "description": { "default": "Portail employé pour SkillFlow" },
+    "officeFabricIconFontName": "UserFollowed",
+    "properties": {
+      "description": "Employee Portal"
+    }
+  }]
+}

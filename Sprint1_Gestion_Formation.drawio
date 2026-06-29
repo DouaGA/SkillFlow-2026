@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net" agent="SkillFlow AI" pages="4">
+  <diagram id="sprint_diag" name="Sprint 1">
+    <mxGraphModel dx="1069" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" parent="1" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;startSize=30;" value="Gestion Formation" vertex="1">
+          <mxGeometry height="710" width="550" x="300" y="59" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_global" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Gestion de Formation Globale" vertex="1">
+          <mxGeometry height="60" width="200" x="100" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="suc0" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Consulter le catalogue" vertex="1">
+          <mxGeometry height="50" width="200" x="340" y="321" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc0" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="suc1" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Rechercher une formation" vertex="1">
+          <mxGeometry height="50" width="200" x="350" y="101" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc1" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="suc2" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Sélectionner une session" vertex="1">
+          <mxGeometry height="50" width="200" x="300" y="501" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc2" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="suc3" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Envoyer une demande" vertex="1">
+          <mxGeometry height="50" width="200" x="330" y="201" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc3" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="suc4" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Statut / Recevoir acceptation" vertex="1">
+          <mxGeometry height="50" width="200" x="-10" y="305" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc4" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="suc5" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Lancer la formation" vertex="1">
+          <mxGeometry height="50" width="200" x="210" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="edge5" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc5" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="suc6" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Suivre historique et dev." vertex="1">
+          <mxGeometry height="50" width="200" x="30" y="531" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc6" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="suc7" parent="sys" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Gérer profil de compétences" vertex="1">
+          <mxGeometry height="50" width="200" x="110" y="451" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" parent="sys" source="uc_global" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" target="suc7" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="act0" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" value="Employé" vertex="1">
+          <mxGeometry height="100" width="50" x="100" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="rel0" edge="1" parent="1" source="act0" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" target="uc_global">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="bDlyQeAE5fULbwRbGmom" name="Page-2">
+    <mxGraphModel dx="748" dy="520" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="dopZuyX7pA3abfvVgGni" name="Page-3">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="IKw4EQAiGD-ruxpQ5Ei5" name="Page-4">
+    <mxGraphModel dx="748" dy="520" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

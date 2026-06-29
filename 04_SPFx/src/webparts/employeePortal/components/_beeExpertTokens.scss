@@ -1,0 +1,108 @@
+// BeeExpert Design System Tokens
+// Derived from the provided professional HTML/CSS template
+
+// Primary Colors
+$bee-navy: #0A192F;
+$bee-navy-light: #1B2A47;
+$bee-navy-dark: #050C19;
+
+$bee-gold: #F5A623;
+$bee-gold-light: #FF7D29;
+$bee-gold-dark: #B34D0A;
+
+$bee-white: #FFFFFF;
+$bee-bg: #F4F7FE;
+$bee-bg-secondary: #EEF2FB;
+
+// Extended Gray Scale (for more flexible design)
+$bee-gray-50: #f8fafc;
+$bee-gray-100: #f1f5f9;
+$bee-gray-200: #e2e8f0;
+$bee-gray-300: #cbd5e1;
+$bee-gray-400: #94a3b8;
+$bee-gray-500: #64748b;
+$bee-gray-600: #475569;
+$bee-gray-700: #334155;
+$bee-gray-800: #1e293b;
+
+// Border Colors
+$bee-border: #E0E5F2;
+$bee-border-dark: #CDD3E8;
+
+// Text Colors
+$bee-ink-primary: #1B2559;
+$bee-ink-secondary: #2D3869;
+$bee-ink-muted: #707EAE;
+$bee-ink-placeholder: #A3AED0;
+
+// Status Colors
+$bee-ok: #05CD99;
+$bee-ok-bg: #E6FAF5;
+$bee-ok-text: #02956E;
+
+$bee-success: #22c55e;
+$bee-success-bg: #f0fdf4;
+
+$bee-warn: #FFB547;
+$bee-warn-bg: #FFF8EC;
+$bee-warn-text: #8A5A00;
+
+$bee-warning: #f59e0b;
+$bee-warning-bg: #fffbeb;
+
+$bee-err: #EE5D50;
+$bee-err-bg: #FEE9E7;
+$bee-err-text: #C0392B;
+
+$bee-danger: #dc2626;
+$bee-danger-bg: #fef2f2;
+
+$bee-info: #4318FF;
+$bee-info-bg: #EEE9FF;
+$bee-info-text: #2F09E0;
+
+$bee-blue: #3b82f6;
+$bee-blue-bg: #eff6ff;
+
+// Teal/Turquoise
+$bee-teal: #14b8a6;
+$bee-teal-light: #f0fdfa;
+$bee-teal-border: #ccfbf1;
+
+// Neutral Light
+$bee-light: #fcfdfe;
+$bee-light-gray: #f8fafc;
+
+// Spacing & Radius
+$bee-radius: 12px;
+$bee-radius-lg: 16px;
+$bee-radius-xl: 24px;
+$bee-radius-full: 9999px;
+$bee-radius-pill: 9999px;
+
+// Shadows
+$bee-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+$bee-shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$bee-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+$bee-shadow-premium: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+// Typography
+// Typography (Note: Poppins should be loaded via SPComponentLoader in the webpart's onInit)
+$bee-font: 'Poppins', sans-serif;
+
+// Backward Compatibility Aliases
+$color-navy: $bee-navy;
+$color-gray: $bee-gray-500;
+$color-light: $bee-gray-100;
+
+// Gradient Variables
+$bee-gradient-gold: linear-gradient(135deg, #F5A623 0%, #FFB84D 100%);
+$bee-gradient-navy: linear-gradient(135deg, #1B2559 0%, #3B4D9A 100%);
+$bee-gradient-teal: linear-gradient(135deg, #14B8A6 0%, #2DD4BF 100%);
+$bee-gradient-purple: linear-gradient(135deg, #7C3AED 0%, #A78BFA 100%);
+$bee-gradient-success: linear-gradient(135deg, #05CD99 0%, #48E8C0 100%);
+
+// Animation utility
+@mixin transition-premium {
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}

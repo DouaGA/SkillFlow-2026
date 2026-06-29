@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19T00:00:00.000Z" agent="5.0" etag="sprint_5_6" version="20.0.0" type="device">
+  <diagram id="sprint_5_6_uc" name="Release 5-6 - Testing &amp; Post-Launch">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="RELEASES 5-6: Testing, Deployment &amp; Post-Launch Support" style="text;html=1;fontSize=16;fontStyle=1;align=center;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="250" y="10" width="900" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- System boundary -->
+        <mxCell id="system" value="SkillFlow Quality &amp; Support Lifecycle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecf0f1;strokeColor:#2c3e50;strokeWidth=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="60" width="1200" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="qa_actor" value="QA Engineer" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="200" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="user_actor" value="End User" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="340" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="support_actor" value="Support Team" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="480" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ============ RELEASE 5: Testing &amp; Deployment ============ -->
+
+        <!-- UC1: Unit &amp; Integration Testing -->
+        <mxCell id="uc1" value="Perform Unit &amp;&#10;Integration Tests" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="100" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qa_uc1" edge="1" parent="1" source="qa_actor" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC2: Test Automation -->
+        <mxCell id="uc2" value="Setup Test&#10;Automation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="380" y="100" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1_2" edge="1" parent="1" source="uc1" target="uc2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC3: UAT Testing -->
+        <mxCell id="uc3" value="Execute UAT&#10;Testing" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor=#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="240" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="user_uc3" edge="1" parent="1" source="user_actor" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC4: Performance Testing -->
+        <mxCell id="uc4" value="Performance&#10;Testing" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="380" y="240" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3_4" edge="1" parent="1" source="uc3" target="uc4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC5: Deploy to Production -->
+        <mxCell id="uc5" value="Deploy to&#10;Production" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="380" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="qa_uc5" edge="1" parent="1" source="qa_actor" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC6: Smoke Testing -->
+        <mxCell id="uc6" value="Smoke Testing&#10;(Post-Deploy)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="380" y="380" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc5_6" edge="1" parent="1" source="uc5" target="uc6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ============ RELEASE 6: Post-Launch Support ============ -->
+
+        <!-- UC7: Monitor System Performance -->
+        <mxCell id="uc7" value="Monitor System&#10;Performance" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="560" y="100" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="support_uc7" edge="1" parent="1" source="support_actor" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC8: Generate Alerts -->
+        <mxCell id="uc8" value="Generate Alerts&#10;on Issues" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="740" y="100" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc7_8" edge="1" parent="1" source="uc7" target="uc8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC9: Collect User Feedback -->
+        <mxCell id="uc9" value="Collect User&#10;Feedback" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="560" y="240" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="user_uc9" edge="1" parent="1" source="user_actor" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC10: Analyze Feedback -->
+        <mxCell id="uc10" value="Analyze &amp;&#10;Prioritize Issues" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="740" y="240" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc9_10" edge="1" parent="1" source="uc9" target="uc10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC11: Implement Bug Fixes -->
+        <mxCell id="uc11" value="Implement Bug&#10;Fixes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="560" y="380" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="support_uc11" edge="1" parent="1" source="support_actor" target="uc11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC12: Release Hot Fixes -->
+        <mxCell id="uc12" value="Release Hot&#10;Fixes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="740" y="380" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc11_12" edge="1" parent="1" source="uc11" target="uc12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC13: Plan Phase 2 Features -->
+        <mxCell id="uc13" value="Plan Phase 2&#10;Features" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="560" y="520" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="support_uc13" edge="1" parent="1" source="support_actor" target="uc13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC14: Generate Roadmap -->
+        <mxCell id="uc14" value="Generate Enhanced&#10;Roadmap" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="740" y="520" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc13_14" edge="1" parent="1" source="uc13" target="uc14">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend_title" value="Release Timeline:" style="text;html=1;fontSize=12;fontStyle=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="200" y="680" width="200" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="release_info" value="RELEASE 5: Testing &amp; Deployment (5 days)&#10;  - Sprint 5.1: Unit &amp; Integration Tests (3 days)&#10;  - Sprint 5.2: UAT &amp; Performance (2 days)&#10;&#10;RELEASE 6: Post-Launch Support (6 days)&#10;  - Sprint 6.1: Monitoring &amp; Optimization (3 days)&#10;  - Sprint 6.2: Feedback &amp; Improvements (3 days)&#10;  - Sprint 6.3: Phase 2 Planning (4 days)" style="text;html=1;fontSize=9;align=left;verticalAlign=top;fillColor=#f0f0f0;strokeColor=#999;rounded=1;padding=5" vertex="1" parent="1">
+          <mxGeometry x="200" y="710" width="500" height="120" as="geometry" />
+        </mxCell>
+
+        <!-- Sprint Info -->
+        <mxCell id="info" value="Releases 5-6 | Duration: 11 Days | Total Story Points: 60+ | Status: ⏳ PLANNED" style="text;html=1;fontSize=11;align=center;verticalAlign=top;fillColor=#ecf0f1;strokeColor=#2c3e50;strokeWidth=1;rounded=1;padding=10" vertex="1" parent="1">
+          <mxGeometry x="150" y="840" width="1050" height="30" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,27 @@
+{
+  "timestamp": "2026-05-25T08:13:07.806682",
+  "total_models": 2,
+  "models": [
+    {
+      "name": "checkpoint-5",
+      "type": "Hugging Face (Safetensors Fine-tuned)",
+      "path": "C:\\Users\\ASUS1\\Desktop\\PFE\\SKILLFLOW_IA_2026\\02_MODELES\\skillflow_clean_v3\\skillflow_clean\\models\\checkpoint-5",
+      "size": "2.05 GB",
+      "created": "2026-04-30T03:18:29.028434",
+      "files_count": 25,
+      "description": "--- license: apache-2.0 datasets: - cerebras/SlimPajama-627B - bigcode/starcoderdata - HuggingFaceH4/ultrachat_200k - HuggingFaceH4/ultrafeedback_binarized language: - en widget:   - example_title: Fi",
+      "framework": "Hugging Face/PyTorch"
+    },
+    {
+      "name": "vosk-model-small-fr-0.22",
+      "type": "Vosk (Speech Recognition FR)",
+      "path": "C:\\Users\\ASUS1\\Desktop\\PFE\\SKILLFLOW_IA_2026\\02_MODELES\\skillflow_clean_v3\\skillflow_clean\\models\\vosk-model-small-fr-0.22",
+      "size": "65.31 MB",
+      "created": "2026-04-30T03:18:27.079941",
+      "files_count": 19,
+      "description": "Modèle de reconnaissance vocale Vosk pour le français",
+      "framework": "Vosk"
+    }
+  ],
+  "base_path": "C:\\Users\\ASUS1\\Desktop\\PFE\\SKILLFLOW_IA_2026\\02_MODELES\\skillflow_clean_v3\\skillflow_clean\\models"
+}

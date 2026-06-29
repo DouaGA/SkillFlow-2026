@@ -1,0 +1,188 @@
+classDiagram
+    class Utilisateur {
+        <<abstract>>
+        #identifiant_utilisateur: Entier
+        #nom_complet: Chaine
+        #courriel: Chaine
+        #identifiant_azure_ad: Chaine
+        +seConnecter(): Booleen
+    }
+
+    class Administrateur {
+        +admin_id: Entier
+        +creerUtilisateur(): void
+        +attribuerRole(): void
+        +consulterLogs(): void
+    }
+
+    class ResponsableRH {
+        +rh_id: Entier
+        +allouerBudget(): void
+        +approuverDemandeN2(): void
+        +validerBudgetGlobal(): void
+        +publierAuCatalogue(): void
+    }
+
+    class ResponsableEquipe {
+        +budget_equipe_dispo: Reel
+        +code_dept: Chaine
+        +validerDemandeN1(): void
+        +proposerFormation(): void
+    }
+
+    class Employe {
+        +matricule_rh: Chaine
+        +poste: Chaine
+        +budget_restant: Reel
+        +soumettreDemande(id_formation): void
+        +consulterCatalogue(): Liste
+    }
+
+    class Formateur {
+        +specialites: Chaine
+        +accepterSession(): void
+        +refuserSession(): void
+        +validerPresence(): void
+    }
+
+    class Notification {
+        +id_notif: Entier
+        +destinataire_id: Entier
+        +message: Chaine
+        +canal: Chaine
+        +date_envoi: Date
+        +envoyer(): Booleen
+    }
+
+    class Departement {
+        +id_dept: Entier
+        +nom: Chaine
+    }
+
+    class Equipe {
+        +id_equipe: Entier
+        +nom: Chaine
+    }
+
+    class CatalogueFormation {
+        +id_formation: Entier
+        +titre: Chaine
+        +domaine: Chaine
+        +cout_estime: Reel
+        +statut: StatutFormation
+        +calculerROI(): Reel
+        +publier(): void
+    }
+
+    class Session {
+        +id_session: Entier
+        +date_debut: Date
+        +capacite_max: Entier
+        +statut: StatutSession
+        +creer(): Booleen
+        +genererSupportsLLM(): void
+    }
+
+    class SessionParticipant {
+        +id_demande_session: Entier
+        +statut_acceptation: Chaine
+        +date_reponse: Date
+        +s_inscrire(): Booleen
+        +confirmerPresence(): void
+    }
+
+    class DemandeFormation {
+        +id_demande: Entier
+        +cout_estime: Reel
+        +justification: Chaine
+        +statut: StatutDemande
+        +soumettre(): Booleen
+        +annuler(): void
+    }
+
+    class Approbation {
+        +id_approbation: Entier
+        +niveau_validateur: Chaine
+        +decision: Chaine
+        +motif_refus: Chaine
+        +date_decision: Date
+        +enregistrerDecision(decision, motif): void
+    }
+
+    class BudgetFormation {
+        +id_budget: Entier
+        +annee: Entier
+        +montant_initial: Reel
+        +solde_restant: Reel
+        +verifierDisponibilite(montant): Booleen
+        +mettreAJourSolde(montant): void
+    }
+
+    class CompetenceEmploye {
+        +id_competence: Entier
+        +libelle: Chaine
+        +categorie_domaine: Chaine
+        +niveau_maitrise: Chaine
+    }
+
+
+    %% --- Enums ---
+    class StatutDemande {
+        <<enumeration>>
+        EN_ATTENTE_MANAGER
+        EN_ATTENTE_RH
+        APPROUVEE
+        REJETEE
+    }
+
+    class StatutFormation {
+        <<enumeration>>
+        PROPOSEE
+        VALIDEE
+        REFUSEE
+    }
+
+    class StatutSession {
+        <<enumeration>>
+        PROPOSEE
+        PROGRAMMEE
+        TERMINEE
+        ANNULEE
+    }
+
+    %% --- Relations ---
+    Administrateur --|> Utilisateur
+    ResponsableRH --|> Utilisateur
+    ResponsableEquipe --|> Utilisateur
+    Employe --|> Utilisateur
+    Formateur --|> Utilisateur
+
+    Utilisateur "1" -- "0..*" Notification : recoit
+
+    Employe "0..*" -- "1" Departement : appartient_a
+    Employe "0..*" -- "1" Equipe : membre_de
+    ResponsableEquipe "1" -- "1" Equipe : membre_de
+    ResponsableRH "1" -- "0..*" BudgetFormation : administre
+    
+    Employe "1" -- "0..*" CompetenceEmploye : detient
+    
+    CatalogueFormation "1" -- "0..*" CompetenceEmploye : cible
+    CatalogueFormation "0..*" -- "1" Formateur : enseigne_par
+    
+    CatalogueFormation "1" *-- "0..*" Session : contient
+    Session "0..*" -- "1" Formateur : anime
+    
+    SessionParticipant "0..*" -- "1" Session : contient
+    SessionParticipant "0..*" -- "1" Employe : inscrit
+    
+    Employe "1" -- "0..*" DemandeFormation : initie
+    DemandeFormation "0..*" -- "1" CatalogueFormation : cible
+    DemandeFormation "1" -- "0..*" Approbation : necessite
+    
+    DemandeFormation "0..*" -- "1" BudgetFormation : consomme
+    Departement "1" -- "0..*" BudgetFormation : possede
+
+    %% --- Dependances aux Enums ---
+    DemandeFormation ..> StatutDemande : utilise
+    CatalogueFormation ..> StatutFormation : utilise
+    Session ..> StatutSession : utilise

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "skillflow-nav-bundle": {
+      "components": [
+        {
+          "entrypoint": "./lib/skillFlowNav/SkillFlowNavApplicationCustomizer.js",
+          "manifest": "./src/skillFlowNav/skillFlowNavApplicationCustomizer.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "SkillFlowNavApplicationCustomizerStrings": "src/skillFlowNav/loc/{locale}.json"
+  }
+}

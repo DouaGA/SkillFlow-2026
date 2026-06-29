@@ -1,0 +1,74 @@
+{
+  "titre": "Anglais des Affaires — Business English Mastery",
+  "description": "Améliorez votre communication professionnelle en anglais : réunions, négociations, présentations et rédaction d'emails formels.",
+  "objectifs": [
+    "Maîtriser le vocabulaire spécifique du monde de l'entreprise",
+    "Réussir ses réunions et prises de parole en public",
+    "Rédiger des emails professionnels clairs et impactants",
+    "Négocier avec confiance avec des partenaires internationaux"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 20,
+  "domaine": "langues",
+  "ressources": [
+    {"type": "documentation", "url": "https://dictionary.cambridge.org/business/", "titre": "Cambridge Business English Dictionary"},
+    {"type": "video", "url": "https://www.youtube.com/@BusinessEnglishPod", "titre": "Business English Pod (YouTube)"},
+    {"type": "livre", "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Management/Business%20English%20for%20Dummies.pdf", "titre": "Business English (Reference)"}
+  ],
+  "chapitres": [
+    {
+      "titre": "Communication en Réunion et Négociation",
+      "description": "Expressions clés pour interagir efficacement",
+      "sections": [
+        {
+          "titre": "Animer et participer à une réunion",
+          "contenu": "STRUCTURE D UNE RÉUNION :\n1. Opening : \"Thank you for coming today. Let's get started.\"\n2. Stating Objectives : \"Our goal today is to discuss...\"\n3. Asking for Opinions : \"What are your thoughts on this, [Name]?\"\n4. Interrupting Politely : \"Sorry to interrupt, but could I just say...\"\n5. Closing : \"To wrap up, we have decided to...\"\n\nVOCABULAIRE CLÉ :\n- Agenda : L'ordre du jour\n- Minutes : Le compte-rendu\n- Wrap up : Conclure / Terminer\n- AOB (Any Other Business) : Divers",
+          "ressources": []
+        },
+        {
+          "titre": "L'art de la négociation",
+          "contenu": "La négociation nécessite tact et précision linguistique.\n\nPHRASES UTILES :\n- Making a proposal : \"We would like to propose...\"\n- Rejecting an offer : \"I'm afraid we can't accept that price.\"\n- Bargaining : \"If you could lower the price, we would order more.\"\n- Reaching agreement : \"I think we have a deal.\"\n\nCONCEPTS :\n- Win-win situation : Relation gagnant-gagnant\n- Bottom line : Le seuil de rentabilité / Le dernier prix acceptable",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Rédaction et Présentations",
+      "description": "Communication écrite et visuelle",
+      "sections": [
+        {
+          "titre": "Rédaction d Emails Professionnels",
+          "contenu": "STRUCTURE FORMELLE :\n- Salutation : \"Dear Mr. Smith,\" ou \"To whom it may concern,\"\n- Opening : \"I am writing to you regarding...\"\n- Attachment : \"Please find attached...\"\n- Closing : \"I look forward to hearing from you soon.\"\n- Sign-off : \"Sincerely,\" ou \"Best regards,\"\n\nERREURS À ÉVITER :\n- Éviter les contractions (don't -> do not) dans les documents très formels.\n- Être direct mais poli.",
+          "ressources": []
+        },
+        {
+          "titre": "Réussir sa présentation",
+          "contenu": "LA RÈGLE DES 3 ÉTAPES :\n1. Introduction : \"Today I'm going to talk about...\"\n2. Body : \"Firstly... Secondly... Finally...\"\n3. Conclusion : \"In summary...\"\n\nVOCABULAIRE DES GRAPHIQUES :\n- Surge / Soar : Augmenter fortement\n- Plummet / Slump : Chuter brutalement\n- Level off : Se stabiliser",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie 'AOB' à la fin d'un agenda de réunion ?",
+      "reponses": [
+        {"texte": "Any Other Business (Divers)", "correct": true},
+        {"texte": "All On Board", "correct": false},
+        {"texte": "As Of Before", "correct": false},
+        {"texte": "Always On Budget", "correct": false}
+      ],
+      "explication": "AOB est utilisé pour aborder des points qui n étaient pas prévus à l agenda initial."
+    },
+    {
+      "question": "Quelle expression est la plus appropriée pour interrompre quelqu'un poliment ?",
+      "reponses": [
+        {"texte": "Sorry to interrupt, but could I just say...", "correct": true},
+        {"texte": "Stop talking, I have an idea", "correct": false},
+        {"texte": "I don't agree with you", "correct": false},
+        {"texte": "Shut up", "correct": false}
+      ],
+      "explication": "Il est important d'utiliser des formules d atténuation comme 'Sorry to interrupt' ou 'Could I just'."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "formations": [
+    {
+      "cle": "python",
+      "sujet": "Python — Programmation Complète",
+      "domaine": "tech",
+      "niveau": "débutant à avancé",
+      "description": "Python est un langage de programmation interprété, orienté objet et à typage dynamique. Créé par Guido van Rossum en 1991, il est devenu le langage le plus populaire au monde grâce à sa syntaxe claire",
+      "nb_chapitres": 6,
+      "nb_quiz": 15,
+      "version": "7.0"
+    },
+    {
+      "cle": "javascript",
+      "sujet": "JavaScript — Développement Web Moderne",
+      "domaine": "tech",
+      "niveau": "débutant à avancé",
+      "description": "JavaScript est le langage de programmation du Web. Créé en 1995 par Brendan Eich chez Netscape, il est devenu incontournable pour le développement frontend (React, Vue, Angular), backend (Node.js), mo",
+      "nb_chapitres": 5,
+      "nb_quiz": 12,
+      "version": "7.0"
+    },
+    {
+      "cle": "react",
+      "sujet": "React — Interfaces Utilisateur Modernes",
+      "domaine": "tech",
+      "niveau": "intermédiaire",
+      "description": "React est une bibliothèque JavaScript créée par Meta (Facebook) en 2013 pour construire des interfaces utilisateur composables et réactives. Avec son approche déclarative, son DOM virtuel et son écosy",
+      "nb_chapitres": 5,
+      "nb_quiz": 10,
+      "version": "7.0"
+    },
+    {
+      "cle": "sql",
+      "sujet": "SQL — Maîtriser les Bases de Données Relationnelles",
+      "domaine": "tech",
+      "niveau": "débutant à avancé",
+      "description": "SQL (Structured Query Language) est le langage standard pour interagir avec les bases de données relationnelles. Utilisé avec MySQL, PostgreSQL, SQLite, SQL Server et Oracle, SQL est essentiel pour to",
+      "nb_chapitres": 5,
+      "nb_quiz": 12,
+      "version": "7.0"
+    },
+    {
+      "cle": "html_css",
+      "sujet": "HTML/CSS — Développement Web Frontend",
+      "domaine": "tech",
+      "niveau": "débutant",
+      "description": "HTML5 et CSS3 sont les fondations du Web. HTML structure le contenu avec des balises sémantiques, CSS le stylise avec Flexbox, Grid, animations et responsive design. Maîtriser HTML/CSS est le prérequi",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "git",
+      "sujet": "Git — Contrôle de Version et Collaboration",
+      "domaine": "tech",
+      "niveau": "débutant à avancé",
+      "description": "Git est le système de contrôle de version distribué le plus utilisé au monde. Créé par Linus Torvalds en 2005, il permet de suivre les modifications du code, collaborer en équipe et gérer les branches",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "docker",
+      "sujet": "Docker — Conteneurisation et Déploiement",
+      "domaine": "tech",
+      "niveau": "intermédiaire",
+      "description": "Docker est une plateforme de conteneurisation qui permet d'empaqueter des applications avec toutes leurs dépendances dans des conteneurs légers, portables et reproductibles. Docker révolutionne le dép",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "machine_learning",
+      "sujet": "Machine Learning — De la Théorie à la Pratique",
+      "domaine": "ia_data",
+      "niveau": "intermédiaire à avancé",
+      "description": "Le Machine Learning est une branche de l'intelligence artificielle qui permet aux systèmes d'apprendre à partir de données sans être explicitement programmés. Avec scikit-learn, TensorFlow et PyTorch,",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "data_science",
+      "sujet": "Data Science — Analyse et Visualisation de Données",
+      "domaine": "ia_data",
+      "niveau": "intermédiaire",
+      "description": "La Data Science combine statistiques, programmation et expertise métier pour extraire des insights des données. Avec Python (Pandas, NumPy, Matplotlib, Seaborn), les data scientists transforment des d",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "cybersecurite",
+      "sujet": "Cybersécurité — Protection des Systèmes et Données",
+      "domaine": "tech",
+      "niveau": "intermédiaire à avancé",
+      "description": "La cybersécurité protège les systèmes informatiques, réseaux et données contre les attaques malveillantes. Avec la croissance des cybermenaces (ransomware, phishing, DDoS), la sécurité est devenue une",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "java",
+      "sujet": "Java — Programmation Entreprise",
+      "domaine": "tech",
+      "niveau": "débutant à avancé",
+      "description": "Java est un langage orienté objet, compilé en bytecode pour la JVM (Java Virtual Machine), ce qui le rend portable sur toutes les plateformes. Créé par Sun Microsystems en 1995, Java domine le dévelop",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "nodejs",
+      "sujet": "Node.js — Backend JavaScript Performant",
+      "domaine": "tech",
+      "niveau": "intermédiaire",
+      "description": "Node.js est un runtime JavaScript construit sur le moteur V8 de Chrome, permettant d'exécuter JavaScript côté serveur. Son modèle événementiel non-bloquant le rend idéal pour les applications temps ré",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "devops",
+      "sujet": "DevOps — CI/CD et Infrastructure as Code",
+      "domaine": "tech",
+      "niveau": "avancé",
+      "description": "DevOps est une culture et un ensemble de pratiques qui unifient le développement (Dev) et les opérations (Ops) pour livrer du logiciel plus rapidement et plus fiablement. Le pipeline CI/CD automatise ",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "aws_cloud",
+      "sujet": "Cloud Computing AWS — Architecture et Services",
+      "domaine": "tech",
+      "niveau": "intermédiaire à avancé",
+      "description": "Amazon Web Services (AWS) est le leader mondial du cloud computing avec plus de 200 services. Ce cours couvre les services fondamentaux : EC2 (compute), S3 (storage), RDS (databases), Lambda (serverle",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    },
+    {
+      "cle": "intelligence_artificielle",
+      "sujet": "Intelligence Artificielle — Concepts et Applications",
+      "domaine": "ia_data",
+      "niveau": "débutant à avancé",
+      "description": "L'Intelligence Artificielle (IA) est un domaine de l'informatique qui vise à créer des systèmes capables d'effectuer des tâches nécessitant normalement l'intelligence humaine : reconnaissance d'images",
+      "nb_chapitres": 3,
+      "nb_quiz": 3,
+      "version": "7.0"
+    }
+  ],
+  "total": 15,
+  "version": "7.0"
+}

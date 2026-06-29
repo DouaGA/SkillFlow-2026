@@ -1,0 +1,328 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.adminFormationPortal {
+  overflow: hidden;
+  padding: 4px;
+  color: "[theme:bodyText, default: #323130]";
+  color: var(--bodyText);
+  width: 100%;
+  max-width: 100%;
+
+  // ─── Light Theme Variables (Default) ───
+  --bee-bg: #F4F7FE;
+  --bee-bg-secondary: #EEF2FB;
+  --bee-white: #FFFFFF;
+  --bee-border: #E0E5F2;
+  --bee-border-light: #F1F5F9;
+  --bee-border-dark: #CDD3E8;
+  --bee-ink: #1B2559;
+  --bee-ink-primary: #1B2559;
+  --bee-ink-secondary: #2D3869;
+  --bee-ink-muted: #707EAE;
+  --bee-ink-placeholder: #A3AED0;
+
+  --sf-bg: #F4F7FE;
+  --sf-surface: #FFFFFF;
+  --sf-text: #1B2559;
+  --sf-text-muted: #A3AED0;
+  --sf-text-secondary: #707EAE;
+  --sf-border: #E0E5F2;
+  --sf-white: #FFFFFF;
+  --sf-gray-50: #F8F9FA;
+  --sf-gray-100: #F4F7FE;
+  --sf-gray-200: #E0E5F2;
+  --sf-gray-300: #D1D9E8;
+  --sf-gray-400: #A3AED0;
+  --sf-gray-500: #707EAE;
+  --sf-navy: #1B2559;
+
+  // ─── Dark Theme Overrides ───
+  &[data-theme='dark'] {
+    --bee-bg: #0B1437;
+    --bee-bg-secondary: #111C44;
+    --bee-white: #111C44;
+    --bee-border: #222F66;
+    --bee-border-light: #1F2E5E;
+    --bee-border-dark: #1A264F;
+    --bee-ink: #FFFFFF;
+    --bee-ink-primary: #FFFFFF;
+    --bee-ink-secondary: #CBD5E1;
+    --bee-ink-muted: #A3AED0;
+    --bee-ink-placeholder: #707EAE;
+
+    --sf-bg: #0B1437;
+    --sf-surface: #111C44;
+    --sf-text: #FFFFFF;
+    --sf-text-muted: #A3AED0;
+    --sf-text-secondary: #CBD5E1;
+    --sf-border: #222F66;
+    --sf-white: #111C44;
+    --sf-gray-50: #1B254B;
+    --sf-gray-100: #0B1437;
+    --sf-gray-200: #222F66;
+    --sf-gray-300: #2D3A6E;
+    --sf-gray-400: #8F99A8;
+    --sf-gray-500: #A3AED0;
+    --sf-navy: #FFFFFF;
+
+    background-color: var(--sf-bg) !important;
+    color: var(--sf-text) !important;
+
+    :global {
+      // Global element resets
+      body, html {
+        background-color: var(--sf-bg) !important;
+        color: var(--sf-text) !important;
+      }
+
+      // Shared Layout Overrides
+      header, [class*="header"] {
+        background: var(--bee-bg-secondary) !important;
+        border-bottom: 1px solid var(--bee-border) !important;
+        background-color: var(--bee-bg-secondary) !important;
+      }
+      
+      main, [class*="contentArea"] {
+        background-color: var(--bee-bg) !important;
+        background: var(--bee-bg) !important;
+      }
+
+      // Titles & Texts
+      h1, h2, h3, h4, h5, h6, 
+      [class*="pageTitle"], [class*="hubHeader"], [class*="tileLabel"],
+      [class*="userName"], [class*="sectionTitle"], [class*="title"] {
+        color: #FFFFFF !important;
+      }
+
+      p, [class*="chartSubtitle"], [class*="tileDesc"], [class*="subtitle"], [class*="text-muted"], [class*="userRoleBadge"] {
+        color: #A3AED0 !important;
+      }
+
+      // Cards styling
+      .premiumCard, [class*="premiumCard"], [class*="chartCard"], [class*="card"] {
+        background-color: var(--bee-bg-secondary) !important;
+        background: var(--bee-bg-secondary) !important;
+        border: 1px solid var(--bee-border) !important;
+        color: var(--bee-ink) !important;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+      }
+
+      // Forms and inputs
+      input, select, textarea, [class*="searchInput"], [class*="input"], [class*="premiumCard"] input, [class*="premiumCard"] select {
+        background-color: var(--bee-bg) !important;
+        background: var(--bee-bg) !important;
+        border: 1px solid var(--bee-border) !important;
+        color: #FFFFFF !important;
+        
+        &:focus {
+          border-color: var(--bee-gold) !important;
+          box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25) !important;
+        }
+      }
+
+      label, [class*="label"] {
+        color: var(--bee-ink-muted) !important;
+      }
+
+      // Nav hub
+      [class*="navHub"] {
+        background: var(--bee-bg-secondary) !important;
+        border: 1px solid var(--bee-border) !important;
+        box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.15) !important;
+      }
+
+      [class*="hubTile"] {
+        background: var(--bee-bg) !important;
+        border: 1px solid var(--bee-border) !important;
+        color: #FFFFFF !important;
+
+        &:hover {
+          background: var(--bee-bg-secondary) !important;
+          border-color: var(--bee-border-light) !important;
+          box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2) !important;
+        }
+
+        .tileLabel {
+          color: #FFFFFF !important;
+        }
+      }
+
+      // Tables & lists
+      table, [class*="table"], [class*="listContainer"], [class*="grid"] {
+        background-color: var(--bee-bg-secondary) !important;
+        border-color: var(--bee-border) !important;
+      }
+
+      tr, th, td, [class*="row"], [class*="cell"] {
+        border-bottom-color: var(--bee-border) !important;
+        color: #FFFFFF !important;
+      }
+
+      th, [class*="headerCell"] {
+        background-color: var(--bee-bg) !important;
+        color: #FFFFFF !important;
+      }
+
+      // Chips
+      [class*="chip"], [class*="tabButton"] {
+        background: var(--bee-bg-secondary) !important;
+        border: 1px solid var(--bee-border) !important;
+        color: #A3AED0 !important;
+
+        &:hover {
+          border-color: var(--bee-gold) !important;
+          color: #FFFFFF !important;
+        }
+
+        &.active, &[class*="active"] {
+          background: var(--bee-gold) !important;
+          border-color: var(--bee-gold) !important;
+          color: #FFFFFF !important;
+        }
+      }
+
+      // Components variables
+      [class*="syncBadge"] {
+        background-color: var(--bee-bg-secondary) !important;
+        border-color: var(--bee-border) !important;
+        color: #FFFFFF !important;
+      }
+
+      [class*="avatarCircle"] {
+        background-color: var(--bee-bg) !important;
+        border-color: var(--bee-border) !important;
+        color: #FFFFFF !important;
+      }
+
+      [class*="backBtn"] {
+        background: var(--bee-bg-secondary) !important;
+        border: 1px solid var(--bee-border) !important;
+        color: #FFFFFF !important;
+
+        &:hover {
+          background: var(--bee-bg) !important;
+        }
+      }
+    }
+  }
+  
+  @media (max-width: 768px) {
+    padding: 2px;
+  }
+  
+  &.teams {
+    font-family: $ms-font-family-fallbacks;
+  }
+}
+
+.dashboardContainer {
+  padding: 24px;
+  background-color: #F4F7FE;
+  min-height: 100vh;
+}
+
+.syncBadge {
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.navHub {
+  margin-bottom: 32px;
+  background: white;
+  padding: 24px;
+  border-radius: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.03);
+
+  .hubHeader {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    color: #1B2559;
+    
+    h3 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+  }
+}
+
+.hubGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.hubTile {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: #F4F7FE;
+  border: 1px solid transparent;
+  padding: 16px;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+
+  &:hover {
+    background: white;
+    border-color: #E0E5F2;
+    transform: translateY(-2px);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.05);
+
+    .tileArrow {
+      transform: translateX(4px);
+      color: #4318FF;
+    }
+  }
+
+  .tileIcon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .tileInfo {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+
+    .tileLabel {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1B2559;
+    }
+
+    .tileDesc {
+      font-size: 13px;
+      color: #A3AED0;
+      font-weight: 500;
+    }
+  }
+
+  .tileArrow {
+    color: #A3AED0;
+    transition: all 0.2s ease;
+  }
+
+  &.disabledTile {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+    background: #F4F7FE;
+    border-color: transparent;
+    box-shadow: none;
+    transform: none;
+
+    .tileIcon {
+      background-color: #F4F7FE !important;
+      color: #A3AED0 !important;
+    }
+  }
+}

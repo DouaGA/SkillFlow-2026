@@ -1,0 +1,32 @@
+# configs/training_config.yaml
+# Configuration de l'entraînement
+
+model:
+  name: "microsoft/Phi-3-mini-4k-instruct"
+  max_length: 2048
+  load_in_4bit: true
+  bnb_4bit_quant_type: "nf4"
+  bnb_4bit_compute_dtype: "float16"
+
+lora:
+  r: 16                    # Rang LoRA
+  alpha: 32                 # Scaling factor
+  dropout: 0.1              # Dropout
+  target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+training:
+  output_dir: "./models/phi3-formation-final"
+  num_train_epochs: 3
+  per_device_train_batch_size: 4
+  gradient_accumulation_steps: 4
+  warmup_steps: 100
+  learning_rate: 2e-4
+  fp16: true
+  save_strategy: "epoch"
+  logging_steps: 10
+  save_total_limit: 2
+
+data:
+  train_file: "./data/02_tokenized/train.pt"
+  val_file: "./data/02_tokenized/val.pt"
+  train_ratio: 0.9

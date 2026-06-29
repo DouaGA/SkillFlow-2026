@@ -1,0 +1,67 @@
+{
+  "titre": "Bases de Données et Langage SQL",
+  "description": "Apprenez à interroger, manipuler et gérer des bases de données relationnelles avec le langage SQL.",
+  "objectifs": [
+    "Comprendre le modèle relationnel",
+    "Écrire des requêtes SELECT complexes",
+    "Maîtriser les jointures (INNER, LEFT, RIGHT)",
+    "Utiliser les fonctions d'agrégation (SUM, AVG, COUNT)"
+  ],
+  "niveau": "Débutant",
+  "duree_estimee_heures": 18,
+  "domaine": "autres",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://www.w3schools.com/sql/",
+      "titre": "Tutoriel SQL interactif"
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/results?search_query=sql+tutorial+for+beginners",
+      "titre": "Introduction au SQL en vidéo"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Introduction aux bases de données",
+      "description": "Concepts de base et structure.",
+      "sections": [
+        {
+          "titre": "Qu'est-ce qu'une base de données relationnelle ?",
+          "contenu": "Une base de données relationnelle organise les données dans des tables liées entre elles par des clés primaires et des clés étrangères. Cela permet d'assurer l'intégrité des données et d'éviter la redondance."
+        },
+        {
+          "titre": "La syntaxe SELECT de base",
+          "contenu": "La commande SELECT est le cœur du SQL. Elle permet de choisir quelles colonnes extraire. On utilise FROM pour spécifier la table et WHERE pour filtrer les résultats selon des conditions précises. \n\nExemple : `SELECT nom, prenom FROM clients WHERE ville = 'Paris';`"
+        }
+      ]
+    },
+    {
+      "titre": "Requêtes Avancées",
+      "description": "Jointures et agrégations.",
+      "sections": [
+        {
+          "titre": "Les Jointures (JOIN)",
+          "contenu": "Les jointures permettent de combiner les données de plusieurs tables. L'INNER JOIN ne garde que les correspondances exactes, tandis que le LEFT JOIN garde toutes les lignes de la table de gauche, même sans correspondance à droite."
+        },
+        {
+          "titre": "GROUP BY et Fonctions d'agrégation",
+          "contenu": "Pour faire des statistiques, on utilise GROUP BY. Par exemple, pour compter le nombre de clients par ville : `SELECT ville, COUNT(*) FROM clients GROUP BY ville;`"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle clause permet de filtrer les résultats d'une requête SELECT ?",
+      "reponses": [
+        { "texte": "WHERE", "correct": true },
+        { "texte": "GROUP BY", "correct": false },
+        { "texte": "ORDER BY", "correct": false },
+        { "texte": "LIMIT", "correct": false }
+      ],
+      "explication": "La clause WHERE définit les conditions que doivent remplir les lignes pour être affichées."
+    }
+  ]
+}

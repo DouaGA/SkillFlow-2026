@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/deploy-azure-storage.schema.json",
+  "configurations": {
+    "production": {
+      "accountName": "",
+      "accountKey": "",
+      "container": "spfx-prod",
+      "rootFolder": "/"
+    }
+  }
+}

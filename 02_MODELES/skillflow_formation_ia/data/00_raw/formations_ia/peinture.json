@@ -1,0 +1,131 @@
+{
+  "titre": "PEINTURE — Formation Professionnelle",
+  "description": "Formation complète en peinture. Apprenez les techniques professionnelles, les gestes essentiels et développez votre expertise.",
+  "chapitres": [
+    {
+      "titre": "Les Fondamentaux",
+      "sections": [
+        [
+          "Introduction à peinture",
+          "peinture est un métier d'art qui demande rigueur, précision et créativité. Découvrez les bases.",
+          "# Matériel nécessaire\n- Outils de base\n- Ingrédients / Produits\n- Équipement professionnel"
+        ],
+        [
+          "Les techniques de base",
+          "Les gestes fondamentaux pour débuter en peinture.",
+          "# Étape 1 : Préparation\n# Étape 2 : Mise en œuvre\n# Étape 3 : Finition\n# Étape 4 : Contrôle qualité"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Première réalisation en peinture",
+          "difficulte": "Débutant",
+          "duree": "45 min",
+          "enonce": "Réalisez une première création simple en appliquant les techniques de base de peinture.",
+          "solution": "Suivre les étapes : préparation, réalisation, contrôle, ajustement."
+        }
+      ],
+      "erreurs": [
+        "Mauvais dosage / proportion",
+        "Temps de repos / séchage insuffisant",
+        "Mauvaise température / conditions"
+      ],
+      "objectifs": [
+        "Maîtriser les bases de peinture",
+        "Connaître le matériel et les produits"
+      ],
+      "concepts_cles": [
+        "matériel",
+        "techniques",
+        "précision",
+        "qualité"
+      ]
+    },
+    {
+      "titre": "Techniques Avancées",
+      "sections": [
+        [
+          "Perfectionnement en peinture",
+          "Approfondissez vos compétences avec des techniques professionnelles.",
+          "# Technique avancée 1\n# Technique avancée 2\n# Finitions professionnelles"
+        ],
+        [
+          "Création et innovation",
+          "Développez votre créativité et créez vos propres réalisations.",
+          "# Recherche d'inspiration\n# Développement de recettes\n# Personnalisation"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Création originale",
+          "difficulte": "Avancé",
+          "duree": "2h",
+          "enonce": "Créez une réalisation originale en peinture en combinant plusieurs techniques.",
+          "solution": "Planifier, réaliser, documenter, analyser les résultats."
+        }
+      ],
+      "erreurs": [
+        "Complexifier inutilement",
+        "Négliger les finitions",
+        "Manque de contrôle qualité"
+      ],
+      "objectifs": [
+        "Maîtriser les techniques avancées",
+        "Développer sa créativité"
+      ],
+      "concepts_cles": [
+        "techniques avancées",
+        "créativité",
+        "innovation",
+        "qualité"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Quelles sont les qualités essentielles pour réussir en peinture ?",
+      "La rigueur, la précision, la créativité et la patience sont essentielles."
+    ],
+    [
+      "Comment garantir la qualité de ses réalisations ?",
+      "En respectant les protocoles, en contrôlant chaque étape et en pratiquant régulièrement."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Introduction et découverte de peinture",
+      []
+    ],
+    [
+      "Jour 2",
+      "Matériel et produits",
+      []
+    ],
+    [
+      "Jour 3",
+      "Techniques de base",
+      []
+    ],
+    [
+      "Jour 4",
+      "Premières réalisations",
+      []
+    ],
+    [
+      "Jour 5",
+      "Perfectionnement",
+      []
+    ],
+    [
+      "Jour 6",
+      "Techniques avancées",
+      []
+    ],
+    [
+      "Jour 7",
+      "Projet final et évaluation",
+      []
+    ]
+  ]
+}

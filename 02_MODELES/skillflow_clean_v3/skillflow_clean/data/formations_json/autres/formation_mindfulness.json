@@ -1,0 +1,62 @@
+{
+  "titre": "Mindfulness et Bien-être au Travail",
+  "description": "Apprenez à gérer votre stress, à améliorer votre concentration et à favoriser un environnement de travail serein grâce à la pleine conscience.",
+  "objectifs": [
+    "Comprendre les bases de la méditation de pleine conscience",
+    "Réduire le stress et l'anxiété professionnelle",
+    "Améliorer la concentration et l'écoute active",
+    "Mettre en place des micro-pauses de récupération"
+  ],
+  "niveau": "Débutant",
+  "duree_estimee_heures": 12,
+  "domaine": "autres",
+  "ressources": [
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/results?search_query=mindfulness+at+work",
+      "titre": "Exercices de respiration guidés"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Introduction à la Pleine Conscience",
+      "description": "Découvrir ce qu'est réellement la pleine conscience.",
+      "sections": [
+        {
+          "titre": "Définition et Bienfaits",
+          "contenu": "La pleine conscience consiste à porter son attention sur le moment présent, de manière intentionnelle et sans jugement. Au travail, cela permet de sortir du mode 'pilote automatique' et de mieux gérer ses émotions face aux imprévus."
+        },
+        {
+          "titre": "La physiologie du stress",
+          "contenu": "Le stress active le système nerveux sympathique (combat ou fuite). La méditation active au contraire le système parasympathique, favorisant la détente musculaire, la baisse du rythme cardiaque et une meilleure clarté mentale."
+        }
+      ]
+    },
+    {
+      "titre": "Pratiques au Quotidien",
+      "description": "Intégrer la mindfulness dans sa journée de travail.",
+      "sections": [
+        {
+          "titre": "Micro-méditation entre deux réunions",
+          "contenu": "Une pause de 3 minutes suffit : fermez les yeux, redressez votre posture et portez votre attention sur votre respiration. Si vos pensées s'échappent (vers la prochaine réunion), ramenez-les doucement vers votre souffle."
+        },
+        {
+          "titre": "L'écoute active en réunion",
+          "contenu": "La pleine conscience s'applique aussi à la communication. L'écoute active consiste à écouter pleinement son interlocuteur sans préparer sa réponse à l'avance, ce qui améliore la qualité des échanges et réduit les malentendus."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que le 'pilote automatique' en mindfulness ?",
+      "reponses": [
+        { "texte": "Agir par habitude sans conscience de nos actes", "correct": true },
+        { "texte": "Une fonction de Microsoft Outlook", "correct": false },
+        { "texte": "Une technique de relaxation profonde", "correct": false },
+        { "texte": "La capacité à faire plusieurs choses à la fois", "correct": false }
+      ],
+      "explication": "Le pilote automatique nous fait réagir par habitude. La mindfulness nous aide à reprendre le contrôle de nos réactions."
+    }
+  ]
+}

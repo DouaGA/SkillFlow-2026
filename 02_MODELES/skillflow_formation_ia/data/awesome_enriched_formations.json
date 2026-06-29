@@ -1,0 +1,2973 @@
+{
+  "nodejs": {
+    "description": "Node.js ressources from awesome-nodejs",
+    "resources": {
+      "Contents": [],
+      "Official": [
+        {
+          "title": "Website",
+          "url": "https://nodejs.org",
+          "description": ""
+        },
+        {
+          "title": "Documentation",
+          "url": "https://nodejs.org/dist/latest/docs/api/",
+          "description": ""
+        },
+        {
+          "title": "Repository",
+          "url": "https://github.com/nodejs/node",
+          "description": ""
+        }
+      ],
+      "Packages": [
+        {
+          "title": "webtorrent",
+          "url": "https://github.com/webtorrent/webtorrent",
+          "description": ""
+        },
+        {
+          "title": "peerflix",
+          "url": "https://github.com/mafintosh/peerflix",
+          "description": ""
+        },
+        {
+          "title": "ipfs",
+          "url": "https://github.com/ipfs/helia",
+          "description": ""
+        },
+        {
+          "title": "stackgl",
+          "url": "https://github.com/stackgl",
+          "description": ""
+        },
+        {
+          "title": "peerwiki",
+          "url": "https://github.com/mafintosh/peerwiki",
+          "description": ""
+        },
+        {
+          "title": "peercast",
+          "url": "https://github.com/mafintosh/peercast",
+          "description": ""
+        },
+        {
+          "title": "BitcoinJS",
+          "url": "https://github.com/bitcoinjs/bitcoinjs-lib",
+          "description": ""
+        },
+        {
+          "title": "Bitcore",
+          "url": "https://github.com/bitpay/bitcore",
+          "description": ""
+        },
+        {
+          "title": "PDFKit",
+          "url": "https://github.com/foliojs/pdfkit",
+          "description": ""
+        },
+        {
+          "title": "turf",
+          "url": "https://github.com/Turfjs/turf",
+          "description": ""
+        },
+        {
+          "title": "webcat",
+          "url": "https://github.com/mafintosh/webcat",
+          "description": ""
+        },
+        {
+          "title": "NodeOS",
+          "url": "https://github.com/NodeOS/NodeOS",
+          "description": ""
+        },
+        {
+          "title": "YodaOS",
+          "url": "https://github.com/yodaos-project/yodaos",
+          "description": ""
+        },
+        {
+          "title": "Brain.js",
+          "url": "https://github.com/BrainJS/brain.js",
+          "description": ""
+        },
+        {
+          "title": "Pipcook",
+          "url": "https://github.com/alibaba/pipcook",
+          "description": ""
+        },
+        {
+          "title": "Cytoscape.js",
+          "url": "https://github.com/cytoscape/cytoscape.js",
+          "description": ""
+        },
+        {
+          "title": "js-git",
+          "url": "https://github.com/creationix/js-git",
+          "description": ""
+        },
+        {
+          "title": "xlsx",
+          "url": "https://github.com/SheetJS/sheetjs",
+          "description": ""
+        },
+        {
+          "title": "isomorphic-git",
+          "url": "https://github.com/isomorphic-git/isomorphic-git",
+          "description": ""
+        },
+        {
+          "title": "np",
+          "url": "https://github.com/sindresorhus/np",
+          "description": ""
+        },
+        {
+          "title": "npm-name",
+          "url": "https://github.com/sindresorhus/npm-name",
+          "description": ""
+        },
+        {
+          "title": "gh-home",
+          "url": "https://github.com/sindresorhus/gh-home",
+          "description": ""
+        },
+        {
+          "title": "npm-home",
+          "url": "https://github.com/sindresorhus/npm-home",
+          "description": ""
+        },
+        {
+          "title": "trash",
+          "url": "https://github.com/sindresorhus/trash",
+          "description": ""
+        },
+        {
+          "title": "speed-test",
+          "url": "https://github.com/sindresorhus/speed-test",
+          "description": ""
+        },
+        {
+          "title": "pageres",
+          "url": "https://github.com/sindresorhus/pageres",
+          "description": ""
+        },
+        {
+          "title": "cpy",
+          "url": "https://github.com/sindresorhus/cpy",
+          "description": ""
+        },
+        {
+          "title": "vtop",
+          "url": "https://github.com/MrRio/vtop",
+          "description": ""
+        },
+        {
+          "title": "empty-trash",
+          "url": "https://github.com/sindresorhus/empty-trash",
+          "description": ""
+        },
+        {
+          "title": "is-up",
+          "url": "https://github.com/sindresorhus/is-up",
+          "description": ""
+        },
+        {
+          "title": "is-online",
+          "url": "https://github.com/sindresorhus/is-online",
+          "description": ""
+        },
+        {
+          "title": "public-ip",
+          "url": "https://github.com/sindresorhus/public-ip",
+          "description": ""
+        },
+        {
+          "title": "clipboard-cli",
+          "url": "https://github.com/sindresorhus/clipboard-cli",
+          "description": ""
+        },
+        {
+          "title": "XO",
+          "url": "https://github.com/xojs/xo",
+          "description": ""
+        },
+        {
+          "title": "ESLint",
+          "url": "https://github.com/eslint/eslint",
+          "description": ""
+        },
+        {
+          "title": "David",
+          "url": "https://github.com/alanshaw/david",
+          "description": ""
+        },
+        {
+          "title": "http-server",
+          "url": "https://github.com/http-party/http-server",
+          "description": ""
+        },
+        {
+          "title": "Live Server",
+          "url": "https://github.com/tapio/live-server",
+          "description": ""
+        },
+        {
+          "title": "bcat",
+          "url": "https://github.com/kessler/node-bcat",
+          "description": ""
+        },
+        {
+          "title": "normit",
+          "url": "https://github.com/pawurb/normit",
+          "description": ""
+        },
+        {
+          "title": "fkill",
+          "url": "https://github.com/sindresorhus/fkill-cli",
+          "description": ""
+        },
+        {
+          "title": "pjs",
+          "url": "https://github.com/danielstjules/pjs",
+          "description": ""
+        },
+        {
+          "title": "license-checker",
+          "url": "https://github.com/davglass/license-checker",
+          "description": ""
+        },
+        {
+          "title": "browser-run",
+          "url": "https://github.com/juliangruber/browser-run",
+          "description": ""
+        },
+        {
+          "title": "tmpin",
+          "url": "https://github.com/sindresorhus/tmpin",
+          "description": ""
+        },
+        {
+          "title": "wallpaper",
+          "url": "https://github.com/sindresorhus/wallpaper",
+          "description": ""
+        },
+        {
+          "title": "pen",
+          "url": "https://github.com/hatashiro/pen",
+          "description": ""
+        },
+        {
+          "title": "dark-mode",
+          "url": "https://github.com/sindresorhus/dark-mode",
+          "description": ""
+        },
+        {
+          "title": "Jsome",
+          "url": "https://github.com/Javascipt/Jsome",
+          "description": ""
+        },
+        {
+          "title": "mobicon",
+          "url": "https://github.com/samverschueren/mobicon-cli",
+          "description": ""
+        },
+        {
+          "title": "mobisplash",
+          "url": "https://github.com/samverschueren/mobisplash-cli",
+          "description": ""
+        },
+        {
+          "title": "diff2html-cli",
+          "url": "https://github.com/rtfpessoa/diff2html-cli",
+          "description": ""
+        },
+        {
+          "title": "trymodule",
+          "url": "https://github.com/victorb/trymodule",
+          "description": ""
+        },
+        {
+          "title": "jscpd",
+          "url": "https://github.com/kucherenko/jscpd",
+          "description": ""
+        },
+        {
+          "title": "atmo",
+          "url": "https://github.com/Raathigesh/Atmo",
+          "description": ""
+        },
+        {
+          "title": "auto-install",
+          "url": "https://github.com/siddharthkp/auto-install",
+          "description": ""
+        },
+        {
+          "title": "cost-of-modules",
+          "url": "https://github.com/siddharthkp/cost-of-modules",
+          "description": ""
+        },
+        {
+          "title": "localtunnel",
+          "url": "https://github.com/localtunnel/localtunnel",
+          "description": ""
+        },
+        {
+          "title": "svg-term-cli",
+          "url": "https://github.com/marionebl/svg-term-cli",
+          "description": ""
+        },
+        {
+          "title": "gtop",
+          "url": "https://github.com/aksakalli/gtop",
+          "description": ""
+        },
+        {
+          "title": "themer",
+          "url": "https://github.com/themerdev/themer",
+          "description": ""
+        },
+        {
+          "title": "carbon-now-cli",
+          "url": "https://github.com/mixn/carbon-now-cli",
+          "description": ""
+        },
+        {
+          "title": "cash-cli",
+          "url": "https://github.com/xxczaki/cash-cli",
+          "description": ""
+        },
+        {
+          "title": "taskbook",
+          "url": "https://github.com/klaussinani/taskbook",
+          "description": ""
+        },
+        {
+          "title": "discharge",
+          "url": "https://github.com/brandonweiss/discharge",
+          "description": ""
+        },
+        {
+          "title": "npkill",
+          "url": "https://github.com/voidcosmos/npkill",
+          "description": ""
+        },
+        {
+          "title": "lodash",
+          "url": "https://github.com/lodash/lodash",
+          "description": ""
+        },
+        {
+          "title": "immutable",
+          "url": "https://github.com/immutable-js/immutable-js",
+          "description": ""
+        },
+        {
+          "title": "Ramda",
+          "url": "https://github.com/ramda/ramda",
+          "description": ""
+        },
+        {
+          "title": "Mout",
+          "url": "https://github.com/mout/mout",
+          "description": ""
+        },
+        {
+          "title": "RxJS",
+          "url": "https://github.com/reactivex/rxjs",
+          "description": ""
+        },
+        {
+          "title": "Kefir.js",
+          "url": "https://github.com/kefirjs/kefir",
+          "description": ""
+        },
+        {
+          "title": "got",
+          "url": "https://github.com/sindresorhus/got",
+          "description": ""
+        },
+        {
+          "title": "undici",
+          "url": "https://github.com/nodejs/undici",
+          "description": ""
+        },
+        {
+          "title": "ky-universal",
+          "url": "https://github.com/sindresorhus/ky-universal",
+          "description": ""
+        },
+        {
+          "title": "node-fetch",
+          "url": "https://github.com/node-fetch/node-fetch",
+          "description": ""
+        },
+        {
+          "title": "axios",
+          "url": "https://github.com/axios/axios",
+          "description": ""
+        },
+        {
+          "title": "superagent",
+          "url": "https://github.com/visionmedia/superagent",
+          "description": ""
+        },
+        {
+          "title": "http-fake-backend",
+          "url": "https://github.com/micromata/http-fake-backend",
+          "description": ""
+        },
+        {
+          "title": "cacheable-request",
+          "url": "https://github.com/lukechilds/cacheable-request",
+          "description": ""
+        },
+        {
+          "title": "gotql",
+          "url": "https://github.com/khaosdoctor/gotql",
+          "description": ""
+        },
+        {
+          "title": "global-agent",
+          "url": "https://github.com/gajus/global-agent",
+          "description": ""
+        },
+        {
+          "title": "smoke",
+          "url": "https://github.com/sinedied/smoke",
+          "description": ""
+        },
+        {
+          "title": "purest",
+          "url": "https://github.com/simov/purest",
+          "description": ""
+        },
+        {
+          "title": "debug",
+          "url": "https://github.com/debug-js/debug",
+          "description": ""
+        },
+        {
+          "title": "why-is-node-running",
+          "url": "https://github.com/mafintosh/why-is-node-running",
+          "description": ""
+        },
+        {
+          "title": "njsTrace",
+          "url": "https://github.com/valyouw/njstrace",
+          "description": ""
+        },
+        {
+          "title": "vstream",
+          "url": "https://github.com/joyent/node-vstream",
+          "description": ""
+        },
+        {
+          "title": "stackman",
+          "url": "https://github.com/watson/stackman",
+          "description": ""
+        },
+        {
+          "title": "locus",
+          "url": "https://github.com/alidavut/locus",
+          "description": ""
+        },
+        {
+          "title": "0x",
+          "url": "https://github.com/davidmarkclements/0x",
+          "description": ""
+        },
+        {
+          "title": "ctrace",
+          "url": "https://github.com/automation-stack/ctrace",
+          "description": ""
+        },
+        {
+          "title": "leakage",
+          "url": "https://github.com/andywer/leakage",
+          "description": ""
+        },
+        {
+          "title": "llnode",
+          "url": "https://github.com/nodejs/llnode",
+          "description": ""
+        },
+        {
+          "title": "thetool",
+          "url": "https://github.com/sfninja/thetool",
+          "description": ""
+        },
+        {
+          "title": "swagger-stats",
+          "url": "https://github.com/slanatech/swagger-stats",
+          "description": ""
+        },
+        {
+          "title": "NiM",
+          "url": "https://github.com/june07/nim",
+          "description": ""
+        },
+        {
+          "title": "dats",
+          "url": "https://github.com/immobiliare/dats",
+          "description": ""
+        },
+        {
+          "title": "pino",
+          "url": "https://github.com/pinojs/pino",
+          "description": ""
+        },
+        {
+          "title": "winston",
+          "url": "https://github.com/winstonjs/winston",
+          "description": ""
+        },
+        {
+          "title": "console-log-level",
+          "url": "https://github.com/watson/console-log-level",
+          "description": ""
+        },
+        {
+          "title": "storyboard",
+          "url": "https://github.com/guigrpa/storyboard",
+          "description": ""
+        },
+        {
+          "title": "consola",
+          "url": "https://github.com/unjs/consola",
+          "description": ""
+        },
+        {
+          "title": "chalk",
+          "url": "https://github.com/chalk/chalk",
+          "description": ""
+        },
+        {
+          "title": "meow",
+          "url": "https://github.com/sindresorhus/meow",
+          "description": ""
+        },
+        {
+          "title": "yargs",
+          "url": "https://github.com/yargs/yargs",
+          "description": ""
+        },
+        {
+          "title": "ora",
+          "url": "https://github.com/sindresorhus/ora",
+          "description": ""
+        },
+        {
+          "title": "get-stdin",
+          "url": "https://github.com/sindresorhus/get-stdin",
+          "description": ""
+        },
+        {
+          "title": "log-update",
+          "url": "https://github.com/sindresorhus/log-update",
+          "description": ""
+        },
+        {
+          "title": "Ink",
+          "url": "https://github.com/vadimdemedes/ink",
+          "description": ""
+        },
+        {
+          "title": "listr2",
+          "url": "https://github.com/listr2/listr2",
+          "description": ""
+        },
+        {
+          "title": "conf",
+          "url": "https://github.com/sindresorhus/conf",
+          "description": ""
+        },
+        {
+          "title": "ansi-escapes",
+          "url": "https://github.com/sindresorhus/ansi-escapes",
+          "description": ""
+        },
+        {
+          "title": "log-symbols",
+          "url": "https://github.com/sindresorhus/log-symbols",
+          "description": ""
+        },
+        {
+          "title": "figures",
+          "url": "https://github.com/sindresorhus/figures",
+          "description": ""
+        },
+        {
+          "title": "boxen",
+          "url": "https://github.com/sindresorhus/boxen",
+          "description": ""
+        },
+        {
+          "title": "terminal-link",
+          "url": "https://github.com/sindresorhus/terminal-link",
+          "description": ""
+        },
+        {
+          "title": "terminal-image",
+          "url": "https://github.com/sindresorhus/terminal-image",
+          "description": ""
+        },
+        {
+          "title": "string-width",
+          "url": "https://github.com/sindresorhus/string-width",
+          "description": ""
+        },
+        {
+          "title": "cli-truncate",
+          "url": "https://github.com/sindresorhus/cli-truncate",
+          "description": ""
+        },
+        {
+          "title": "blessed",
+          "url": "https://github.com/chjj/blessed",
+          "description": ""
+        },
+        {
+          "title": "Inquirer.js",
+          "url": "https://github.com/SBoudrias/Inquirer.js",
+          "description": ""
+        },
+        {
+          "title": "yn",
+          "url": "https://github.com/sindresorhus/yn",
+          "description": ""
+        },
+        {
+          "title": "cli-table3",
+          "url": "https://github.com/cli-table/cli-table3",
+          "description": ""
+        },
+        {
+          "title": "drawille",
+          "url": "https://github.com/madbence/node-drawille",
+          "description": ""
+        },
+        {
+          "title": "ascii-charts",
+          "url": "https://github.com/jstrace/chart",
+          "description": ""
+        },
+        {
+          "title": "progress",
+          "url": "https://github.com/visionmedia/node-progress",
+          "description": ""
+        },
+        {
+          "title": "insight",
+          "url": "https://github.com/yeoman/insight",
+          "description": ""
+        },
+        {
+          "title": "cli-cursor",
+          "url": "https://github.com/sindresorhus/cli-cursor",
+          "description": ""
+        },
+        {
+          "title": "cli-columns",
+          "url": "https://github.com/shannonmoeller/cli-columns",
+          "description": ""
+        },
+        {
+          "title": "cfonts",
+          "url": "https://github.com/dominikwilkowski/cfonts",
+          "description": ""
+        },
+        {
+          "title": "multispinner",
+          "url": "https://github.com/codekirei/node-multispinner",
+          "description": ""
+        },
+        {
+          "title": "omelette",
+          "url": "https://github.com/f/omelette",
+          "description": ""
+        },
+        {
+          "title": "cross-env",
+          "url": "https://github.com/kentcdodds/cross-env",
+          "description": ""
+        },
+        {
+          "title": "shelljs",
+          "url": "https://github.com/shelljs/shelljs",
+          "description": ""
+        },
+        {
+          "title": "sudo-block",
+          "url": "https://github.com/sindresorhus/sudo-block",
+          "description": ""
+        },
+        {
+          "title": "sparkly",
+          "url": "https://github.com/sindresorhus/sparkly",
+          "description": ""
+        },
+        {
+          "title": "Bit",
+          "url": "https://github.com/teambit/bit",
+          "description": ""
+        },
+        {
+          "title": "gradient-string",
+          "url": "https://github.com/bokub/gradient-string",
+          "description": ""
+        },
+        {
+          "title": "oclif",
+          "url": "https://github.com/oclif/oclif",
+          "description": ""
+        },
+        {
+          "title": "terminal-size",
+          "url": "https://github.com/sindresorhus/terminal-size",
+          "description": ""
+        },
+        {
+          "title": "Cliffy",
+          "url": "https://github.com/drew-y/cliffy",
+          "description": ""
+        },
+        {
+          "title": "zx",
+          "url": "https://github.com/google/zx",
+          "description": ""
+        },
+        {
+          "title": "parcel",
+          "url": "https://github.com/parcel-bundler/parcel",
+          "description": ""
+        },
+        {
+          "title": "webpack",
+          "url": "https://github.com/webpack/webpack",
+          "description": ""
+        },
+        {
+          "title": "rollup",
+          "url": "https://github.com/rollup/rollup",
+          "description": ""
+        },
+        {
+          "title": "gulp",
+          "url": "https://github.com/gulpjs/gulp",
+          "description": ""
+        },
+        {
+          "title": "Broccoli",
+          "url": "https://github.com/broccolijs/broccoli",
+          "description": ""
+        },
+        {
+          "title": "Brunch",
+          "url": "https://github.com/brunch/brunch",
+          "description": ""
+        },
+        {
+          "title": "FuseBox",
+          "url": "https://github.com/fuse-box/fuse-box",
+          "description": ""
+        },
+        {
+          "title": "pkg",
+          "url": "https://github.com/vercel/pkg",
+          "description": ""
+        },
+        {
+          "title": "Vite",
+          "url": "https://github.com/vitejs/vite",
+          "description": ""
+        },
+        {
+          "title": "johnny-five",
+          "url": "https://github.com/rwaldron/johnny-five",
+          "description": ""
+        },
+        {
+          "title": "serialport",
+          "url": "https://github.com/serialport/node-serialport",
+          "description": ""
+        },
+        {
+          "title": "usb",
+          "url": "https://github.com/node-usb/node-usb",
+          "description": ""
+        },
+        {
+          "title": "i2c-bus",
+          "url": "https://github.com/fivdi/i2c-bus",
+          "description": ""
+        },
+        {
+          "title": "onoff",
+          "url": "https://github.com/fivdi/onoff",
+          "description": ""
+        },
+        {
+          "title": "spi-device",
+          "url": "https://github.com/fivdi/spi-device",
+          "description": ""
+        },
+        {
+          "title": "pigpio",
+          "url": "https://github.com/fivdi/pigpio",
+          "description": ""
+        },
+        {
+          "title": "gps",
+          "url": "https://github.com/infusion/GPS.js",
+          "description": ""
+        },
+        {
+          "title": "modbus-serial",
+          "url": "https://github.com/yaacov/node-modbus-serial",
+          "description": ""
+        },
+        {
+          "title": "marko",
+          "url": "https://github.com/marko-js/marko",
+          "description": ""
+        },
+        {
+          "title": "nunjucks",
+          "url": "https://github.com/mozilla/nunjucks",
+          "description": ""
+        },
+        {
+          "title": "handlebars.js",
+          "url": "https://github.com/handlebars-lang/handlebars.js",
+          "description": ""
+        },
+        {
+          "title": "EJS",
+          "url": "https://github.com/mde/ejs",
+          "description": ""
+        },
+        {
+          "title": "Pug",
+          "url": "https://github.com/pugjs/pug",
+          "description": ""
+        },
+        {
+          "title": "Fastify",
+          "url": "https://github.com/fastify/fastify",
+          "description": ""
+        },
+        {
+          "title": "Next.js",
+          "url": "https://github.com/vercel/next.js",
+          "description": ""
+        },
+        {
+          "title": "Nuxt.js",
+          "url": "https://github.com/nuxt/nuxt.js",
+          "description": ""
+        },
+        {
+          "title": "Hapi",
+          "url": "https://github.com/hapijs/hapi",
+          "description": ""
+        },
+        {
+          "title": "Micro",
+          "url": "https://github.com/vercel/micro",
+          "description": ""
+        },
+        {
+          "title": "Koa",
+          "url": "https://github.com/koajs/koa",
+          "description": ""
+        },
+        {
+          "title": "Express",
+          "url": "https://github.com/expressjs/express",
+          "description": ""
+        },
+        {
+          "title": "Feathers",
+          "url": "https://github.com/feathersjs/feathers",
+          "description": ""
+        },
+        {
+          "title": "LoopBack",
+          "url": "https://github.com/loopbackio/loopback-next",
+          "description": ""
+        },
+        {
+          "title": "Meteor",
+          "url": "https://github.com/meteor/meteor",
+          "description": ""
+        },
+        {
+          "title": "Restify",
+          "url": "https://github.com/restify/node-restify",
+          "description": ""
+        },
+        {
+          "title": "ThinkJS",
+          "url": "https://github.com/thinkjs/thinkjs",
+          "description": ""
+        },
+        {
+          "title": "ActionHero",
+          "url": "https://github.com/actionhero/actionhero",
+          "description": ""
+        },
+        {
+          "title": "seneca",
+          "url": "https://github.com/senecajs/seneca",
+          "description": ""
+        },
+        {
+          "title": "AdonisJs",
+          "url": "https://github.com/adonisjs/core",
+          "description": ""
+        },
+        {
+          "title": "Moleculer",
+          "url": "https://github.com/moleculerjs/moleculer",
+          "description": ""
+        },
+        {
+          "title": "Nest",
+          "url": "https://github.com/nestjs/nest",
+          "description": ""
+        },
+        {
+          "title": "TypeGraphQL",
+          "url": "https://github.com/MichalLytek/type-graphql",
+          "description": ""
+        },
+        {
+          "title": "Tinyhttp",
+          "url": "https://github.com/tinyhttp/tinyhttp",
+          "description": ""
+        },
+        {
+          "title": "Marble.js",
+          "url": "https://github.com/marblejs/marble",
+          "description": ""
+        },
+        {
+          "title": "Lad",
+          "url": "https://github.com/ladjs/lad",
+          "description": ""
+        },
+        {
+          "title": "Ts.ED",
+          "url": "https://github.com/tsedio/tsed",
+          "description": ""
+        },
+        {
+          "title": "Hono",
+          "url": "https://github.com/honojs/hono",
+          "description": ""
+        },
+        {
+          "title": "documentation.js",
+          "url": "https://github.com/documentationjs/documentation",
+          "description": ""
+        },
+        {
+          "title": "Docco",
+          "url": "https://github.com/jashkenas/docco",
+          "description": ""
+        },
+        {
+          "title": "JSDoc",
+          "url": "https://github.com/jsdoc/jsdoc",
+          "description": ""
+        },
+        {
+          "title": "Docusaurus",
+          "url": "https://github.com/facebook/docusaurus",
+          "description": ""
+        },
+        {
+          "title": "del",
+          "url": "https://github.com/sindresorhus/del",
+          "description": ""
+        },
+        {
+          "title": "globby",
+          "url": "https://github.com/sindresorhus/globby",
+          "description": ""
+        },
+        {
+          "title": "chokidar",
+          "url": "https://github.com/paulmillr/chokidar",
+          "description": ""
+        },
+        {
+          "title": "find-up",
+          "url": "https://github.com/sindresorhus/find-up",
+          "description": ""
+        },
+        {
+          "title": "proper-lockfile",
+          "url": "https://github.com/moxystudio/node-proper-lockfile",
+          "description": ""
+        },
+        {
+          "title": "load-json-file",
+          "url": "https://github.com/sindresorhus/load-json-file",
+          "description": ""
+        },
+        {
+          "title": "write-json-file",
+          "url": "https://github.com/sindresorhus/write-json-file",
+          "description": ""
+        },
+        {
+          "title": "fs-write-stream-atomic",
+          "url": "https://github.com/npm/fs-write-stream-atomic",
+          "description": ""
+        },
+        {
+          "title": "filenamify",
+          "url": "https://github.com/sindresorhus/filenamify",
+          "description": ""
+        },
+        {
+          "title": "istextorbinary",
+          "url": "https://github.com/bevry/istextorbinary",
+          "description": ""
+        },
+        {
+          "title": "fs-jetpack",
+          "url": "https://github.com/szwacz/fs-jetpack",
+          "description": ""
+        },
+        {
+          "title": "fs-extra",
+          "url": "https://github.com/jprichardson/node-fs-extra",
+          "description": ""
+        },
+        {
+          "title": "package-directory",
+          "url": "https://github.com/sindresorhus/package-directory",
+          "description": ""
+        },
+        {
+          "title": "filehound",
+          "url": "https://github.com/nspragg/filehound",
+          "description": ""
+        },
+        {
+          "title": "move-file",
+          "url": "https://github.com/sindresorhus/move-file",
+          "description": ""
+        },
+        {
+          "title": "tempy",
+          "url": "https://github.com/sindresorhus/tempy",
+          "description": ""
+        },
+        {
+          "title": "pify",
+          "url": "https://github.com/sindresorhus/pify",
+          "description": ""
+        },
+        {
+          "title": "delay",
+          "url": "https://github.com/sindresorhus/delay",
+          "description": ""
+        },
+        {
+          "title": "promise-memoize",
+          "url": "https://github.com/nodeca/promise-memoize",
+          "description": ""
+        },
+        {
+          "title": "valvelet",
+          "url": "https://github.com/lpinca/valvelet",
+          "description": ""
+        },
+        {
+          "title": "p-map",
+          "url": "https://github.com/sindresorhus/p-map",
+          "description": ""
+        },
+        {
+          "title": "More…",
+          "url": "https://github.com/sindresorhus/promise-fun",
+          "description": ""
+        },
+        {
+          "title": "RxJS",
+          "url": "https://github.com/ReactiveX/RxJS",
+          "description": ""
+        },
+        {
+          "title": "observable-to-promise",
+          "url": "https://github.com/sindresorhus/observable-to-promise",
+          "description": ""
+        },
+        {
+          "title": "More…",
+          "url": "https://github.com/sindresorhus/awesome-observables",
+          "description": ""
+        },
+        {
+          "title": "Highland.js",
+          "url": "https://github.com/caolan/highland",
+          "description": ""
+        },
+        {
+          "title": "get-stream",
+          "url": "https://github.com/sindresorhus/get-stream",
+          "description": ""
+        },
+        {
+          "title": "from2",
+          "url": "https://github.com/hughsk/from2",
+          "description": ""
+        },
+        {
+          "title": "into-stream",
+          "url": "https://github.com/sindresorhus/into-stream",
+          "description": ""
+        },
+        {
+          "title": "duplexify",
+          "url": "https://github.com/mafintosh/duplexify",
+          "description": ""
+        },
+        {
+          "title": "pumpify",
+          "url": "https://github.com/mafintosh/pumpify",
+          "description": ""
+        },
+        {
+          "title": "peek-stream",
+          "url": "https://github.com/mafintosh/peek-stream",
+          "description": ""
+        },
+        {
+          "title": "binary-split",
+          "url": "https://github.com/maxogden/binary-split",
+          "description": ""
+        },
+        {
+          "title": "byline",
+          "url": "https://github.com/jahewson/node-byline",
+          "description": ""
+        },
+        {
+          "title": "first-chunk-stream",
+          "url": "https://github.com/sindresorhus/first-chunk-stream",
+          "description": ""
+        },
+        {
+          "title": "pad-stream",
+          "url": "https://github.com/sindresorhus/pad-stream",
+          "description": ""
+        },
+        {
+          "title": "multistream",
+          "url": "https://github.com/feross/multistream",
+          "description": ""
+        },
+        {
+          "title": "readable-stream",
+          "url": "https://github.com/nodejs/readable-stream",
+          "description": ""
+        },
+        {
+          "title": "through2-concurrent",
+          "url": "https://github.com/almost/through2-concurrent",
+          "description": ""
+        },
+        {
+          "title": "µWebSockets",
+          "url": "https://github.com/uNetworking/uWebSockets",
+          "description": ""
+        },
+        {
+          "title": "Socket.io",
+          "url": "https://github.com/socketio/socket.io",
+          "description": ""
+        },
+        {
+          "title": "Faye",
+          "url": "https://github.com/faye/faye",
+          "description": ""
+        },
+        {
+          "title": "SocketCluster",
+          "url": "https://github.com/SocketCluster/socketcluster",
+          "description": ""
+        },
+        {
+          "title": "Primus",
+          "url": "https://github.com/primus/primus",
+          "description": ""
+        },
+        {
+          "title": "deepstream.io",
+          "url": "https://github.com/deepstreamIO/deepstream.io-client-js",
+          "description": ""
+        },
+        {
+          "title": "Kalm",
+          "url": "https://github.com/kalm/kalm.js",
+          "description": ""
+        },
+        {
+          "title": "MQTT.js",
+          "url": "https://github.com/mqttjs/MQTT.js",
+          "description": ""
+        },
+        {
+          "title": "rpc-websockets",
+          "url": "https://github.com/elpheria/rpc-websockets",
+          "description": ""
+        },
+        {
+          "title": "Aedes",
+          "url": "https://github.com/moscajs/aedes",
+          "description": ""
+        },
+        {
+          "title": "sharp",
+          "url": "https://github.com/lovell/sharp",
+          "description": ""
+        },
+        {
+          "title": "image-type",
+          "url": "https://github.com/sindresorhus/image-type",
+          "description": ""
+        },
+        {
+          "title": "image-dimensions",
+          "url": "https://github.com/sindresorhus/image-dimensions",
+          "description": ""
+        },
+        {
+          "title": "lwip",
+          "url": "https://github.com/EyalAr/lwip",
+          "description": ""
+        },
+        {
+          "title": "pica",
+          "url": "https://github.com/nodeca/pica",
+          "description": ""
+        },
+        {
+          "title": "jimp",
+          "url": "https://github.com/oliver-moran/jimp",
+          "description": ""
+        },
+        {
+          "title": "qrcode",
+          "url": "https://github.com/soldair/node-qrcode",
+          "description": ""
+        },
+        {
+          "title": "ImageScript",
+          "url": "https://github.com/matmen/ImageScript",
+          "description": ""
+        },
+        {
+          "title": "iconv-lite",
+          "url": "https://github.com/ashtuchkin/iconv-lite",
+          "description": ""
+        },
+        {
+          "title": "string-length",
+          "url": "https://github.com/sindresorhus/string-length",
+          "description": ""
+        },
+        {
+          "title": "camelcase",
+          "url": "https://github.com/sindresorhus/camelcase",
+          "description": ""
+        },
+        {
+          "title": "escape-string-regexp",
+          "url": "https://github.com/sindresorhus/escape-string-regexp",
+          "description": ""
+        },
+        {
+          "title": "splice-string",
+          "url": "https://github.com/sindresorhus/splice-string",
+          "description": ""
+        },
+        {
+          "title": "indent-string",
+          "url": "https://github.com/sindresorhus/indent-string",
+          "description": ""
+        },
+        {
+          "title": "strip-indent",
+          "url": "https://github.com/sindresorhus/strip-indent",
+          "description": ""
+        },
+        {
+          "title": "detect-indent",
+          "url": "https://github.com/sindresorhus/detect-indent",
+          "description": ""
+        },
+        {
+          "title": "he",
+          "url": "https://github.com/mathiasbynens/he",
+          "description": ""
+        },
+        {
+          "title": "i18n-node",
+          "url": "https://github.com/mashpie/i18n-node",
+          "description": ""
+        },
+        {
+          "title": "babelfish",
+          "url": "https://github.com/nodeca/babelfish",
+          "description": ""
+        },
+        {
+          "title": "matcher",
+          "url": "https://github.com/sindresorhus/matcher",
+          "description": ""
+        },
+        {
+          "title": "unhomoglyph",
+          "url": "https://github.com/nodeca/unhomoglyph",
+          "description": ""
+        },
+        {
+          "title": "i18next",
+          "url": "https://github.com/i18next/i18next",
+          "description": ""
+        },
+        {
+          "title": "nanoid",
+          "url": "https://github.com/ai/nanoid",
+          "description": ""
+        },
+        {
+          "title": "StegCloak",
+          "url": "https://github.com/kurolabs/stegcloak",
+          "description": ""
+        },
+        {
+          "title": "random-int",
+          "url": "https://github.com/sindresorhus/random-int",
+          "description": ""
+        },
+        {
+          "title": "random-float",
+          "url": "https://github.com/sindresorhus/random-float",
+          "description": ""
+        },
+        {
+          "title": "unique-random",
+          "url": "https://github.com/sindresorhus/unique-random",
+          "description": ""
+        },
+        {
+          "title": "round-to",
+          "url": "https://github.com/sindresorhus/round-to",
+          "description": ""
+        },
+        {
+          "title": "ndarray",
+          "url": "https://github.com/scijs/ndarray",
+          "description": ""
+        },
+        {
+          "title": "mathjs",
+          "url": "https://github.com/josdejong/mathjs",
+          "description": ""
+        },
+        {
+          "title": "math-clamp",
+          "url": "https://github.com/sindresorhus/math-clamp",
+          "description": ""
+        },
+        {
+          "title": "algebra",
+          "url": "https://github.com/fibo/algebra",
+          "description": ""
+        },
+        {
+          "title": "multimath",
+          "url": "https://github.com/nodeca/multimath",
+          "description": ""
+        },
+        {
+          "title": "Luxon",
+          "url": "https://github.com/moment/luxon",
+          "description": ""
+        },
+        {
+          "title": "date-fns",
+          "url": "https://github.com/date-fns/date-fns",
+          "description": ""
+        },
+        {
+          "title": "Day.js",
+          "url": "https://github.com/iamkun/dayjs",
+          "description": ""
+        },
+        {
+          "title": "dateformat",
+          "url": "https://github.com/felixge/node-dateformat",
+          "description": ""
+        },
+        {
+          "title": "tz-format",
+          "url": "https://github.com/samverschueren/tz-format",
+          "description": ""
+        },
+        {
+          "title": "cctz",
+          "url": "https://github.com/floatdrop/node-cctz",
+          "description": ""
+        },
+        {
+          "title": "normalize-url",
+          "url": "https://github.com/sindresorhus/normalize-url",
+          "description": ""
+        },
+        {
+          "title": "humanize-url",
+          "url": "https://github.com/sindresorhus/humanize-url",
+          "description": ""
+        },
+        {
+          "title": "url-unshort",
+          "url": "https://github.com/nodeca/url-unshort",
+          "description": ""
+        },
+        {
+          "title": "speakingurl",
+          "url": "https://github.com/pid/speakingurl",
+          "description": ""
+        },
+        {
+          "title": "linkify-it",
+          "url": "https://github.com/markdown-it/linkify-it",
+          "description": ""
+        },
+        {
+          "title": "url-pattern",
+          "url": "https://github.com/snd/url-pattern",
+          "description": ""
+        },
+        {
+          "title": "embedza",
+          "url": "https://github.com/nodeca/embedza",
+          "description": ""
+        },
+        {
+          "title": "joi",
+          "url": "https://github.com/sideway/joi",
+          "description": ""
+        },
+        {
+          "title": "is-my-json-valid",
+          "url": "https://github.com/mafintosh/is-my-json-valid",
+          "description": ""
+        },
+        {
+          "title": "property-validator",
+          "url": "https://github.com/nettofarah/property-validator",
+          "description": ""
+        },
+        {
+          "title": "schema-inspector",
+          "url": "https://github.com/schema-inspector/schema-inspector",
+          "description": ""
+        },
+        {
+          "title": "ajv",
+          "url": "https://github.com/ajv-validator/ajv",
+          "description": ""
+        },
+        {
+          "title": "Superstruct",
+          "url": "https://github.com/ianstormtaylor/superstruct",
+          "description": ""
+        },
+        {
+          "title": "yup",
+          "url": "https://github.com/jquense/yup",
+          "description": ""
+        },
+        {
+          "title": "zod",
+          "url": "https://github.com/colinhacks/zod",
+          "description": ""
+        },
+        {
+          "title": "remark",
+          "url": "https://github.com/remarkjs/remark",
+          "description": ""
+        },
+        {
+          "title": "markdown-it",
+          "url": "https://github.com/markdown-it/markdown-it",
+          "description": ""
+        },
+        {
+          "title": "parse5",
+          "url": "https://github.com/inikulin/parse5",
+          "description": ""
+        },
+        {
+          "title": "@parcel/css",
+          "url": "https://github.com/parcel-bundler/parcel-css",
+          "description": ""
+        },
+        {
+          "title": "strip-json-comments",
+          "url": "https://github.com/sindresorhus/strip-json-comments",
+          "description": ""
+        },
+        {
+          "title": "strip-css-comments",
+          "url": "https://github.com/sindresorhus/strip-css-comments",
+          "description": ""
+        },
+        {
+          "title": "parse-json",
+          "url": "https://github.com/sindresorhus/parse-json",
+          "description": ""
+        },
+        {
+          "title": "URI.js",
+          "url": "https://github.com/medialize/URI.js",
+          "description": ""
+        },
+        {
+          "title": "JSONStream",
+          "url": "https://github.com/dominictarr/JSONStream",
+          "description": ""
+        },
+        {
+          "title": "neat-csv",
+          "url": "https://github.com/sindresorhus/neat-csv",
+          "description": ""
+        },
+        {
+          "title": "csv-parser",
+          "url": "https://github.com/mafintosh/csv-parser",
+          "description": ""
+        },
+        {
+          "title": "PEG.js",
+          "url": "https://github.com/pegjs/pegjs",
+          "description": ""
+        },
+        {
+          "title": "x-ray",
+          "url": "https://github.com/matthewmueller/x-ray",
+          "description": ""
+        },
+        {
+          "title": "nearley",
+          "url": "https://github.com/kach/nearley",
+          "description": ""
+        },
+        {
+          "title": "binary-extract",
+          "url": "https://github.com/juliangruber/binary-extract",
+          "description": ""
+        },
+        {
+          "title": "Stylecow",
+          "url": "https://github.com/stylecow/stylecow",
+          "description": ""
+        },
+        {
+          "title": "js-yaml",
+          "url": "https://github.com/nodeca/js-yaml",
+          "description": ""
+        },
+        {
+          "title": "xml2js",
+          "url": "https://github.com/Leonidas-from-XIV/node-xml2js",
+          "description": ""
+        },
+        {
+          "title": "Jison",
+          "url": "https://github.com/zaach/jison",
+          "description": ""
+        },
+        {
+          "title": "google-libphonenumber",
+          "url": "https://github.com/ruimarinho/google-libphonenumber",
+          "description": ""
+        },
+        {
+          "title": "ref",
+          "url": "https://github.com/TooTallNate/ref",
+          "description": ""
+        },
+        {
+          "title": "xlsx-populate",
+          "url": "https://github.com/dtjohnson/xlsx-populate",
+          "description": ""
+        },
+        {
+          "title": "Chevrotain",
+          "url": "https://github.com/Chevrotain/chevrotain",
+          "description": ""
+        },
+        {
+          "title": "fast-xml-parser",
+          "url": "https://github.com/NaturalIntelligence/fast-xml-parser",
+          "description": ""
+        },
+        {
+          "title": "pretty-bytes",
+          "url": "https://github.com/sindresorhus/pretty-bytes",
+          "description": ""
+        },
+        {
+          "title": "pretty-ms",
+          "url": "https://github.com/sindresorhus/pretty-ms",
+          "description": ""
+        },
+        {
+          "title": "ms",
+          "url": "https://github.com/vercel/ms",
+          "description": ""
+        },
+        {
+          "title": "pretty-error",
+          "url": "https://github.com/AriaMinaei/pretty-error",
+          "description": ""
+        },
+        {
+          "title": "read-art",
+          "url": "https://github.com/Tjatse/node-readability",
+          "description": ""
+        },
+        {
+          "title": "yazl",
+          "url": "https://github.com/thejoshwolfe/yazl",
+          "description": ""
+        },
+        {
+          "title": "yauzl",
+          "url": "https://github.com/thejoshwolfe/yauzl",
+          "description": ""
+        },
+        {
+          "title": "Archiver",
+          "url": "https://github.com/archiverjs/node-archiver",
+          "description": ""
+        },
+        {
+          "title": "pako",
+          "url": "https://github.com/nodeca/pako",
+          "description": ""
+        },
+        {
+          "title": "tar-stream",
+          "url": "https://github.com/mafintosh/tar-stream",
+          "description": ""
+        },
+        {
+          "title": "get-port",
+          "url": "https://github.com/sindresorhus/get-port",
+          "description": ""
+        },
+        {
+          "title": "ipify",
+          "url": "https://github.com/sindresorhus/ipify",
+          "description": ""
+        },
+        {
+          "title": "getmac",
+          "url": "https://github.com/bevry/getmac",
+          "description": ""
+        },
+        {
+          "title": "DHCP",
+          "url": "https://github.com/infusion/node-dhcp",
+          "description": ""
+        },
+        {
+          "title": "netcat",
+          "url": "https://github.com/roccomuso/netcat",
+          "description": ""
+        },
+        {
+          "title": "PostgreSQL",
+          "url": "https://github.com/brianc/node-postgres",
+          "description": ""
+        },
+        {
+          "title": "Redis",
+          "url": "https://github.com/luin/ioredis",
+          "description": ""
+        },
+        {
+          "title": "LevelUP",
+          "url": "https://github.com/Level/levelup",
+          "description": ""
+        },
+        {
+          "title": "MySQL",
+          "url": "https://github.com/mysqljs/mysql",
+          "description": ""
+        },
+        {
+          "title": "couchdb-nano",
+          "url": "https://github.com/apache/couchdb-nano",
+          "description": ""
+        },
+        {
+          "title": "Aerospike",
+          "url": "https://github.com/aerospike/aerospike-client-nodejs",
+          "description": ""
+        },
+        {
+          "title": "Couchbase",
+          "url": "https://github.com/couchbase/couchnode",
+          "description": ""
+        },
+        {
+          "title": "MongoDB",
+          "url": "https://github.com/mongodb/node-mongodb-native",
+          "description": ""
+        },
+        {
+          "title": "Sequelize",
+          "url": "https://github.com/sequelize/sequelize",
+          "description": ""
+        },
+        {
+          "title": "Bookshelf",
+          "url": "https://github.com/bookshelf/bookshelf",
+          "description": ""
+        },
+        {
+          "title": "Mongoose",
+          "url": "https://github.com/Automattic/mongoose",
+          "description": ""
+        },
+        {
+          "title": "Waterline",
+          "url": "https://github.com/balderdashy/waterline",
+          "description": ""
+        },
+        {
+          "title": "OpenRecord",
+          "url": "https://github.com/PhilWaldmann/openrecord",
+          "description": ""
+        },
+        {
+          "title": "pg-promise",
+          "url": "https://github.com/vitaly-t/pg-promise",
+          "description": ""
+        },
+        {
+          "title": "slonik",
+          "url": "https://github.com/gajus/slonik",
+          "description": ""
+        },
+        {
+          "title": "Objection.js",
+          "url": "https://github.com/Vincit/objection.js",
+          "description": ""
+        },
+        {
+          "title": "TypeORM",
+          "url": "https://github.com/typeorm/typeorm",
+          "description": ""
+        },
+        {
+          "title": "MikroORM",
+          "url": "https://github.com/mikro-orm/mikro-orm",
+          "description": ""
+        },
+        {
+          "title": "Prisma",
+          "url": "https://github.com/prisma/prisma",
+          "description": ""
+        },
+        {
+          "title": "Drizzle ORM",
+          "url": "https://github.com/drizzle-team/drizzle-orm",
+          "description": ""
+        },
+        {
+          "title": "Knex",
+          "url": "https://github.com/knex/knex",
+          "description": ""
+        },
+        {
+          "title": "NeDB",
+          "url": "https://github.com/louischatriot/nedb",
+          "description": ""
+        },
+        {
+          "title": "Lowdb",
+          "url": "https://github.com/typicode/lowdb",
+          "description": ""
+        },
+        {
+          "title": "Keyv",
+          "url": "https://github.com/jaredwray/keyv",
+          "description": ""
+        },
+        {
+          "title": "Finale",
+          "url": "https://github.com/tommybananas/finale",
+          "description": ""
+        },
+        {
+          "title": "database-js",
+          "url": "https://github.com/mlaanderson/database-js",
+          "description": ""
+        },
+        {
+          "title": "Mongo Seeding",
+          "url": "https://github.com/pkosiec/mongo-seeding",
+          "description": ""
+        },
+        {
+          "title": "@databases",
+          "url": "https://github.com/ForbesLindesay/atdatabases",
+          "description": ""
+        },
+        {
+          "title": "pg-mem",
+          "url": "https://github.com/oguimbal/pg-mem",
+          "description": ""
+        },
+        {
+          "title": "AVA",
+          "url": "https://github.com/avajs/ava",
+          "description": ""
+        },
+        {
+          "title": "Mocha",
+          "url": "https://github.com/mochajs/mocha",
+          "description": ""
+        },
+        {
+          "title": "nyc",
+          "url": "https://github.com/istanbuljs/nyc",
+          "description": ""
+        },
+        {
+          "title": "tap",
+          "url": "https://github.com/tapjs/node-tap",
+          "description": ""
+        },
+        {
+          "title": "tape",
+          "url": "https://github.com/substack/tape",
+          "description": ""
+        },
+        {
+          "title": "power-assert",
+          "url": "https://github.com/power-assert-js/power-assert",
+          "description": ""
+        },
+        {
+          "title": "Mochify",
+          "url": "https://github.com/mantoni/mochify.js",
+          "description": ""
+        },
+        {
+          "title": "trevor",
+          "url": "https://github.com/vadimdemedes/trevor",
+          "description": ""
+        },
+        {
+          "title": "loadtest",
+          "url": "https://github.com/alexfernandez/loadtest",
+          "description": ""
+        },
+        {
+          "title": "Sinon.JS",
+          "url": "https://github.com/sinonjs/sinon",
+          "description": ""
+        },
+        {
+          "title": "navit",
+          "url": "https://github.com/nodeca/navit",
+          "description": ""
+        },
+        {
+          "title": "Nock",
+          "url": "https://github.com/nock/nock",
+          "description": ""
+        },
+        {
+          "title": "intern",
+          "url": "https://github.com/theintern/intern",
+          "description": ""
+        },
+        {
+          "title": "toxy",
+          "url": "https://github.com/h2non/toxy",
+          "description": ""
+        },
+        {
+          "title": "hook-std",
+          "url": "https://github.com/sindresorhus/hook-std",
+          "description": ""
+        },
+        {
+          "title": "testen",
+          "url": "https://github.com/egoist/testen",
+          "description": ""
+        },
+        {
+          "title": "Nightwatch",
+          "url": "https://github.com/nightwatchjs/nightwatch",
+          "description": ""
+        },
+        {
+          "title": "WebdriverIO",
+          "url": "https://github.com/webdriverio/webdriverio",
+          "description": ""
+        },
+        {
+          "title": "Jest",
+          "url": "https://github.com/facebook/jest",
+          "description": ""
+        },
+        {
+          "title": "Vitest",
+          "url": "https://github.com/vitest-dev/vitest",
+          "description": ""
+        },
+        {
+          "title": "TestCafe",
+          "url": "https://github.com/DevExpress/testcafe",
+          "description": ""
+        },
+        {
+          "title": "abstruse",
+          "url": "https://github.com/bleenco/abstruse",
+          "description": ""
+        },
+        {
+          "title": "CodeceptJS",
+          "url": "https://github.com/codeceptjs/CodeceptJS",
+          "description": ""
+        },
+        {
+          "title": "Puppeteer",
+          "url": "https://github.com/puppeteer/puppeteer",
+          "description": ""
+        },
+        {
+          "title": "Playwright",
+          "url": "https://github.com/microsoft/playwright",
+          "description": ""
+        },
+        {
+          "title": "nve",
+          "url": "https://github.com/ehmicky/nve",
+          "description": ""
+        },
+        {
+          "title": "axe-core",
+          "url": "https://github.com/dequelabs/axe-core",
+          "description": ""
+        },
+        {
+          "title": "testcontainers-node",
+          "url": "https://github.com/testcontainers/testcontainers-node",
+          "description": ""
+        },
+        {
+          "title": "upash",
+          "url": "https://github.com/simonepri/upash",
+          "description": ""
+        },
+        {
+          "title": "themis",
+          "url": "https://github.com/cossacklabs/themis",
+          "description": ""
+        },
+        {
+          "title": "GuardRails",
+          "url": "https://github.com/apps/guardrails",
+          "description": ""
+        },
+        {
+          "title": "rate-limiter-flexible",
+          "url": "https://github.com/animir/node-rate-limiter-flexible",
+          "description": ""
+        },
+        {
+          "title": "crypto-hash",
+          "url": "https://github.com/sindresorhus/crypto-hash",
+          "description": ""
+        },
+        {
+          "title": "jose-simple",
+          "url": "https://github.com/davesag/jose-simple",
+          "description": ""
+        },
+        {
+          "title": "Benchmark.js",
+          "url": "https://github.com/bestiejs/benchmark.js",
+          "description": ""
+        },
+        {
+          "title": "babel-minify",
+          "url": "https://github.com/babel/minify",
+          "description": ""
+        },
+        {
+          "title": "UglifyJS2",
+          "url": "https://github.com/mishoo/UglifyJS",
+          "description": ""
+        },
+        {
+          "title": "clean-css",
+          "url": "https://github.com/clean-css/clean-css",
+          "description": ""
+        },
+        {
+          "title": "minimize",
+          "url": "https://github.com/Swaagie/minimize",
+          "description": ""
+        },
+        {
+          "title": "imagemin",
+          "url": "https://github.com/imagemin/imagemin",
+          "description": ""
+        },
+        {
+          "title": "Passport",
+          "url": "https://github.com/jaredhanson/passport",
+          "description": ""
+        },
+        {
+          "title": "Grant",
+          "url": "https://github.com/simov/grant",
+          "description": ""
+        },
+        {
+          "title": "CASL",
+          "url": "https://github.com/stalniy/casl",
+          "description": ""
+        },
+        {
+          "title": "node-casbin",
+          "url": "https://github.com/casbin/node-casbin",
+          "description": ""
+        },
+        {
+          "title": "Nodemailer",
+          "url": "https://github.com/nodemailer/nodemailer",
+          "description": ""
+        },
+        {
+          "title": "emailjs",
+          "url": "https://github.com/eleith/emailjs",
+          "description": ""
+        },
+        {
+          "title": "email-templates",
+          "url": "https://github.com/forwardemail/email-templates",
+          "description": ""
+        },
+        {
+          "title": "MJML",
+          "url": "https://github.com/mjmlio/mjml",
+          "description": ""
+        },
+        {
+          "title": "Forward Email",
+          "url": "https://github.com/forwardemail/forwardemail.net",
+          "description": ""
+        },
+        {
+          "title": "bull",
+          "url": "https://github.com/OptimalBits/bull",
+          "description": ""
+        },
+        {
+          "title": "agenda",
+          "url": "https://github.com/agenda/agenda",
+          "description": ""
+        },
+        {
+          "title": "idoit",
+          "url": "https://github.com/nodeca/idoit",
+          "description": ""
+        },
+        {
+          "title": "node-resque",
+          "url": "https://github.com/actionhero/node-resque",
+          "description": ""
+        },
+        {
+          "title": "rsmq",
+          "url": "https://github.com/smrchy/rsmq",
+          "description": ""
+        },
+        {
+          "title": "bee-queue",
+          "url": "https://github.com/bee-queue/bee-queue",
+          "description": ""
+        },
+        {
+          "title": "RedisSMQ",
+          "url": "https://github.com/weyoss/redis-smq",
+          "description": ""
+        },
+        {
+          "title": "sqs-consumer",
+          "url": "https://github.com/bbc/sqs-consumer",
+          "description": ""
+        },
+        {
+          "title": "better-queue",
+          "url": "https://github.com/diamondio/better-queue",
+          "description": ""
+        },
+        {
+          "title": "bullmq",
+          "url": "https://github.com/taskforcesh/bullmq",
+          "description": ""
+        },
+        {
+          "title": "bree",
+          "url": "https://github.com/breejs/bree",
+          "description": ""
+        },
+        {
+          "title": "graphile-worker",
+          "url": "https://github.com/graphile/worker",
+          "description": ""
+        },
+        {
+          "title": "n",
+          "url": "https://github.com/tj/n",
+          "description": ""
+        },
+        {
+          "title": "nave",
+          "url": "https://github.com/isaacs/nave",
+          "description": ""
+        },
+        {
+          "title": "nodeenv",
+          "url": "https://github.com/ekalinin/nodeenv",
+          "description": ""
+        },
+        {
+          "title": "nvm for Windows",
+          "url": "https://github.com/coreybutler/nvm-windows",
+          "description": ""
+        },
+        {
+          "title": "nodenv",
+          "url": "https://github.com/nodenv/nodenv",
+          "description": ""
+        },
+        {
+          "title": "fnm",
+          "url": "https://github.com/Schniz/fnm",
+          "description": ""
+        },
+        {
+          "title": "napi-rs",
+          "url": "https://github.com/napi-rs/napi-rs",
+          "description": ""
+        },
+        {
+          "title": "Neon",
+          "url": "https://github.com/neon-bindings/neon",
+          "description": ""
+        },
+        {
+          "title": "Edge.js",
+          "url": "https://github.com/agracio/edge-js",
+          "description": ""
+        },
+        {
+          "title": "DotNetJS",
+          "url": "https://github.com/Elringus/DotNetJS",
+          "description": ""
+        },
+        {
+          "title": "retext",
+          "url": "https://github.com/retextjs/retext",
+          "description": ""
+        },
+        {
+          "title": "franc",
+          "url": "https://github.com/wooorm/franc",
+          "description": ""
+        },
+        {
+          "title": "leven",
+          "url": "https://github.com/sindresorhus/leven",
+          "description": ""
+        },
+        {
+          "title": "natural",
+          "url": "https://github.com/NaturalNode/natural",
+          "description": ""
+        },
+        {
+          "title": "nlp.js",
+          "url": "https://github.com/axa-group/nlp.js",
+          "description": ""
+        },
+        {
+          "title": "PM2",
+          "url": "https://github.com/Unitech/pm2",
+          "description": ""
+        },
+        {
+          "title": "nodemon",
+          "url": "https://github.com/remy/nodemon",
+          "description": ""
+        },
+        {
+          "title": "node-mac",
+          "url": "https://github.com/coreybutler/node-mac",
+          "description": ""
+        },
+        {
+          "title": "node-linux",
+          "url": "https://github.com/coreybutler/node-linux",
+          "description": ""
+        },
+        {
+          "title": "node-windows",
+          "url": "https://github.com/coreybutler/node-windows",
+          "description": ""
+        },
+        {
+          "title": "supervisor",
+          "url": "https://github.com/petruisfan/node-supervisor",
+          "description": ""
+        },
+        {
+          "title": "Phusion Passenger",
+          "url": "https://github.com/phusion/passenger",
+          "description": ""
+        },
+        {
+          "title": "robotjs",
+          "url": "https://github.com/octalmage/robotjs",
+          "description": ""
+        },
+        {
+          "title": "nut.js",
+          "url": "https://github.com/nut-tree/nut.js",
+          "description": ""
+        },
+        {
+          "title": "Acorn",
+          "url": "https://github.com/acornjs/acorn",
+          "description": ""
+        },
+        {
+          "title": "babel-parser",
+          "url": "https://github.com/babel/babel/tree/master/packages/babel-parser",
+          "description": ""
+        },
+        {
+          "title": "DocPad",
+          "url": "https://github.com/docpad/docpad",
+          "description": ""
+        },
+        {
+          "title": "docsify",
+          "url": "https://github.com/docsifyjs/docsify",
+          "description": ""
+        },
+        {
+          "title": "Charge",
+          "url": "https://github.com/brandonweiss/charge",
+          "description": ""
+        },
+        {
+          "title": "KeystoneJS",
+          "url": "https://github.com/keystonejs/keystone",
+          "description": ""
+        },
+        {
+          "title": "ApostropheCMS",
+          "url": "https://github.com/apostrophecms/apostrophe",
+          "description": ""
+        },
+        {
+          "title": "Strapi",
+          "url": "https://github.com/strapi/strapi",
+          "description": ""
+        },
+        {
+          "title": "Factor",
+          "url": "https://github.com/FactorJS/factor",
+          "description": ""
+        },
+        {
+          "title": "AdminBro",
+          "url": "https://github.com/SoftwareBrothers/adminjs",
+          "description": ""
+        },
+        {
+          "title": "Graphweaver",
+          "url": "https://github.com/exogee-technology/graphweaver",
+          "description": ""
+        },
+        {
+          "title": "nodeBB",
+          "url": "https://github.com/NodeBB/NodeBB",
+          "description": ""
+        },
+        {
+          "title": "Ghost",
+          "url": "https://github.com/TryGhost/Ghost",
+          "description": ""
+        },
+        {
+          "title": "Hexo",
+          "url": "https://github.com/hexojs/hexo",
+          "description": ""
+        },
+        {
+          "title": "cows",
+          "url": "https://github.com/sindresorhus/cows",
+          "description": ""
+        },
+        {
+          "title": "superb",
+          "url": "https://github.com/sindresorhus/superb",
+          "description": ""
+        },
+        {
+          "title": "cat-names",
+          "url": "https://github.com/sindresorhus/cat-names",
+          "description": ""
+        },
+        {
+          "title": "dog-names",
+          "url": "https://github.com/sindresorhus/dog-names",
+          "description": ""
+        },
+        {
+          "title": "superheroes",
+          "url": "https://github.com/sindresorhus/superheroes",
+          "description": ""
+        },
+        {
+          "title": "supervillains",
+          "url": "https://github.com/sindresorhus/supervillains",
+          "description": ""
+        },
+        {
+          "title": "cool-ascii-faces",
+          "url": "https://github.com/maxogden/cool-ascii-faces",
+          "description": ""
+        },
+        {
+          "title": "cat-ascii-faces",
+          "url": "https://github.com/melaniecebula/cat-ascii-faces",
+          "description": ""
+        },
+        {
+          "title": "nerds",
+          "url": "https://github.com/SkyHacks/nerds",
+          "description": ""
+        },
+        {
+          "title": "snappy",
+          "url": "https://github.com/kesla/node-snappy",
+          "description": ""
+        },
+        {
+          "title": "protobuf",
+          "url": "https://github.com/protobufjs/protobuf.js",
+          "description": ""
+        },
+        {
+          "title": "compactr",
+          "url": "https://github.com/compactr/compactr.js",
+          "description": ""
+        },
+        {
+          "title": "execa",
+          "url": "https://github.com/sindresorhus/execa",
+          "description": ""
+        },
+        {
+          "title": "cheerio",
+          "url": "https://github.com/cheeriojs/cheerio",
+          "description": ""
+        },
+        {
+          "title": "open",
+          "url": "https://github.com/sindresorhus/open",
+          "description": ""
+        },
+        {
+          "title": "hasha",
+          "url": "https://github.com/sindresorhus/hasha",
+          "description": ""
+        },
+        {
+          "title": "dot-prop",
+          "url": "https://github.com/sindresorhus/dot-prop",
+          "description": ""
+        },
+        {
+          "title": "onetime",
+          "url": "https://github.com/sindresorhus/onetime",
+          "description": ""
+        },
+        {
+          "title": "mem",
+          "url": "https://github.com/sindresorhus/mem",
+          "description": ""
+        },
+        {
+          "title": "strip-bom",
+          "url": "https://github.com/sindresorhus/strip-bom",
+          "description": ""
+        },
+        {
+          "title": "os-locale",
+          "url": "https://github.com/sindresorhus/os-locale",
+          "description": ""
+        },
+        {
+          "title": "ssh2",
+          "url": "https://github.com/mscdex/ssh2",
+          "description": ""
+        },
+        {
+          "title": "adit",
+          "url": "https://github.com/markelog/adit",
+          "description": ""
+        },
+        {
+          "title": "file-type",
+          "url": "https://github.com/sindresorhus/file-type",
+          "description": ""
+        },
+        {
+          "title": "Bottleneck",
+          "url": "https://github.com/SGrondin/bottleneck",
+          "description": ""
+        },
+        {
+          "title": "webworker-threads",
+          "url": "https://github.com/audreyt/node-webworker-threads",
+          "description": ""
+        },
+        {
+          "title": "clipboardy",
+          "url": "https://github.com/sindresorhus/clipboardy",
+          "description": ""
+        },
+        {
+          "title": "node-pre-gyp",
+          "url": "https://github.com/mapbox/node-pre-gyp",
+          "description": ""
+        },
+        {
+          "title": "opencv",
+          "url": "https://github.com/peterbraden/node-opencv",
+          "description": ""
+        },
+        {
+          "title": "dotenv",
+          "url": "https://github.com/motdotla/dotenv",
+          "description": ""
+        },
+        {
+          "title": "semver",
+          "url": "https://github.com/npm/node-semver",
+          "description": ""
+        },
+        {
+          "title": "nodegit",
+          "url": "https://github.com/nodegit/nodegit",
+          "description": ""
+        },
+        {
+          "title": "json-strictify",
+          "url": "https://github.com/pigulla/json-strictify",
+          "description": ""
+        },
+        {
+          "title": "jsdom",
+          "url": "https://github.com/jsdom/jsdom",
+          "description": ""
+        },
+        {
+          "title": "@sindresorhus/is",
+          "url": "https://github.com/sindresorhus/is",
+          "description": ""
+        },
+        {
+          "title": "env-dot-prop",
+          "url": "https://github.com/simonepri/env-dot-prop",
+          "description": ""
+        },
+        {
+          "title": "node-video-lib",
+          "url": "https://github.com/gkozlenko/node-video-lib",
+          "description": ""
+        },
+        {
+          "title": "basic-ftp",
+          "url": "https://github.com/patrickjuchli/basic-ftp",
+          "description": ""
+        },
+        {
+          "title": "cashify",
+          "url": "https://github.com/xxczaki/cashify",
+          "description": ""
+        },
+        {
+          "title": "genepi",
+          "url": "https://github.com/Geode-solutions/genepi",
+          "description": ""
+        },
+        {
+          "title": "husky",
+          "url": "https://github.com/typicode/husky",
+          "description": ""
+        },
+        {
+          "title": "patch-package",
+          "url": "https://github.com/ds300/patch-package",
+          "description": ""
+        },
+        {
+          "title": "editly",
+          "url": "https://github.com/mifi/editly",
+          "description": ""
+        },
+        {
+          "title": "wild-wild-path",
+          "url": "https://github.com/ehmicky/wild-wild-path",
+          "description": ""
+        },
+        {
+          "title": "uint8array-extras",
+          "url": "https://github.com/sindresorhus/uint8array-extras",
+          "description": ""
+        }
+      ],
+      "Package Manager": [
+        {
+          "title": "npm",
+          "url": "https://docs.npmjs.com/about-npm",
+          "description": ""
+        },
+        {
+          "title": "pnpm",
+          "url": "https://pnpm.io",
+          "description": ""
+        },
+        {
+          "title": "yarn",
+          "url": "https://yarnpkg.com",
+          "description": ""
+        },
+        {
+          "title": "bun",
+          "url": "https://bun.sh",
+          "description": ""
+        }
+      ],
+      "Resources": [
+        {
+          "title": "Node.js Best Practices",
+          "url": "https://github.com/goldbergyoni/nodebestpractices",
+          "description": ""
+        },
+        {
+          "title": "Nodeschool",
+          "url": "https://github.com/nodeschool",
+          "description": ""
+        },
+        {
+          "title": "The Art of Node",
+          "url": "https://github.com/maxogden/art-of-node/#the-art-of-node",
+          "description": ""
+        },
+        {
+          "title": "module-best-practices",
+          "url": "https://github.com/mattdesl/module-best-practices",
+          "description": ""
+        },
+        {
+          "title": "The Node Way",
+          "url": "https://github.com/FredKSchott/the-node-way",
+          "description": ""
+        },
+        {
+          "title": "You Don't Know Node.js",
+          "url": "https://github.com/azat-co/you-dont-know-node",
+          "description": ""
+        },
+        {
+          "title": "Portable Node.js guide",
+          "url": "https://github.com/ehmicky/cross-platform-node-guide",
+          "description": ""
+        },
+        {
+          "title": "Build a real web app with no frameworks",
+          "url": "https://frameworkless.js.org/course",
+          "description": ""
+        },
+        {
+          "title": "npms",
+          "url": "https://npms.io",
+          "description": ""
+        },
+        {
+          "title": "npm addict",
+          "url": "https://npmaddict.com",
+          "description": ""
+        },
+        {
+          "title": "Error Handling in Node.js",
+          "url": "https://sematext.com/blog/node-js-error-handling/",
+          "description": ""
+        },
+        {
+          "title": "Teach Yourself Node.js in 10 Steps",
+          "url": "https://ponyfoo.com/articles/teach-yourself-nodejs-in-10-steps",
+          "description": ""
+        },
+        {
+          "title": "Mastering the filesystem in Node.js",
+          "url": "https://medium.com/@yoshuawuyts/mastering-the-filesystem-in-node-js-4706b7cb0801",
+          "description": ""
+        },
+        {
+          "title": "Semver: A Primer",
+          "url": "https://nodesource.com/blog/semver-a-primer/",
+          "description": ""
+        },
+        {
+          "title": "Semver: Tilde and Caret",
+          "url": "https://nodesource.com/blog/semver-tilde-and-caret/",
+          "description": ""
+        },
+        {
+          "title": "Why Asynchronous?",
+          "url": "https://nodesource.com/blog/why-asynchronous/",
+          "description": ""
+        },
+        {
+          "title": "Understanding the Node.js Event Loop",
+          "url": "https://nodesource.com/blog/understanding-the-nodejs-event-loop/",
+          "description": ""
+        },
+        {
+          "title": "Understanding Object Streams",
+          "url": "https://nodesource.com/blog/understanding-object-streams/",
+          "description": ""
+        },
+        {
+          "title": "Using Express to Quickly Build a GraphQL Server",
+          "url": "https://snipcart.com/blog/graphql-nodejs-express-tutorial",
+          "description": ""
+        },
+        {
+          "title": "Node Weekly",
+          "url": "https://nodeweekly.com",
+          "description": ""
+        },
+        {
+          "title": "Introduction to Node.js with Ryan Dahl",
+          "url": "https://www.youtube.com/watch?v=jo_B4LTHi3I",
+          "description": ""
+        },
+        {
+          "title": "Hands on with Node.js",
+          "url": "https://learn.bevry.me/hands-on-with-node.js/preface",
+          "description": ""
+        },
+        {
+          "title": "V8 Garbage Collector",
+          "url": "https://v8.dev/blog/trash-talk",
+          "description": ""
+        },
+        {
+          "title": "10 Things I Regret About Node.js by Ryan Dahl",
+          "url": "https://www.youtube.com/watch?v=M3BM9TB-8yA",
+          "description": ""
+        },
+        {
+          "title": "Mastering REST APIs in Node.js: Zero-To-Hero",
+          "url": "https://www.manning.com/livevideo/mastering-rest-apis-in-nodejs",
+          "description": ""
+        },
+        {
+          "title": "Make a vanilla Node.js REST API",
+          "url": "https://www.youtube.com/watch?v=_1xa8Bsho6A",
+          "description": ""
+        },
+        {
+          "title": "Google I/O 2009 - V8: High Performance JavaScript Engine",
+          "url": "https://www.youtube.com/watch?v=FrufJFBSoQY",
+          "description": ""
+        },
+        {
+          "title": "Google I/O 2012 - Breaking the JavaScript Speed Limit with V8",
+          "url": "https://www.youtube.com/watch?v=UJPdhx5zTaw",
+          "description": ""
+        },
+        {
+          "title": "Google I/O 2013 - Accelerating Oz with V8: Follow the Yellow Brick Road to JavaScript Performance",
+          "url": "https://www.youtube.com/watch?v=VhpdsjBUS3g",
+          "description": ""
+        },
+        {
+          "title": "Node.js Internal Architecture | Ignition, Turbofan, Libuv",
+          "url": "https://www.youtube.com/watch?v=OCjvhCFFPTw",
+          "description": ""
+        },
+        {
+          "title": "Introduction to libuv: What's a Unicorn Velociraptor?",
+          "url": "https://www.youtube.com/watch?v=_c51fcXRLGw",
+          "description": ""
+        },
+        {
+          "title": "libuv Cross platform asynchronous i/o",
+          "url": "https://www.youtube.com/watch?v=kCJ3PFU8Ke8",
+          "description": ""
+        },
+        {
+          "title": "You Don't Know Node - ForwardJS San Francisco",
+          "url": "https://www.youtube.com/watch?v=oPo4EQmkjvY",
+          "description": ""
+        },
+        {
+          "title": "Node.js in Action",
+          "url": "https://www.manning.com/books/node-js-in-action-second-edition",
+          "description": ""
+        },
+        {
+          "title": "Node.js in Practice",
+          "url": "https://www.amazon.com/Node-js-Practice-Alex-R-Young/dp/1617290939",
+          "description": ""
+        },
+        {
+          "title": "Mastering Node",
+          "url": "https://visionmedia.github.io/masteringnode/",
+          "description": ""
+        },
+        {
+          "title": "Node.js 8 the Right Way",
+          "url": "https://pragprog.com/book/jwnode2/node-js-8-the-right-way/",
+          "description": ""
+        },
+        {
+          "title": "Professional Node.js: Building JavaScript Based Scalable Software",
+          "url": "https://www.amazon.com/Professional-Node-js-Building-JavaScript-Scalable-ebook/dp/B009L7QETY/",
+          "description": ""
+        },
+        {
+          "title": "Secure Your Node.js Web Application",
+          "url": "https://www.amazon.com/Secure-Your-Node-js-Web-Application/dp/1680500856",
+          "description": ""
+        },
+        {
+          "title": "Express in Action",
+          "url": "https://www.manning.com/books/express-in-action",
+          "description": ""
+        },
+        {
+          "title": "Practical Modern JavaScript",
+          "url": "https://www.amazon.com/Practical-Modern-JavaScript-Dive-Future/dp/149194353X",
+          "description": ""
+        },
+        {
+          "title": "Mastering Modular JavaScript",
+          "url": "https://www.amazon.com/Mastering-Modular-JavaScript-Nicolas-Bevacqua/dp/1491955686/",
+          "description": ""
+        },
+        {
+          "title": "Get Programming with Node.js",
+          "url": "https://www.manning.com/books/get-programming-with-node-js",
+          "description": ""
+        },
+        {
+          "title": "Node.js Cookbook",
+          "url": "https://www.amazon.com/dp/1838558756",
+          "description": ""
+        },
+        {
+          "title": "Node.js Design Patterns",
+          "url": "https://www.nodejsdesignpatterns.com",
+          "description": ""
+        },
+        {
+          "title": "Node.js blog",
+          "url": "https://nodejs.org/en/blog/",
+          "description": ""
+        },
+        {
+          "title": "webapplog.com",
+          "url": "https://webapplog.com/tag/node-js/",
+          "description": ""
+        },
+        {
+          "title": "Learn to build apps and APIs with Node.js",
+          "url": "https://learnnode.com/friend/AWESOME",
+          "description": ""
+        },
+        {
+          "title": "Real Time Web with Node.js",
+          "url": "https://www.pluralsight.com/courses/code-school-real-time-web-with-nodejs",
+          "description": ""
+        },
+        {
+          "title": "Learn and Understand Node.js",
+          "url": "https://www.udemy.com/course/understand-nodejs/",
+          "description": ""
+        },
+        {
+          "title": "Node.js Full Stack Developer Course",
+          "url": "https://kinsta.com/academy/course/node-js-full-stack-developer/",
+          "description": ""
+        },
+        {
+          "title": "Express.js",
+          "url": "https://github.com/azat-co/cheatsheets/tree/master/express4",
+          "description": ""
+        },
+        {
+          "title": "Stream FAQs",
+          "url": "https://github.com/stephenplusplus/stream-faqs",
+          "description": ""
+        },
+        {
+          "title": "Strong Node.js",
+          "url": "https://github.com/jesusprubio/strong-node",
+          "description": ""
+        },
+        {
+          "title": "OctoLinker",
+          "url": "https://chrome.google.com/webstore/detail/octolinker/jlmafbaeoofdegohdhinkhilhclaklkp",
+          "description": ""
+        },
+        {
+          "title": "npm-hub",
+          "url": "https://chrome.google.com/webstore/detail/npmhub/kbbbjimdjbjclaebffknlabpogocablj",
+          "description": ""
+        },
+        {
+          "title": "RunKit",
+          "url": "https://runkit.com",
+          "description": ""
+        },
+        {
+          "title": "github-npm-stats",
+          "url": "https://chrome.google.com/webstore/detail/github-npm-stats/oomfflokggoffaiagenekchfnpighcef",
+          "description": ""
+        },
+        {
+          "title": "npm semver calculator",
+          "url": "https://semver.npmjs.com",
+          "description": ""
+        },
+        {
+          "title": "CodeSandbox",
+          "url": "https://codesandbox.io/templates/node-http-server",
+          "description": ""
+        },
+        {
+          "title": "Amplication",
+          "url": "https://github.com/amplication/amplication",
+          "description": ""
+        },
+        {
+          "title": "RunJS",
+          "url": "https://runjs.app",
+          "description": ""
+        },
+        {
+          "title": "Stack Overflow",
+          "url": "https://stackoverflow.com/questions/tagged/node.js",
+          "description": ""
+        },
+        {
+          "title": "Reddit",
+          "url": "https://www.reddit.com/r/node",
+          "description": ""
+        },
+        {
+          "title": "Twitter",
+          "url": "https://twitter.com/nodejs",
+          "description": ""
+        },
+        {
+          "title": "Hashnode",
+          "url": "https://hashnode.com/n/nodejs",
+          "description": ""
+        },
+        {
+          "title": "Discord",
+          "url": "https://discord.com/invite/96WGtJt",
+          "description": ""
+        },
+        {
+          "title": "nodebots",
+          "url": "https://nodebots.io",
+          "description": ""
+        },
+        {
+          "title": "node-module-boilerplate",
+          "url": "https://github.com/sindresorhus/node-module-boilerplate",
+          "description": ""
+        },
+        {
+          "title": "modern-node",
+          "url": "https://github.com/sheerun/modern-node",
+          "description": ""
+        },
+        {
+          "title": "generator-nm",
+          "url": "https://github.com/sindresorhus/generator-nm",
+          "description": ""
+        },
+        {
+          "title": "Microsoft Node.js Guidelines",
+          "url": "https://github.com/Microsoft/nodejs-guidelines",
+          "description": ""
+        },
+        {
+          "title": "Module Requests & Ideas",
+          "url": "https://github.com/sindresorhus/project-ideas",
+          "description": ""
+        },
+        {
+          "title": "v8-perf",
+          "url": "https://github.com/thlorenz/v8-perf",
+          "description": ""
+        }
+      ],
+      "Related lists": [
+        {
+          "title": "awesome-npm",
+          "url": "https://github.com/sindresorhus/awesome-npm",
+          "description": ""
+        },
+        {
+          "title": "awesome-cross-platform-nodejs",
+          "url": "https://github.com/bcoe/awesome-cross-platform-nodejs",
+          "description": ""
+        }
+      ]
+    }
+  }
+}

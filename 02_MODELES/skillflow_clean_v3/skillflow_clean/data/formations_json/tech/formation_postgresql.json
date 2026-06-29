@@ -1,0 +1,74 @@
+{
+  "titre": "PostgreSQL — Maîtrisez les Bases de Données Relationnelles",
+  "description": "Apprenez à concevoir des schémas robustes, écrire des requêtes SQL complexes, optimiser les performances avec les index et gérer l'administration de base.",
+  "objectifs": [
+    "Modéliser une base de données relationnelle (LMD, LDD)",
+    "Maîtriser les jointures complexes (INNER, LEFT, FULL OUTER)",
+    "Utiliser les fonctions d agrégation et les fenêtres (Window Functions)",
+    "Optimiser les requêtes avec EXPLAIN ANALYZE et les index",
+    "Gérer les transactions et les niveaux d isolation"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 20,
+  "domaine": "tech",
+  "ressources": [
+    {"type": "documentation", "url": "https://www.postgresql.org/docs/", "titre": "Documentation officielle PostgreSQL"},
+    {"type": "livre", "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Databases/PostgreSQL%209%20High%20Performance.pdf", "titre": "PostgreSQL High Performance (Reference)"}
+  ],
+  "chapitres": [
+    {
+      "titre": "Fondamentaux du SQL et Modélisation",
+      "description": "Architecture et manipulation de données",
+      "sections": [
+        {
+          "titre": "Architecture de PostgreSQL",
+          "contenu": "PostgreSQL est un système de gestion de base de données relationnelle-objet (SGBDRO) open-source réputé pour sa fiabilité et sa conformité aux standards SQL.\n\nCONCEPTS CLÉS :\n- Table : Stocke les données structurées en lignes et colonnes.\n- Schéma : Espace de noms logique pour organiser les tables.\n- Type de données : int, varchar, text, jsonb, uuid, date, timestamp.\n\nCONSTITUTION D UNE REQUÊTE :\nSELECT colonnes\nFROM table\nWHERE conditions\nGROUP BY colonnes\nHAVING conditions_groupe\nORDER BY colonnes\nLIMIT nombre OFFSET décalage;",
+          "ressources": []
+        },
+        {
+          "titre": "Jointures et Relations",
+          "contenu": "Les bases relationnelles excellent dans la gestion des relations entre entités.\n\nTYPES DE JOINTURES :\n- INNER JOIN : Uniquement les lignes qui ont un match dans les deux tables.\n- LEFT JOIN : Toutes les lignes de la table de gauche, complétées par les matches à droite.\n- FULL OUTER JOIN : Toutes les lignes des deux tables.\n- CROSS JOIN : Produit cartésien.\n\nCONTRAINTES :\n- PRIMARY KEY : Identifiant unique de la ligne.\n- FOREIGN KEY : Référence à une clé primaire d une autre table (intégrité référentielle).\n- UNIQUE, NOT NULL, CHECK : Garantissent la qualité des données.",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Requêtes Avancées et Optimisation",
+      "description": "Performance et fonctionnalités modernes",
+      "sections": [
+        {
+          "titre": "Window Functions et JSONB",
+          "contenu": "PostgreSQL offre des fonctionnalités qui vont au-delà du SQL standard.\n\nWINDOW FUNCTIONS :\nPermettent de faire des calculs sur un ensemble de lignes liées à la ligne actuelle sans les grouper.\nExemple : RANK() OVER (PARTITION BY dep ORDER BY salary DESC) - Rang du salaire par département.\n\nJSONB (Binary JSON) :\nPermet de stocker des données semi-structurées avec une performance proche du relationnel et la possibilité d indexer les clés internes.\nSELECT data->>'name' FROM users WHERE data @> '{\"active\": true}';",
+          "ressources": []
+        },
+        {
+          "titre": "Optimisation et Indexation",
+          "contenu": "L'optimisation est cruciale quand les données augmentent.\n\nINDEX :\n- B-Tree : Défaut, idéal pour les comparaisons (=, <, >).\n- GIN (Generalized Inverted Index) : Idéal pour JSONB et recherche plein texte.\n- BRIN : Idéal pour les très grandes tables triées par date.\n\nANALYSE :\nEXPLAIN ANALYZE SELECT ... : Affiche le plan d exécution et le temps réel passé dans chaque étape (Sequential Scan vs Index Scan).",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle jointure retourne toutes les lignes de la table de gauche, même sans correspondance à droite ?",
+      "reponses": [
+        {"texte": "LEFT JOIN", "correct": true},
+        {"texte": "INNER JOIN", "correct": false},
+        {"texte": "RIGHT JOIN", "correct": false},
+        {"texte": "FULL JOIN", "correct": false}
+      ],
+      "explication": "LEFT JOIN garantit que toutes les lignes de la table source (gauche) sont présentes dans le résultat."
+    },
+    {
+      "question": "Quel type de données PostgreSQL est optimisé pour stocker du JSON indexable ?",
+      "reponses": [
+        {"texte": "JSONB", "correct": true},
+        {"texte": "JSON", "correct": false},
+        {"texte": "TEXT", "correct": false},
+        {"texte": "VARCHAR", "correct": false}
+      ],
+      "explication": "JSONB stocke le JSON sous forme binaire décomposée, ce qui permet l'indexation et des recherches plus rapides que le type JSON simple."
+    }
+  ]
+}

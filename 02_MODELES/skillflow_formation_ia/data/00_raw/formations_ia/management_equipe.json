@@ -1,0 +1,130 @@
+{
+  "titre": "Le management d'équipe : développer les talents et atteindre les objectifs",
+  "description": "Le management d'équipe est un art qui combine leadership, communication et stratégie. Un bon manager sait motiver ses équipes, résoudre les conflits et créer un environnement propice à la performance et à l'épanouissement professionnel.",
+  "chapitres": [
+    {
+      "titre": "Les styles de management : trouver sa méthode",
+      "sections": [
+        ["Management directif", "Style traditionnel où le manager donne des ordres clairs et contrôle étroitement. Efficace pour les tâches répétitives et les équipes novices, mais peut freiner l'autonomie.", ""],
+        ["Management participatif", "Le manager implique l'équipe dans les décisions. Favorise la motivation et l'innovation, mais nécessite du temps et des compétences développées.", ""],
+        ["Management délégatif", "Confiance totale dans l'équipe, le manager définit les objectifs et laisse l'autonomie. Idéal pour les équipes expertes, mais risqué si le contrôle fait défaut.", ""],
+        ["Management situationnel", "Adaptation du style selon la maturité de l'équipe et la complexité de la tâche. Le plus efficace selon Hersey et Blanchard.", ""],
+        ["Leadership transformationnel", "Inspire et motive au-delà des attentes. Développe la vision, encourage l'innovation et valorise l'individu.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Évaluez votre style",
+          "difficulte": "Débutant",
+          "duree": "20 min",
+          "enonce": "Répondez à un questionnaire en ligne sur les styles de management (recherchez 'management style quiz'). Identifiez vos points forts et axes d'amélioration.",
+          "solution": "Comparez vos résultats avec les descriptions ci-dessus et notez comment adapter votre approche."
+        }
+      ],
+      "erreurs": ["Utiliser toujours le même style", "Ne pas s'adapter à la maturité de l'équipe", "Confondre autorité et leadership"],
+      "objectifs": ["Connaître les différents styles de management", "Identifier son style naturel et savoir l'adapter"],
+      "concepts_cles": ["Management directif", "Participatif", "Délégatif", "Situationnel", "Transformationnel"]
+    },
+    {
+      "titre": "Motiver et engager son équipe",
+      "sections": [
+        ["Théorie des besoins de Maslow", "Hiérarchie des besoins : physiologiques, sécurité, appartenance, estime, accomplissement. Adressez ces niveaux pour une motivation durable.", ""],
+        ["Théorie X et Y de McGregor", "Théorie X : l'homme est paresseux, nécessite contrôle. Théorie Y : l'homme est motivé, cherche responsabilité. Adoptez Y pour de meilleurs résultats.", ""],
+        ["Facteurs de motivation d'Herzberg", "Facteurs d'hygiène (salaire, conditions) préviennent l'insatisfaction. Facteurs motivateurs (reconnaissance, responsabilité) créent la satisfaction.", ""],
+        ["Techniques pratiques", "Fixez des objectifs SMART, donnez du feedback régulier, célébrez les succès, offrez des perspectives d'évolution. Utilisez la reconnaissance peer-to-peer.", ""],
+        ["Gestion des générations", "Adaptez votre management : Baby-boomers valorisent la sécurité, X la work-life balance, Y et Z l'autonomie et le sens.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Plan de motivation",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Pour chaque membre de votre équipe, identifiez 2 facteurs motivateurs personnels et 1 action concrète pour les renforcer.",
+          "solution": "Exemple : Marie (Y) - Autonomie et impact. Action : Laisser choisir ses méthodes de travail."
+        }
+      ],
+      "erreurs": ["Focaliser uniquement sur la rémunération", "Négliger la reconnaissance", "Traiter tout le monde de la même façon"],
+      "objectifs": ["Comprendre les théories de motivation", "Mettre en place des actions concrètes d'engagement"],
+      "concepts_cles": ["Maslow", "McGregor", "Herzberg", "SMART", "Feedback"]
+    },
+    {
+      "titre": "Communication efficace : écouter et transmettre",
+      "sections": [
+        ["Écoute active", "Technique d'écoute où vous reformulez pour vérifier la compréhension. Utilisez des phrases comme 'Si je comprends bien...' ou 'Vous voulez dire que...'.", ""],
+        ["Communication non-violente (CNV)", "Exprimer ses sentiments sans jugement : 'Je me sens...' au lieu de 'Tu es...'. Favorise la résolution de conflits.", ""],
+        ["Feedback constructif", "Méthode SBI : Situation - Behavior - Impact. Donnez du feedback spécifique, factuel et orienté solution.", ""],
+        ["Réunions productives", "Définissez l'objectif, limitez la durée, impliquez tous les participants. Utilisez des outils comme des ordres du jour structurés.", ""],
+        ["Communication digitale", "Adaptez aux outils : emails concis, Slack pour l'instantané, Teams pour la collaboration. Établissez des règles de réponse.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Écoute active",
+          "difficulte": "Débutant",
+          "duree": "30 min",
+          "enonce": "Dans une conversation avec un collègue, pratiquez l'écoute active : reformulez 3 fois ce qu'il dit avant de donner votre avis.",
+          "solution": "Observez comment cela change la qualité de l'échange et la compréhension mutuelle."
+        }
+      ],
+      "erreurs": ["Interrompre constamment", "Utiliser un langage accusateur", "Communiquer uniquement par email pour les sujets sensibles"],
+      "objectifs": ["Maîtriser les techniques d'écoute et de communication", "Savoir donner du feedback efficace"],
+      "concepts_cles": ["Écoute active", "CNV", "Feedback SBI", "Communication digitale"]
+    },
+    {
+      "titre": "Gestion des conflits et résolution de problèmes",
+      "sections": [
+        ["Types de conflits", "Conflits de tâches (désaccords sur objectifs), de processus (méthodes), relationnels (personnalités), de valeurs (principes).", ""],
+        ["Approches de résolution", "Évitement (temporaire), accommodation (céder), compromis (moyenne), collaboration (win-win), compétition (imposer).", ""],
+        ["Méthode DESC", "Décrire la situation factuellement, Exprimer ses émotions, Spécifier la solution souhaitée, Conséquences positives.", ""],
+        ["Médiation", "Agir comme facilitateur neutre. Écoutez les deux parties, identifiez les intérêts communs, proposez des solutions.", ""],
+        ["Prévention", "Créez une culture de feedback ouvert, clarifiez les rôles, encouragez la diversité d'opinions comme richesse.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Simulation de conflit",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "Avec un collègue, simulez un conflit professionnel. Utilisez la méthode DESC pour le résoudre.",
+          "solution": "Analysez ce qui a fonctionné et ce qui pourrait être amélioré dans votre approche."
+        }
+      ],
+      "erreurs": ["Prendre parti immédiatement", "Ignorer les signes avant-coureurs", "Résoudre seul sans impliquer les parties"],
+      "objectifs": ["Connaître les stratégies de résolution de conflits", "Prévenir les tensions dans l'équipe"],
+      "concepts_cles": ["Conflits relationnels", "Méthode DESC", "Médiation", "Approches Thomas-Kilmann"]
+    },
+    {
+      "titre": "Développement des compétences et coaching",
+      "sections": [
+        ["Évaluation des compétences", "Utilisez des entretiens annuels, des assessments 360°, des tests de compétences pour identifier les gaps.", ""],
+        ["Plan de développement", "Créez des plans individuels avec objectifs, formations, mentors. Suivez les progrès trimestriellement.", ""],
+        ["Coaching individuel", "Technique GROW : Goal - Reality - Options - Will. Aidez à définir des objectifs, analyser la situation, explorer les solutions.", ""],
+        ["Formation et apprentissage", "Encouragez le learning by doing, les formations en ligne (LinkedIn Learning, Coursera), les communautés de pratique.", ""],
+        ["Succession planning", "Identifiez les hauts potentiels, préparez leur développement pour des postes clés. Réduisez les risques de départ.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Entretien de développement",
+          "difficulte": "Avancé",
+          "duree": "1h",
+          "enonce": "Réalisez un entretien GROW avec un membre de votre équipe. Définissez un objectif professionnel et un plan d'action.",
+          "solution": "Documentez l'entretien et suivez les progrès dans 3 mois."
+        }
+      ],
+      "erreurs": ["Se concentrer uniquement sur les faiblesses", "Oublier de célébrer les progrès", "Ne pas impliquer l'employé dans son développement"],
+      "objectifs": ["Savoir évaluer et développer les compétences", "Mettre en place un système de coaching efficace"],
+      "concepts_cles": ["Assessment 360°", "GROW", "Succession planning", "Learning by doing"]
+    }
+  ],
+  "quiz": [
+    ["Quel style de management s'adapte à la maturité de l'équipe ?", "Le management situationnel"],
+    ["Quelle théorie décrit la hiérarchie des besoins humains ?", "La pyramide de Maslow"],
+    ["Quelle méthode utilise Situation-Behavior-Impact ?", "Le feedback constructif SBI"],
+    ["Quelle approche de résolution de conflit vise un win-win ?", "La collaboration"],
+    ["Quelle technique de coaching utilise Goal-Reality-Options-Will ?", "GROW"]
+  ],
+  "plan_jours": [
+    ["Jour 1", "Styles de management", ["Directif/participatif", "Situationnel", "Leadership transformationnel"]],
+    ["Jour 2", "Motivation et engagement", ["Théories Maslow/McGregor", "Facteurs Herzberg", "Actions pratiques"]],
+    ["Jour 3", "Communication efficace", ["Écoute active", "CNV", "Feedback constructif"]],
+    ["Jour 4", "Gestion des conflits", ["Types de conflits", "Méthode DESC", "Prévention"]],
+    ["Jour 5", "Développement des talents", ["Évaluation compétences", "Coaching GROW", "Plans de succession"]]
+  ]
+}

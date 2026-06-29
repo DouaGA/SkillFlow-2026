@@ -1,0 +1,456 @@
+{
+  "meta": {
+    "version": "6.0",
+    "generateur": "SkillFlow Dataset Generator v6",
+    "date_creation": "2026-03-31T12:22:52.181235",
+    "cle": "deep_learning",
+    "nb_sources": 4,
+    "nb_chapitres": 4,
+    "nb_sections": 11,
+    "nb_quiz": 10,
+    "sources_noms": [
+      "Wikipedia FR",
+      "Coursera",
+      "edX",
+      "MIT OpenCourseWare"
+    ]
+  },
+  "sujet": "Deep learning — réseaux de neurones profonds",
+  "domaine": "ia_data",
+  "niveau": "avancé",
+  "description": "L'apprentissage profond ou apprentissage en profondeur est un sous-domaine de l’intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale, de la reconnaissance vocale, de la vision par ordinateur, du traitement automatisé du langage. Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les ",
+  "urls_sources": [
+    "https://fr.wikipedia.org/wiki/Apprentissage_profond",
+    "https://www.coursera.org/learn/neural-networks-deep-learning",
+    "https://www.edx.org/learn/artificial-intelligence",
+    "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Perceptron, rétropropagation et fonctions d'activation",
+      "introduction": "L'apprentissage profond ou apprentissage en profondeur est un sous-domaine de l’intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale, de la reconnaissance vocale, de la vision par ordinateur, du traitement automatisé du langage. Les développements de ",
+      "sections": [
+        {
+          "titre": "Contenu",
+          "contenu": "• Détection de contenu généré par intelligence artificielle modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "L'apprentissage profond ou apprentissage en profondeur (en anglais : deep learning) est un sous-domaine de l’intelligence artificielle qui u.",
+            "L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la .",
+            "Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notam."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Définition",
+          "contenu": "• ↑ Commission d'enrichissement de la langue française , « Vocabulaire de l’intelligence artificielle (liste de termes, expressions et définitions adoptés) », Journal officiel de la République française n o  0285 du 9 décembre 2018 [ lire en ligne ] [PDF] . modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "Pour créer un modèle informatique prédictif de manière classique, on modélise les données par extraction de caractéristiques, cette dernière.",
+            "Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle do.",
+            "En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels, chac.",
+            "Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les constru."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Historique",
+          "contenu": "modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .",
+          "points_cles": [
+            "L'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le.",
+            "Le concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs :."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Perceptron, rétropropagation et fonctions d'activation",
+        "difficulte": "Débutant",
+        "duree": "30 min",
+        "enonce": "Mettez en pratique les concepts de 'Perceptron, rétropropagation et fonctions d'activation' dans le cadre de votre apprentissage de Deep learning — réseaux de neurones profonds.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Perceptron, rétropropagation et fonctions d'activation'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser perceptron, rétropropagation et fonctions d'activation",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "L'apprentissage profond ou apprentissage en profondeur est un sous-domaine de l’intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaine",
+      "source_principale": "https://fr.wikipedia.org/wiki/Apprentissage_profond"
+    },
+    {
+      "numero": 2,
+      "titre": "CNN pour la vision par ordinateur",
+      "introduction": "ProposÃ© par DeepLearning.AI. Dans le premier cours de la Specialization Deep Learning, vous Ã©tudierez le concept fondamental des ... Inscrivez-vous gratuitement.",
+      "sections": [
+        {
+          "titre": "Historique",
+          "contenu": "modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .",
+          "points_cles": [
+            "L'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le.",
+            "Le concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs :."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "• Détection de contenu généré par intelligence artificielle modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "des avancées théoriques, notamment dues à Geoffrey Hinton, qui a proposé des approches de pré-entraînement permettant d'apprendre des archit.",
+            "En 2012, le modèle AlexNet, conçu par Alex Krizhevsky, Ilya Sutskever et leur directeur de thèse Geoffrey Hinton, obtient les meilleures per.",
+            "Le réseau surpasse largement le deuxième et popularise ainsi les approches par apprentissage profond en vision par ordinateur.",
+            "En 2015, le programme AlphaGo, un modèle neuronal profond qui a « appris » à jouer au jeu de go grâce à l'apprentissage par renforcement, ba."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "• Détection de contenu généré par intelligence artificielle modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "en vision par ordinateur, la reconnaissance de formes visuelles, par exemple la reconnaissance d'un panneau de signalisation par un robot ou.",
+            "Elle aide à prédire certaines propriétés (ex.",
+            ": les propriétés d'un sol filmé par un robot) ; la reconnaissance ou la comparaison de formes ou d'objets hautement déformables ; l'analyse .",
+            "; la télédétection (notamment en imagerie satellitaire)."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — CNN pour la vision par ordinateur",
+        "difficulte": "Débutant",
+        "duree": "45 min",
+        "enonce": "Mettez en pratique les concepts de 'CNN pour la vision par ordinateur' dans le cadre de votre apprentissage de Deep learning — réseaux de neurones profonds.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'CNN pour la vision par ordinateur'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser cnn pour la vision par ordinateur",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "ProposÃ© par DeepLearning.AI. Dans le premier cours de la Specialization Deep Learning, vous Ã©tudierez le concept fondamental des ... Inscrivez-vous gratuitement.",
+      "source_principale": "https://www.coursera.org/learn/neural-networks-deep-learning"
+    },
+    {
+      "numero": 3,
+      "titre": "RNN, LSTM et traitement de séquences",
+      "introduction": "Learn AI online with edX. Explore AI programs and earn a certificate to build in-demand skills and stay competitive in today’s job market.",
+      "sections": [
+        {
+          "titre": "Contenu",
+          "contenu": "• Détection de contenu généré par intelligence artificielle modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "en vision par ordinateur, la reconnaissance de formes visuelles, par exemple la reconnaissance d'un panneau de signalisation par un robot ou.",
+            "Elle aide à prédire certaines propriétés (ex.",
+            ": les propriétés d'un sol filmé par un robot) ; la reconnaissance ou la comparaison de formes ou d'objets hautement déformables ; l'analyse .",
+            "; la télédétection (notamment en imagerie satellitaire)."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "• Détection de contenu généré par intelligence artificielle modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "poser, dans certains cas (à partir de l'imagerie médicale notamment), un diagnostic médical (ex.",
+            ": reconnaissance automatique d'un cancer en imagerie médicale, mélanome notamment ; détection automatique de la maladie de Parkinson (par la.",
+            "L'apprentissage profond peut aussi améliorer le soin médical.",
+            "Une application du deep learning en santé publique est le projet Horus, un appareil portable utilisant la plate-forme NVidia Jetson, qui aid."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Réactions",
+          "contenu": "modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "Sont pointés de possibles usages malveillants de l'apprentissage profond.",
+            "Il est devenu possible avec les hypertrucages d'incruster le visage d'une personne sur une autre, à son insu, et de lui faire faire ou dire .",
+            "Ainsi, plusieurs actrices comme Gal Gadot, Emma Watson, Cara Delevingne, Emma Stone, Natalie Portman ou Scarlett Johansson se sont retrouvée.",
+            "Face à ce danger, plusieurs plates-formes telles que Pornhub, Twitter et Reddit ont réagi en interdisant la publication de telles vidéos, et."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — RNN, LSTM et traitement de séquences",
+        "difficulte": "Intermédiaire",
+        "duree": "60 min",
+        "enonce": "Mettez en pratique les concepts de 'RNN, LSTM et traitement de séquences' dans le cadre de votre apprentissage de Deep learning — réseaux de neurones profonds.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'RNN, LSTM et traitement de séquences'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser rnn, lstm et traitement de séquences",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "Learn AI online with edX. Explore AI programs and earn a certificate to build in-demand skills and stay competitive in today’s job market.",
+      "source_principale": "https://www.edx.org/learn/artificial-intelligence"
+    },
+    {
+      "numero": 4,
+      "titre": "Transformers, LLMs et fine-tuning efficace",
+      "introduction": "This course introduces principles, algorithms, and applications of machine learning from the point of view of modeling and prediction. It includes formulation of learning problems and concepts of representation, over-fitting, and generalization. These concepts are exercised in supervised learning and reinforcement learning, with applications to images and to temporal sequences.\n\nThis course is part of the {{% resource_link \"76dabe41-4ff8-4a77-b03c-106df1d157d2\" \"Open Learning Library\" %}}, which",
+      "sections": [
+        {
+          "titre": "Réactions",
+          "contenu": "modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "Sont pointés de possibles usages malveillants de l'apprentissage profond.",
+            "Il est devenu possible avec les hypertrucages d'incruster le visage d'une personne sur une autre, à son insu, et de lui faire faire ou dire .",
+            "Ainsi, plusieurs actrices comme Gal Gadot, Emma Watson, Cara Delevingne, Emma Stone, Natalie Portman ou Scarlett Johansson se sont retrouvée.",
+            "Face à ce danger, plusieurs plates-formes telles que Pornhub, Twitter et Reddit ont réagi en interdisant la publication de telles vidéos, et."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "• Détection de contenu généré par intelligence artificielle modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "points_cles": [
+            "(en) Ian Goodfellow, Yoshua Bengio et Aaron Courville, Deep Learning, MIT Press, 2016 (ISBN 0262035618, lire en ligne) [détail des éditions]."
+          ],
+          "source": "Wikipedia FR — Apprentissage profond",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Section 3",
+          "contenu": "• 6 \n Voir aussi \n \n \n \n \n \n Afficher / masquer la sous-section Voir aussi \n \n \n \n \n \n 6.1 \n Articles connexes \n \n \n \n \n \n \n 6.1.1 \n Notions \n \n \n \n \n \n \n \n 6.1.2 \n Logiciels \n \n \n \n \n \n \n \n 6.1.3 \n Théoriciens \n \n \n \n \n \n \n \n \n 6.2 \n Liens externes \n \n \n \n \n \n \n \n 6.3 \n Bibliographie modifier - modifier le code - modifier Wikidata\n\nL' apprentissage profond [ 1 ] , [ 2 ] ou apprentissage en profondeur [ 1 ] (en anglais  : deep learning ) est un sous-domaine de l’ intelligence artificielle qui utilise des réseaux neuronaux artificiels composés de nombreuses couches pour résoudre des tâches complexes. L'apprentissage profond permet des progrès importants et rapides dans les domaines de l'analyse du signal sonore ou visuel, notamment de la reconnaissance faciale , de la reconnaissance vocale , de la vision par ordinateur , du traitement automatisé du langage . Les développements de l'apprentissage profond sont portés par des investissements privés et publics importants depuis les années 2010, notamment de la part des géants du Web [ 3 ] .\n\nPour créer un modèle informatique prédictif de manière classique , on modélise les données par extraction de caractéristiques , cette dernière étant souvent effectuée au moyen d'un algorithme . Selon la méthode de l'apprentissage profond, l'extraction de caractéristiques résulte elle-même d'un processus d'apprentissage : on parle donc d' apprentissage de représentations . En pratique, la machine apprend des représentations hiérarchisées, souvent dans les couches cachées de réseaux de neurones artificiels , chacune étant définie à partir de représentations plus simples [ DLB2016 1 ] . Ces représentations étant apprises directement à partir des données, cela évite que les humains aient à expliciter la manière de les construire au moyen d'un algorithme .\n\nL'apprentissage profond est considéré comme « la troisième vague » de développement, après le « cybernétique » des années 1940-1960, puis le « connexionniste » des années 1980, chacun ayant été suivi par un hiver de l'intelligence artificielle [ DLB2016 2 ] .\nLe concept d'apprentissage profond prend forme dans les années 2010, avec la convergence de trois facteurs [ DLB2016 3 ]  :",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Transformers, LLMs et fine-tuning efficace",
+        "difficulte": "Avancé",
+        "duree": "90 min",
+        "enonce": "Mettez en pratique les concepts de 'Transformers, LLMs et fine-tuning efficace' dans le cadre de votre apprentissage de Deep learning — réseaux de neurones profonds.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Transformers, LLMs et fine-tuning efficace'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser transformers, llms et fine-tuning efficace",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "This course introduces principles, algorithms, and applications of machine learning from the point of view of modeling and prediction. It includes formulation of learning problems and concepts of representation, over-fitting, and generalization. These concepts are exercised in supervised learning an",
+      "source_principale": "https://ocw.mit.edu/courses/6-036-introduction-to-machine-learning-fall-2020/"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Qu'est-ce que la rétropropagation ?",
+      "reponse": "Calcule les gradients par la règle de chaîne de la sortie vers l'entrée. Ajuste tous les poids du réseau."
+    },
+    {
+      "question": "Qu'est-ce que le dropout ?",
+      "reponse": "Désactive aléatoirement p% de neurones à l'entraînement. Régularisation, évite l'overfitting. Désactivé à l'inférence."
+    },
+    {
+      "question": "Différence CNN et RNN ?",
+      "reponse": "CNN : convolutions sur grilles spatiales (images). RNN : séquences avec état caché récurrent."
+    },
+    {
+      "question": "Qu'est-ce que l'attention (Transformer) ?",
+      "reponse": "Pondère l'importance de chaque token par rapport aux autres. Capte les dépendances longue portée via Q, K, V."
+    },
+    {
+      "question": "Différence LSTM et GRU ?",
+      "reponse": "LSTM : 3 portes + état de cellule. GRU : 2 portes, plus léger. Performances similaires, GRU plus rapide."
+    },
+    {
+      "question": "Qu'est-ce que batch normalization ?",
+      "reponse": "Normalise les activations sur le mini-batch. Accélère l'entraînement, permet des learning rates plus élevés."
+    },
+    {
+      "question": "Qu'est-ce que le learning rate ?",
+      "reponse": "Taille du pas de mise à jour des poids. Trop élevé : diverge. Trop faible : lent. Schedulers adaptent dynamiquement."
+    },
+    {
+      "question": "Différence GPT et BERT ?",
+      "reponse": "GPT : décodeur auto-régressif, génère. BERT : encodeur bidirectionnel, comprend. Usages différents."
+    },
+    {
+      "question": "Qu'est-ce que la quantization ?",
+      "reponse": "Réduit la précision des poids (float32 → int8). Moins de mémoire GPU, inférence plus rapide."
+    },
+    {
+      "question": "Qu'est-ce que LoRA ?",
+      "reponse": "Low-Rank Adaptation : fine-tune des matrices de rang faible. Réduit les paramètres entraînables de ~99%."
+    }
+  ],
+  "plan_7_jours": [
+    {
+      "jour": 1,
+      "label": "Lundi",
+      "theme": "Perceptron, rétropropagation et fonctions d'activation",
+      "objectif": "Maîtriser le chapitre 1 : Perceptron, rétropropagation et fonctions d'activation",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 2,
+      "label": "Mardi",
+      "theme": "CNN pour la vision par ordinateur",
+      "objectif": "Maîtriser le chapitre 2 : CNN pour la vision par ordinateur",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 3,
+      "label": "Mercredi",
+      "theme": "RNN, LSTM et traitement de séquences",
+      "objectif": "Maîtriser le chapitre 3 : RNN, LSTM et traitement de séquences",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 4,
+      "label": "Jeudi",
+      "theme": "Transformers, LLMs et fine-tuning efficace",
+      "objectif": "Maîtriser le chapitre 4 : Transformers, LLMs et fine-tuning efficace",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 5,
+      "label": "Vendredi",
+      "theme": "Révision et exercices consolidés",
+      "objectif": "Revoir les points difficiles et compléter les exercices",
+      "activites": [
+        "Révision ciblée",
+        "Exercices supplémentaires",
+        "Fiche résumé personnelle"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 6,
+      "label": "Samedi",
+      "theme": "Projet intégratif",
+      "objectif": "Réaliser un mini-projet complet sur Deep learning — réseaux de neurones profonds",
+      "activites": [
+        "Définition du scope",
+        "Implémentation",
+        "Documentation"
+      ],
+      "duree": "3-4h"
+    },
+    {
+      "jour": 7,
+      "label": "Dimanche",
+      "theme": "Évaluation finale et approfondissement",
+      "objectif": "Valider les acquis et planifier la suite",
+      "activites": [
+        "Quiz final",
+        "Correction et analyse",
+        "Ressources pour aller plus loin"
+      ],
+      "duree": "2-3h"
+    }
+  ],
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.example.com",
+      "titre": "Documentation officielle - Formation"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com",
+      "titre": "Tutoriel vidéo - Formation"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com",
+      "titre": "Article approfondi - Formation"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com",
+      "titre": "Ressource pédagogique - Formation"
+    },
+    {
+      "type": "exercices",
+      "url": "https://github.com",
+      "titre": "Exercices pratiques - Formation"
+    }
+  ],
+  "objectifs": [
+    "Maîtriser les concepts fondamentaux",
+    "Appliquer dans des projets réels",
+    "Résoudre des problèmes complexes"
+  ],
+  "duree_estimee_heures": 40
+}

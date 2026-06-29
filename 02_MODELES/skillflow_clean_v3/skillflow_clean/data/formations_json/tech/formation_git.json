@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925603",
+    "cle": "git",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Git — Contrôle de Version et Collaboration",
+  "domaine": "tech",
+  "niveau": "débutant à avancé",
+  "description": "Git est le système de contrôle de version distribué le plus utilisé au monde. Créé par Linus Torvalds en 2005, il permet de suivre les modifications du code, collaborer en équipe et gérer les branches de développement. Associé à GitHub/GitLab, il est indispensable pour tout développeur.",
+  "urls_sources": [
+    "https://git-scm.com/doc",
+    "https://docs.github.com/",
+    "https://learngitbranching.js.org/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux Git",
+      "introduction": "Les commandes essentielles pour initialiser, commiter et naviguer dans l'historique.",
+      "sections": [
+        {
+          "titre": "Commandes de Base",
+          "contenu": "```bash\n# Initialiser un dépôt\ngit init\n\n# Configurer\ngit config --global user.name \"Votre Nom\"\ngit config --global user.email \"email@example.com\"\n\n# Workflow de base\ngit status                  # Vérifier l'état\ngit add fichier.py          # Stager un fichier\ngit add .                   # Stager tout\ngit commit -m \"feat: ajout login\"  # Commiter\ngit log --oneline -10       # Voir l'historique\n\n# Annuler\ngit checkout -- fichier.py  # Annuler les modifications\ngit reset HEAD fichier.py   # Unstager\ngit revert HEAD             # Annuler le dernier commit\n```",
+          "points_cles": [
+            "git add stage les changements, git commit les enregistre",
+            "Commits atomiques : un commit = un changement logique",
+            "Convention de message : type(scope): description (Conventional Commits)",
+            "git status et git diff avant chaque commit"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Fondamentaux Git' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Fondamentaux Git', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Fondamentaux Git",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Fondamentaux Git' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Fondamentaux Git.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Branches et Stratégies de Branching",
+      "introduction": "Les branches permettent le développement parallèle et l'isolation des fonctionnalités.",
+      "sections": [
+        {
+          "titre": "Gestion des Branches",
+          "contenu": "```bash\n# Créer et switcher\ngit branch feature/login\ngit checkout feature/login\n# ou en une commande :\ngit checkout -b feature/login\n\n# Fusionner\ngit checkout main\ngit merge feature/login\n\n# Rebase (historique linéaire)\ngit checkout feature/login\ngit rebase main\n\n# Résolution de conflits\n# 1. Éditer les fichiers avec <<<< ==== >>>>\n# 2. git add fichier_resolu\n# 3. git commit\n\n# Supprimer une branche\ngit branch -d feature/login\n```",
+          "points_cles": [
+            "Gitflow : main, develop, feature/*, release/*, hotfix/*",
+            "Le merge crée un commit de fusion, le rebase réécrit l'historique",
+            "Ne jamais rebase des branches partagées publiquement",
+            "Pull Request = code review avant merge"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Branches et Stratégies de Branching' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Branches et Stratégies de Branching', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Branches et Stratégies de Branching",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Branches et Stratégies de Branching' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Branches et Stratégies de Branching.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Collaboration avec GitHub/GitLab",
+      "introduction": "Les plateformes de collaboration introduisent les Pull Requests, CI/CD et la gestion de projet.",
+      "sections": [
+        {
+          "titre": "Workflow Collaboratif",
+          "contenu": "```bash\n# Cloner un dépôt\ngit clone https://github.com/user/repo.git\n\n# Pousser les changements\ngit push origin feature/login\n\n# Récupérer les changements distants\ngit fetch origin\ngit pull origin main  # fetch + merge\n\n# Fork workflow\n# 1. Fork le repo sur GitHub\n# 2. Clone votre fork\n# 3. Ajouter l'upstream\ngit remote add upstream https://github.com/original/repo.git\n# 4. Sync avec l'upstream\ngit fetch upstream\ngit rebase upstream/main\n```",
+          "points_cles": [
+            "git push envoie les commits locaux vers le remote",
+            "git pull = git fetch + git merge (ou --rebase)",
+            "Les Pull Requests permettent la code review avant fusion",
+            "Protéger la branche main : pas de push direct, PR obligatoire"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Collaboration avec GitHub/GitLab' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Collaboration avec GitHub/GitLab', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Collaboration avec GitHub/GitLab",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Collaboration avec GitHub/GitLab' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Collaboration avec GitHub/GitLab.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Git",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Git."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://git-scm.com/doc",
+      "type": "documentation"
+    }
+  ]
+}

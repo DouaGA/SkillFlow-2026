@@ -1,0 +1,80 @@
+﻿Fichier_Source;Titre_Formation;Domaine;Niveau;Duree_Heures;Nombre_Chapitres;Nombre_Questions_Quiz
+formation_excel_avance.json;Excel Avancé et Power Query;autres;Intermédiaire;22;2;0
+formation_gestion_projet.json;Gestion de Projet Professionnelle;autres;Intermédiaire;25;2;1
+formation_gestion_temps.json;Gestion du Temps et Productivité;autres;Débutant;12;4;15
+formation_intelligence_emotionnelle.json;Intelligence Émotionnelle et Relations Professionnelles;autres;Intermédiaire;20;4;15
+formation_mindfulness.json;Mindfulness et Bien-être au Travail;autres;Débutant;12;2;1
+formation_prise_de_decision.json;Prise de Décision et Pensée Critique;autres;Intermédiaire;18;4;15
+formation_psychologie.json;Sans Titre;sciences;débutant à intermédiaire;0;4;10
+formation_scrum_agile.json;Scrum et Agilité en Entreprise;autres;Débutant;20;2;1
+formation_sql.json;Bases de Données et Langage SQL;autres;Débutant;18;2;1
+formation_communication_interne.json;Communication Interne et Conduite du Changement;business;Débutant;18;4;15
+formation_comptabilite.json;Comptabilité et Gestion Financière;business;Débutant;30;5;12
+formation_entrepreneuriat.json;Entrepreneuriat et Création de Startup;business;Débutant;28;5;12
+formation_finance.json;Sans Titre;business;intermédiaire;0;4;10
+formation_lean_management.json;Lean Management et Amélioration Continue;business;Intermédiaire;25;4;15
+formation_management_strategique.json;Management Stratégique et Leadership;business;Avancé;28;4;15
+formation_marketing_digital.json;Sans Titre;business;débutant à intermédiaire;40;4;12
+formation_negociation.json;Techniques de Négociation Professionnelle;business;Intermédiaire;20;5;12
+formation_product_management.json;Product Management — De l Idée au Produit;business;Intermédiaire;30;4;15
+formation_rh_gestion_talents.json;RH et Gestion des Talents;business;Intermédiaire;25;5;12
+formation_supply_chain.json;Supply Chain et Logistique;business;Intermédiaire;27;5;12
+formation_vente_b2b.json;Vente B2B et Closing Professionnel;business;Intermédiaire;22;4;15
+formation_3d_blender.json;Blender — Modélisation et Animation 3D;design;Intermédiaire;40;4;15
+formation_accessibilite_web.json;Accessibilité Web et RGAA;design;Intermédiaire;20;5;12
+formation_design_graphique.json;Design Graphique et Identité Visuelle;design;Débutant;28;5;12
+formation_design_system.json;Design System — Construire une Bibliothèque de Composants;design;Avancé;30;4;15
+formation_figma.json;Figma — Design d Interface Professionnel;design;Débutant;22;5;12
+formation_motion_design.json;Motion Design et Animation;design;Intermédiaire;35;5;12
+formation_ux_ui_design.json;Sans Titre;design;débutant à intermédiaire;0;4;10
+formation_computer_vision.json;Computer Vision avec PyTorch;ia_data;Avancé;45;5;12
+formation_data_science.json;Sans Titre;ia_data;intermédiaire;0;3;0
+formation_deep_learning.json;Sans Titre;ia_data;avancé;40;4;10
+formation_html_css.json;Sans Titre;tech;débutant;0;4;10
+formation_intelligence_artificielle.json;Sans Titre;ia_data;débutant à avancé;0;3;0
+formation_machine_learning.json;Sans Titre;ia_data;intermédiaire à avancé;0;3;0
+formation_mlops.json;MLOps — Machine Learning en Production;ia_data;Avancé;38;5;12
+formation_nlp.json;NLP — Traitement du Langage Naturel;ia_data;Avancé;40;5;12
+formation_powerbi.json;Visualisation de Données avec Power BI;ia_data;Intermédiaire;25;2;1
+formation_recommender_systems.json;Systèmes de Recommandation;ia_data;Avancé;35;4;15
+formation_reinforcement_learning.json;Reinforcement Learning — Apprentissage par Renforcement;ia_data;Avancé;45;2;15
+formation_spark.json;Apache Spark — Big Data;ia_data;Avancé;42;5;12
+formation_statistiques.json;Statistiques pour la Data Science;ia_data;Débutant;30;5;12
+formation_time_series.json;Séries Temporelles et Prévision;ia_data;Avancé;32;4;15
+formation_anglais_business.json;Anglais Professionnel et Business;langues;Intermédiaire;30;5;12
+formation_arabe_des_affaires.json;Arabe des Affaires — Niveau A1-A2;langues;Débutant;35;4;15
+formation_communication_prise_parole.json;Prise de Parole en Public;langues;Débutant;18;5;12
+formation_espagnol.json;Espagnol pour Débutants et Intermédiaires;langues;Débutant;40;5;12
+formation_francais_professionnel.json;Français Professionnel et Rédaction d Entreprise;langues;Intermédiaire;22;4;15
+formation_astronomie.json;Astronomie et Astrophysique;sciences;Débutant;28;5;12
+formation_biologie_moleculaire.json;Biologie Moléculaire et Génétique;sciences;Intermédiaire;38;5;12
+formation_chimie_organique.json;Chimie Organique Appliquée;sciences;Intermédiaire;32;5;12
+formation_ecologie.json;Écologie et Développement Durable;sciences;Débutant;28;4;15
+formation_mathematiques.json;Sans Titre;sciences;débutant à avancé;0;4;10
+formation_neurosciences.json;Neurosciences et Sciences Cognitives;sciences;Intermédiaire;35;4;15
+formation_physique_quantique.json;Introduction à la Physique Quantique;sciences;Intermédiaire;35;5;12
+deep_learning.json;Deep Learning Avance;tech;Intermediaire;40;4;12
+formation_aws_cloud.json;Sans Titre;tech;intermédiaire à avancé;0;3;0
+formation_blockchain.json;Blockchain et Smart Contracts;tech;Avancé;38;4;15
+formation_devops_cicd.json;Sans Titre;tech;avancé;0;3;0
+formation_docker.json;Sans Titre;tech;intermédiaire;0;3;0
+formation_fastapi.json;FastAPI — APIs Python Haute Performance;tech;Intermédiaire;25;2;15
+formation_flutter.json;Flutter — Applications Mobiles Cross-Platform;tech;Intermédiaire;40;3;15
+formation_git.json;Sans Titre;tech;débutant à avancé;0;3;0
+formation_graphql.json;GraphQL — APIs Modernes;tech;Intermédiaire;22;5;12
+formation_html_css.json;Sans Titre;tech;débutant;0;3;0
+formation_java.json;Sans Titre;tech;débutant à avancé;0;3;0
+formation_javascript.json;Sans Titre;tech;débutant à avancé;0;5;0
+formation_kubernetes.json;Kubernetes — Orchestration de Conteneurs;tech;Avancé;40;5;12
+formation_linux.json;Linux Administration Système;tech;Débutant;30;5;12
+formation_microservices.json;Architecture Microservices;tech;Avancé;40;4;15
+formation_nodejs.json;Sans Titre;tech;intermédiaire;0;3;0
+formation_postgresql.json;PostgreSQL — Base de Données Avancée;tech;Intermédiaire;25;5;12
+formation_python.json;Sans Titre;tech;débutant à avancé;0;6;0
+formation_react.json;Sans Titre;tech;intermédiaire;0;5;0
+formation_rust.json;Rust — Programmation Système Sécurisée;tech;Avancé;45;4;15
+formation_securite_web.json;Sans Titre;tech;intermédiaire à avancé;0;3;0
+formation_typescript.json;TypeScript pour Développeurs;tech;Intermédiaire;28;5;12
+formation_vue3.json;Vue.js 3 — Framework JavaScript Progressif;tech;Intermédiaire;30;4;15
+intelligence_artificielle.json;Intelligence Artificielle et Machine Learning;tech;Intermediaire;40;4;12
+python.json;Python;tech;Intermediaire;40;4;12

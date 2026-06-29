@@ -1,0 +1,79 @@
+{
+  "success": true,
+  "fichier": "CV (2).pdf",
+  "type_document": "cv",
+  "confiance": 0.81,
+  "statut": "automatique",
+  "informations": {
+    "type_document": "cv",
+    "nom": null,
+    "prenom": null,
+    "titre": "Génie Logiciel et Systemes d’Information",
+    "email": "douagalai255@gmail.com",
+    "telephone": "24086905",
+    "adresse": "Ras Jebel, Bizerte, Tunis — LinkedIn: Doua Galai",
+    "linkedin": "Doua Galai",
+    "profil": "Etudiante en 3eme année de Génie Logiciel et Systémes d’Information & VISLAI Béja. Expérience pratique",
+    "competences": [
+      "Agile",
+      "Anglais",
+      "Angular",
+      "Arabe",
+      "Bootstrap",
+      "Business Model Canvas",
+      "C",
+      "CSS",
+      "Data Science",
+      "Deep Learning",
+      "Django",
+      "Espagnol",
+      "Flask",
+      "Git",
+      "GitHub",
+      "HTML",
+      "Java",
+      "JavaScript",
+      "Machine Learning",
+      "MySQL",
+      "Node.js",
+      "PostGIS",
+      "PostgreSQL",
+      "Python",
+      "React",
+      "SQL",
+      "SQLite",
+      "Scrum",
+      "Spring",
+      "Spring Boot",
+      "TypeScript",
+      "WireGuard",
+      "n8n"
+    ],
+    "experiences": [
+      "Développeuse Full-Stack Django",
+      "Développeuse Full-Stack Angular"
+    ],
+    "formations": [
+      "Septembre 2023 - Présent"
+    ],
+    "projets": [
+      "BALADIA_BOT - Plateforme Intelligence de Gestion Environnementale",
+      "PFA - Plateforme Collaborative d’Evaluation des Projets Académiques"
+    ],
+    "certifications": [
+      "CDOSS — 2025",
+      "DataCamp — 2025",
+      "365 Data Science — 2024",
+      "Udacity — 2024",
+      "365 Data Science — 2024",
+      "DataCamp — 2024"
+    ],
+    "langues": [
+      "Arabe: Langue maternelle",
+      "Frangais: Courant (B",
+      "Anglais: Courant (B",
+      "Espagnol: Intermédiaire\n(Bl)"
+    ],
+    "interets": []
+  }
+}

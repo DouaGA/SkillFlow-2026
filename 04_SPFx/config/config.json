@@ -1,0 +1,54 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "employee-portal-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/employeePortal/EmployeePortalWebPart.js",
+          "manifest": "./src/webparts/employeePortal/EmployeePortalWebPart.manifest.json"
+        }
+      ]
+    },
+    "manager-portal-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/managerPortal/ManagerPortalWebPart.js",
+          "manifest": "./src/webparts/managerPortal/ManagerPortalWebPart.manifest.json"
+        }
+      ]
+    },
+    "formateur-portal-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/formateurPortal/FormateurPortalWebPart.js",
+          "manifest": "./src/webparts/formateurPortal/FormateurPortalWebPart.manifest.json"
+        }
+      ]
+    },
+    "rh-portal-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/rhPortal/RhPortalWebPart.js",
+          "manifest": "./src/webparts/rhPortal/RhPortalWebPart.manifest.json"
+        }
+      ]
+    },
+    "admin-formation-portal-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/adminFormationPortal/AdminFormationPortalWebPart.js",
+          "manifest": "./src/webparts/adminFormationPortal/AdminFormationPortalWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "EmployeePortalWebPartStrings": "lib/webparts/employeePortal/loc/{locale}.js",
+    "ManagerPortalWebPartStrings": "lib/webparts/managerPortal/loc/{locale}.js",
+    "FormateurPortalWebPartStrings": "lib/webparts/formateurPortal/loc/{locale}.js",
+    "RhPortalWebPartStrings": "lib/webparts/rhPortal/loc/{locale}.js",
+    "AdminFormationPortalWebPartStrings": "lib/webparts/adminFormationPortal/loc/{locale}.js"
+  }
+}

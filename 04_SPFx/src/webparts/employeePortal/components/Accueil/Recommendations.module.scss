@@ -1,0 +1,81 @@
+@import '../../../../shared/styles/designTokens';
+@import '../../../../shared/styles/animations';
+
+.card {
+  background: $sf-white;
+  padding: $sf-space-8;
+  border-radius: $sf-radius-xl;
+  border: 1px solid $sf-border;
+  box-shadow: $sf-shadow-sm;
+  animation: fadeInUp 0.5s ease 0.3s backwards;
+
+  &:hover {
+    box-shadow: $sf-shadow-card-hover;
+  }
+}
+
+.title {
+  margin: 0 0 $sf-space-6 0;
+  color: $sf-text;
+  font-size: $sf-font-size-lg;
+  font-weight: 600;
+}
+
+.recommendationItem {
+  padding: $sf-space-5;
+  margin-bottom: $sf-space-4;
+  background: $sf-bg-subtle;
+  border-radius: $sf-radius-lg;
+  border: 1px solid $sf-border;
+  transition: all $sf-transition-fast;
+
+  &:last-child { margin-bottom: 0; }
+  &:hover {
+    border-color: $sf-light;
+    transform: translateX(4px);
+  }
+}
+
+.recommendationHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $sf-space-2;
+}
+
+.recommendationTitle {
+  font-weight: 600;
+  color: $sf-text;
+}
+
+.matchBadge {
+  background: $sf-brand;
+  color: $sf-white;
+  padding: 2px 10px;
+  border-radius: $sf-radius-full;
+  font-size: $sf-font-size-xs;
+  font-weight: 600;
+}
+
+.reason {
+  font-size: $sf-font-size-sm;
+  color: $sf-text-muted;
+  margin: 0 0 $sf-space-4 0;
+}
+
+.actionButton {
+  padding: $sf-space-3 $sf-space-4;
+  background: $sf-brand;
+  color: $sf-white;
+  border: none;
+  border-radius: $sf-radius-md;
+  cursor: pointer;
+  font-size: $sf-font-size-sm;
+  font-weight: 600;
+  transition: all $sf-transition-fast;
+
+  &:hover {
+    background: $sf-brand-dark;
+    transform: scale(1.02);
+  }
+}

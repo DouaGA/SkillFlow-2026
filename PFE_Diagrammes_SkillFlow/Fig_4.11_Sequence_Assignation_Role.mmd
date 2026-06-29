@@ -1,0 +1,19 @@
+sequenceDiagram
+    autonumber
+    actor A as Administrateur
+    participant I as IHM (User Management)
+    participant S as UserService (TS)
+    participant SP as SharePoint (Groups / Lists)
+
+    A->>I: Rechercher un utilisateur
+    I->>S: Requete searchUser(query)
+    S->>SP: Get User from Azure AD/List
+    SP-->>S: Retourne le profil
+    S-->>I: Afficher le profil actuel
+    
+    A->>I: Selectionner un nouveau role (ex Manager)
+    I->>S: Requete updateRole(userId, roleId)
+    S->>SP: Mettre a jour entree dans liste Habilitations
+    SP-->>S: Confirmation
+    S-->>I: Succes Role mis a jour
+    I-->>A: Afficher confirmation et rafraichir

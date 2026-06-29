@@ -1,0 +1,16 @@
+{
+    "sujet": "python",
+    "timestamp": "2026-04-01T12:45:48.323980",
+    "sources": {
+        "wikipedia_fr": {
+            "title": "Python",
+            "summary": "",
+            "sections": []
+        },
+        "openclassrooms": {
+            "title": "Apprenez les bases du langage Python",
+            "summary": "Python est très demandé et accessible pour les débutants. Apprenez à coder avec Python pour écrire des programmes simples mais puissants, et pour automatiser les tâches.",
+            "sections": []
+        }
+    }
+}

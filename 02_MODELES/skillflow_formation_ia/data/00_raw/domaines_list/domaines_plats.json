@@ -1,0 +1,1112 @@
+[
+  {
+    "nom": "Python",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "JavaScript",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Java",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "C++",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "PHP",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Ruby",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Développement web",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Développement mobile",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Développement desktop",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Intelligence artificielle",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Machine Learning",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Deep Learning",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Data Science",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Big Data",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Data Engineering",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Cybersécurité",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Réseaux informatiques",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Cloud computing",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "DevOps",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Administration systèmes",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Bases de données",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Blockchain",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "IoT",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Robotique",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Génie civil",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Génie mécanique",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Génie électrique",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Aéronautique",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Automobile",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Matériaux",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Énergies renouvelables",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Thermique",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Mécatronique",
+    "famille": "techniques",
+    "description": "Informatique, ingénierie, technologies"
+  },
+  {
+    "nom": "Marketing digital",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Marketing stratégique",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Marketing produit",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "E-commerce",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Commerce international",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Vente et négociation",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Comptabilité",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Finance d'entreprise",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Contrôle de gestion",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Audit",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Fiscalité",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Trésorerie",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Ressources humaines",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Recrutement",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Formation professionnelle",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Gestion de projet",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Management d'équipe",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Leadership",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Entrepreneuriat",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Création d'entreprise",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Business développement",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Logistique",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Supply chain",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Achats",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Assurance",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Banque",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Immobilier",
+    "famille": "gestion",
+    "description": "Commerce, marketing, finance, RH, management"
+  },
+  {
+    "nom": "Design graphique",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Design UX/UI",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Design produit",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Illustration",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Infographie",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Animation 3D",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Photographie",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Vidéo",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Montage",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Cinéma",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Réalisation",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Écriture scénario",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Théâtre",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Art dramatique",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Mise en scène",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Musique",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Composition",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Instruments",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Architecture",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Architecture d'intérieur",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Urbanisme",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Médiation culturelle",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Gestion du patrimoine",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Muséologie",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Mode",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Stylisme",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Textile",
+    "famille": "creatif",
+    "description": "Arts, design, culture, création"
+  },
+  {
+    "nom": "Médecine générale",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Médecine spécialisée",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Chirurgie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Soins infirmiers",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Aide-soignant",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Ambulancier",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Pharmacie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Préparation médicaments",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Biologie médicale",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Kinésithérapie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Ergothérapie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Ostéopathie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Nutrition",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Diététique",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Sciences alimentaires",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Psychologie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Psychiatrie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Psychothérapie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Santé publique",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Épidémiologie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Prévention",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Médical esthétique",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Cosmétologie",
+    "famille": "sante",
+    "description": "Médical, paramédical, bien-être"
+  },
+  {
+    "nom": "Anglais professionnel",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Anglais technique",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "TOEIC",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Arabe",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Arabe littéraire",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Arabe dialectal",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Espagnol",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Allemand",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Italien",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Portugais",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Chinois",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Français langue étrangère (FLE)",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Français professionnel",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Traduction",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Interprétariat",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Localisation",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Lettres modernes",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Littérature",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Écriture créative",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Journalisme",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Communication d'entreprise",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Relations presse",
+    "famille": "langues",
+    "description": "Langues étrangères, traduction, communication"
+  },
+  {
+    "nom": "Travail social",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Assistant de service social",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Éducateur spécialisé",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Animation sociale",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Médiation familiale",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Insertion professionnelle",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Petite enfance",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Aide à la personne",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Accompagnement handicap",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Pédagogie",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Enseignement",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Formation pour adultes",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Psychomotricité",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Art-thérapie",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Médiation animale",
+    "famille": "social",
+    "description": "Travail social, éducation, accompagnement"
+  },
+  {
+    "nom": "Boulangerie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Pâtisserie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Chocolaterie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Cuisine",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Électricité",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Plomberie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Chauffage",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Climatisation",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Menuiserie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Ébénisterie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Agencement",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Mécanique auto",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Mécanique poids lourds",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Motos",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Coiffure",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Esthétique",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Onglerie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Maquillage",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Soudure",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Chaudronnerie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Métallerie",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Agriculture",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Viticulture",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Élevage",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Jardinage",
+    "famille": "metiers_manuels",
+    "description": "Artisanat, métiers techniques, production"
+  },
+  {
+    "nom": "Management hôtelier",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Réception",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Gouvernante",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Restauration",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Service en salle",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Management restauration",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Tourisme durable",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Guide touristique",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Voyagiste",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Événementiel",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Organisation de salons",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Wedding planner",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Cuisine",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Pâtisserie de restaurant",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Sommelier",
+    "famille": "tourisme",
+    "description": "Tourisme, hôtellerie, restauration, événementiel"
+  },
+  {
+    "nom": "Droit des affaires",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit social",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit fiscal",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit pénal",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit civil",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit de la famille",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit international",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit européen",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit public",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit administratif",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit immobilier",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit de la construction",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Droit numérique",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "RGPD",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Propriété intellectuelle",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Administration publique",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Collectivités territoriales",
+    "famille": "droit",
+    "description": "Droit, justice, administration"
+  },
+  {
+    "nom": "Écologie",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Biodiversité",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Conservation",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Gestion des déchets",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Recyclage",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Économie circulaire",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Énergies renouvelables",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Solaire",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Éolien",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Hydrogène",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Développement durable",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "RSE",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Bilan carbone",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Agronomie",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Agriculture biologique",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Permaculture",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Gestion de l'eau",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  },
+  {
+    "nom": "Traitement des eaux",
+    "famille": "environnement",
+    "description": "Environnement, développement durable, agriculture"
+  }
+]

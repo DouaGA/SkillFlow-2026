@@ -1,0 +1,51 @@
+@import '../../../../shared/styles/designTokens';
+@import '../../../../shared/styles/animations';
+
+.card {
+  background: linear-gradient(135deg, $sf-brand 0%, $sf-brand-dark 100%);
+  color: $sf-white;
+  padding: $sf-space-8;
+  border-radius: $sf-radius-xl;
+  box-shadow: $sf-shadow-card;
+  animation: fadeInUp 0.5s ease 0.25s backwards;
+}
+
+.title {
+  margin: 0 0 $sf-space-4 0;
+  font-size: $sf-font-size-lg;
+  font-weight: 600;
+}
+
+.quote {
+  font-style: italic;
+  font-size: $sf-font-size-base;
+  opacity: 0.95;
+  margin: 0 0 $sf-space-4 0;
+  line-height: 1.6;
+}
+
+.progressSection {
+  margin-top: $sf-space-4;
+}
+
+.progressLabel {
+  font-size: $sf-font-size-sm;
+  margin-bottom: $sf-space-2;
+  opacity: 0.9;
+}
+
+.progressBar {
+  width: 100%;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: $sf-radius-full;
+
+  &::-webkit-progress-bar {
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: $sf-radius-full;
+  }
+  &::-webkit-progress-value {
+    background: $sf-white;
+    border-radius: $sf-radius-full;
+  }
+}

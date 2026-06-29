@@ -1,0 +1,114 @@
+<mxfile host="app.diagrams.net" agent="5.0">
+  <diagram id="sprint_2_1_uc" name="Sprint 2.1 - Documentation">
+    <mxGraphModel dx="2598" dy="1853" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;fontSize=18;fontStyle=1;align=center;verticalAlign=top;fillColor=none;strokeColor=none" value="SPRINT 2.1: Documentation &amp; Architecture Diagrams" vertex="1">
+          <mxGeometry height="30" width="700" x="350" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="system" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecf0f1;strokeColor:#2c3e50;strokeWidth=2;fontStyle=1" value="SkillFlow Documentation System" vertex="1">
+          <mxGeometry height="800" width="1200" x="150" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="developer_actor" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" value="Developer" vertex="1">
+          <mxGeometry height="70" width="70" x="20" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="stakeholder" parent="1" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" value="Stakeholder" vertex="1">
+          <mxGeometry height="70" width="70" x="1320" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="uc1" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" value="Create Sequence&#xa;Diagrams" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc1" edge="1" parent="1" source="developer_actor" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc2" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" value="Create Use Case&#xa;Diagrams" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc2" edge="1" parent="1" source="developer_actor" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc3" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" value="Create Component&#xa;Architecture" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc3" edge="1" parent="1" source="developer_actor" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc4" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" value="Create Data Flow&#xa;Diagram" vertex="1">
+          <mxGeometry height="80" width="120" x="200" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc4" edge="1" parent="1" source="developer_actor" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc5" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" value="Create Database&#xa;Schema Doc" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc5" edge="1" parent="1" source="developer_actor" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc6" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" value="Document API&#xa;Contracts" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc6" edge="1" parent="1" source="developer_actor" target="uc6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc7" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=10;fontStyle=1" value="Document Service&#xa;Layer (43 services)" vertex="1">
+          <mxGeometry height="80" width="120" x="400" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc7" edge="1" parent="1" source="developer_actor" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uc8" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" value="Validate Diagrams&#xa;Quality" vertex="1">
+          <mxGeometry height="80" width="110" x="600" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1_8" edge="1" parent="1" source="uc1" target="uc8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uc9" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=10" value="Export &amp; Share&#xa;Documentation" vertex="1">
+          <mxGeometry height="80" width="110" x="600" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1_9" edge="1" parent="1" source="uc1" style="edgeStyle=orthogonalEdgeStyle;dashed=1" target="uc9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+            <Array as="points">
+              <mxPoint x="555" y="280" />
+              <mxPoint x="555" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uc10" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" value="Conduct Design&#xa;Review" vertex="1">
+          <mxGeometry height="80" width="110" x="800" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="inc8_10" edge="1" parent="1" source="uc8" target="uc10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc8_10_label" connectable="0" parent="inc8_10" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontStyle=1;labelBackgroundColor=white" value="&lt;&lt;include&gt;&gt;" vertex="1">
+          <mxGeometry x="-30" y="-10" as="geometry" />
+        </mxCell>
+        <mxCell id="uc9_stakeholder" edge="1" parent="1" source="uc9" target="stakeholder">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uc10_stakeholder" edge="1" parent="1" source="uc10" target="stakeholder">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_title" parent="1" style="text;html=1;fontSize=12;fontStyle=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none" value="Sprint 2.1 Deliverables:" vertex="1">
+          <mxGeometry height="20" width="250" x="150" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="deliverables" parent="1" style="text;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#f0f0f0;strokeColor=#999;rounded=1;padding=5" value="✓ 01_SEQUENCE_DEMANDE_FORMATION.drawio (DONE)&#xa;✓ 02_SEQUENCE_PROPOSITION_CATALOGUE.drawio (DONE)&#xa;✓ 03_USECASE_GLOBAL.drawio (DONE)&#xa;📄 04_COMPONENT_ARCHITECTURE.drawio&#xa;📄 05_DATA_FLOW_DIAGRAM.drawio&#xa;📄 06_DATABASE_SCHEMA.drawio&#xa;📄 07_API_CONTRACTS.drawio" vertex="1">
+          <mxGeometry height="120" width="350" x="150" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="info" parent="1" style="text;html=1;fontSize=11;align=center;verticalAlign=top;fillColor=#ecf0f1;strokeColor=#2c3e50;strokeWidth=1;rounded=1;padding=10" value="Sprint 2.1 | Duration: 5 Days | Story Points: 39 | Status: ⏳ IN PROGRESS" vertex="1">
+          <mxGeometry height="30" width="1050" x="150" y="800" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

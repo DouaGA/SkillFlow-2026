@@ -1,0 +1,25 @@
+{
+    "sujet": "css",
+    "timestamp": "2026-04-01T12:46:07.334849",
+    "sources": {
+        "wikipedia_fr": {
+            "title": "CSS",
+            "summary": "",
+            "sections": []
+        },
+        "mdn": {
+            "title": "CSS : Feuilles de style en cascade",
+            "summary": "Cette page a Ã©tÃ© traduite Ã  partir de l'anglais par la\n          communautÃ©.\n          Vous pouvez contribuer en rejoignant la communautÃ© francophone sur\n            MDN Web Docs.",
+            "sections": [
+                {
+                    "title": "Tutoriels pour les dÃ©butantÂ·eÂ·s",
+                    "content": "Nos modules de base pour apprendre le dÃ©veloppement web proposent des tutoriels modernes et Ã  jour couvrant les fondamentaux de CSS.\n"
+                },
+                {
+                    "title": "Guides",
+                    "content": "Les guides CSS sont organisÃ©s par modules et sont lÃ  pour vous aider Ã  apprendre ce que vous pouvez rÃ©aliser avec CSS. Parcourez la liste complÃ¨te des guides CSS, qui inclut des sujets tels que :\n"
+                }
+            ]
+        }
+    }
+}

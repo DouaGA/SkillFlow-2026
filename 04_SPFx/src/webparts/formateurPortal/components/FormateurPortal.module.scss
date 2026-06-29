@@ -1,0 +1,62 @@
+@import './_beeExpertTokens.scss';
+
+.formateurWrapper {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.formateurWrapper {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.mainArea {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+  animation: slideInUp 0.5s ease-out;
+}
+
+/* Sub Tabs for Participants */
+.subTabBar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  background: #f8fafc;
+  padding: 6px;
+  border-radius: 16px;
+  width: max-content;
+  border: 1px solid #e2e8f0;
+}
+
+.subTab {
+  padding: 10px 18px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-weight: 700;
+  font-size: 13px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+
+  &:hover {
+    color: $bee-navy;
+  }
+
+  &.subTabActive {
+    background: white;
+    color: $bee-navy;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  }
+}
+
+@keyframes slideInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

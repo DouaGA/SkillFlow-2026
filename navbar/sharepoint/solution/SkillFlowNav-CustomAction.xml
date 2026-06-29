@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+
+  <!-- Application Customizer Custom Action for SkillFlow Navbar -->
+  <CustomAction 
+    Id="SkillFlowNavCustomAction"
+    Name="SkillFlowNavApplicationCustomizer"
+    Title="SkillFlow Navigation"
+    Location="ClientSideExtension.ApplicationCustomizer"
+    ClientSideComponentId="618e472d-872f-4a9c-a1d2-763459c01f82">
+  </CustomAction>
+
+</Elements>

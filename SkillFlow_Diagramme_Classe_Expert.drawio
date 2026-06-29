@@ -1,0 +1,357 @@
+<mxfile host="app.diagrams.net" agent="SkillFlow AI" version="21.1.2">
+  <diagram id="class_diag" name="Diagramme de Classe Global">
+    <mxGraphModel dx="1600" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2000" pageHeight="2000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="Utilisateur" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt; abstract &amp;gt;&amp;gt;&lt;br&gt;Utilisateur&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;# id_utilisateur: Entier&lt;br&gt;# nom_complet: Chaine&lt;br&gt;# courriel: Chaine&lt;br&gt;# identifiant_azure_ad: Chaine&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ seConnecter(): Booleen&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="650" y="80" width="220" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Notification" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Notification&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_notif: Entier&lt;br&gt;+ destinataire_id: Entier&lt;br&gt;+ message: Chaine&lt;br&gt;+ canal: Chaine&lt;br&gt;+ date_envoi: Date&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ envoyer(): Booleen&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff2cc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="950" y="80" width="220" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Administrateur" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Administrateur&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ admin_id: Entier&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ creerUtilisateur(): void&lt;br&gt;+ attribuerRole(): void&lt;br&gt;+ consulterLogs(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="50" y="280" width="200" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ResponsableRH" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;ResponsableRH&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ rh_id: Entier&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ allouerBudget(): void&lt;br&gt;+ approuverDemandeN2(): void&lt;br&gt;+ validerBudgetGlobal(): void&lt;br&gt;+ publierAuCatalogue(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="300" y="280" width="220" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="ResponsableEquipe" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;ResponsableEquipe&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ budget_equipe_dispo: Reel&lt;br&gt;+ code_dept: Chaine&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ validerDemandeN1(): void&lt;br&gt;+ proposerFormation(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="570" y="280" width="220" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Employe" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Employe&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ matricule_rh: Chaine&lt;br&gt;+ poste: Chaine&lt;br&gt;+ budget_restant: Reel&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ soumettreDemande(id_formation): void&lt;br&gt;+ consulterCatalogue(): Liste&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="840" y="280" width="240" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Formateur" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Formateur&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ specialites: Chaine&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ accepterSession(): void&lt;br&gt;+ refuserSession(): void&lt;br&gt;+ validerPresence(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#e1d5e7;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="1130" y="280" width="240" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Departement" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Departement&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_dept: Entier&lt;br&gt;+ nom: Chaine&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#f8cecc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="200" y="520" width="200" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Equipe" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Equipe&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_equipe: Entier&lt;br&gt;+ nom: Chaine&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#f8cecc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="450" y="520" width="200" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="CompetenceEmploye" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;CompetenceEmploye&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_competence: Entier&lt;br&gt;+ libelle: Chaine&lt;br&gt;+ categorie_domaine: Chaine&lt;br&gt;+ niveau_maitrise: Chaine&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#ffe6cc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="1000" y="520" width="220" height="120" as="geometry" />
+        </mxCell>
+
+        <mxCell id="BudgetFormation" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;BudgetFormation&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_budget: Entier&lt;br&gt;+ annee: Entier&lt;br&gt;+ montant_initial: Reel&lt;br&gt;+ solde_restant: Reel&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ verifierDisponibilite(montant): Booleen&lt;br&gt;+ mettreAJourSolde(montant): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#f8cecc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="200" y="740" width="240" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="CatalogueFormation" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;CatalogueFormation&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_formation: Entier&lt;br&gt;+ titre: Chaine&lt;br&gt;+ domaine: Chaine&lt;br&gt;+ cout_estime: Reel&lt;br&gt;+ statut: StatutFormation&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ calculerROI(): Reel&lt;br&gt;+ publier(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="550" y="740" width="220" height="180" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Session" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Session&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_session: Entier&lt;br&gt;+ date_debut: Date&lt;br&gt;+ capacite_max: Entier&lt;br&gt;+ statut: StatutSession&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ creer(): Booleen&lt;br&gt;+ genererSupportsLLM(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="850" y="740" width="220" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="SessionParticipant" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;SessionParticipant&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_demande_session: Entier&lt;br&gt;+ statut_acceptation: Chaine&lt;br&gt;+ date_reponse: Date&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ s_inscrire(): Booleen&lt;br&gt;+ confirmerPresence(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#d5e8d4;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="1150" y="740" width="220" height="140" as="geometry" />
+        </mxCell>
+
+        <mxCell id="DemandeFormation" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;DemandeFormation&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_demande: Entier&lt;br&gt;+ cout_estime: Reel&lt;br&gt;+ justification: Chaine&lt;br&gt;+ statut: StatutDemande&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ soumettre(): Booleen&lt;br&gt;+ annuler(): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#dae8fc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="100" y="980" width="220" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="Approbation" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;Approbation&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ id_approbation: Entier&lt;br&gt;+ niveau_validateur: Chaine&lt;br&gt;+ decision: Chaine&lt;br&gt;+ motif_refus: Chaine&lt;br&gt;+ date_decision: Date&lt;br&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;+ enregistrerDecision(decision, motif): void&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#f8cecc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="400" y="980" width="240" height="160" as="geometry" />
+        </mxCell>
+
+        <mxCell id="StatutDemande" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt; enumeration &amp;gt;&amp;gt;&lt;br&gt;StatutDemande&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;EN_ATTENTE_MANAGER&lt;br&gt;EN_ATTENTE_RH&lt;br&gt;APPROUVEE&lt;br&gt;REJETEE&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff2cc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="700" y="980" width="150" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="StatutFormation" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt; enumeration &amp;gt;&amp;gt;&lt;br&gt;StatutFormation&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;PROPOSEE&lt;br&gt;VALIDEE&lt;br&gt;REFUSEE&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff2cc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="900" y="980" width="150" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="StatutSession" value="&lt;p style=&quot;margin:4px 0px 4px 0px;text-align:center;&quot;&gt;&lt;b&gt;&amp;lt;&amp;lt; enumeration &amp;gt;&amp;gt;&lt;br&gt;StatutSession&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;p style=&quot;margin:0px;margin-left:4px;&quot;&gt;PROPOSEE&lt;br&gt;PROGRAMMEE&lt;br&gt;TERMINEE&lt;br&gt;ANNULEE&lt;br&gt;&lt;/p&gt;" style="shape=rectangle;whiteSpace=wrap;html=1;align=left;verticalAlign=top;fillColor=#fff2cc;strokeColor=#6c8ebf;spacingLeft=5;spacingRight=5;" parent="1" vertex="1">
+          <mxGeometry x="1100" y="980" width="150" height="110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_0" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=block;endFill=0;endSize=16;" parent="1" source="Administrateur" target="Utilisateur" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_1" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=block;endFill=0;endSize=16;" parent="1" source="ResponsableRH" target="Utilisateur" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_2" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=block;endFill=0;endSize=16;" parent="1" source="ResponsableEquipe" target="Utilisateur" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_3" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=block;endFill=0;endSize=16;" parent="1" source="Employe" target="Utilisateur" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_4" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=block;endFill=0;endSize=16;" parent="1" source="Formateur" target="Utilisateur" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_5" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="Utilisateur" target="Notification" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_6" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_5" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_6" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_5" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_6" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="Employe" target="Departement" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_7" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_6" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_7" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_6" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_7" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="Employe" target="Equipe" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_8" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_7" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_8" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_7" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_8" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="ResponsableEquipe" target="Equipe" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_9" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_8" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_9" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_8" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_9" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="ResponsableRH" target="BudgetFormation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_10" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_9" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_10" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_9" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_10" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="Employe" target="CompetenceEmploye" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_11" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_10" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_11" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_10" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_11" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="CatalogueFormation" target="CompetenceEmploye" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_12" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_11" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_12" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_11" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_12" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="CatalogueFormation" target="Formateur" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_13" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_12" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_13" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_12" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_13" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;startArrow=diamondThin;startFill=1;startSize=18;" parent="1" source="CatalogueFormation" target="Session" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_14" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_13" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_14" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_13" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_14" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="Session" target="Formateur" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_15" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_14" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_15" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_14" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_15" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="SessionParticipant" target="Session" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_16" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_15" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_16" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_15" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_16" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="SessionParticipant" target="Employe" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_17" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_16" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_17" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_16" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_17" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="Employe" target="DemandeFormation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_18" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_17" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_18" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_17" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_18" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="DemandeFormation" target="CatalogueFormation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_19" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_18" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_19" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_18" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_19" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="DemandeFormation" target="Approbation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_20" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_19" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_20" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_19" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_20" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="DemandeFormation" target="BudgetFormation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_21" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_20" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_21" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_20" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_21" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;" parent="1" source="Departement" target="BudgetFormation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="lbl_src_22" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_21" vertex="1" connectable="0">
+          <mxGeometry x="-0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_tgt_22" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=12;" parent="edge_21" vertex="1" connectable="0">
+          <mxGeometry x="0.85" y="15" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_22" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=open;dashed=1;endSize=8;" parent="1" source="DemandeFormation" target="StatutDemande" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_23" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=open;dashed=1;endSize=8;" parent="1" source="CatalogueFormation" target="StatutFormation" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_24" style="html=1;strokeWidth=1.5;strokeColor=#111111;rounded=1;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=open;dashed=1;endSize=8;" parent="1" source="Session" target="StatutSession" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

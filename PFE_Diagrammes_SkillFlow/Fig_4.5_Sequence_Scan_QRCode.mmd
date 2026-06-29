@@ -1,0 +1,20 @@
+sequenceDiagram
+    autonumber
+    actor E as Employe
+    participant I as Portail Web (Mobile View)
+    participant S as QRCodeService (TS)
+    participant SP as SharePoint (Liste Presences)
+
+    E->>I: Scanner le QR Code affiche en salle
+    I->>S: Decoder le Token du QR Code
+    S->>S: Verifier la validite temporelle
+    
+    alt Token Invalide ou Perime
+        S-->>I: Retourner Erreur Code expire
+        I-->>E: Message Validation impossible
+    else Token Valide
+        S->>SP: Enregistrer la presence (IsPresent=true, Heure)
+        SP-->>S: Confirmation
+        S-->>I: Succes
+        I-->>E: Message Presence confirmee avec succes
+    end

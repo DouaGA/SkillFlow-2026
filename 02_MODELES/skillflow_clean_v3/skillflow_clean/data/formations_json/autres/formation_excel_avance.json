@@ -1,0 +1,59 @@
+{
+  "titre": "Excel Avancé et Power Query",
+  "description": "Maîtrisez Excel pour l'analyse de données : formules avancées, tableaux croisés dynamiques, Power Query et macros VBA.",
+  "objectifs": [
+    "Maîtriser les formules Excel avancées",
+    "Créer des tableaux croisés dynamiques",
+    "Automatiser avec Power Query et VBA",
+    "Concevoir des dashboards professionnels"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 22,
+  "domaine": "autres",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://support.microsoft.com/excel",
+      "titre": "Aide et formation Excel"
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/c/ExcelLearning",
+      "titre": "Tutoriels Excel complets"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Formules avancées",
+      "description": "Exploration des fonctions de recherche et de calcul complexes.",
+      "sections": [
+        {
+          "titre": "INDEX-MATCH et XLOOKUP",
+          "contenu": "La combinaison INDEX et MATCH est la méthode de recherche la plus flexible dans Excel. Contrairement à RECHERCHEV, elle permet de chercher des données à gauche de la colonne de référence et ne se casse pas si vous insérez des colonnes. \n\nXLOOKUP (RECHERCHEX) est la version moderne qui remplace avantageusement les deux méthodes. Elle est plus simple à écrire, gère nativement les erreurs et permet de faire des recherches exactes par défaut, ce qui sécurise vos analyses de données professionnelles."
+        },
+        {
+          "titre": "Formules matricielles",
+          "contenu": "Les formules matricielles (Dynamic Arrays) ont révolutionné Excel. Grâce aux fonctions comme FILTER, SORT et UNIQUE, vous pouvez désormais extraire des listes de données dynamiques sans utiliser de macros. \n\nUne formule matricielle permet d'effectuer plusieurs calculs sur un ou plusieurs éléments d'un ensemble de données, puis de renvoyer soit un résultat unique, soit plusieurs résultats. Elles sont essentielles pour créer des rapports qui se mettent à jour automatiquement lorsque les données sources changent."
+        },
+        {
+          "titre": "Fonctions financières",
+          "contenu": "Excel propose une vaste gamme de fonctions financières pour calculer les remboursements de prêts, la valeur actuelle nette (VAN) et le taux de rendement interne (TRI). \n\nMaîtriser des fonctions comme VPM (PMT) pour les annuités ou CUMUL.INTER pour le calcul des intérêts cumulés est fondamental pour tout analyste financier ou gestionnaire souhaitant piloter la rentabilité de ses projets avec précision."
+        }
+      ]
+    },
+    {
+      "titre": "Tableaux croisés dynamiques (TCD)",
+      "description": "Analyse massive de données en quelques clics.",
+      "sections": [
+        {
+          "titre": "Conception et configuration",
+          "contenu": "Un Tableau Croisé Dynamique est l'outil ultime pour synthétiser des milliers de lignes en un résumé clair. Pour bien débuter, vos données sources doivent être organisées en tableau structuré (Ctrl+L). \n\nVous pouvez ensuite glisser-déposer les champs dans les zones de lignes, colonnes et valeurs pour obtenir des sommes, des moyennes ou des comptages instantanés. La configuration des paramètres de champs de valeurs permet de personnaliser l'affichage (ex: % du total général)."
+        },
+        {
+          "titre": "Graphiques croisés dynamiques",
+          "contenu": "Les graphiques croisés dynamiques sont liés directement à vos TCD. Toute modification de filtre dans le tableau se répercute immédiatement sur le graphique. \n\nCela permet de créer des visualisations interactives puissantes. Il est recommandé d'utiliser des segments (Slicers) pour permettre aux utilisateurs de filtrer les données visuellement sans manipuler les menus complexes du tableau."
+        }
+      ]
+    }
+  ]
+}

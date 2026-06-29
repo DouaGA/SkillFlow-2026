@@ -1,0 +1,51 @@
+{
+  "description": "Configuration pour l'intégration Ressources SkillFlow",
+  "metadata": {
+    "version": "1.0",
+    "created": "2026-05-24",
+    "updated": "2026-05-24"
+  },
+  "paths": {
+    "models_path": "../02_MODELES/skillflow_clean_v3/skillflow_clean/models",
+    "pptx_output": "SkillFlow_IA_Resources.pptx",
+    "json_export": "resources_list.json"
+  },
+  "sharepoint": {
+    "enabled": false,
+    "site_url": "https://tenant.sharepoint.com/sites/SkillFlow",
+    "list_name": "Ressources",
+    "use_dry_run": true
+  },
+  "features": {
+    "generate_pptx": true,
+    "export_json": true,
+    "sync_sharepoint": false,
+    "register_models": true
+  },
+  "resources": {
+    "models": [
+      {
+        "name": "checkpoint-5",
+        "type": "LLM_Model",
+        "description": "Modèle PyTorch fine-tuné - Checkpoint 5",
+        "tags": ["pytorch", "fine-tuning", "llm"]
+      },
+      {
+        "name": "vosk-model-small-fr-0.22",
+        "type": "Speech_Recognition",
+        "description": "Reconnaissance vocale français (Vosk)",
+        "tags": ["speech", "vosk", "fr-FR"]
+      }
+    ],
+    "custom": []
+  },
+  "logging": {
+    "enabled": true,
+    "level": "INFO",
+    "file": "resources_sync.log"
+  },
+  "notifications": {
+    "email_on_sync": false,
+    "slack_webhook": null
+  }
+}

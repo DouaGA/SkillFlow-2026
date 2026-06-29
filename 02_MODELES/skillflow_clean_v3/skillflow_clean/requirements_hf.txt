@@ -1,0 +1,18 @@
+# SkillFlow Formation IA — HuggingFace Spaces Requirements
+# Optimisé pour CPU-only (pas de torchvision/torchaudio inutiles)
+torch
+transformers
+streamlit>=1.40.0
+accelerate
+safetensors
+anthropic
+groq
+requests
+python-dotenv
+plotly
+pandas
+numpy
+reportlab
+python-pptx
+Pillow
+gTTS>=2.5.0

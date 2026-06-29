@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "date_extraction": "1775161418.9505384",
+  "sources": [
+    "training_data_skillflow.py",
+    "defs.txt"
+  ],
+  "patterns": {},
+  "keywords": [],
+  "definitions": {},
+  "metadata": {}
+}

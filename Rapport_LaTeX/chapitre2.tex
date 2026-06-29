@@ -1,0 +1,750 @@
+% ============================================================
+%  Chapitre 2 : Sprint 0 — Analyse et Planification du Projet
+%  SkillFlow AI 2026 — Version finale corrigée selon code source réel
+% ============================================================
+
+\chapter{Sprint 0 : Analyse et Planification du Projet}
+
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+
+\lettrine{A}{vant} d'engager tout travail de développement, il est indispensable de poser des fondations solides : analyser les technologies candidates, hiérarchiser les fonctionnalités à réaliser et planifier leur exécution dans le temps.
+
+% ============================================================
+\section{État de l'art et positionnement de SkillFlow}
+% ============================================================
+
+Avant de se lancer dans le développement, nous avons cherché à comprendre ce que
+le marché proposait déjà en matière de gestion de formation. L'objectif n'était pas
+de réinventer la roue, mais de vérifier qu'aucune solution existante ne répondait
+aux contraintes propres à Alight~MEA --- en particulier la localisation des données
+RH et l'intégration avec l'environnement Microsoft~365 en place.
+
+\subsection{Analyse des solutions existantes}
+
+Trois plateformes ont retenu notre attention lors de cette phase de veille.
+
+\textbf{Cornerstone OnDemand} est probablement le LMS le plus présent dans les
+grandes entreprises. Son point fort est la richesse fonctionnelle, mais il impose
+un hébergement SaaS qui sort les données RH du périmètre de l'entreprise. De plus,
+son intégration avec SharePoint et Outlook passe par des connecteurs tiers qui
+alourdissent la maintenance et le budget.
+
+\textbf{360Learning} mise sur la co-création de contenus entre pairs, ce qui est
+une approche intéressante sur le papier. En pratique, la plateforme ne propose pas
+de génération automatique de supports pédagogiques par modèle de langage, ni de
+recherche sémantique de type RAG --- deux fonctionnalités centrales dans notre cahier
+des charges.
+
+\textbf{SAP SuccessFactors Learning} offre une couverture fonctionnelle très large,
+mais son coût de licence le rend difficile à justifier pour un département L\&D
+de taille intermédiaire comme le nôtre. Sans compter que la complexité de
+paramétrage aurait consommé une part significative du calendrier disponible.
+
+\begin{table}[H]
+\centering
+\caption{Comparaison des solutions de gestion de formation}
+\label{tab:comparatif-solutions}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|p{4cm}|p{1.5cm}|p{2cm}|p{2.5cm}|p{4cm}|}
+\hline
+\textbf{Critère}
+  & \textbf{Corner-stone}
+  & \textbf{360 Learning}
+  & \textbf{SAP SF}
+  & \textbf{SkillFlow} \\
+\hline
+Localisation des données RH
+  & Cloud tiers & Cloud tiers & Cloud tiers & Tenant M365 Alight \\
+\hline
+Intégration M365
+  & Via connecteurs & Limitée & Limitée & SPFx natif \\
+\hline
+IA générative intégrée
+  & Non nativement & Non nativement & Non nativement
+  & Hybrid RAG + LLM \\
+\hline
+Coût de déploiement
+  & Élevé & Moyen & Élevé & Infrastructure existante \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Positionnement de la solution proposée}
+
+C'est à partir de ce constat que le développement interne de SkillFlow a été retenu.
+Le raisonnement tient en trois points~:
+
+\begin{itemize}
+    \item \textbf{Maîtrise des données RH structurées.} Les données métier
+          --- employés, demandes, budgets, certifications --- restent stockées
+          dans les listes SharePoint du tenant Microsoft~365 d'Alight~MEA.
+          Seules les requêtes d'inférence IA et les documents soumis à l'OCR
+          transitent par des microservices hébergés sur Hugging Face Spaces,
+          sans persistance côté serveur.
+
+    \item \textbf{Intégration directe avec l'existant.} Plutôt que de greffer
+          un outil externe sur l'écosystème Microsoft~365, nous avons choisi de
+          construire la solution à l'intérieur de cet écosystème~: SPFx pour le
+          frontend, Power~Automate pour les workflows, Power~BI pour le reporting.
+          Pas de connecteur tiers, pas de synchronisation à maintenir.
+
+    \item \textbf{Des capacités IA que le marché ne propose pas encore.}
+          À notre connaissance, aucune des trois solutions analysées n'offre
+          nativement la combinaison d'un chatbot RAG hybride (BM25 lexical +
+          ChromaDB vectoriel), d'un générateur de cours par LLM et d'un
+          extracteur OCR de certificats --- le tout intégré dans SharePoint.
+\end{itemize}
+
+
+% ============================================================
+\section{Product Backlog}
+% ============================================================
+
+Le Product Backlog constitue la liste exhaustive et priorisée des fonctionnalités que le système doit fournir. La priorisation des user stories repose sur trois critères : le temps disponible alloué au projet, la complexité technique estimée en points d'effort, et les exigences stratégiques exprimées par Alight MEA. La classification MoSCoW (Must have, Should have, Could have) est ensuite appliquée pour traduire ces critères en niveaux de priorité opérationnelle.
+
+\renewcommand{\arraystretch}{1.5}
+\begin{longtable}{|p{1cm}|p{12.5cm}|p{2cm}|p{1cm}|}
+\caption{Product Backlog global de SkillFlow AI}
+\label{tab:product-backlog} \\
+
+\hline
+\textbf{ID} & \textbf{User Story} & \textbf{Module} & \textbf{Prio} \\
+\hline
+\endfirsthead
+\hline
+\textbf{ID} & \textbf{User Story} & \textbf{Module} & \textbf{Prio} \\
+\hline
+\endhead
+\hline
+\multicolumn{4}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+
+% ─── Sprint 1 ────────────────────────────────────────────────
+\multicolumn{4}{|c|}{\textbf{Sprint 1 — Administration, Catalogue \& Recommandations (10 US)}}\\
+\hline
+US01 & En tant qu'administrateur, je veux ajouter un utilisateur à la plateforme afin de lui donner accès aux fonctionnalités correspondant à son rôle. & Admin & P0 \\
+\hline
+US02 & En tant qu'administrateur, je veux attribuer un rôle à chaque utilisateur (Admin, RH, Manager, Employé, Formateur) afin de contrôler les accès RBAC de chaque portail. & Admin & P0 \\
+\hline
+US03 & En tant qu'employé, je veux disposer d'un tableau de bord personnalisé afin de voir en un coup d'œil mes formations en cours, mes certifications et mes demandes. & Portail & P0 \\
+\hline
+US04 & En tant que Manager, je veux proposer une nouvelle formation pour mon équipe afin de l'ajouter au catalogue après validation par la RH. & Catalogue & P0 \\
+\hline
+US05 & En tant que Responsable RH, je veux consulter les propositions de formations soumises par les managers afin de les accepter ou les rejeter. & Catalogue & P0 \\
+\hline
+US06 & En tant que Responsable RH, je veux accepter une proposition de formation afin de la publier au catalogue officiel visible par les employés. & Catalogue & P0 \\
+\hline
+US07 & En tant qu'employé, je veux parcourir, rechercher et filtrer le catalogue des formations validées afin de trouver rapidement ce dont j'ai besoin. & Catalogue & P0 \\
+\hline
+US08 & En tant qu'employé, je veux consulter la fiche détaillée d'une formation afin de vérifier si elle correspond à mes objectifs avant de postuler. & Catalogue & P0 \\
+\hline
+US09 & En tant qu'employé, je veux recevoir des recommandations de formations IA adaptées à mon profil, mes compétences et mon budget afin de choisir plus facilement. & IA & P0 \\
+\hline
+US10 & En tant qu'employé, je veux consulter mon profil de compétences afin de suivre l'évolution de mes certifications et de mon parcours. & Portail & P0 \\
+\hline
+
+% ─── Sprint 2 ────────────────────────────────────────────────
+\multicolumn{4}{|c|}{\textbf{Sprint 2 — Gestion Budgétaire \& Power BI (11 US)}} \\
+\hline
+US11 & En tant que Responsable RH, je veux définir le budget annuel de formation d'un département afin de contrôler l'enveloppe globale. & Budget & P0 \\
+\hline
+US12 & En tant que Manager, je veux visualiser une jauge de consommation budgétaire afin de suivre le solde restant de mon département en temps réel. & Budget & P0 \\
+\hline
+US13 & En tant que Manager, je veux que le système bloque automatiquement toute approbation si le solde trimestriel est insuffisant afin de prévenir tout dépassement. & Budget & P0 \\
+\hline
+US14 & En tant que Responsable RH, je veux estimer le risque de dépassement prévisionnel afin d'anticiper les tensions financières. & Budget & P1 \\
+\hline
+US15 & En tant que Responsable RH, je veux consulter des rapports Power BI interactifs afin d'analyser le ROI global de la formation. & BI & P0 \\
+\hline
+US16 & En tant que Manager, je veux consulter les KPIs budgétaires de mon équipe afin de piloter la formation au niveau de mon département. & BI & P0 \\
+\hline
+US17 & En tant que Responsable RH, je veux suivre le taux de complétion des formations afin d'évaluer la performance globale du programme. & BI & P1 \\
+\hline
+US18 & En tant que Manager, je veux exporter un rapport de synthèse budgétaire afin de le présenter en réunion de direction. & BI & P2 \\
+\hline
+US19 & En tant que Manager, je veux consulter le détail de mes allocations trimestrielles restantes afin de planifier les futures demandes. & Budget & P2 \\
+\hline
+US20 & En tant que Responsable RH, je veux être alerté automatiquement par courriel Outlook lorsque le budget consommé atteint le seuil de 80\%. & Budget & P1 \\
+\hline
+US21 & En tant que Manager, je veux être notifié par courriel Outlook lors d'une modification du budget alloué à mon département. & Budget & P2 \\
+\hline
+
+% ─── Sprint 3 ────────────────────────────────────────────────
+\multicolumn{4}{|c|}{\textbf{Sprint 3 — Sessions \& Génération IA (9 US)}} \\
+\hline
+US22 & En tant qu'administrateur, je veux planifier une session de formation afin de fixer une date, une salle et un formateur. & Sessions & P0 \\
+\hline
+US23 & En tant qu'administrateur, je veux proposer une session à un formateur afin de lui demander confirmation de sa disponibilité. & Sessions & P0 \\
+\hline
+US24 & En tant que formateur, je veux accepter une session qui m'est proposée afin de confirmer officiellement ma participation. & Sessions & P0 \\
+\hline
+US25 & En tant que formateur, je veux refuser une session avec un motif obligatoire afin d'expliquer mon indisponibilité à l'administrateur. & Sessions & P0 \\
+\hline
+US26 & En tant qu'employé, je veux consulter le calendrier des sessions actives afin de planifier mes inscriptions. & Sessions & P0 \\
+\hline
+US27 & En tant qu'employé, je veux m'inscrire à une session planifiée afin de réserver ma place de formation. & Sessions & P0 \\
+\hline
+US28 & En tant que formateur, je veux émarger les participants présents afin d'attester de leur présence effective à la session. & Sessions & P1 \\
+\hline
+US29 & En tant que formateur, je veux générer automatiquement un support de cours PPTX via l'IA souveraine afin de gagner du temps de préparation. & ML & P0 \\
+\hline
+US30 & En tant que formateur, je veux que le support généré soit archivé automatiquement dans SharePoint afin de le retrouver facilement. & Sessions & P0 \\
+\hline
+
+% ─── Sprint 4 ────────────────────────────────────────────────
+\multicolumn{4}{|c|}{\textbf{Sprint 4 — Demandes, SkillBot \& OCR (10 US)}} \\
+\hline
+US31 & En tant qu'employé, je veux soumettre une demande de formation afin d'obtenir l'accord de mon manager direct. & Demandes & P0 \\
+\hline
+US32 & En tant qu'employé, je veux suivre en temps réel l'avancement de ma demande afin d'être informé de chaque changement de statut. & Demandes & P0 \\
+\hline
+US33 & En tant qu'employé, je veux annuler ou modifier ma demande tant qu'elle n'a pas encore été traitée par le manager. & Demandes & P1 \\
+\hline
+US34 & En tant que Manager, je veux approuver les demandes de mes collaborateurs afin de confirmer la pertinence de la formation demandée. & Demandes & P0 \\
+\hline
+US35 & En tant que Manager, je veux rejeter une demande avec un motif obligatoire afin d'expliquer mon refus au collaborateur. & Demandes & P0 \\
+\hline
+US36 & En tant que Responsable RH, je veux valider définitivement une demande après contrôle budgétaire afin de confirmer l'inscription de l'employé. & Demandes & P0 \\
+\hline
+US37 & En tant que Responsable RH, je veux que le montant validé soit imputé sur l'allocation du département concerné. & Budget & P0 \\
+\hline
+US38 & En tant qu'employé, je veux être notifié par courriel Outlook à chaque changement de statut de ma demande. & Portail & P1 \\
+\hline
+US39 & En tant qu'employé, je veux converser avec l'assistant SkillBot afin d'obtenir des réponses instantanées sur les formations et mon profil. & IA & P0 \\
+\hline
+US40 & En tant qu'employé, je veux téléverser mes certificats de formation afin d'extraire automatiquement mes compétences acquises via OCR. & OCR & P0 \\
+\hline
+
+\endlongtable
+\renewcommand{\arraystretch}{1}
+
+
+\begin{table}[H]
+\centering
+\caption{Légende des niveaux de priorité}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|p{2cm}|p{14cm}|}
+\hline
+\textbf{Priorité} & \textbf{Signification} \\
+\hline
+P0 & Must-have — fonctionnalité critique, indispensable à la livraison du sprint. \\
+\hline
+P1 & Should-have — importante, à inclure si les délais le permettent. \\
+\hline
+P2 & Could-have — optionnelle, reportable sans impact bloquant. \\
+\hline
+\end{tabular}
+\label{tab:legende-priorites}
+\end{table}
+
+% ============================================================
+\section{Planification des Sprints}
+% ============================================================
+
+Le projet s'articule autour de deux releases majeures, chacune décomposée en deux sprints d'un mois. Ce découpage a été conçu de façon à livrer de la valeur fonctionnelle de manière incrémentale : la Release~1 pose les bases du système (gestion des utilisateurs, catalogue, budget), tandis que la Release~2 vient enrichir la plateforme avec les modules à plus forte valeur ajoutée (sessions, intelligence artificielle, demandes et OCR).
+
+L'ensemble du projet s'étend sur une période de seize semaines, de février à mai 2026.
+
+\begin{table}[H]
+\centering
+\caption{Planification des Releases et Sprints de SkillFlow}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|c|c|p{11cm}|c|}
+\hline
+\textbf{Release} & \textbf{Sprint} & \textbf{Périmètre fonctionnel} & \textbf{Durée} \\
+\hline
+{\textbf{Release 1}} & Sprint 1 & Gestion des utilisateurs, Catalogue \& Recommandations IA & 4 sem. \\
+\cline{2-4}
+{\text{(Fév -- Mars)}} & Sprint 2 & Gestion budgétaire \& Tableaux de bord Power BI stratégiques & 4 sem. \\
+\hline
+{\textbf{Release 2}} & Sprint 3 & Gestion des sessions, génération automatique de formation  & 4 sem. \\
+\cline{2-4}
+{\text{(Avr -- Mai)}} & Sprint 4 & Gestion des demandes de formation, SkillBot \& Analyse OCR (Certificats) & 4 sem. \\
+\hline
+\multicolumn{3}{|c|}{\textbf{TOTAL}} & \textbf{16 sem.} \\
+\hline
+\end{tabular}
+\label{tab:planification-sprints}
+\end{table}
+
+% ============================================================
+\section{Environnement et Outils de Développement}
+% ============================================================
+
+À partir de l'analyse des besoins et des spécifications fonctionnelles établies, cette section présente la spécification technique de la solution.
+
+\subsection{Environnement matériel}
+
+Le développement de SkillFlow a été conduit sur un poste de travail aux caractéristiques matérielles suivantes. Ce contexte, délibérément contraint, a directement orienté le choix du modèle TinyLlama-1.1B plutôt que des modèles de plus grande taille nécessitant des GPU dédiés.
+
+\begin{table}[H]
+\centering
+\caption{Configuration matérielle du poste de développement}
+\renewcommand{\arraystretch}{1.3}
+\begin{tabular}{|p{5cm}|p{9cm}|}
+\hline
+\textbf{Composant} & \textbf{Spécification} \\
+\hline
+Processeur & Intel Core i5-1135G7 @ 2.40 GHz \\
+\hline
+Mémoire vive (RAM) & 8,00 Go DDR4 \\
+\hline
+Stockage & SSD 512 Go \\
+\hline
+Système d'exploitation & Windows 11 Famille \\
+\hline
+\end{tabular}
+\label{tab:config-materielle}
+\end{table}
+
+% ============================================================
+\section{Synthèse de la Stack Technologique}
+% ============================================================
+
+L'architecture de SkillFlow repose sur quatre couches technologiques complémentaires. Pour chacune d'elles, le choix des technologies ne résulte pas d'une tendance du moment, mais d'une analyse comparative menée au regard de trois critères : l'intégration avec l'environnement Microsoft 365 existant chez l'entreprise, la maîtrise des coûts d'hébergement, et la capacité à garantir la confidentialité des données traitées.
+
+\subsection{Couche Frontend (Interface Utilisateur)}
+
+\begin{itemize}
+
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/spfx.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{SharePoint Framework (SPFx)} — Ce framework s'est imposé naturellement dès lors que l'environnement cible est Microsoft 365. Il permet de déployer les \textit{web parts} directement dans SharePoint sans infrastructure web externe, tout en bénéficiant du système d'authentification Azure AD.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/react.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{React} — Sa philosophie de composants réutilisables se révèle particulièrement adaptée à un projet multi-portails (Employé, Manager, Administrateur, Formateur, RH), où de nombreux éléments d'interface sont partagés entre les différentes vues.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/FluentUI_wordmark_space_onwhite_lg_1x-1024x597.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Fluent UI (Microsoft)} — L'adoption de ce design system garantit une expérience visuelle cohérente avec les outils déjà utilisés au quotidien par les collaborateurs (Outlook, Teams), réduisant ainsi la courbe d'apprentissage et favorisant l'adoption de la solution.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/saas.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Sass (SCSS)} — Les feuilles de style en Sass permettent de maintenir deux thèmes distincts (clair/sombre) via des variables globales, sans dupliquer le code de style à chaque composant.
+    \end{minipage}
+
+\end{itemize}
+
+\subsection{Couche Backend et Stockage de Données}
+
+\begin{itemize}
+
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/sharepoint.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Listes SharePoint Online (Backend-as-a-Service)} — Cette approche « cloud-native » capitalise sur l'infrastructure Microsoft 365 déjà en place, éliminant le besoin d'un serveur SQL dédié et les coûts associés. La sécurité héritée d'Azure AD s'applique automatiquement à chaque liste.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/pnp-pnpjs-600.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{PnP JS} — Cette bibliothèque open source abstrait les appels REST vers SharePoint et réduit significativement le volume de code nécessaire pour les opérations CRUD, tout en gérant de façon transparente l'authentification et la pagination.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/graph.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Microsoft Graph API} — Elle permet d'interroger en temps réel les données d'annuaire (profils utilisateurs, groupes, structure organisationnelle) directement depuis Azure AD, sans gestion d'une base de données utilisateurs parallèle.
+    \end{minipage}
+
+\end{itemize}
+
+\subsection{Couche Intelligence Artificielle et Analyse}
+\label{sec:couche-ia}
+
+La couche IA de SkillFlow articule sept composants techniques complémentaires.
+
+\begin{itemize}
+
+% ── SkillGuard Sentinel ──────────────────────────────────────
+\item \begin{minipage}[t]{0.05\textwidth}
+    \vspace{0pt}
+    \includegraphics[width=1.2cm]{images/fastapi.png}
+\end{minipage}%
+\begin{minipage}[t]{0.88\textwidth}
+    \vspace{0pt}
+    \textbf{SkillGuard Sentinel (FastAPI / Render.com)} —
+    Passerelle de sécurité centralisée pour tous les appels IA.
+    Implémente un Rate Limiting par fenêtre glissante (5~req/10\,s par IP)
+    et un audit trail JSON horodaté. L'authentification reste déléguée
+    à Azure~AD via le contexte natif SPFx.
+\end{minipage}
+
+% ── Hugging Face Spaces ──────────────────────────────────────
+\vspace{8pt}
+\item \begin{minipage}[t]{0.05\textwidth}
+    \vspace{0pt}
+    \includegraphics[width=1.2cm]{images/huddinface.png}
+\end{minipage}%
+\begin{minipage}[t]{0.88\textwidth}
+    \vspace{0pt}
+    \textbf{Hugging Face Spaces (Hébergement IA)} —
+    Les trois microservices IA (LLM, ChromaDB, OCR) sont déployés sur
+    Hugging Face Spaces, offrant un accès direct aux bibliothèques
+    Transformers sans infrastructure GPU dédiée, dans une architecture
+    modulaire et indépendante.
+\end{minipage}
+
+% ── LLM Pipeline ─────────────────────────────────────────────
+\vspace{8pt}
+\item \begin{minipage}[t]{0.05\textwidth}
+    \vspace{0pt}
+    \includegraphics[width=1.2cm]{images/tinyllama.png}
+\end{minipage}%
+\begin{minipage}[t]{0.88\textwidth}
+    \vspace{0pt}
+    \textbf{Moteur LLM (TinyLlama-1.1B-Chat)} —
+    Modèle open-source pré-aligné par DPO (affichant un taux de précision de récompense de 73,81\,\% selon la publication de Zhang et al.~\cite{zhang2024tinyllama}),
+    chargé en quantification 4-bit via BitsAndBytes.
+    Spécialisé pour SkillFlow via un pipeline de Prompt Engineering
+    structuré en 3 étapes (\texttt{get\_plan} $\rightarrow$ \texttt{expand\_topic}
+    $\rightarrow$ \texttt{make\_quiz}).
+\end{minipage}
+
+% ── ChromaDB ─────────────────────────────────────────────────
+\vspace{8pt}
+\item \begin{minipage}[t]{0.05\textwidth}
+    \vspace{0pt}
+    \includegraphics[width=1.2cm]{images/chromedb.png}
+\end{minipage}%
+\begin{minipage}[t]{0.88\textwidth}
+    \vspace{0pt}
+    \textbf{ChromaDB (Base vectorielle)} —
+    Documents encodés par \textbf{all-MiniLM-L6-v2} (384 dimensions),
+    recherche par similarité cosinus via index HNSW. Ré-indexation
+    automatique au démarrage depuis un fichier JSON pour pallier
+    le stockage éphémère du tier gratuit.
+\end{minipage}
+
+% ── SkillBot Hybrid RAG ──────────────────────────────────────
+\vspace{8pt}
+\item \begin{minipage}[t]{0.05\textwidth}
+    \vspace{0pt}
+\end{minipage}%
+\begin{minipage}[t]{0.88\textwidth}
+    \vspace{0pt}
+    \textbf{SkillBot — Architecture Hybrid RAG} —
+    Combine une recherche lexicale BM25 (TypeScript, $k_1\!=\!1.2$, $b\!=\!0.75$)
+    et une recherche vectorielle ChromaDB en parallèle via \texttt{Promise.all}.
+    Un mécanisme de détection d'intention (\texttt{detectIntent}) court-circuite
+    le LLM pour les requêtes métier (demandes, catalogue, profil) en répondant
+    directement depuis SharePoint.
+\end{minipage}
+
+% ── OCR ──────────────────────────────────────────────────────
+\vspace{8pt}
+\item \begin{minipage}[t]{0.05\textwidth}
+    \vspace{0pt}
+\end{minipage}%
+\begin{minipage}[t]{0.88\textwidth}
+    \vspace{0pt}
+    \textbf{Microservice OCR (Tesseract)} —
+    Extraction automatique des certificats via Tesseract (\texttt{fra+eng})
+    sur Hugging Face Spaces (Flask, port 5000), avec classification
+    par scoring de mots-clés et extraction structurée par expressions
+    régulières. En cas d'indisponibilité du microservice cloud, un
+    fallback vers \textbf{Tesseract.js} s'exécute directement dans
+    le navigateur.
+\end{minipage}
+
+% ── Recommandation ───────────────────────────────────────────
+\vspace{8pt}
+\item \begin{minipage}[t]{0.05\textwidth}
+    \vspace{0pt}
+\end{minipage}%
+\begin{minipage}[t]{0.88\textwidth}
+    \vspace{0pt}
+    \textbf{Moteur de recommandation hybride (TypeScript)} —
+    Exécuté côté SPFx sans appel serveur. Cinq requêtes SharePoint
+    lancées en parallèle via \texttt{Promise.all}, puis scoring pondéré~:
+    Content-Based 50\,\%, Budget 25\,\%, Social 20\,\%.
+    Les formations déjà suivies ou certifiées sont exclues.
+\end{minipage}
+
+\end{itemize}
+
+
+\subsection{Couche Business Intelligence et Automatisation}
+
+Cette couche assure l'intelligence opérationnelle et analytique du système, en automatisant les processus métier et en transformant les données brutes en indicateurs stratégiques.
+
+\begin{itemize}
+
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/powerautomate.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Power Automate} — Cet outil \textit{low-code} orchestre le workflow d'approbation multiniveaux (Employé\,$\rightarrow$\,Manager\,$\rightarrow$\,RH). Il gère l'envoi des notifications Outlook , déclenche les alertes budgétaires critiques (seuils de 80\,\% et 100\,\%) et automatise la génération de certificats PDF après validation des acquis, avec enregistrement dans les bibliothèques SharePoint.
+    \end{minipage}
+
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/N8n-logo-new.svg.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{n8n (Orchestrateur ETL)} — Utilisé comme moteur d'intégration externe, n8n assure la synchronisation et la transformation des données entre SharePoint Online et Power BI. Ce choix technique permet d'automatiser des pipelines de données complexes et d'exécuter des scripts de traitement IA en dehors de l'infrastructure SPFx. Dans cette version prototype, le pipeline n8n est configuré en environnement local via Ollama (port 11434). Pour un déploiement production, ce pipeline sera consolidé vers une instance hébergée afin de garantir la disponibilité continue.
+    \end{minipage}
+
+    \vspace{10pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/powerbi.jpg}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Power BI Service} — Les rapports analytiques sont hébergés sur le portail externe \textit{Power BI Service}. Cette architecture permet aux décideurs RH de consulter des tableaux de bord interactifs (KPIs de formation, ROI, suivi budgétaire) avec une performance optimale, tout en garantissant la fraîcheur des données grâce au pipeline n8n.
+    \end{minipage}
+
+\end{itemize}
+
+\subsection{Outils de Développement (DevOps)}
+
+\begin{itemize}
+
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/vscode.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Visual Studio Code} — Éditeur de référence pour le développement hybride TypeScript/Python.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/postman.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Postman} — Utilisé pour valider le comportement des API FastAPI avant leur intégration au frontend.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/git.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Git} — Système de contrôle de version assurant la traçabilité de l'historique et la sécurité du code source.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/jira.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Jira} — Outil de gestion de projet Agile utilisé pour le suivi des user stories et la planification des sprints.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/github.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{GitHub} — Plateforme d'hébergement et de collaboration pour le code source, utilisée conjointement avec Git pour centraliser le dépôt du projet.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/docker.png}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Docker} — Le microservice SkillGuard Sentinel (FastAPI) est conteneurisé via un \texttt{Dockerfile} et orchestré par \texttt{docker-compose.yml}. Ce choix garantit l'isolation du service IA par rapport au reste de l'écosystème SharePoint, la reproductibilité de l'environnement d'exécution (Python, dépendances FastAPI, Pydantic, Uvicorn) et un déploiement simplifié sur des plateformes cloud comme Render.com.
+    \end{minipage}
+
+    \vspace{6pt}
+    \item \begin{minipage}[t]{0.05\textwidth}
+        \vspace{0pt}
+        \includegraphics[width=1.2cm]{images/drawio.jpg}
+    \end{minipage}%
+    \begin{minipage}[t]{0.85\textwidth}
+        \vspace{0pt}
+        \textbf{Draw.io} — Outil de conception visuelle utilisé pour réaliser l'ensemble des diagrammes UML du projet (diagrammes de cas d'utilisation, diagrammes de classes, diagrammes de séquence et architecture système).
+    \end{minipage}
+
+    
+\end{itemize}
+
+
+
+% ============================================================
+\section{Analyse Globale du Projet}
+% ============================================================
+
+La phase d'analyse s'appuie sur des modèles UML pour formaliser les besoins fonctionnels et structurer les relations entre entités.
+
+\subsection{Diagramme de Cas d'Utilisation Général}
+
+La plateforme SkillFlow réunit cinq profils d'acteurs : l'Employé (catalogue et requêtes), le Manager (validations N1), le Responsable RH (budgets et KPI), l'Administrateur (droits et rôles) et le Formateur (animation des sessions).
+
+\begin{figure}[H]
+    \centering
+    \fbox{\includegraphics[width=0.7\textwidth]{images/gloable cu.drawio.png}}
+    \caption{Diagramme de cas d'utilisation général}
+    \label{fig:cu-global}
+\end{figure}
+
+\subsection{Diagramme de Classes}
+
+Ce diagramme de classes modélise la structure statique globale : la gestion des rôles, le cycle de vie des demandes avec contrôle budgétaire par département, l'organisation du catalogue et des sessions associées, ainsi que le suivi des compétences et certificats acquis par les employés.
+
+
+\begin{figure}[H]
+    \centering
+    \fbox{\includegraphics[width=0.9\textwidth]{images/classegloabele-Copie de Page-16.drawio.png}}
+    \caption{Diagramme de classes global}
+    \label{fig:classes-global}
+\end{figure}
+
+% ============================================================
+\section{Architecture du Système}
+% ============================================================
+
+\subsection{Architecture Logique}
+
+L'architecture logique de SkillFlow AI s'organise autour de trois grandes couches : la couche présentation (frontend), la couche applicative et de persistance (backend), et la couche d'intelligence artificielle distribuée.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.6\textwidth]{images/arch_skillflow.png}
+    \caption{Architecture logique de SkillFlow}
+    \label{fig:archi-logique}
+\end{figure}
+
+\subsection{Architecture Logicielle et Couches Techniques}
+
+\textbf{Couche Frontend :} Développée avec \textbf{React 17} et \textbf{SPFx 1.20},
+elle exploite les composants \textbf{Fluent UI} pour une intégration transparente dans
+l'écosystème Microsoft~365. L'application suit une structure modulaire répartie en cinq
+portails métiers (Employé, Manager, RH, Formateur et Administrateur). La logique métier
+est isolée dans des services TypeScript, tandis que la gestion d'état repose sur les
+Hooks React (\texttt{useState}, \texttt{useContext}).
+
+\textbf{Couche Backend (BaaS) :} Le système utilise \textbf{SharePoint Online} comme
+Backend-as-a-Service. La persistance des données repose sur des listes SharePoint
+structurées, accessibles via le protocole \textbf{OData}. La sécurité des accès est
+garantie par \textbf{Azure~AD (Microsoft Entra~ID)} via OAuth~2.0. En périphérie, le
+microservice \textbf{SkillGuard Sentinel} (FastAPI~/ Python) assure la gouvernance
+de l'IA~: rate limiting et journalisation des appels.
+
+\textbf{Couche Intelligence Artificielle :} Les sept composants de cette couche
+sont distribués sur \textbf{Hugging Face Spaces}. En parallèle, une architecture analytique externe
+composée de \textbf{n8n} et \textbf{Power~BI} assure la restitution décisionnelle.
+
+
+\subsection{Architecture Globale}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/archi_globale.png}
+    \caption{Architecture globale de SkillFlow}
+    \label{fig:archi-globale}
+\end{figure}
+
+Le flux principal de la plateforme débute au niveau du portail \textbf{SPFx}, qui
+interagit nativement avec \textbf{SharePoint Online} via PnPjs pour l'ensemble des
+opérations CRUD. Les requêtes nécessitant de l'intelligence artificielle sont
+acheminées vers \textbf{SkillGuard Sentinel} (Render.com), qui agit comme passerelle
+sécurisée avant de les distribuer vers les microservices IA décrits en
+section~\ref{sec:couche-ia}~: analyse documentaire OCR, assistance conversationnelle
+via le Hybrid~RAG, ou génération pédagogique via le pipeline LLM.
+
+
+
+\subsection{Vue d'Ensemble — Architecture de Déploiement}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{images/ChatGPT Image 14 mai 2026, 13_38_54.png}
+    \caption{Architecture de déploiement de SkillFlow}
+    \label{fig:archi-deploiement}
+\end{figure}
+
+L'architecture de déploiement repose sur quatre environnements d'exécution distincts,
+chacun choisi pour répondre à une contrainte spécifique~:
+
+\begin{itemize}
+    \item \textbf{SharePoint Online (Microsoft~365)~:} Héberge les cinq portails
+          applicatifs SPFx via l'App Catalog, ainsi que les listes de données
+          persistantes. L'authentification SSO est assurée par Azure~AD.
+    \item \textbf{Render.com~:} Héberge le microservice SkillGuard Sentinel,
+          conteneurisé via Docker, garantissant l'isolation de la passerelle de
+          sécurité IA par rapport à l'écosystème SharePoint.
+    \item \textbf{Hugging Face Spaces~:} Héberge les trois microservices IA
+          (moteur LLM, base vectorielle ChromaDB et service OCR) sous forme de
+          conteneurs Docker indépendants, chacun exposant une API REST dédiée.
+    \item \textbf{Services cloud externes~:} Power~BI Service pour les rapports
+          analytiques et n8n pour l'orchestration du pipeline ETL.
+\end{itemize}
+
+\section*{Conclusion}
+\addcontentsline{toc}{section}{Conclusion}
+
+Ce chapitre a établi les fondations du projet SkillFlow à travers trois axes complémentaires.
+
+Sur le \textbf{plan organisationnel}, les user stories du Product Backlog
+ont été hiérarchisées et réparties en quatre sprints, garantissant des livraisons
+incrémentales maîtrisées sur seize semaines.
+
+Sur le \textbf{plan technique}, l'architecture multi-cloud
+SPFx\,+\,SharePoint\,+\,Render(SkillGuard)\,
++\,Hugging Face Spaces permet
+de conjuguer l'intégration native à Microsoft 365 et des capacités d'intelligence
+artificielle avancées sans coût d'hébergement supplémentaire.
+
+Sur le \textbf{plan de la gouvernance}, la combinaison Power Automate --- qui assure
+l'automatisation des workflows d'approbation et l'envoi de
+notifications Outlook --- et Power BI --- qui permet la restitution décisionnelle
+en temps réel via des dashboards alimentés par n8n --- offre un pilotage de la formation.
+
+Le chapitre suivant présentera la réalisation concrète du Sprint~1, en détaillant
+les choix d'implémentation retenus pour les modules d'administration et de catalogue.

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19T00:00:00.000Z" agent="5.0" etag="sprint_3" version="20.0.0" type="device">
+  <diagram id="sprint_3_uc" name="Release 3 - AI/BI/Automation">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="RELEASE 3: AI/BI/Automation Integration (Sprints 3.1-3.5)" style="text;html=1;fontSize=16;fontStyle=1;align=center;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="300" y="10" width="800" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- System boundary -->
+        <mxCell id="system" value="SkillFlow Integration &amp; Intelligence Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecf0f1;strokeColor=#2c3e50;strokeWidth=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="60" width="1200" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="employee_actor" value="Employee" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="150" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="manager_actor" value="Manager" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="270" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rh_actor" value="RH" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="390" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="admin_actor" value="Admin" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="510" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SPRINT 3.1: Power Automate Advanced ============ -->
+
+        <!-- UC1: Setup Advanced Workflows -->
+        <mxCell id="uc1" value="Setup Advanced&#10;PA Workflows" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="100" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_uc1" edge="1" parent="1" source="admin_actor" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC2: Configure Flow Conditions -->
+        <mxCell id="uc2" value="Configure Flow&#10;Conditions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="380" y="100" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1_2" edge="1" parent="1" source="uc1" target="uc2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc1_2_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc1_2">
+          <mxGeometry x="-20" y="-5" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SPRINT 3.2: Power BI Integration ============ -->
+
+        <!-- UC3: Create Power BI Dashboards -->
+        <mxCell id="uc3" value="Create Power BI&#10;Dashboards" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="220" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="manager_uc3" edge="1" parent="1" source="manager_actor" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC4: Configure Data Connections -->
+        <mxCell id="uc4" value="Configure Data&#10;Connections" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="380" y="220" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3_4" edge="1" parent="1" source="uc3" target="uc4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc3_4_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc3_4">
+          <mxGeometry x="-20" y="-5" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SPRINT 3.3: AI &amp; Chatbot ============ -->
+
+        <!-- UC5: Deploy AI Chatbot -->
+        <mxCell id="uc5" value="Deploy AI&#10;Chatbot" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="340" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_uc5" edge="1" parent="1" source="employee_actor" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC6: Train ML Model -->
+        <mxCell id="uc6" value="Train ML Model&#10;(Recommendations)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="380" y="340" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc5_6" edge="1" parent="1" source="uc5" target="uc6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc5_6_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc5_6">
+          <mxGeometry x="-20" y="-5" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SPRINT 3.4: Advanced Analytics ============ -->
+
+        <!-- UC7: Generate Advanced Analytics -->
+        <mxCell id="uc7" value="Generate Advanced&#10;Analytics" style="ellipse;whiteSpace=wrap;html=1;fillColor:#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="460" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="rh_uc7" edge="1" parent="1" source="rh_actor" target="uc7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC8: Create Custom Reports -->
+        <mxCell id="uc8" value="Create Custom&#10;Reports" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="380" y="460" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc7_8" edge="1" parent="1" source="uc7" target="uc8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc7_8_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc7_8">
+          <mxGeometry x="-20" y="-5" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SPRINT 3.5: Testing &amp; Refinement ============ -->
+
+        <!-- UC9: Execute Integration Tests -->
+        <mxCell id="uc9" value="Execute Integration&#10;Tests" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="560" y="100" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_uc9" edge="1" parent="1" source="admin_actor" target="uc9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC10: Performance Testing -->
+        <mxCell id="uc10" value="Performance&#10;Testing" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="740" y="100" width="110" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="inc9_10" edge="1" parent="1" source="uc9" target="uc10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc9_10_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc9_10">
+          <mxGeometry x="-20" y="-5" as="geometry" />
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend_title" value="Release 3 Sprints:" style="text;html=1;fontSize=12;fontStyle=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="200" y="700" width="200" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sprint_info" value="Sprint 3.1: PA Advanced (3 days)&#10;Sprint 3.2: Power BI (4 days)&#10;Sprint 3.3: AI &amp; Chatbot (3 days)&#10;Sprint 3.4: Analytics (3 days)&#10;Sprint 3.5: Testing (4 days)" style="text;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=#f0f0f0;strokeColor=#999;rounded=1;padding=5" vertex="1" parent="1">
+          <mxGeometry x="200" y="730" width="300" height="90" as="geometry" />
+        </mxCell>
+
+        <!-- Sprint Info -->
+        <mxCell id="info" value="Release 3 | Duration: 17 Days | Total Story Points: 40+ | Status: ⏳ PLANNED" style="text;html=1;fontSize=11;align=center;verticalAlign=top;fillColor=#ecf0f1;strokeColor:#2c3e50;strokeWidth=1;rounded=1;padding=10" vertex="1" parent="1">
+          <mxGeometry x="150" y="830" width="1050" height="30" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

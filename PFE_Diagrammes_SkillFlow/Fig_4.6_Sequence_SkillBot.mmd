@@ -1,0 +1,21 @@
+sequenceDiagram
+    autonumber
+    actor E as Employe
+    participant I as Chatbot UI (SPFx)
+    participant S as ChatbotService (TS)
+    participant SP as SharePoint (FAQ / Catalogue)
+    participant AI as IA Engine (FastAPI - TinyLlama)
+
+    E->>I: Poser une question (Quelles sont les formations IT)
+    I->>S: Envoyer le message
+    
+    Note over S, SP: Etape 1 - Recherche contextuelle
+    S->>SP: Rechercher dans les formations et FAQ
+    SP-->>S: Retourne les donnees correspondantes
+    
+    Note over S, AI: Etape 2 - Generation de reponse IA
+    S->>AI: POST /chat (Message + Contexte SharePoint)
+    AI-->>S: Reponse generee (Langage naturel)
+    
+    S-->>I: Afficher la reponse
+    I-->>E: Voici les formations IT disponibles ce mois-ci

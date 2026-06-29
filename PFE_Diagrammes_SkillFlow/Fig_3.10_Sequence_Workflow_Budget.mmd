@@ -1,0 +1,49 @@
+sequenceDiagram
+    autonumber
+    actor RH as Responsable RH
+    actor M as Manager
+    participant I as IHM SPFx
+    participant S as Service Budgets
+    participant SP as SharePoint
+    participant PA as Power Automate
+
+    %% Allocation
+    RH->>+I: Définir enveloppe annuelle par département
+    I->>+S: Demander création budget
+    S->>+SP: Enregistrer budget alloué
+    SP-->>-S: Confirmation
+    S-->>-I: Succès
+    I-->>-RH: Afficher allocation enregistrée
+
+    %% Analyse de risque
+    M->>+I: Consulter demande de formation d'un employé
+    I->>+S: Demander analyse de risque
+    S->>+SP: Récupérer solde budgétaire actuel
+    SP-->>-S: Solde et historique
+    S->>S: Calculer score de risque
+    S-->>-I: Retourner niveau de risque
+    I-->>-M: Afficher alerte visuelle si risque élevé
+
+    %% Validation & Déduction
+    M->>I: Valider la dépense budgétaire
+    activate I
+    I->>+S: Vérifier disponibilité du budget
+    S->>+SP: Récupérer solde budgétaire actuel
+    SP-->>-S: Solde disponible
+    
+    alt Solde Insuffisant
+        S-->>I: Erreur budget épuisé
+        I-->>M: Afficher alerte de blocage
+    else Solde Suffisant
+        S->>+SP: Enregistrer dépense et déduire solde
+        SP-->>-S: Confirmation
+        S-->>I: Succès
+        I-->>M: Financement confirmé
+        
+        %% Alerte
+        opt Seuil de consommation atteint (80% ou 100%)
+            SP->>+PA: Déclencher alerte
+            PA->>-RH: Envoyer mail Outlook
+        end
+    end
+    deactivate I

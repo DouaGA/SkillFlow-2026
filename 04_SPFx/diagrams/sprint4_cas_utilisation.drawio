@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="5.0" etag="sprint4_complete" version="21.0" type="device">
+  <diagram id="sprint4_complete" name="Sprint 4 - Demandes &amp; OCR">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- System Boundary -->
+        <mxCell id="sys_boundary" value="Systeme SkillFlow - Sprint 4" style="ellipse;whiteSpace=wrap;html=1;rounded=1;fontSize=14;fontStyle=1;dashed=0;strokeWidth=3;fillColor=none;strokeColor=#000000" vertex="1" parent="1">
+          <mxGeometry x="250" y="50" width="900" height="880" as="geometry"/>
+        </mxCell>
+
+        <!-- ACTORS -->
+        <mxCell id="actor_emp" value="Employe" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff" vertex="1" parent="1">
+          <mxGeometry x="80" y="150" width="60" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actor_manager" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff" vertex="1" parent="1">
+          <mxGeometry x="80" y="450" width="60" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actor_rh" value="RH" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff" vertex="1" parent="1">
+          <mxGeometry x="1150" y="450" width="60" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actor_ocr" value="Systeme OCR&#10;(Tesseract)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffffff;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="1150" y="150" width="60" height="120" as="geometry"/>
+        </mxCell>
+
+        <!-- WORKFLOW 1: DEMANDE SUBMISSION -->
+        <mxCell id="uc41" value="US41: Soumettre demande" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="350" y="80" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc42" value="US42: Consulter historique" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="350" y="200" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- WORKFLOW 2: MANAGER APPROVAL (N1) -->
+        <mxCell id="uc43" value="US43: Approuver/Refuser (N1)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#1f618d;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="525" y="200" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- WORKFLOW 3: RH APPROVAL (N2) -->
+        <mxCell id="uc44" value="US44: Approbation RH + Budget" style="ellipse;whiteSpace=wrap;html=1;fillColor:#d5f4e6;strokeColor:#117a65;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="700" y="200" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- AUTOMATIC SYSTEM -->
+        <mxCell id="uc45" value="US45: Declencher flux auto" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fde2e4;strokeColor:#c92a2a;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="437" y="330" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- WORKFLOW 4: CERTIFICATE &amp; OCR -->
+        <mxCell id="uc46" value="US46: Televerser certificat" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffe6cc;strokeColor:#d79b00;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="350" y="470" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc47" value="US47: Analyser OCR" style="ellipse;whiteSpace=wrap;html=1;fillColor:#fde2e4;strokeColor:#c92a2a;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="525" y="470" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc48" value="US48: Valider OCR manuel" style="ellipse;whiteSpace=wrap;html=1;fillColor:#d5f4e6;strokeColor:#117a65;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="700" y="470" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="uc49" value="US49: Consulter portefeuille" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffe6cc;strokeColor:#d79b00;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="350" y="620" width="130" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- ASSOCIATIONS - EMPLOYE -->
+        <mxCell id="assoc_emp_uc41" edge="1" parent="1" source="actor_emp" target="uc41" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0"/>
+        </mxCell>
+
+        <mxCell id="assoc_emp_uc42" edge="1" parent="1" source="actor_emp" target="uc42" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0"/>
+        </mxCell>
+
+        <mxCell id="assoc_emp_uc46" edge="1" parent="1" source="actor_emp" target="uc46" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0"/>
+        </mxCell>
+
+        <mxCell id="assoc_emp_uc49" edge="1" parent="1" source="actor_emp" target="uc49" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0"/>
+        </mxCell>
+
+        <!-- ASSOCIATIONS - MANAGER -->
+        <mxCell id="assoc_mgr_uc43" edge="1" parent="1" source="actor_manager" target="uc43" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0"/>
+        </mxCell>
+
+        <!-- ASSOCIATIONS - RH -->
+        <mxCell id="assoc_rh_uc44" edge="1" parent="1" source="actor_rh" target="uc44" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0"/>
+        </mxCell>
+
+        <mxCell id="assoc_rh_uc48" edge="1" parent="1" source="actor_rh" target="uc48" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0"/>
+        </mxCell>
+
+        <!-- ASSOCIATIONS - SYSTEM OCR -->
+        <mxCell id="assoc_ocr_uc47" edge="1" parent="1" source="actor_ocr" target="uc47" value="">
+          <mxGeometry relative="1" as="geometry"/>
+          <mxCell style="endArrow=none;html=1;rounded=0;dashed=1;strokeColor=#ff0000;strokeWidth=2"/>
+        </mxCell>
+
+        <!-- INCLUDE RELATIONSHIPS -->
+        <!-- US41 includes US45 -->
+        <mxCell id="inc_41_45" edge="1" parent="1" source="uc41" target="uc45" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="415" y="150" as="sourcePoint"/>
+            <mxPoint x="437" y="330" as="targetPoint"/>
+          </mxGeometry>
+          <mxCell style="endArrow=open;html=1;rounded=0;dashed=1;strokeColor=#0066cc;fontSize=9"/>
+        </mxCell>
+
+        <!-- US43 includes US45 -->
+        <mxCell id="inc_43_45" edge="1" parent="1" source="uc43" target="uc45" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="537" y="270" as="sourcePoint"/>
+            <mxPoint x="490" y="330" as="targetPoint"/>
+          </mxGeometry>
+          <mxCell style="endArrow=open;html=1;rounded=0;dashed=1;strokeColor=#0066cc;fontSize=9"/>
+        </mxCell>
+
+        <!-- US46 includes US47 -->
+        <mxCell id="inc_46_47" edge="1" parent="1" source="uc46" target="uc47" value="&lt;&lt;include&gt;&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="505" as="sourcePoint"/>
+            <mxPoint x="525" y="505" as="targetPoint"/>
+          </mxGeometry>
+          <mxCell style="endArrow=open;html=1;rounded=0;dashed=1;strokeColor=#0066cc;fontSize=9"/>
+        </mxCell>
+
+        <!-- EXTEND RELATIONSHIPS -->
+        <!-- US47 extends to US48 (if confidence score &lt; 80%) -->
+        <mxCell id="ext_47_48" edge="1" parent="1" source="uc47" target="uc48" value="&lt;&lt;extend&gt;&gt;&#10;[score &lt; 80%]">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="655" y="505" as="sourcePoint"/>
+            <mxPoint x="700" y="505" as="targetPoint"/>
+          </mxGeometry>
+          <mxCell style="endArrow=open;html=1;rounded=0;dashed=1;strokeColor=#cc00cc;fontSize=9"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,112 @@
+@import '../../../../shared/styles/designTokens';
+@import '../../../../shared/styles/animations';
+
+.listContainer {
+  @include glass-panel;
+  border-radius: $bee-radius-lg;
+  overflow: hidden;
+  animation: fadeUp 0.5s ease-out;
+}
+
+.container {
+  background: $bee-white;
+  border-radius: $bee-radius-lg;
+  border: 1px solid $bee-border;
+  box-shadow: $bee-shadow-sm;
+  overflow-x: auto;
+  animation: fadeUp 0.4s ease backwards;
+}
+
+.premiumTable {
+  width: 100%;
+  border-collapse: collapse;
+  
+  thead {
+    background: $bee-bg;
+    
+    th {
+      padding: 16px 24px;
+      text-align: left;
+      font-size: 11px;
+      font-weight: 800;
+      color: $bee-ink-muted;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid $bee-border;
+    }
+  }
+
+  tbody {
+    tr {
+      border-bottom: 1px solid $bee-border-light;
+      @include transition-premium;
+      background: white;
+
+      &:hover {
+        background: #F8FAFC;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    td {
+      padding: 20px 24px;
+      vertical-align: middle;
+    }
+  }
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: $bee-radius-full;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+
+  &.active {
+    background: rgba($bee-teal, 0.1);
+    color: $bee-teal;
+  }
+
+  &.suspended {
+    background: rgba($bee-warn, 0.1);
+    color: $bee-warn;
+  }
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  
+  &.active { background: $bee-teal; }
+  &.suspended { background: $bee-warn; }
+}
+
+.actionBtn {
+  padding: 10px;
+  border-radius: $bee-radius;
+  border: 1px solid $bee-border;
+  background: white;
+  color: $bee-ink-muted;
+  @include transition-premium;
+  cursor: pointer;
+
+  &:hover {
+    border-color: $bee-gold;
+    color: $bee-gold;
+    transform: translateY(-2px);
+    box-shadow: $bee-shadow-sm;
+  }
+
+  &.delete:hover {
+    border-color: $bee-warn;
+    color: $bee-warn;
+  }
+}

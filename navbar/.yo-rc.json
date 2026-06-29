@@ -1,0 +1,13 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "version": "1.20.0",
+    "libraryName": "skillflow-navbar",
+    "libraryId": "5a7d4e3c-2b1f-4d8a-9c5e-1f2d3e4f5a6b",
+    "solutionName": "SkillFlow Navigation Extensions",
+    "solutionShortName": "SkillFlowNav",
+    "skipInstall": true,
+    "sourceFolder": "extensions",
+    "componentType": "extension",
+    "extensionType": "ApplicationCustomizer"
+  }
+}

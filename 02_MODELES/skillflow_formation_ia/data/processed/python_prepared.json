@@ -1,0 +1,50 @@
+{
+    "meta": {
+        "version": "1.0",
+        "date": "2026-04-01T12:46:32.255891",
+        "sujet": "python",
+        "source_fichier": "python_raw.json"
+    },
+    "sujet": "python",
+    "titre": "PYTHON — Formation Complète",
+    "description": "Python est très demandé et accessible pour les débutants. Apprenez à coder avec Python pour écrire des programmes simples mais puissants, et pour automatiser les tâches.",
+    "chapitres": [
+        {
+            "titre": "Introduction et fondamentaux",
+            "contenu": "Python est très demandé et accessible pour les débutants. Apprenez à coder avec Python pour écrire des programmes simples mais puissants, et pour automatiser les tâches.",
+            "sections": [],
+            "concepts_cles": []
+        }
+    ],
+    "quiz": [
+        {
+            "question": "Qu'est-ce que python ?",
+            "reponse": ""
+        },
+        {
+            "question": "Quels sont les avantages de python ?",
+            "reponse": ""
+        },
+        {
+            "question": "Comment bien démarrer avec python ?",
+            "reponse": ""
+        }
+    ],
+    "ressources": [
+        {
+            "nom": "Python",
+            "type": "WIKIPEDIA_FR",
+            "disponible": true
+        },
+        {
+            "nom": "Apprenez les bases du langage Python",
+            "type": "OPENCLASSROOMS",
+            "disponible": true
+        }
+    ],
+    "statistiques": {
+        "nb_sources": 2,
+        "nb_chapitres": 1,
+        "nb_quiz": 3
+    }
+}

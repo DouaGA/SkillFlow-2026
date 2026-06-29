@@ -1,0 +1,67 @@
+sequenceDiagram
+    autonumber
+    actor E as Employe
+    actor M as Manager
+    actor RH as Responsable RH
+    participant I as IHM SPFx
+    participant DS as DemandeService
+    participant AS as ApprobationService
+    participant BS as BudgetService
+    participant SP as SharePoint
+    participant PA as Power Automate
+
+    %% Soumission
+    E->>+I: Soumettre formulaire de demande
+    I->>+DS: Enregistrer demande (Statut = Soumise)
+    DS->>+SP: Créer demande dans SharePoint
+    SP-->>-DS: Confirmation
+    DS-->>-I: Succès
+    I-->>-E: Succès
+    SP->>+PA: Déclencher flux d'alerte (Nouvelle demande)
+    PA->>-M: Notification mail Outlook (À valider N1)
+
+    %% Validation N1 (Manager)
+    M->>I: Consulter la demande
+    activate I
+    alt Le Manager approuve
+        I->>+AS: Valider niveau 1
+        AS->>+SP: Mettre à jour statut (En attente RH)
+        SP-->>-AS: Confirmation
+        AS-->>-I: Succès
+        I-->>M: Succès
+        SP->>+PA: Déclencher flux d'alerte (Validée N1)
+        PA->>-RH: Notification mail Outlook (À valider N2)
+    else Le Manager refuse
+        I->>+AS: Refuser la demande
+        AS->>+SP: Mettre à jour statut (Refusée)
+        SP-->>-AS: Confirmation
+        AS-->>-I: Succès
+        I-->>M: Succès
+        SP->>+PA: Déclencher flux d'alerte (Refusée N1)
+        PA->>-E: Notification mail Outlook (Motif du refus)
+    end
+    deactivate I
+
+    %% Validation N2 (RH)
+    RH->>I: Consulter la demande (En attente RH)
+    activate I
+    alt La RH approuve
+        I->>+AS: Valider niveau 2
+        AS->>+BS: Imputer le coût de la formation
+        BS->>+SP: Vérifier solde et déduire budget
+        SP-->>-BS: Succès
+        BS-->>-AS: Mettre à jour statut (Validée)
+        AS-->>-I: Confirmation
+        I-->>RH: Demande Validée
+        SP->>+PA: Déclencher flux d'alerte (Approbation finale)
+        PA->>-E: Notification mail Outlook (Approuvée)
+    else La RH refuse
+        I->>+AS: Refuser la demande
+        AS->>+SP: Mettre à jour statut (Refusée)
+        SP-->>-AS: Confirmation
+        AS-->>-I: Succès
+        I-->>RH: Demande Refusée
+        SP->>+PA: Déclencher flux d'alerte (Refusée N2)
+        PA->>-E: Notification mail Outlook (Motif du refus)
+    end
+    deactivate I

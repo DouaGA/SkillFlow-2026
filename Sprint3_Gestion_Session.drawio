@@ -1,0 +1,68 @@
+<mxfile host="app.diagrams.net" modified="2024-04-18T00:00:00.000Z" agent="SkillFlow AI" version="21.1.2" type="device">
+  <diagram id="sprint_diag" name="Sprint 3">
+    <mxGraphModel dx="1422" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="sys" value="Gestion de Session" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;startSize=30;" parent="1" vertex="1">
+          <mxGeometry x="300" y="40" width="400" height="500" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc_global" value="Supervision de Session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="sys" vertex="1">
+          <mxGeometry x="100" y="60" width="200" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="suc0" value="Planifier / Modifier la session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="100" y="140" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge0" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" parent="sys" source="uc_global" target="suc0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="suc1" value="Assigner Formateur et Salle" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="100" y="210" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge1" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" parent="sys" source="uc_global" target="suc1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="suc2" value="Faire l'appel / Présences" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="100" y="280" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" parent="sys" source="uc_global" target="suc2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="suc3" value="Clôturer la session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="100" y="350" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge3" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" parent="sys" source="uc_global" target="suc3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="suc4" value="Soumettre des évaluations" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="100" y="420" width="200" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" value="&lt;i&gt;&amp;lt;&amp;lt; inclut &amp;gt;&amp;gt;&lt;/i&gt;" style="edgeStyle=none;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#000000;" parent="sys" source="uc_global" target="suc4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act0" value="Formateur" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="160" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rel0" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act0" target="uc_global" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act1" value="RH" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="750" y="260" width="50" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rel1" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act1" target="uc_global" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,131 @@
+{
+  "titre": "MATHÉMATIQUES — Formation Scientifique",
+  "description": "Formation complète en mathématiques. Comprenez les concepts fondamentaux et apprenez à les appliquer.",
+  "chapitres": [
+    {
+      "titre": "Concepts fondamentaux",
+      "sections": [
+        [
+          "Introduction à mathématiques",
+          "mathématiques est une discipline scientifique qui étudie...",
+          "# Définitions\n# Grandeurs et unités\n# Lois fondamentales"
+        ],
+        [
+          "Principes de base",
+          "Les principes fondamentaux à maîtriser.",
+          "# Principe 1\n# Principe 2\n# Applications"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercices d'application",
+          "difficulte": "Débutant",
+          "duree": "45 min",
+          "enonce": "Résolvez des problèmes simples appliquant les principes de mathématiques.",
+          "solution": "Formules → Calculs → Vérification → Conclusion"
+        }
+      ],
+      "erreurs": [
+        "Confusion des unités",
+        "Erreurs de calcul",
+        "Oubli des conditions"
+      ],
+      "objectifs": [
+        "Comprendre les concepts fondamentaux",
+        "Savoir appliquer les formules"
+      ],
+      "concepts_cles": [
+        "lois",
+        "formules",
+        "unités",
+        "calculs"
+      ]
+    },
+    {
+      "titre": "Applications avancées",
+      "sections": [
+        [
+          "Problèmes complexes",
+          "Résoudre des problèmes avancés en mathématiques.",
+          "# Analyse du problème\n# Modélisation\n# Résolution\n# Vérification"
+        ],
+        [
+          "Cas pratiques",
+          "Applications concrètes dans le monde réel.",
+          "# Cas 1\n# Cas 2\n# Cas 3"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Problème complexe",
+          "difficulte": "Avancé",
+          "duree": "90 min",
+          "enonce": "Résolvez un problème complexe nécessitant plusieurs concepts.",
+          "solution": "Démarche méthodique → Application → Résultats → Analyse"
+        }
+      ],
+      "erreurs": [
+        "Mauvaise modélisation",
+        "Approximations abusives",
+        "Vérification insuffisante"
+      ],
+      "objectifs": [
+        "Résoudre des problèmes complexes",
+        "Modéliser des situations réelles"
+      ],
+      "concepts_cles": [
+        "modélisation",
+        "analyse",
+        "résolution",
+        "validation"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Quelles sont les erreurs courantes en mathématiques ?",
+      "Les erreurs d'unités, les approximations et l'oubli des conditions limites."
+    ],
+    [
+      "Comment valider ses résultats ?",
+      "Par la cohérence des ordres de grandeur, le contrôle des unités et la vérification des conditions."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Concepts fondamentaux",
+      []
+    ],
+    [
+      "Jour 2",
+      "Grandeurs et unités",
+      []
+    ],
+    [
+      "Jour 3",
+      "Lois et formules",
+      []
+    ],
+    [
+      "Jour 4",
+      "Applications simples",
+      []
+    ],
+    [
+      "Jour 5",
+      "Problèmes complexes",
+      []
+    ],
+    [
+      "Jour 6",
+      "Modélisation",
+      []
+    ],
+    [
+      "Jour 7",
+      "Projet final",
+      []
+    ]
+  ]
+}

@@ -1,0 +1,118 @@
+classDiagram
+    class Administrateur {
+        +admin_id: int
+        +creerSession(session): void
+        +assignerFormateur(session_id, formateur_id): void
+        +reassignerFormateur(session_id): void
+        +cloturerSession(id): void
+    }
+
+    class Session {
+        +session_id: int
+        +formation_id: int
+        +date_debut: Date
+        +salle: String
+        +places_max: int
+        +statut: StatutSession
+        +creer(): bool
+        +validerExecution(): void
+        +enrollParticipants(participants): void
+        +getDetails(): Map
+    }
+
+    class Formateur {
+        +formateur_id: int
+        +nom: String
+        +specialites: String
+        +badge_score: float
+        +getSessionsAssignees(): List
+        +accepterSession(id): bool
+        +refuserSession(id, raison): bool
+        +soumettreEvaluation(): void
+        +genererRessourcesIA(sujet): void
+    }
+
+    class LLMEngine {
+        +model: String
+        +backend: String
+        +chat(query, role): String
+        +getPlan(sujet): List
+        +makeQuiz(sujet): JSON
+        +makeFlashcards(sujet): JSON
+        +expandTopic(chapitre): String
+        +selectBackend(): String
+        -detectLocalCheckpoint(): String
+    }
+
+    class Badge {
+        +calculerScore(formateur_id): float
+        +attribuerBadge(formateur_id): void
+        +getHistoriqueBadges(formateur_id): List
+    }
+
+    class SessionParticipant {
+        +session_id: int
+        +employe_id: int
+        +present: boolean
+        +evaluation_note: float
+        +inscrire(): bool
+        +marquerPresence(): void
+        +ajouterFeedback(text): void
+    }
+
+    class Employe {
+        +employe_id: int
+        +nom: String
+        +email: String
+        +consulterMesSessions(): List
+        +evaluerSession(id, score): void
+        +telechargerCertificat(id): Blob
+    }
+
+    class CertificatPDFService {
+        +genererCertificat(employe, session): Blob
+        +genererQR(data): String
+        +sauvegarderDansSP(blob): boolean
+        +envoyerParEmail(email): void
+    }
+
+    %% --- Enumerations ---
+    class StatutSession {
+        <<enumeration>>
+        PROPOSEE
+        PROGRAMMEE
+        CONFIRMEE
+        TERMINEE
+        ANNULEE
+    }
+
+    class TypeRessource {
+        <<enumeration>>
+        PLAN_COURS
+        QCM
+        FLASHCARD
+        RESUME
+    }
+
+    class NiveauBadge {
+        <<enumeration>>
+        BRONZE
+        SILVER
+        EXCELLENCE
+    }
+
+    %% --- Relations ---
+    Administrateur "1" -- "0..*" Session : planifie
+    Formateur "1" -- "0..*" Session : anime
+    Formateur "1" -- "1" LLMEngine : genere_contenu
+    Formateur "0..*" -- "1..*" Badge : recoit_badge
+
+    SessionParticipant "0..*" -- "1" Session : regroupe
+    SessionParticipant "0..*" -- "1" Employe : est_inscrit_a
+    SessionParticipant "0..1" -- "0..*" CertificatPDFService : declenche
+    CertificatPDFService "0..1" -- "1..*" Employe : recoit
+
+    %% --- Dependances ---
+    Session ..> StatutSession : utilise
+    LLMEngine ..> TypeRessource : utilise
+    Badge ..> NiveauBadge : utilise

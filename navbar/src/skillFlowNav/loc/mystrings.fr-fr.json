@@ -1,0 +1,9 @@
+{
+  "EmployeePortal":"Portail Employé",
+  "ManagerPortal":"Portail Manager",
+  "RHPortal":"Portail RH",
+  "FormateurPortal":"Portail Formateur",
+  "AdminPortal":"Portail Admin",
+  "Profile":"Profil",
+  "Logout":"Déconnexion"
+}

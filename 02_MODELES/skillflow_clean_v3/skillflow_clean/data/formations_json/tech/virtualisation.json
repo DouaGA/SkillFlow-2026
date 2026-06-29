@@ -1,0 +1,158 @@
+{
+  "title": "Virtualisation — Fondamentaux et Pratique",
+  "icon": "🖥️",
+  "domain": "Infrastructure & DevOps",
+  "prereqs": "Notions de systèmes d'exploitation",
+  "description": "Maîtrisez la virtualisation avec VirtualBox, VMware, Hyper-V et les hyperviseurs open-source.",
+  "careers": [
+    "Administrateur Infrastructure",
+    "Ingénieur Virtualization",
+    "DevOps Engineer",
+    "Cloud Architect"
+  ],
+  "chapters": [
+    {
+      "title": "Fondamentaux de la Virtualisation",
+      "objectives": [
+        "Comprendre les principes de la virtualisation",
+        "Connaître les différents types d'hyperviseurs",
+        "Maîtriser les concepts de machine virtuelle"
+      ],
+      "key_concepts": [
+        "Hyperviseur",
+        "Machine Virtuelle (VM)",
+        "Type 1 et Type 2",
+        "Isolation",
+        "Ressources partagées"
+      ],
+      "sections": [
+        {
+          "title": "Qu'est-ce que la virtualisation ?",
+          "content": "La virtualisation est une technologie qui permet d'exécuter plusieurs systèmes d'exploitation sur une seule machine physique. Elle crée une couche d'abstraction entre le matériel et les logiciels, permettant une meilleure utilisation des ressources.\n\n**Avantages clés :**\n- Réduction des coûts matériels\n- Meilleure utilisation des serveurs\n- Facilité de déploiement et de migration\n- Isolation des applications\n- Haute disponibilité et récupération après sinistre",
+          "code": ""
+        },
+        {
+          "title": "Types d'hyperviseurs",
+          "content": "Il existe deux catégories principales d'hyperviseurs :\n\n**Hyperviseur de Type 1 (Bare-metal)** : S'exécute directement sur le matériel sans système d'exploitation hôte.\n- Exemples : VMware ESXi, Hyper-V, KVM, Xen\n- Haute performance et sécurité\n- Idéal pour les datacenters\n\n**Hyperviseur de Type 2 (Hébergé)** : S'exécute au-dessus d'un système d'exploitation hôte.\n- Exemples : VirtualBox, VMware Workstation, Parallels Desktop\n- Facile à installer et utiliser\n- Idéal pour le développement et les tests",
+          "code": ""
+        },
+        {
+          "title": "Architecture et isolation",
+          "content": "Chaque machine virtuelle possède :\n- Son propre système d'exploitation (OS invité)\n- Une allocation de ressources (CPU, RAM, disque)\n- Son propre espace mémoire isolé\n- Une interface réseau virtuelle\n\nL'hyperviseur gère le partage équitable des ressources physiques et garantit l'isolation entre les VMs. Chaque VM fonctionne comme une machine physique indépendante, mais elle partage le matériel sous-jacent.",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Identification d'hyperviseurs",
+          "difficulty": "Débutant",
+          "duration": "15 min",
+          "statement": "Classifiez les hyperviseurs suivants en Type 1 et Type 2 : VMware ESXi, VirtualBox, Hyper-V, KVM, VMware Workstation, Xen.",
+          "hint": "Type 1 = Bare-metal, Type 2 = Hébergé",
+          "solution": "Type 1 : VMware ESXi, Hyper-V, KVM, Xen\nType 2 : VirtualBox, VMware Workstation"
+        }
+      ],
+      "common_errors": [
+        "Confondre les types d'hyperviseurs",
+        "Supposer que la virtualisation réduit toujours les performances",
+        "Oublier que l'isolement n'est pas une protection totale contre les attaques"
+      ]
+    },
+    {
+      "title": "VirtualBox et Configuration Pratique",
+      "objectives": [
+        "Installer et configurer VirtualBox",
+        "Créer une machine virtuelle",
+        "Gérer les ressources et les réseaux"
+      ],
+      "key_concepts": [
+        "VirtualBox",
+        "Création de VM",
+        "Allocation de ressources",
+        "Réseaux virtuels",
+        "Snapshots",
+        "Clonage"
+      ],
+      "sections": [
+        {
+          "title": "Installation de VirtualBox",
+          "content": "VirtualBox est un hyperviseur open-source gratuit supportant Windows, macOS et Linux.\n\n**Téléchargement :**\n1. Allez sur https://www.virtualbox.org/\n2. Téléchargez la version pour votre OS\n3. Installez en suivant l'assistant\n4. Installez les Guest Additions pour chaque VM\n\n**Configuration initiale :**\n- Allocuez suffisamment de RAM au système hôte\n- Configurez l'extension acceleration VT-x ou AMD-V\n- Créez des répertoires dédiés pour les VMs",
+          "code": ""
+        },
+        {
+          "title": "Créer et configurer une VM",
+          "content": "**Étapes de création :**\n\n1. **Cliquer \"Nouvelle\"** dans VirtualBox\n2. **Entrer les détails** : nom, type OS, version\n3. **Allouer la RAM** : 2-4 GB minimum pour un OS de bureau\n4. **Créer le disque dur** : VDI ou VMDK, taille 20-40 GB\n5. **Configurer les paramètres** :\n   - CPU : 2-4 cores\n   - Vérifier l'accélération 3D\n   - Réseau : NAT ou Bridge selon les besoins\n\n**Bonnes pratiques :**\n- Allouer 50% des ressources max à une VM\n- Réserver de la RAM pour le système hôte\n- Utiliser un disque physique rapide (SSD)",
+          "code": ""
+        },
+        {
+          "title": "Snapshots et Clonage",
+          "content": "**Snapshots** : Sauvegarde du state exact d'une VM à un moment donné.\n- Utile pour tester des changements risqués\n- Créer avant une installation importante\n- Restaurer rapidement si problème\n- Attention : snapshots prennent de l'espace disque\n\n**Clonage** : Créer une copie complète d'une VM.\n- Clonage complet : copie indépendante complète\n- Clonage lié : partage le disque de base, économise l'espace\n- Utile pour créer des environnements de test identiques",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Créer une VM Ubuntu",
+          "difficulty": "Débutant",
+          "duration": "45 min",
+          "statement": "Créez une machine virtuelle VirtualBox avec Ubuntu 22.04 LTS, 2 GB RAM, 20 GB disque, et 2 cores CPU. Installez les Guest Additions.",
+          "hint": "Téléchargez l'ISO Ubuntu, suivez l'assistant de création, installez les Guest Additions depuis le menu Devices.",
+          "solution": "Procédez en 6 étapes : 1. Télécharger Ubuntu ISO 2. Cliquer Nouvelle 3. Allouer RAM et CPU 4. Créer disque 5. Installer Ubuntu 6. Installer Guest Additions"
+        }
+      ],
+      "common_errors": [
+        "Allouer trop de ressources (gèle le système hôte)",
+        "Oublier d'installer les Guest Additions",
+        "Ne pas mettre à jour le système hôte avant d'utiliser la virtualisation"
+      ]
+    },
+    {
+      "title": "Gestion Avancée et Réseaux",
+      "objectives": [
+        "Configurer les réseaux virtuels",
+        "Gérer le stockage et les performances",
+        "Appliquer les meilleures pratiques de sécurité"
+      ],
+      "key_concepts": [
+        "Réseaux NAT, Bridge, Host-only",
+        "DHCP virtuel",
+        "Optimisation des performances",
+        "Sauvegarde de VMs",
+        "Sécurité et isolation"
+      ],
+      "sections": [
+        {
+          "title": "Modes réseaux dans VirtualBox",
+          "content": "**NAT (Network Address Translation)** :\n- VM accède à Internet via l'hôte\n- VM invisible depuis le réseau externe\n- Mode par défaut, simple et sécurisé\n- Limites : pas de connexion VM-à-VM facile\n\n**Bridge** :\n- VM obtient une adresse IP du réseau physique\n- Visible par tous sur le réseau\n- Comme un ordinateur physique\n- Idéal pour serveurs ou tests réseau\n\n**Host-only** :\n- VM parle uniquement à l'hôte\n- Réseau isolé VMs ↔ hôte\n- Aucun accès Internet automatique\n- Sécurité maximale\n\n**Internal** :\n- VMs peuvent communiquer entre elles\n- Aucun accès hôte ou Internet\n- Parfait pour tester des environnements isolés",
+          "code": ""
+        },
+        {
+          "title": "Optimisation des performances",
+          "content": "**CPU et accélération** :\n- Activer VT-x (Intel) ou AMD-V (AMD) dans BIOS\n- Allouer 2-4 cores selon la VM\n- Utiliser le planificateur d'exécution adaptatif\n\n**Mémoire** :\n- Ne pas allouer + de 50% de la RAM hôte\n- Augmenter progressivement si besoin\n- Désactiver la pagination si possible\n\n**Stockage** :\n- Utiliser un SSD pour les VMs critiques\n- Pré-allouer le disque si possible\n- Défragmenter les disques hôte régulièrement\n\n**Démarrage** :\n- Ne pas lancer trop de VMs simultanément\n- Utiliser les snapshots pour les démarrages rapides\n- Placer les VMs sur des disques différents si possible",
+          "code": ""
+        },
+        {
+          "title": "Sauvegarde et Disaster Recovery",
+          "content": "**Stratégies de sauvegarde** :\n1. **Snapshots réguliers** : pour les restaurations rapides\n2. **Export OVA** : sauvegarde complète d'une VM\n3. **Backup du disque virtuel** : copie de fichiers .vdi\n4. **Réplication** : copie vers un autre hyperviseur\n\n**Bonnes pratiques** :\n- Sauvegarder avant les mises à jour majeures\n- Tester les restaurations régulièrement\n- Conserver les backups hors site\n- Documenter la configuration de chaque VM",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Configurer une VM en Bridge",
+          "difficulty": "Intermédiaire",
+          "duration": "20 min",
+          "statement": "Changez le mode réseau d'une VM en Bridge et vérifiez qu'elle peut ping une autre VM sur le réseau physique.",
+          "hint": "Allez dans les paramètres réseau, sélectionnez Bridge, puis testez avec ping.",
+          "solution": "1. VM arrêtée → Paramètres → Réseau → Mode 'Accès par pont' 2. Redémarrer la VM 3. ping autre_machine_sur_reseau"
+        }
+      ],
+      "common_errors": [
+        "Confondre Bridge et Host-only",
+        "Négliger les snapshots avant les changements risqués",
+        "Allouer trop de ressources à une seule VM",
+        "Oublier de sauvegarder avant une expérience"
+      ]
+    }
+  ]
+}

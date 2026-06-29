@@ -1,0 +1,92 @@
+[
+  {
+    "nom": "Python",
+    "source": "manuel",
+    "categorie": "Informatique",
+    "description": "Langage de programmation"
+  },
+  {
+    "nom": "JavaScript",
+    "source": "manuel",
+    "categorie": "Informatique",
+    "description": "Langage de programmation web"
+  },
+  {
+    "nom": "Boulangerie",
+    "source": "manuel",
+    "categorie": "Artisanat",
+    "description": "Fabrication du pain"
+  },
+  {
+    "nom": "Pâtisserie",
+    "source": "manuel",
+    "categorie": "Artisanat",
+    "description": "Création de desserts"
+  },
+  {
+    "nom": "Marketing digital",
+    "source": "manuel",
+    "categorie": "Business",
+    "description": "Marketing sur internet"
+  },
+  {
+    "nom": "Gestion de projet",
+    "source": "manuel",
+    "categorie": "Management",
+    "description": "Méthodes Agile et Scrum"
+  },
+  {
+    "nom": "Coiffure",
+    "source": "manuel",
+    "categorie": "Artisanat",
+    "description": "Techniques de coupe et coloration"
+  },
+  {
+    "nom": "Anglais",
+    "source": "manuel",
+    "categorie": "Langues",
+    "description": "Langue anglaise"
+  },
+  {
+    "nom": "Cybersécurité",
+    "source": "manuel",
+    "categorie": "Informatique",
+    "description": "Protection des systèmes"
+  },
+  {
+    "nom": "Data Science",
+    "source": "manuel",
+    "categorie": "Informatique",
+    "description": "Analyse de données"
+  },
+  {
+    "nom": "UX Design",
+    "source": "manuel",
+    "categorie": "Design",
+    "description": "Expérience utilisateur"
+  },
+  {
+    "nom": "Comptabilité",
+    "source": "manuel",
+    "categorie": "Finance",
+    "description": "Gestion financière"
+  },
+  {
+    "nom": "Ressources humaines",
+    "source": "manuel",
+    "categorie": "Management",
+    "description": "Gestion du personnel"
+  },
+  {
+    "nom": "Machine Learning",
+    "source": "manuel",
+    "categorie": "Informatique",
+    "description": "Intelligence artificielle"
+  },
+  {
+    "nom": "DevOps",
+    "source": "manuel",
+    "categorie": "Informatique",
+    "description": "Développement et ops"
+  }
+]

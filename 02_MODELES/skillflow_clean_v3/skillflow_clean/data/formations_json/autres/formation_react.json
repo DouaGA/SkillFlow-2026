@@ -1,0 +1,100 @@
+{
+  "title": "Formation Formation React",
+  "icon": "🤖",
+  "domain": "Formation IA sur-mesure",
+  "prereqs": "Débutant",
+  "description": "Formation générée en 3 chapitres optimisés pour CPU.",
+  "careers": [
+    "Expert en Formation React"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction",
+      "objectives": [
+        "Comprendre : Introduction",
+        "Maîtriser les enjeux"
+      ],
+      "key_concepts": [
+        "Introduction",
+        "formation react"
+      ],
+      "sections": [
+        {
+          "title": "Cours",
+          "content": "Contenu académique sur Introduction...",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    },
+    {
+      "title": "Concepts de base",
+      "objectives": [
+        "Comprendre : Concepts de base",
+        "Maîtriser les enjeux"
+      ],
+      "key_concepts": [
+        "Concepts de base",
+        "formation react"
+      ],
+      "sections": [
+        {
+          "title": "Cours",
+          "content": "Contenu académique sur Concepts de base...",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    },
+    {
+      "title": "Pratique",
+      "objectives": [
+        "Comprendre : Pratique",
+        "Maîtriser les enjeux"
+      ],
+      "key_concepts": [
+        "Pratique",
+        "formation react"
+      ],
+      "sections": [
+        {
+          "title": "Cours",
+          "content": "Contenu académique sur Pratique...",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    }
+  ],
+  "resources": {
+    "youtube": [
+      [
+        "Nom Chaîne/Vidéo",
+        "URL"
+      ]
+    ],
+    "docs": [
+      [
+        "Nom Site",
+        "URL"
+      ]
+    ],
+    "github": [
+      [
+        "Nom Repo",
+        "URL"
+      ]
+    ],
+    "courses": [
+      [
+        "Plateforme",
+        "URL"
+      ]
+    ]
+  },
+  "quiz": [],
+  "schedule": []
+}

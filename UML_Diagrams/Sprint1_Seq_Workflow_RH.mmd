@@ -1,0 +1,36 @@
+sequenceDiagram
+    autonumber
+    actor RH as Utilisateur (RH / Admin)
+    participant PF as Vue (Portail React)
+    participant PNP as Contrôleur (Service PnPjs)
+    participant SP as Modèle (SharePoint DB)
+
+    Note over RH, SP: 3. Validation Finale par RH
+    RH->>PF: Clique sur l'onglet "Validation des Demandes"
+    PF->>PNP: getDemandesEnAttenteRH()
+    PNP->>SP: GET /Items?$filter=Statut eq 'En attente RH'
+    SP-->>PNP: JSON Array Data
+    PNP-->>PF: Données formatées
+    PF-->>RH: Affiche la table de validation
+    
+    alt budget disponible
+        RH->>PF: Clique sur "Approuver (Allouer budget)"
+        PF->>PNP: updateDemandeFinale(Demande_ID, 'Approuvée')
+        PNP->>SP: PATCH /Demandes_Formation
+        SP-->>PNP: 204 No Content
+        
+        Note over PNP, SP: Trigger: Création de l'inscription
+        PF->>PNP: createInscription(EmployeID, FormationID)
+        PNP->>SP: POST /Inscriptions
+        SP-->>PNP: 201 Created
+        
+        PNP-->>PF: Succès des deux transactions
+        PF-->>RH: Notification "Demande Finalisée avec Succès"
+    else budget insuffisant (rejet)
+        RH->>PF: Clique sur "Refuser"
+        PF->>PNP: updateDemandeFinale(Demande_ID, 'Rejetée')
+        PNP->>SP: PATCH /Demandes_Formation
+        SP-->>PNP: 204 No Content
+        PNP-->>PF: Echec Enregistré
+        PF-->>RH: Notification "Demande refusée pour budget"
+    end

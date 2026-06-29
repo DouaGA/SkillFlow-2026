@@ -1,0 +1,253 @@
+.priorityPanel {
+  width: 320px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+  border-left: 3px solid #667eea;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: -4px 4px 12px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+  max-height: 90vh;
+  overflow-y: auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 3px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: rgba(102, 126, 234, 0.3);
+    border-radius: 3px;
+
+    &:hover {
+      background: rgba(102, 126, 234, 0.5);
+    }
+  }
+}
+
+.roleTag {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid rgba(102, 126, 234, 0.2);
+
+  svg {
+    color: #ff6b6b;
+    animation: pulse 2s infinite;
+  }
+
+  h2 {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #1a1a1a;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.section {
+  margin-bottom: 20px;
+
+  .sectionTitle {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0 0 12px 0;
+    padding: 8px 0;
+  }
+}
+
+.itemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  background: white;
+  border-left: 4px solid #ccc;
+  border-radius: 8px;
+  padding: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateX(4px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+
+  &.status-completed {
+    border-left-color: #51cf66;
+    background: rgba(81, 207, 102, 0.05);
+  }
+
+  &.status-in-progress {
+    border-left-color: #ffd43b;
+    background: rgba(255, 212, 59, 0.05);
+
+    .itemIcon svg {
+      animation: spin 2s linear infinite;
+    }
+  }
+
+  &.status-pending {
+    border-left-color: #ff6b6b;
+    background: rgba(255, 107, 107, 0.05);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.itemHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.itemIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  .iconCompleted {
+    color: #51cf66;
+  }
+
+  .iconProgress {
+    color: #ffd43b;
+  }
+
+  .iconPending {
+    color: #ff6b6b;
+  }
+}
+
+.itemModule {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #667eea;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.itemTitle {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a1a1a;
+  line-height: 1.3;
+}
+
+.itemFooter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  flex-wrap: wrap;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+
+  &.badgeCritical {
+    background: rgba(255, 107, 107, 0.15);
+    color: #d92a2a;
+  }
+
+  &.badgeImportant {
+    background: rgba(255, 159, 64, 0.15);
+    color: #e8590c;
+  }
+
+  &.badgeNormal {
+    background: rgba(255, 212, 59, 0.15);
+    color: #f59f00;
+  }
+}
+
+.status {
+  font-size: 0.75rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  font-size: 0.8rem;
+  color: #999;
+}
+
+/* Responsive */
+@media (max-width: 1400px) {
+  .priorityPanel {
+    width: 280px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .priorityPanel {
+    width: 100%;
+    max-height: none;
+    margin-bottom: 20px;
+    position: relative;
+    top: 0;
+    border-left: 3px solid #667eea;
+    border-top: 3px solid #667eea;
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "titre": "TypeScript — JavaScript Typé pour des Applications Robustes",
+  "description": "Apprenez à utiliser TypeScript pour sécuriser votre code JavaScript. Couvre les types de base, les interfaces, les génériques, les utility types et l'intégration avec React.",
+  "objectifs": [
+    "Comprendre les avantages du typage statique",
+    "Maîtriser les interfaces et les types personnalisés",
+    "Utiliser les Generics pour créer du code réutilisable",
+    "Appliquer les Utility Types (Partial, Pick, Readonly)",
+    "Configurer un projet TypeScript avec tsconfig.json"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 15,
+  "domaine": "tech",
+  "ressources": [
+    {"type": "documentation", "url": "https://www.typescriptlang.org/docs/", "titre": "Documentation officielle TypeScript"},
+    {"type": "livre", "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Programming%20TypeScript.pdf", "titre": "Programming TypeScript (Reference)"}
+  ],
+  "chapitres": [
+    {
+      "titre": "Les Bases du Typage",
+      "description": "Types primitifs et structures simples",
+      "sections": [
+        {
+          "titre": "Pourquoi TypeScript ?",
+          "contenu": "TypeScript est un sur-ensemble typé de JavaScript qui compile en JavaScript simple.\n\nAVANTAGES :\n- Détection d'erreurs à la compilation (avant l'exécution).\n- Auto-complétion et navigation de code améliorées (IntelliSense).\n- Documentation vivante via les types.\n\nTYPES DE BASE :\nlet isDone: boolean = false;\nlet age: number = 25;\nlet firstName: string = \"SkillFlow\";\nlet list: number[] = [1, 2, 3];\nlet tuple: [string, number] = [\"hello\", 10];",
+          "ressources": []
+        },
+        {
+          "titre": "Interfaces et Types Aliases",
+          "contenu": "Les interfaces définissent la forme d'un objet.\n\nEXEMPLE INTERFACE :\ninterface User {\n  id: number;\n  name: string;\n  email?: string; // Optionnel\n  readonly createdAt: Date;\n}\n\nTYPES ALIASES :\ntype ID = string | number; // Union type\ntype Status = \"active\" | \"inactive\" | \"pending\";\n\nINTERFACE vs TYPE :\n- Les interfaces peuvent être fusionnées (augmentation).\n- Les types sont plus flexibles pour les unions et les intersections.",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Concepts Avancés",
+      "description": "Génériques et utilitaires de type",
+      "sections": [
+        {
+          "titre": "Generics",
+          "contenu": "Les génériques permettent de créer des composants qui travaillent avec une variété de types plutôt qu'un seul.\n\nEXEMPLE :\nfunction identity<T>(arg: T): T {\n  return arg;\n}\n\nlet output = identity<string>(\"myString\");\n\ninterface ApiResponse<T> {\n  data: T;\n  status: number;\n  message: string;\n}",
+          "ressources": []
+        },
+        {
+          "titre": "Utility Types",
+          "contenu": "TypeScript fournit des utilitaires pour transformer les types existants.\n\n- Partial<T> : Rend toutes les propriétés de T optionnelles.\n- Required<T> : Rend toutes les propriétés de T obligatoires.\n- Pick<T, K> : Sélectionne un ensemble de propriétés K de T.\n- Omit<T, K> : Supprime un ensemble de propriétés K de T.\n- Readonly<T> : Rend toutes les propriétés de T en lecture seule.",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Comment définir une propriété optionnelle dans une interface ?",
+      "reponses": [
+        {"texte": "Avec un point d interrogation (?) après le nom", "correct": true},
+        {"texte": "Avec le mot-clé optional", "correct": false},
+        {"texte": "En lui donnant la valeur null", "correct": false},
+        {"texte": "On ne peut pas", "correct": false}
+      ],
+      "explication": "Le point d interrogation indique à TypeScript que la propriété n est pas obligatoire pour satisfaire l interface."
+    },
+    {
+      "question": "À quoi servent les génériques (Generics) ?",
+      "reponses": [
+        {"texte": "À créer du code réutilisable qui accepte différents types tout en restant typé", "correct": true},
+        {"texte": "À accélérer la compilation", "correct": false},
+        {"texte": "À transformer le code en Java", "correct": false},
+        {"texte": "À supprimer les erreurs de type", "correct": false}
+      ],
+      "explication": "Les génériques permettent de capturer le type passé en argument pour l utiliser dans le retour ou le corps de la fonction/classe."
+    }
+  ]
+}

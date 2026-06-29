@@ -1,0 +1,355 @@
+.analyticsContainer {
+  animation: fadeIn 0.5s ease-out;
+  padding: 0;
+}
+
+.analyticsHeader {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.headerTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: #1B2559;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.headerSubtitle {
+  margin: 4px 0 0 0;
+  color: #707EAE;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.refreshBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #E0E5F2;
+  color: #1B2559;
+  padding: 10px 20px;
+  border-radius: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: #F4F7FE;
+    border-color: #4318FF;
+    color: #4318FF;
+  }
+}
+
+/* ─── Main Grid ──────────────────────────────────────────────────────────── */
+.analyticsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 24px;
+}
+
+/* ─── Panel Card ─────────────────────────────────────────────────────────── */
+.panel {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 4px 24px rgba(27, 37, 89, 0.07);
+  border: 1px solid #E0E5F2;
+}
+
+.panelHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.panelIconWrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.panelTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 800;
+  color: #1B2559;
+}
+
+.panelSubtitle {
+  margin: 2px 0 0 0;
+  font-size: 12px;
+  color: #A3AED0;
+  font-weight: 500;
+}
+
+/* ─── KPI Summary Row ────────────────────────────────────────────────────── */
+.kpiRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #F4F7FE;
+  border-radius: 14px;
+}
+
+.kpiItem {
+  text-align: center;
+}
+
+.kpiValue {
+  font-size: 22px;
+  font-weight: 900;
+  color: #1B2559;
+  display: block;
+}
+
+.kpiLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: #A3AED0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ─── Funnel Bar ─────────────────────────────────────────────────────────── */
+.funnelList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.funnelStep {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.funnelStepHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.funnelLabel {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1B2559;
+}
+
+.funnelCount {
+  font-size: 13px;
+  font-weight: 700;
+  color: #707EAE;
+}
+
+.funnelTrack {
+  width: 100%;
+  height: 10px;
+  background: #F0F3FF;
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.funnelBar {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── Donut / Gauge ──────────────────────────────────────────────────────── */
+.gaugeWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.donutContainer {
+  position: relative;
+  width: 160px;
+  height: 160px;
+}
+
+.donutSvg {
+  transform: rotate(-90deg);
+}
+
+.donutCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.donutPercent {
+  font-size: 28px;
+  font-weight: 900;
+  color: #1B2559;
+  line-height: 1;
+}
+
+.donutText {
+  font-size: 10px;
+  font-weight: 600;
+  color: #A3AED0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.budgetDetails {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.budgetRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* ─── Domain Bars ────────────────────────────────────────────────────────── */
+.domainList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.domainRow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.domainRowHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.domainName {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1B2559;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 70%;
+}
+
+.domainCount {
+  font-size: 12px;
+  font-weight: 700;
+  color: #707EAE;
+  background: #F4F7FE;
+  padding: 2px 8px;
+  border-radius: 20px;
+}
+
+.domainTrack {
+  width: 100%;
+  height: 8px;
+  background: #F0F3FF;
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.domainBar {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ─── Sessions Status ────────────────────────────────────────────────────── */
+.sessionStatsList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.sessionStatRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 14px;
+  background: #F4F7FE;
+}
+
+.sessionStatDot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.sessionStatName {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 700;
+  color: #1B2559;
+}
+
+.sessionStatBar {
+  flex: 2;
+  height: 8px;
+  background: #E0E5F2;
+  border-radius: 100px;
+  overflow: hidden;
+}
+
+.sessionStatFill {
+  height: 100%;
+  border-radius: 100px;
+  transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sessionStatValue {
+  font-size: 13px;
+  font-weight: 800;
+  color: #1B2559;
+  min-width: 32px;
+  text-align: right;
+}
+
+/* ─── Empty state ────────────────────────────────────────────────────────── */
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 32px;
+  color: #A3AED0;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}

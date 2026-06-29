@@ -1,0 +1,213 @@
+@import './_beeExpertTokens.scss';
+@import './_animations.scss';
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// EMPLOYEE PORTAL — BEEEXPERT MODERN DESIGN (Horizontal Navigation)
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.portalWrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: $bee-bg;
+  font-family: $bee-font;
+  color: $bee-ink-primary;
+  position: relative;
+  overflow-x: hidden;
+}
+
+// ─── NAVIGATION BAR (HORIZONTAL) ───────────────────────────────────────────────
+.navBar {
+  background-color: $bee-white;
+  padding: 0 40px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid $bee-border;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 10px 30px rgba(27, 37, 89, 0.02);
+}
+
+.mainTabs {
+  display: flex;
+  gap: 12px;
+  height: 100%;
+  align-items: center;
+}
+
+.navItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 24px;
+  height: 44px;
+  border-radius: 14px;
+  color: $bee-ink-placeholder;
+  font-weight: 700;
+  font-size: 14px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  white-space: nowrap;
+
+  &:hover {
+    color: $bee-info;
+    background-color: $bee-bg;
+    transform: translateY(-1px);
+  }
+
+  &.active {
+    background-color: $bee-bg;
+    color: $bee-info;
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      bottom: -13px;
+      left: 20%;
+      right: 20%;
+      height: 4px;
+      background-color: $bee-info;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(67, 24, 255, 0.3);
+    }
+  }
+
+  svg {
+    transition: transform 0.2s;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+// ─── CONTENT AREA ─────────────────────────────────────────────────────────────
+.mainArea {
+  flex: 1;
+  padding: 32px 40px;
+  max-width: 1600px;
+  width: 100%;
+  margin: 0 auto;
+  animation: slideInUp 0.5s ease-out;
+}
+
+.tabContent {
+  animation: fadeIn 0.5s ease-out;
+}
+
+// ─── ANIMATIONS ───────────────────────────────────────────────────────────────
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// ─── RESPONSIVE DESIGN ────────────────────────────────────────────────────────
+@media (max-width: 1024px) {
+  .navBar {
+    padding: 0 24px;
+  }
+
+  .mainArea {
+    padding: 24px;
+  }
+
+  .navBar {
+    height: auto;
+    flex-wrap: wrap;
+  }
+
+  .mainTabs {
+    width: 100%;
+    overflow-x: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .navBar {
+    padding: 8px 16px;
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .mainTabs {
+    border-radius: 12px;
+  }
+
+  .navItem {
+    padding: 8px 16px;
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .mainArea {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navBar {
+    padding: 8px 12px;
+    height: auto;
+  }
+
+  .navItem {
+    padding: 8px 12px;
+    font-size: 11px;
+    gap: 6px;
+
+    svg {
+      display: none; // hide icons on mobile
+    }
+  }
+
+  .mainArea {
+    padding: 12px;
+  }
+
+  .mainTabs {
+    gap: 4px;
+  }
+}
+
+// ─── SCROLLBAR STYLING ────────────────────────────────────────────────────────
+.mainArea::-webkit-scrollbar {
+  width: 8px;
+}
+
+.mainArea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.mainArea::-webkit-scrollbar-thumb {
+  background: $bee-border;
+  border-radius: 4px;
+
+  &:hover {
+    background: $bee-border-dark;
+  }
+}

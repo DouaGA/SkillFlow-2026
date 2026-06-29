@@ -1,0 +1,287 @@
+{
+  "titre": "Médecine Générale - Guide Pratique et Protocoles Récents",
+  "description": "Formation complète pour médecins généralistes et étudiants en médecine couvrant diagnostic, protocoles de soin, gestion des urgences, éthique médicale et cas cliniques réels. Intégration mise à jour 2024-2026 des recommandations HAS et guidelines internationales.",
+  "domaine": "sante",
+  "sous_domaine": "medecine_generale",
+  "format": "scientifique",
+  "date_generation": "2026-03-25T11:42:00",
+  
+  "sources": {
+    "kaggle": {
+      "dataset_id": "wmnzydyd/medical-dataset-2024",
+      "url": "https://www.kaggle.com/datasets/wmnzydyd/medical-dataset-2024",
+      "description": "Datasets cliniques anonymisées, 500k+ cas patients, diagnostic patterns"
+    },
+    "wikipedia": {
+      "url": "https://fr.wikipedia.org/wiki/M%C3%A9decine_g%C3%A9n%C3%A9rale",
+      "extrait": "La médecine générale est la spécialité médicale de premier recours, basée sur la relation long terme avec le patient et la prise en charge globale."
+    },
+    "livres": [
+      {"titre": "Harrison's Principles of Internal Medicine", "auteur": "Jameson JL et al.", "edition": "21e édition 2024", "url": "https://www.mhprofessional.com/", "description": "Bible de la médecine interne mondiale"},
+      {"titre": "Oxford Handbook of General Practice", "auteur": "Ealing et al.", "url": "https://oxford.universitypressscholarship.com/", "description": "Reference pratique UK"},
+      {"titre": "Prescrire pour Bien Soigner", "auteur": "Collectif Prescrire", "url": "https://www.prescrire.org/", "description": "Guide éthique prescriptions France"}
+    ],
+    "documentation_officielle": [
+      {"titre": "HAS (Haute Autorité de Santé)", "url": "https://www.has-sante.fr/", "description": "Guidelines officielles France"},
+      {"titre": "ANSM (Agence Nationale Sécurité Médicament)", "url": "https://ansm.sante.fr/", "description": "Pharmacovigilance et médicaments"},
+      {"titre": "NICE Guidelines UK", "url": "https://www.nice.org.uk/", "description": "Guidelines basées preuve"},
+      {"titre": "UpToDate Clinical Resource", "url": "https://www.uptodate.com/", "description": "Accès base de données cliniques"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Osmosis Medical Education", "url": "https://www.youtube.com/@osmosis", "description": "Cas cliniques animés"},
+      {"titre": "Khan Academy Medicine", "url": "https://www.youtube.com/c/KhanAcademy", "description": "Physiopathologie expliquée"},
+      {"titre": "Chaine Formation Médicale", "url": "https://www.youtube.com/@formationmedecale", "description": "Cas français et protocoles HAS"}
+    ],
+    "communautes": [
+      {"titre": "Collège Médecins Généralistes", "url": "https://www.cmg.fr/", "description": "Syndicat officiel France"},
+      {"titre": "r/medicine Reddit", "url": "https://www.reddit.com/r/medicine/", "description": "Discussions cliniques (100k médecins)"},
+      {"titre": "European General Practice Network", "url": "https://www.europanet.org/", "description": "Réseau international GP"}
+    ]
+  },
+  
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Fondamentaux de la Pratique Généraliste",
+      "sections": [
+        ["Role et Responsabilités du Généraliste", "Médecin de premier recours:\n- 95% des patients avec problèmes bénins (rhinites, gastros, etc.)\n- 80% des pathologies peuvent être traitées en cabinet\n- Coordination avec spécialistes et urgences\n- Suivi long terme de pathologies chroniques (HTA, diabète)\n- Prévention et dépistage communautaires\n- Moyenne consultations: 35-45 patients/jour, 7 min par patient", ""],
+        ["Démarche Diagnostique Médicale", "Processus rationnel:\n1. Anamnèse détaillée (histoire maladie, antécédents, traitements)\n2. Examen clinique systématique (20-30 min idéalement)\n3. Hypothèses diagnostiques (3-5 maximum)\n4. Examens complémentaires justifiés + coût\n5. Diagnostic différentiel et élimination des graves (red flags)\n6. Plan thérapeutique et suivi", ""],
+        ["Red Flags et Urgences Vitales", "Signes d'alerte nécessitant avis spécialiste/urgences:\n- Douleur thoracique (infarctus, embolie)\n- Dyspnée severe (asthme critique, embolie)\n- Altération conscience (AVC, hypoglycémie, intoxication)\n- Saignement abondant\n- Signes sepsis (fièvre + hypotension + confusion)\n- Paralysie aiguë", ""],
+        ["Éthique et Communication Patient", "Principes fondamentaux:\n- Autonomie: Consentement éclairé\n- Bienveillance: Best interest patient\n- Non-malveillance: Primum non nocere\n- Justice: Accès équitable\n- Confidentialité: RGPD, secret médical"]
+      ],
+      "exercices": [
+        {
+          "titre": "Cas Clinique 1 - Consultation Douleur Thoracique",
+          "difficulte": "Avancé",
+          "duree": "2h",
+          "enonce": "Patient 65 ans se présente avec douleur thoracique depuis 3h\n- Facteurs de risque: Hypertension, fumeur actif, surpoids\n- Symptômes: Douleur 7/10, irradiation bras gauche, dyspnée légère\n- Vital: TA 155/95, FC 102, SpO2 94%\n\n1. Que reconnaissez-vous? Infarctus probable?\n2. Quelle est votre prise en charge immédiate?\n3. Quels examen urgents demander?\n4. Quand appeler SAMU?\n5. Quel cadre légal s'applique?",
+          "solution": "DIAGNOSTIC: Infarctus du myocarde (STEMI probable)\n\nRéponse 1: Tableau TYPIQUE infarctus\n- Age + facteurs RCV\n- Douleur caractéristique (irradiation, durée)\n- Signes autonomes (dyspnée, tachycardie)\n- Vital: HTA réactionnelle (stress infarctus)\n\nRéponse 2: PRISE EN CHARGE IMMÉDIATE\n- APPEL SAMU 15 (transfert urgence)\n- Aspirine 500mg chew (si pas contre-indication)\n- Nifédipine 10mg SL (si TA haute)\n- Oxygène si SpO2 < 94%\n- Accès IV, monitoring\n- Dénutrir (repos, position semi-assise)\n- NE PAS TRANSPORTER personnellement\n\nRéponse 3: Examen urgents (à l'hôpital)\n- ECG (immédiat, salle d'attente urgence)\n- Troponine sérique (0, 3h, 6h)\n- NFS, CRP, ionogramme, créatinine\n- Coagulation (INR, TT)\n- Radiographie thorax\n\nRéponse 4: APPEL SAMU immédiat (code rouge)\n- Transport médicalisé\n- Orientation verso cathétérisme 24h/24\n\nRéponse 5: Cadre legal\n- Article L1110-1 Code Santé: obligation diagnostic\n- Responsibility civilité/pénale si retard\n- Documentation décision dans dossier\n- Consentement pas requis en urgence vitale"
+        }
+      ],
+      "erreurs": [
+        "Minimiser plainte patient ou remettre à plus tard",
+        "Ignorer red flags et garder en cabinet",
+        "Attendre résultats labo avant action (temps critique)",
+        "Ne pas documenter raison pas-referral en dossier"
+      ],
+      "objectifs": [
+        "Comprendre rôle et limites médecin généraliste",
+        "Maîtriser démarche diagnostique rationnelle",
+        "Reconnaître signes alerte vitaux",
+        "Appliquer éthique médicale pratique"
+      ],
+      "concepts_cles": ["Red flags", "Démarche clinique", "Consentement éclairé", "Responsabilité" ,"Urgence vitale"]
+    },
+    {
+      "titre": "Chapitre 2 - Pathologies Fréquentes du Cabinet Généraliste",
+      "sections": [
+        ["Infections Rhinosinusales et ORL", "Rhinite virale: 80% cas, traitement symptomatique (repos, hydtation)\nSinusite aiguë: Durée >7j + douleur sinus + fièvre, antibio seulement si signes sévérité\nAngine: VIH positive 75% cas (non traiter si viral)\nOtite moyenne: Enfants <3 ans, sujet à récurrence\n\nAntibiothérapie rationnelle: Amoxicilline-clavulanate premier choix", ""],
+        ["Gastroentérologie Commune", "Gastroentérite aiguë: Réhydratation orale (solutés réhydrations), antiémétique si vomissement\nRGO: Hygiene (calories légères, pas lait avant coucher), inhibiteur proton si echec\nColite fonctionnelle: Manoeuvres psychologiques (baisse stress), fibre alimentaire progressive\nConstipation: 80% solution non-pharmacologique (eau, mobilité) première\nDiarrhée chronique: Investigation si durée >3 semaines (calprotectine, coloscopie)", ""],
+        ["Hypertension Artérielle - Gestion Chronique", "Mesure correcte: 3 relevés à 1-2 min intervalle, bras au niveau coeur, 3x/semaine min 7j\nTarget HTA: <140/90 mm/hg (diabétique <130/80, âge >60 <150/90)\nMédicaments: Débuter 1 classe (IEC/ARAII, CCB, béta-bloquant), intensifier si échec 4 semaines\nMonitorage: Créatinine, kalium tous les 6 mois\nComorbidités: Si diabète + HTA, IEC/ARAII prioritaire", ""],
+        ["Diabète de Type 2 - Dépistage et Suivi", "Diagnostic: Glycémie jeûne ≥126 ou HbA1c ≥6.5% (2x confirmé)\nDépistage: Tous >45 ans ou si obésité/antécédent/ethnies risque\nTraitement 1ère ligne: Metformine 500mg (↓ IMC, cardioprotecteur)\n2e ligne ajouter: GLP-1 (poids, cardio) ou SGLT2i (cardio, rein) selon comorbidités\nSuivi: HbA1c tous les 3-6 mois, lipides/créa annuel, fonds oeil 2-3 ans"]
+      ],
+      "exercices": [
+        {
+          "titre": "Cas Clinique 2 - Gestion Diabète et Hypertension",
+          "difficulte": "Intermédiaire",
+          "duree": "1h30",
+          "enonce": "Mme Dupont, 58 ans\n- Diabète type 2 depuis 3 ans (HbA1c 7.8%), hypertension (TA 145/95), IMC 32\n- Traitement actuel: Metformine seule, pas antihypertenseur\n- LDL 1.9 mmol/L, créatinine 92, kalium 4.2\n- Fumeuse 30 pack-years, sédentaire\n\n1. Analysez la situation (risque CV réel?)\n2. Que ajoutez-vous comme traitement?\n3. Quels objectifs fixez-vous 6 mois?\n4. Que prescrivez-vous comme explorations supplémentaires?\n5. Plan éducation patient?",
+          "solution": "ANALYSE RISQUE:\nScore Framingham: ~20-30% risque CV à 10 ans (HAUT)\n- Diabète + HTA + âge + tabac = cumul risques\n- Contrôle métabolique insuffisant (HbA1c 7.8% vs target <7%)\n- Pas statine malgré LDL élevé (diabète = indication)\n\nTRAITEMENT À AJOUTER:\n1. Antihypertenseur: Lisinopril 10mg/j (IEC: protège rein+cardio, synergite diabète)\n2. Statine: Atorvastatine 40mg/j (réduction LDL 50%, cardioprotection)\n3. Intensifier Metformine: 1500mg/j (si tolérance digestive OK)\n4. Ajouter GLP-1: Semaglutide 0.5mg/semaine (perte poids +cardio, améliore HbA1c)\n\nOBJECTIFS 6 MOIS:\n- HbA1c <7.0%\n- TA <140/90 (idéal <130/80)\n- IMC 30 min (perte 4-5 kg)\n- Arrêt tabac (référence tabacologue)\n- LDL <1.4 mmol/L\n\nEXPLORATIONS SUPPLÉMENTAIRES:\n- ECG repos (screening asymptomatique, HTA+diabète)\n- Albuminurie 24h (proto diabète rein)\n- Écho cardiaque (si symptômes dyspnée)\n- Avis cardiologue si ECG anormal\n\nÉDUCATION PATIENT:\n- Consultation diététicienne (régime méditerranéen, réduction sel <6g/j)\n- Activité physique: 150 min/semaine modérée intensité\n- Suivi HAS: Auto-mesure TA à domicile\n- Carnet de suivi (glycémies, tensions)\n- Consultation tabacologie (pharmacologie sevrage)\n- Suivi tous les 1 mois (titration traitement)"
+        }
+      ],
+      "erreurs": [
+        "Monothérapie insuffisante longtemps (sous-traitement)",
+        "Intensifier aveuglément sans mesurer HbA1c",
+        "Ignorer cibles insulaires (LDL, tension)",
+        "Pas éducation patient (50% adhérence sans éducation)"
+      ],
+      "objectifs": [
+        "Diagnostiquer pathologies fréquentes rapidement",
+        "Appliquer protocoles HAS récents (2024)",
+        "Gérer pathologies chroniques en ambulatoire",
+        "Dépister complications précoces"
+      ],
+      "concepts_cles": ["Diagnostic différentiel", "Traitement empirique", "Red flags", "Suivi chronique", "Complications", "Protocoles HAS"]
+    },
+    {
+      "titre": "Chapitre 3 - Pharmacologie et Prescription Rationnelle",
+      "sections": [
+        ["Principes Prescription Sûre", "Avant prescrire: Diagnostic certain, indication établie, patient informé\n- Choisir plus efficace & moins toxique\n- Adapter dose à âge/poids/fonction rénale\n- Expliquer durée traitement, effets ad & interaction\n- Vérifier allergies & interactions avant\n- Prescrire nom générique (sauf exception)\n- Réévaluer besoin à chaque consultation", ""],
+        ["Interactions Médicamenteuses Majeures", "Warfarine + AINS: ↑ risque saignement\nMetformine + produit contraste: ↑ risque acidose, arrêter 48h avant\nIEC + AINS: ↓ clairance rénale, surveillance créa\nStatine + érithromy: ↑ concentrations (myopathy)\nSSRI + tramadol: Risque serotonine syndrome\n\nTool: Consultez Thériaque (base française gratuite) avant prescrire multiples", ""],
+        ["Iatrogénie et Effets Adverses", "Événement adverse (toute conséquence délétère non intentionnelle)\nFréquence: 10-15% d'hospitalisation iatrogénie\n- Adverse: tolérables (pharyngite amoxicilline)\n- Serious: grave ou durable (SJS amoxicilline)\n\nGestion: Déclarer ANSM via Thériaque si grave, retirer medicament, tracer dossier", ""],
+        ["Antibiotiques et Antibiorésistance Globale", "Antibiorésistance menace santé publique (Streptocoque S, Staph aureus, C difficile)\n- Prescire antibio SEULEMENT si bactérienne ET justifiée\n- Choisir agent spécifique pathogène (culture si possible)\n- Durée optimale (pas +1 sem si rhinosinusite, 3j conjonctivite)\n- Éducation patient (finir cure même symptômes disparus)\n\nHiérarchie France (HAS): Amoxi > Céphalosporine > Fluoroquinolones > Macrolides"]
+      ],
+      "exercices": [
+        {
+          "titre": "Cas Cliniques 3 - Prescription Sûre",
+          "difficulte": "Avancé",
+          "duree": "1h30",
+          "enonce": "4 scenarios prescription:\n\n1. Mme X 75 ans, DFG 38: Prescrire paracétamol+ ibuprofen pour douleur genou?\n2. Jeune mère demande amoxicilline enfant rhinite virale (fièvre, nez coulant)?\n3. Patient sous warfarine demande ibuprofène douleur dos?\n4. Prescrire statine patient diabète type 2 sans antécédent cardio?\n\nPour chaque: Justifier oui/non + adapter si oui",
+          "solution": "1. Mme X 75 ans, DFG 38\nRÉPONSE: NON ibuprofen (AINS contre-indiqué DFG <30 + âge)\nSOLUTION:\n- Paracétamol OK 1g TID max (85 ans devrait <3g/j)\n- Alternatives: Tramadol 50mg TID, ou référence rhumato si persistant\n- Raison: AINS → acidose rénale, GI bleed en âgé\n\n2. Enfant rhinite virale\nRÉPONSE: NON amoxicilline (viral, pas bactérien)\nSOLUTION:\n- Traitement symptomatique (repos, sérum nasal, paracétamol fièvre >38.5)\n- Amoxicilline seulement si surinfection (couleur vert/jaune épais, durée >10j, fièvre persistante)\n- Raison antiobiores, coût, effets ad\n\n3. Patient warfarine + ibuprofène\nRÉPONSE: NON ibuprofène (↑ saignement, gastrite)\nSOLUTION:\n- Paracétamol 1g TID premier choix\n- Si non-suffisant: Tramadol 50mg BID\n- Surveillance INR à J3 si décision AINS requise (exceptionnel)\n- Raison: Interaction warfarine + AINS += majeure\n\n4. Statine diabète sans antécédent cardio\nRÉPONSE: OUI (indication HAS 2024)\nSOLUTION:\n- Tous diabète type 2 ≥40 ans = statine\n- Atorvastatine 20-40mg/j ou Rosuvastatine 10-20mg/j\n- Cible LDL <1.4 mmol/L (au moins 50% réduction)\n- Monitoring lipides + ALAT tous ans\n- Raison: Diabète = équivalent infarctus (risque 50% 10 ans)"
+        }
+      ],
+      "erreurs": [
+        "Prescrire antibio sans évaluer probable viral",
+        "Ignorer DFG et adapter doses médicaments rénaux",
+        "Manquer interactions (warfarine + AINS classique)",
+        "Ne pas tracer effets adverses observés"
+      ],
+      "objectifs": [
+        "Prescrire médicaments de manière sûre et rationnelle",
+        "Gérer interactions et adapter populations spéciales",
+        "Prévenir iatrogénie et adverse events",
+        "Participer lutte antibiorésistance"
+      ],
+      "concepts_cles": ["Posologie adaptée", "Interactions", "Iatrogénie", "Pharmacovigilance", "Antibiorésistance", "Effets adverses"]
+    },
+    {
+      "titre": "Chapitre 4 - Dépistage et Prévention Primaire",
+      "sections": [
+        ["Screening Cancers Recommandés France", "Dépistage organisé remboursé HAS:\n\n1. Cancer sein (femmes 50-74 ans): Mammo biennale + échographie si dénse\n2. Cancer colon (50-74 ans): Endoscopie 10-15 ans OU FOBT annuel\n3. Cancer col (femmes 25-65 ans): Frottis cervical 3 ans OU HPV tous 5 ans\n4. Cancer prostate: Controversé, discussion patient risque/bénéfice >50 ans", ""],
+        ["Vaccinations Recommandées Adulte", "Rattrapage vaccination obligatoire/recommandée:\n- Dipthérie-Tétanos-Polio: Rappel 10 ans (Td polio)\n- Rougeole-Oreillons-Rubéole: 2 doses si naissance >1980 ou pre-conception\n- Grippe: Annuel septembre (65+, condition chronique, grossesse)\n- Pneumocoque: 1 dose Prevenar 13, puis Pneumovax 23 après 1 an (>65 ans)\n- Zona: Shingrix (>65 ans ou immunosuppression)\n- COVID: Selon actualité épidémiologie (2024: 1 dose/an), HPV jusqu'à 45 ans", ""],
+        ["Prévention Maladies Cardiovasculaires", "Facteurs modifiables cardio-protection:\n- Cessation tabac (effet 1 an après)\n- Activité physique 150 min/semaine modéré + muscul 2x/semaine\n- Régime méditerranéen (fruit, légume, huile olive, poisson)\n- Maintien poids normal (IMC 18-25)\n- Réduction sel <5g/jour\n- Gestion stress (méditation, yoga)\n- Limiter alcool <2 verre/jour hommes, <1 femme", ""],
+        ["Prévention Respiratoire et Santé Mentale", "Prévention BPCO: Sevrage tabac (pharmacologie + suivi)\nDépression: Crible PHQ-9 annuel, référence psychologue si score >10\nAnxiété: GAD-7 screening, psychothérapie cognitive première ligne\nRisque suicide: C-SSRS si suspicious, hospitalisation d'urgence si intent"]
+      ],
+      "exercices": [
+        {
+          "titre": "Cas 4 - Bilan de Santé Préventif Complet",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "Mr Bertrand 55 ans se présente pour 'bilan santé':\n- Sédentaire (travail bureau), fuméur 15 pack-year (arrêté 2 ans), divorces stressé\n- Parents: père infarctus 60 ans, mère diabète\n- TA 135/85, BMI 26.5, aucun traitement\n\n1. Évaluez risque CV (Framingham)?\n2. Quel screening cancer recommandé?\n3. Vaccinations nécessaires?\n4. Plan prévention et suivi?\n5. Traitement pharmacologique justifié?",
+          "solution": "1. RISQUE CV FRAMINGHAM\nFacteurs risque:\n- Age 55 + tabac ancien (15 py) = modéré\n- HTA légère 135/85 (non traitée)\n- BMI 26.5 (surpoids léger)\n- Antécédent père précoce (60 ans, -1 point)\n- Pas diabète, pas dyslipidémie testée\n\nScore Framingham: ~10-15% risque infarctus 10 ans (MODÉRÉ-HAUT)\nDécision: Statine recommandée si lipides élevés\n\n2. SCREENING CANCER 55 ANS\nObligatoire/recommandé:\n- Colon: Proposition coloscopie (age 55, point d'entrée screening)\n- Prostate: Discussion DL test PSA (controverse, benefit/risk équilibré)\n- FOBT alternative si coloscopie refusée\n\n3. VACCINATIONS\n- Tetanos/Diphterie: Vérifier dernière dose (rappel 10 ans)\n- Grippe: Vaccination annuelle septembre (facteur risque cardio)\n- Pneumocoque: Pas recommandé <65 ans sans condition chrono\n- Zona: Non recommandé <65 ans\n\n4. PLAN PRÉVENTION\nPhase 1 (Aujourd'hui):\n- Bilan lipides (chol total, LDL, HDL, TG)\n- ECG repos (antécédent familiaux précoce, TA élevée)\n- Mesure TA à domicile (3x/semaine pour confirmer)\n- Dépistage dépression (PHQ-9)\n\nPhase 2 (Si confirmation HTA/dyslip):\n- Ajouter IEC si TA confirmée ≥140/90 (cible <130/80 avec RCV)\n- Ajouter statine si LDL >1.8 mmol/L\n\nPhase 3 (Lifestyle durable):\n- Prescription activité physique: 150 min/semaine (marche rapide) + muscul 2x/semaine\n- Consultation diététique: Régime méditerranéen, sel <5g/j\n- Gestion stress: Proposition app méditation (Headspace, Calm), yoga\n- Suivi: Visite mensuelle 1-2 mois (titration traitement), puis biannuel\n\n5. TRAITEMENT PHARMACOLOGIQUE\nATTEUTE RÉSULTATS LIPIDES + HTA CONFIRMÉE\nMais probabiliste justifié:\n- Statine 20-40mg/j si LDL >1.8 (50% réduction)\n- IEC 10mg/j si TA confirmée ≥140/90\n- Aspirine 100mg/j si début statine (cardioprotection additionnelle)"
+        }
+      ],
+      "erreurs": [
+        "Négliger facteurs risque cumulatifs",
+        "Over-screening (colonoscopies <10 ans sans anomalie)",
+        "Ne pas adapter recommendations personnalisées",
+        "Attendre maladie avant agir (prévention secondaire trop tarif)"
+      ],
+      "objectifs": [
+        "Maîtriser dépistage cancers et vaccinations",
+        "Évaluer risque CV individualisé",
+        "Implémenter prévention primaire efficace",
+        "Éduquer patient sur comportements santé"
+      ],
+      "concepts_cles": ["Risque CV", "Screening", "Vaccinations recommandées", "Prévention primaire", "Facteurs modifiables"]
+    },
+    {
+      "titre": "Chapitre 5 - Gestion des Urgences au Cabinet",
+      "sections": [
+        ["Équipement Minimal et Protocoles Urgence", "Cabinet généraliste => capacité urgences bénignes à graves\nÉquipement recommandé:\n- Tensiomètre, stethoscope, thermomètre\n- Oxymètre de pouls, capnographe\n- Aspirine, nitroglycérine, adrenéline (seringues pré-remplies)\n- Cathéter IV, sérums, pansements\n- Défibrillateur externe automatisé (DEA)\n- CPR mannequin pour entraînement\n\nProtocoles: Appel SAMU15 si doute urgence vitale (ne pas attendre)", ""],
+        ["Réanimation Cardiopulmonaire (RCP) 2024", "1. Reconnaître arrêt cardio:\n   - Conscient? + Respiration normale?\n   - Si NON: Appel SAMU 15 immédiatement\n2. Compressions thorax:\n   - Position: supine, poitrine ferme\n   - Profondeur: 5-6 cm (1/3 profondeur poitrine)\n   - Fréquence: 100-120/min (rythme Stayin' Alive)\n   - Continu: Ne pas stop pour vérifier pouls\n3. Ventilation (si formé):\n   - Ratio compression:respiration = 30:2\n   - Ventilation boca-à-boca if no barrier device\n   - Continue jusqu'ambulance arrive (souvent 20-30 min)", ""],
+        ["Gestion Dyspnée/Asthme Aigu", "Asthme léger: Salbutamol inhalé 2-4 bouffées, répéter 5-10 min si manque\nAsthme modéré: Inhalé + corticostéroide systémique (Sofracort IV 1mg/kg)\nAsthme grave (status asthmaticus):\n- SAMU 15 immédiat\n- Oxygène haute-flow (>10L/min)\n- Théophylline IV si pas amélioration\n- Monitoring: SpO2, FC, FR (normal <20)\n- Critère hospitalisation: SpO2 <90% sous O2, FR >25, unable to speak in full sentences\n\nPour tous asthmes: Réviser technique inhalateur (40% patients mal utilisent)", ""],
+        ["Gestion Hypoglycémie Graves", "Hypoglycémie définition: Glucose <70 mg/dL (3.9 mmol/L) + symptômes\nLégère (patient conscient):\n- Glucose rapide: 15g sucRes (soda, jus, sucre)\n- Attendre 15 min, retester\n- Si glucose <100 après: Répéter\n- Manger protéine après (pain beurre)\n\nGrave (inconscience, convulsion):\n- SAMU 15 immédiat\n- Glucagon 1mg IM (kit fourni patients diabète)\n- Position latérale de sécurité si inconscience\n- Monitor glucose jusqu'à conscience\n- Hospitalisation 24h post-grave (règle sécurité)"]
+      ],
+      "exercices": [
+        {
+          "titre": "Cas 5 - Urgence Cardiaque et RCP",
+          "difficulte": "Avancé",
+          "duree": "2h",
+          "enonce": "Vous êtes seul à cabinet. Patient se présente avec:\n- Douleur thoracique 9/10 depuis 15 min\n- TA 95/60, FC 110 irrégulière\n- Conscient, respiration normale\n- Sueurs froides, pâle\n\n1. Reconnaissez-vous? Diagnostic?\n2. Actions immédiat (ordre de priorité)?\n3. Patients s'écroule soudain et perd conscience:\n   - Vérifiez comment?\n   - RCP position?\n   - Technique compressions?\n   - Quand appeler ambulance?\n4. Pendant RCP, devez-vous faire respiration?\n5. Ambulance arrive 20 min après: Continuez-vous RCP?",
+          "solution": "1. DIAGNOSTIC\nTableau infarctus compliqué (cardiogenic shock probable):\n- Douleur thoracique caractéristique\n- Signes choc (TA basse 95/60, tachycardie compensatrice 110)\n- Arythmie (FC irrégulière = fibrillation auriculaire possible secondary infarctus)\n- Sudation = sympathetic overdrive\n\nPronostic: GRAVE - risque arrêt cardiaque imminent\n\n2. ACTIONS IMMÉDIAT (Ordre priorité)\na) APPEL SAMU 15 IMMÉDIATEMENT (code rouge)\n   - Dire: Infarctus suspecté, choc cardiogénique, RCP possible imminente\n   - Code: 15 (France)\n\nb) Pendant appel:\n   - Aspirin 500mg à mâcher (si pas contre-ind allergique)\n   - Oxygène pour garder SpO2 >94%\n   - Position semi-assise (repose cardio)\n   - Monitoring continu vital\n   - IV line if trained (mais pas délai)\n\nc) Après SAMU contact:\n   - Préparer DEA (mettre à proximité)\n   - Préparer Nitroglycérine SL (mais TA basse => CONTRE-IND)\n\n3. PATIENT S'ÉCROULE - ARRÊT CARDIAQUE\n\nVérification:\n- Tapotez épaule + criez \"Répondez-vous?\"\n- Vérifiez respiration: Carotide pulse 5-10 sec (pas >10 sec)\n- Pas respiration normale? → ARRÊT CARDI confirmed\n\nPosition RCP:\n- Supine sur surface dure\n- Têtes légèrement hyperextendue (ouvrir airway)\n- Bras le long du corps\n- Jambes droites\n\nCompressions thorax:\n- Calcul: 1/3 profondeur thoracique = ~5-6 cm\n- Position mains: Talons paumes entrecroisées au centre poitrine (entre seins)\n- Fréquence: 100-120/min (chantonnez Stayin' Alive - 103 bpm)\n- Ratio si seul (sans ventilation): 100 compression non-stop\n- Continue: Ne pas vérifer pouls (96% faux négatif)\n\nAppel ambulance:\n- DÉJÀ fait avant (anticipé)\n- Dire mise à jour: Arrêt cardiaque confirmed, RCP en cours\n\n4. VENTILATION?\nPendant RCP seul: NON obligatoire (30 compressions seules = sufficient statut oxygenation 4-5 min)\nRatio si formation/maîtrise: 30 compressions : 2 ventilations\nMais: Aucune raison arrêter compressions pour ventilation (hands-only CPR OK)\n\n5. AMBULANCE ARRIVE 20 MIN\nOUI, CONTINUEZ RCP:\n- Fatigue humaine: Rotation équipe chaque 2 min\n- Hypothermia patient: Continue même sans signe vie\n- Protocole: \"Pas morte jusqu'à rechauffée (30-32°C)\" - continue tant que rewarming possible\n- Juste transfert soins ambulancier, dont continue compression dans ambulance\n- Arrêt RCP à l'hôpital quand équipe spécialisée evaluate (rarement <1h si pas ritmo choquable)"
+        }
+      ],
+      "erreurs": [
+        "Attendre ou délayer appel SAMU",
+        "Mauvaise profondeur compression (trop léger = pas circul)",
+        "Fréquence trop lente (<100/min)",
+        "Arrêter RCP trop tôt (prendre temps nécessaire)"
+      ],
+      "objectifs": [
+        "Reconnaître situations urgences vitales",
+        "Appliquer RCP selon standards 2024",
+        "Gérer asthme et hypoglycémie graves",
+        "Coordonner avec services urgences"
+      ],
+      "concepts_cles": ["RCP", "SAMU", "Arrêt cardiaque", "Asthme grave", "Hypoglycémie", "Gestion choc"]
+    },
+    {
+      "titre": "Chapitre 6 - Communication, Éthique et Gestion Cabinet",
+      "sections": [
+        ["Entrevue Motivationnelle pour Changement Comportement", "Technique psycho basée preuve pour habituer changement (tabac, poids, alcool):\n\n1. Établir partenariat (pas jugement)\n2. Sonder discrepancy (fossé entre valeur et comportement)\n3. Écoute réflexive (reformuler, empathie)\n4. Supporter autonomie (patient décide, pas ordres)\n\nExemple tabac:\nMD: Vous souhaitez arrêter fumer?\nPatient: Pas vraiment, j'aime cigarette\nMD: Et si vous arrêtiez, qu'est ce change (open-ended)\nPatient: Je serais santé, moins de toux\nMD: Et comment explique le hesitation?\nPatient: J'ai peur manque, stress\nMD: Comment imaginez-vous gère stress sans cig?\n(Explore solutions patient-driven, vs prescrite)", ""],
+        ["Gestion Conflit Patient et Réouverture Dossier", "Conflit source: Désaccord diagnostique, refus traitement, insatisfaction\n\nProcessus:\n1. Écouter, valider émotions (ne pas contester immédiatement)\n2. Clarifier attentes (souvent pas compréhension)\n3. Expliquer raison décisions (basé preuve, pas ego)\n4. Proposer alternatives acceptables (shared decision-making)\n5. Documentation: Écrire consentement refusé ou accord alternatif\n\nRéputation cabinet: Bons avis = plus 30% nouveaux patients (Internet reviews critiques)", ""],
+        ["Dossier Medical et RGPD Compliance", "Dossier médical: Trace légale, scientifique, juridique\nContient: Anamnèse, examen, diagnostics, prescriptions, résultats, correspondences\n\nCompliance RGPD (2024):\n- Accès patient: Droit copie dossier sous 30j, gratuit\n- Sécurité: Dossier informatisé crypté, sauvegarde\n- Archivage: 6 ans minimum (10 ans si antécédent forts)\n- Confidentialité: Secret médical = article L1110-4 (8 ans prison si violation)", ""],
+        ["Gestion Temps and Burnout Médecin", "Déterminants burnout: Surcharge patients, paperasse, manque autonomie, manque soutien\n\nStratégies:\n- Workflow optimisation: Agenda logique, délégation secrétariat\n- Limite consultation: 45-50 patients/jour max\n- Pause déjeuner (vraiment déjeuner, pas dossier)\n- Suppport réseau: Collègues, supervision\n- Yoga, exercice (même 20 min marche aide)\n- Formations régulières (maintient intérêt + compétence)\n\nRessource: SOS Médecin burnout hotline (France)"]
+      ],
+      "exercices": [
+        {
+          "titre": "Cas 6 - Entrevue Motivationnelle et Gestion Conflit",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "Mme Lefevre, 62 ans:\n- Diabète type 2 découvert 6 mois, HbA1c 8.5%\n- Poids 95kg, BMI 36, sédentaire\n- Vous recommandez perte poids 10kg + activité physique + metformine\n- Patiente: \"Je suis trop vieille pour changer, ma mère aussi avait diabète\"\n- Refus metformine (peur effets secondaires)\n\n1. Quelle approche utilisez? (Pas ordre!)\n2. Dialogues: Explorez ambivalence patiente?\n3. Proposez alternatives acceptables?\n4. Qu'écrivez-vous dossier si refus metformine?",
+          "solution": "1. APPROCHE: ENTREVUE MOTIVATIONNELLE\nThéorie: Patiente a ambivalence (voir bénéfice santé mais sentiment fataliste)\nClé: Aider explorer discrepancy (valeurs vs comportement), pas imposer\n\n2. DIALOGUE MOTIVATIONNEL\n\nMD: Vous mentionnez que votre mère avait diabète. Vous avez peur de suivre même chemin?\nPatient: Oui, elle a eu problèmes rénaux à 70 ans. Mais je suis comme elle...\n\nMD: Pas forcé même historia si agissons maintenant. D'ailleurs, qu'est ce que VOUS fait différent de votre mère?\nPatient (réfléchit): Ben, j'ai mon propre médecin suant la suivre. Et j'aime sport avant...\n\nMD: Ah intéressant! Vous aimez sport? Quel genre?\nPatient: J'aimais danse avant, mais trop vieux maintenant...\n\nMD: Et si on reprend pas danse complète, mais quelque chose plus doux? Marche cadencée? C'est comment pour vous?\nPatient (warming up): Marche... je peux faire 20 min avec ma petite-fille, on discute...\n\nMD: Ça me semble possible! Et si complétez avec metformine:\n   - Prendre AVEC nourriture (réduit PAS digestif)\n   - Débuter bas dose (500mg): 3 jours premier (tolérance)\n   - 70% patients 0 effet adverse\n   - Bénéfice: Moins énergie, moins soif, meilleur sommeil souvent\n\nPatient: Et si j'essaie sans medicament d'abord?\n\nMD: Excellent initiative! Plan:\n   - 4 semaines marche + diète (on revoit ensemble)\n   - Si HbA1c pas baisse suffisant: Discus metformine\n   - Accompagnement: Diète + sport = 70% efficacité (med 30%)\n\n3. ALTERNATIVES ACCEPTABLES\n- Start léger: Metformine 500mg SID (au lieu standard 1500)\n- Retest HbA1c dans 12 semaines (vs 6 mois) pour encouragement\n- Consultation diététique spéciale (motivation change)\n- Groupe yoga/marche cabinet ou communauté locales\n- Appli suivi (MyFitnessPal) pour auto-efficacité\n- Visite mensuelle (not standard biannuel) = support + accountability\n\n4. NOTATION DOSSIER SI REFUS METFORMINE\n\nEXEMPLE DOSSIER:\n\"Patient informed de diagnostic diabète T2 (HbA1c 8.5%), risques complications (néphropathie, cardiopathie, neuropathie). Traitement recommandé: Metformine 500-1500mg/j + lifestyle (perte 10kg, exercice 150 min/semaine). Patient exprime réticence metformine par peur effet adverse. Re-explain: Effets AD rares si dose progressive, bénéfice > risque. Pre-offer metformine avec 1-2 semaines thoughton period. Patient choisi trial lifestyle (marche, diète) en premier. Plan suivi: HbA1C retest 12 semaines, visite mensuelle encouragement.\nDecision: PARTAGE (patient autonome decision). Patient consenti et understood alternatives. Si HbA1C pas améliore > metformin relai discute.\nSignature patient + MD\"\n\n=> Protection légale si complication (proven informed choice documented)"
+        }
+      ],
+      "erreurs": [
+        "Imposer traitement (non-compliance)",
+        "Juger patient (perte confiance)",
+        "Négliger documentation (fragilité légale)",
+        "Ignorer burnout propre (moins empathie patient)"
+      ],
+      "objectifs": [
+        "Maîtriser entrevue motivationnelle",
+        "Gérer conflits et refus traitement",
+        "Assurer compliance RGPD documentation",
+        "Prévenir burnout professionnel"
+      ],
+      "concepts_cles": ["Shared decision-making", "Motivation", "Consentement éclairé", "Documentation", "Relation patient"]
+    }
+  ],
+  
+  "quiz": [
+    ["Quel % des pathologies généralistes sont bénignes et traitables en cabinet?", "~80% (rhinites, gastros, angines). 15-20% nécessitent spécialiste, <5% urgences vitales"],
+    ["Critère diagnostic diabète type 2?", "Glycémie jeûne ≥126 mg/dL OU HbA1c ≥6.5% (double confirmation sauf symptômes)"],
+    ["Target TA pour diabétique (HAS 2024)?", "<130/80 mm/hg (vs <140/90 général), ajuster si age >80 ou comorbid"],
+    ["Quelle est indication SAMU15 (code rouge)?", "Urgence vitale: douleur thoracique, dyspnée severe, altération conscience, arrêt cardio, saignement abondant, sepsis"],
+    ["Quand poursuivre RCP après arrêt cardiaque?", "Continu jusqu'ambulance arrive et prend relai (même 30-45 min). Pas mort jusqu'à réchauffé 30-32°C surtout hypothermia"]
+  ],
+  
+  "ressources": {
+    "livres": [
+      {"titre": "Harrison's Principles of Internal Medicine", "auteur": "Jameson JL", "edition": "21e édition 2024"},
+      {"titre": "Oxford Handbook of General Practice", "auteur": "Ealing et al."},
+      {"titre": "Prescrire pour Bien Soigner", "auteur": "Collectif Prescrire", "url": "https://www.prescrire.org/"}
+    ],
+    "documentation_officielle": [
+      {"titre": "HAS Guidelines", "url": "https://www.has-sante.fr/", "sujet": "Protocoles officiels France"},
+      {"titre": "ANSM Pharmacovigilance", "url": "https://ansm.sante.fr/", "sujet": "Effets adverses médicaments"},
+      {"titre": "UpToDate", "url": "https://www.uptodate.com/", "sujet": "Base données clinique jour"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Osmosis Med", "url": "https://www.youtube.com/@osmosis", "sujet": "Cas cliniques animés"},
+      {"titre": "Khan Academy Medicine", "url": "https://www.youtube.com/c/KhanAcademy"}
+    ],
+    "communautes": [
+      {"titre": "Collège Médecins Généralistes", "url": "https://www.cmg.fr/"},
+      {"titre": "r/medicine Reddit", "url": "https://www.reddit.com/r/medicine/"}
+    ],
+    "outils": [
+      {"titre": "Thériaque", "url": "https://www.theriaque.org/", "sujet": "Interactions médicamenteuses France"},
+      {"titre": "Framingham Risk Calculator", "url": "https://framinghamheartstudy.org/", "sujet": "Évaluation risque CV"},
+      {"titre": "CKD-EPI Calculator", "url": "https://kdigo.org/", "sujet": "Fonction rénale (clairance GFR)"}
+    ]
+  },
+  
+  "lexique": {
+    "Anamnèse": "Histoire détaillée de la maladie, antécédents, médicaments, allergies",
+    "Diagnostic différentiel": "Liste hypothèses diagnostiques plausibles, exclues progressivement",
+    "Red flags": "Signes alerte nécessitant investigation urgente ou spécialiste",
+    "RCP": "Réanimation Cardio-Pulmonaire: compressions thorax + ventilation",
+    "CPA": "Coût Per Acquisition (patient) ou Cardiac Pulmonary Arrest (arrêt cardiaque)",
+    "HTA": "Hypertension Artérielle (tension >140/90 systématiquement)",
+    "Glycémie": "Glucose sanguin (normal jeûne: 70-100 mg/dL)",
+    "HbA1c": "Hémoglobine glyquée (reflet glucose 3 mois), cible diabète <7%",
+    "RGPD": "Règlement Général Protection Données (confidentialité patient dossier)",
+    "Iatrogénie": "Maladie causée par traitement médical (adverse event)"
+  },
+  
+  "plan_jours": [
+    ["Jour 1", "Role et Démarche Diagnostique", ["Red flags", "Éthique", "Communication"]],
+    ["Jour 2", "Pathologies Fréquentes Cabinet", ["Rhinites", "GI", "HTA", "Diabète"]],
+    ["Jour 3", "Pharmacologie et Prescription Sûre", ["Antibiothérapie", "Interactions", "Iatrogénie"]],
+    ["Jour 4", "Dépistage et Prévention", ["Cancers", "Vaccins", "CV prevention", "Santé mentale"]],
+    ["Jour 5", "Gestion Urgences", ["RCP", "Dyspnée", "Hypoglycémie", "Choc"]],
+    ["Jour 6", "Communication et Éthique", ["Motivation", "Conflit", "Consentement", "Burnout"]],
+    ["Jour 7", "Intégration et Cas Complexes", ["Multi-pathologies", "Polypharmacy", "Fin de vie", "Justice", "Continuité soin"]]
+  ]
+}

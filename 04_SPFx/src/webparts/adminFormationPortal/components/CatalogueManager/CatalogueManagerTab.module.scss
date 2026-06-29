@@ -1,0 +1,117 @@
+@import '../_beeExpertTokens.scss';
+@import '../../../../shared/styles/animations';
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  margin-bottom: $bee-space-8;
+  animation: fadeUp 0.5s ease-out;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: $bee-space-8;
+  flex-wrap: wrap;
+  gap: $bee-space-4;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: $bee-font-size-2xl;
+  font-weight: $bee-font-weight-bold;
+  color: $bee-text;
+  letter-spacing: -0.03em;
+}
+
+.searchWrapper {
+  position: relative;
+  flex: 1;
+  min-width: 300px;
+  
+  .searchIcon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: $bee-gray-400;
+  }
+
+  .searchInput {
+    width: 100%;
+    padding: 14px 14px 14px 48px;
+    border-radius: $bee-radius-full;
+    border: 1px solid $bee-border;
+    font-size: 14px;
+    font-family: $bee-font;
+    @include transition-premium;
+    background: white;
+
+    &:focus {
+      outline: none;
+      border-color: $bee-gold;
+      box-shadow: 0 0 0 4px rgba($bee-gold, 0.1);
+    }
+  }
+}
+
+.filterChips {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.container {
+  background: $bee-white;
+  border-radius: $bee-radius-lg;
+  border: 1px solid $bee-border;
+  box-shadow: $bee-shadow-sm;
+  overflow-x: auto;
+  animation: fadeUp 0.4s ease backwards;
+}
+
+.chip {
+  padding: 8px 16px;
+  border-radius: $bee-radius-full;
+  border: 1px solid $bee-border;
+  background: white;
+  color: $bee-gray-600;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  @include transition-premium;
+
+  &:hover {
+    border-color: $bee-gold;
+    color: $bee-gold;
+  }
+
+  &.active {
+    background: $bee-gold;
+    border-color: $bee-gold;
+    color: white;
+    box-shadow: 0 4px 12px rgba($bee-gold, 0.2);
+  }
+}
+
+.createBtn {
+  background: $bee-gold;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: $bee-radius-full;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  @include transition-premium;
+  box-shadow: 0 4px 12px rgba($bee-gold, 0.2);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba($bee-gold, 0.3);
+  }
+}

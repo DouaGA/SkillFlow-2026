@@ -1,0 +1,512 @@
+{
+  "titre": "Python - Maîtriser le langage de programmation",
+  "description": "Python est un langage de programmation interprété, multi-paradigme et multiplateformes. Cette formation couvre les bases jusqu'aux concepts avancés.",
+  "domaine": "informatique",
+  "format": "technique",
+  "date_generation": "2026-03-25T13:35:33.370863",
+  "sources": {
+    "kaggle": {
+      "dataset_id": "dataml999/python-course",
+      "url": "https://www.kaggle.com/datasets/dataml999/python-course"
+    },
+    "wikipedia": {
+      "url": "https://fr.wikipedia.org/wiki/Python_(langage)"
+    },
+    "livres": [
+      {
+        "titre": "Python Crash Course",
+        "auteur": "Eric Matthes",
+        "url": "https://nostarch.com/pythoncrashcourse2e"
+      },
+      {
+        "titre": "Fluent Python",
+        "auteur": "Luciano Ramalho",
+        "url": "https://www.oreilly.com/library/view/fluent-python"
+      },
+      {
+        "titre": "Effective Python",
+        "auteur": "Brett Slatkin",
+        "url": "https://effectivepython.com/"
+      }
+    ],
+    "documentation_officielle": [
+      {
+        "titre": "Documentation Python FR",
+        "url": "https://docs.python.org/fr/3/"
+      },
+      {
+        "titre": "PEP 8 - Style Guide",
+        "url": "https://peps.python.org/pep-0008/"
+      },
+      {
+        "titre": "Real Python",
+        "url": "https://realpython.com/"
+      }
+    ],
+    "tutoriels_video": [
+      {
+        "titre": "Graven - Python",
+        "url": "https://www.youtube.com/@Gravenilvectuto"
+      },
+      {
+        "titre": "Docstring",
+        "url": "https://www.youtube.com/@Docstring"
+      },
+      {
+        "titre": "OpenClassrooms",
+        "url": "https://www.youtube.com/@OpenClassrooms"
+      }
+    ],
+    "communautes": [
+      {
+        "titre": "r/Python (Reddit)",
+        "url": "https://www.reddit.com/r/Python/"
+      },
+      {
+        "titre": "Stack Overflow Python",
+        "url": "https://stackoverflow.com/questions/tagged/python"
+      },
+      {
+        "titre": "Python Discord",
+        "url": "https://discord.com/invite/python"
+      }
+    ]
+  },
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Installation et Configuration",
+      "sections": [
+        [
+          "Installation et Configuration",
+          "Présentation des concepts clés de Installation et Configuration.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Installation et Configuration",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Installation et Configuration.",
+          "solution": "Solution détaillée pour Installation et Configuration."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Installation et Configuration",
+        "Pièges courants en Installation et Configuration"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Installation et Configuration",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_1",
+        "concept_application_1",
+        "concept_avance_1"
+      ]
+    },
+    {
+      "titre": "Chapitre 2 - Concepts Fondamentaux",
+      "sections": [
+        [
+          "Concepts Fondamentaux",
+          "Présentation des concepts clés de Concepts Fondamentaux.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 2 - Concepts Fondamentaux",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Concepts Fondamentaux.",
+          "solution": "Solution détaillée pour Concepts Fondamentaux."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Concepts Fondamentaux",
+        "Pièges courants en Concepts Fondamentaux"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Concepts Fondamentaux",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_2",
+        "concept_application_2",
+        "concept_avance_2"
+      ]
+    },
+    {
+      "titre": "Chapitre 3 - Structures de Données",
+      "sections": [
+        [
+          "Structures de Données",
+          "Présentation des concepts clés de Structures de Données.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 3 - Structures de Données",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Structures de Données.",
+          "solution": "Solution détaillée pour Structures de Données."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Structures de Données",
+        "Pièges courants en Structures de Données"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Structures de Données",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_3",
+        "concept_application_3",
+        "concept_avance_3"
+      ]
+    },
+    {
+      "titre": "Chapitre 4 - Programmation Orientée Objet",
+      "sections": [
+        [
+          "Programmation Orientée Objet",
+          "Présentation des concepts clés de Programmation Orientée Objet.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 4 - Programmation Orientée Objet",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Programmation Orientée Objet.",
+          "solution": "Solution détaillée pour Programmation Orientée Objet."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Programmation Orientée Objet",
+        "Pièges courants en Programmation Orientée Objet"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Programmation Orientée Objet",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_4",
+        "concept_application_4",
+        "concept_avance_4"
+      ]
+    },
+    {
+      "titre": "Chapitre 5 - Bonnes Pratiques et Performance",
+      "sections": [
+        [
+          "Bonnes Pratiques et Performance",
+          "Présentation des concepts clés de Bonnes Pratiques et Performance.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 5 - Bonnes Pratiques et Performance",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Bonnes Pratiques et Performance.",
+          "solution": "Solution détaillée pour Bonnes Pratiques et Performance."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Bonnes Pratiques et Performance",
+        "Pièges courants en Bonnes Pratiques et Performance"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Bonnes Pratiques et Performance",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_5",
+        "concept_application_5",
+        "concept_avance_5"
+      ]
+    },
+    {
+      "titre": "Chapitre 6 - Projets Pratiques",
+      "sections": [
+        [
+          "Projets Pratiques",
+          "Présentation des concepts clés de Projets Pratiques.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 6 - Projets Pratiques",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Projets Pratiques.",
+          "solution": "Solution détaillée pour Projets Pratiques."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Projets Pratiques",
+        "Pièges courants en Projets Pratiques"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Projets Pratiques",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_6",
+        "concept_application_6",
+        "concept_avance_6"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Question fondamentale du domaine 1 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 2 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 3 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 4 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 5 ?",
+      "Réponse détaillée et précise."
+    ]
+  ],
+  "ressources": {
+    "livres": [
+      {
+        "titre": "Python Crash Course",
+        "auteur": "Eric Matthes",
+        "url": "https://nostarch.com/pythoncrashcourse2e"
+      },
+      {
+        "titre": "Fluent Python",
+        "auteur": "Luciano Ramalho",
+        "url": "https://www.oreilly.com/library/view/fluent-python"
+      },
+      {
+        "titre": "Effective Python",
+        "auteur": "Brett Slatkin",
+        "url": "https://effectivepython.com/"
+      }
+    ],
+    "tutoriels_video": [
+      {
+        "titre": "Graven - Python",
+        "url": "https://www.youtube.com/@Gravenilvectuto"
+      },
+      {
+        "titre": "Docstring",
+        "url": "https://www.youtube.com/@Docstring"
+      },
+      {
+        "titre": "OpenClassrooms",
+        "url": "https://www.youtube.com/@OpenClassrooms"
+      }
+    ],
+    "communautes": [
+      {
+        "titre": "r/Python (Reddit)",
+        "url": "https://www.reddit.com/r/Python/"
+      },
+      {
+        "titre": "Stack Overflow Python",
+        "url": "https://stackoverflow.com/questions/tagged/python"
+      },
+      {
+        "titre": "Python Discord",
+        "url": "https://discord.com/invite/python"
+      }
+    ],
+    "outils": []
+  },
+  "lexique": {
+    "terme_1": "Définition du terme 1 dans le contexte du domaine.",
+    "terme_2": "Définition du terme 2 dans le contexte du domaine.",
+    "terme_3": "Définition du terme 3 dans le contexte du domaine.",
+    "terme_4": "Définition du terme 4 dans le contexte du domaine.",
+    "terme_5": "Définition du terme 5 dans le contexte du domaine.",
+    "terme_6": "Définition du terme 6 dans le contexte du domaine.",
+    "terme_7": "Définition du terme 7 dans le contexte du domaine.",
+    "terme_8": "Définition du terme 8 dans le contexte du domaine.",
+    "terme_9": "Définition du terme 9 dans le contexte du domaine.",
+    "terme_10": "Définition du terme 10 dans le contexte du domaine."
+  },
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Installation et Configuration",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 2",
+      "Concepts Fondamentaux",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 3",
+      "Structures de Données",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 4",
+      "Programmation Orientée Objet",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 5",
+      "Bonnes Pratiques et Performance",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 6",
+      "Projets Pratiques",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 7",
+      "Débogage et Tests",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ]
+  ]
+}

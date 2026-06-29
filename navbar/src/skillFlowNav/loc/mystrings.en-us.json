@@ -1,0 +1,9 @@
+{
+  "EmployeePortal":"Employee Portal",
+  "ManagerPortal":"Manager Portal",
+  "RHPortal":"HR Portal",
+  "FormateurPortal":"Trainer Portal",
+  "AdminPortal":"Admin Portal",
+  "Profile":"Profile",
+  "Logout":"Logout"
+}

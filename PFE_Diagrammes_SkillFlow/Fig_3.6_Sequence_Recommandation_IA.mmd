@@ -1,0 +1,24 @@
+sequenceDiagram
+    autonumber
+    actor E as Employé
+    participant I as Portail Employé (React)
+    participant S as RecommandationService (TS)
+    participant SP as SharePoint (Profil et Catalogue)
+    participant AI as IA Engine (FastAPI / Python)
+
+    E->>I: Accéder à la page d accueil
+    I->>S: Requête Get Recommandations
+    
+    par Récupération des données
+        S->>SP: Lire profil utilisateur (Compétences actuelles)
+        S->>SP: Lire catalogue des formations disponibles
+    end
+    
+    SP-->>S: Retourne les données brutes (JSON)
+    
+    S->>AI: POST /api/v1/recommend (UserSkills, AllFormations)
+    Note over AI: Calcul de similarité cosinus (Hybrid Filtering)
+    AI-->>S: Retourne le Top 5 des formations recommandées
+    
+    S-->>I: Mapper les résultats
+    I-->>E: Afficher le widget Recommandations pour vous

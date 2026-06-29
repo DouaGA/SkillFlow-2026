@@ -1,0 +1,74 @@
+{
+  "title": "Formation Notebooklm",
+  "icon": "🤖",
+  "domain": "Formation IA sur-mesure",
+  "prereqs": "Débutant",
+  "description": "Formation complète générée chapitre par chapitre pour une densité maximale.",
+  "careers": [
+    "Expert en Notebooklm"
+  ],
+  "chapters": [
+    {
+      "title": "Prérequis (4 lignes)",
+      "objectives": [
+        "Comprendre en profondeur : Prérequis (4 lignes)",
+        "Maîtriser les enjeux de notebooklm"
+      ],
+      "key_concepts": [
+        "Prérequis (4 lignes)",
+        "notebooklm"
+      ],
+      "sections": [
+        {
+          "title": "Cours Magistral",
+          "content": "NOTEBOOKLM - LECTURES AUDIO\n1. Introduction à NotebookLM\n- Présentation des principaux outils de lecture/écriture numérique\n- Explication du fonctionnement d'un lecteur de notes électronique\n- Exemple de lecture de quelques pages de textes courants\n\n2. Prérequis\n- Conditions préalables pour utiliser NotebookLM\n- Importance de la qualité de l'écouteur\n- Utilisation de la clé \"Note\" pour créer un nouveau fichier\n\n3. Lecture de textes courants\n- Exemples de lecture de textes courants\n- Analyse des caractéristiques linguistiques et sémantiques des textes\n- Exercices de compréhension\n\n4. Lecture de documents PDF\n- Exemple de lecture d'un document PDF\n- Analyse des caractéristiques graphiques et textuelles\n- Exercice de compréhension\n\n5. Formation aux logiciels de lecture/écriture numérique\n- Introduction à LibreOffice Writer\n- Exemple de lecture d'une page de texte avec cette application\n- Exercice de compréhension\n\n6. Conclusion\n- Finalisation de la note\n- Recommandations pour les prochains essais\n\nFormation aux logiciels de lecture/écriture numérique:\nLibreOffice Writer est un logiciel gratuit qui permet de créer et de lire des documents en ligne ou enregistrés. Il offre une interface intuitive et simple à utiliser. Les utilisateurs peuvent également écrire leurs notes en libreoffice writer afin que cela puisse être utilisé comme lecteur audio.",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    },
+    {
+      "title": "Leçon 1 (10 lignes)",
+      "objectives": [
+        "Comprendre en profondeur : Leçon 1 (10 lignes)",
+        "Maîtriser les enjeux de notebooklm"
+      ],
+      "key_concepts": [
+        "Leçon 1 (10 lignes)",
+        "notebooklm"
+      ],
+      "sections": [
+        {
+          "title": "Cours Magistral",
+          "content": "Leçon 1 (10 lignes)\n- Pourquoi est-ce que nous utilisons des notebooks?\n- Comment fonctionnent les moteurs de recherche?\n- Quels sont les principaux types de moteurs de recherche utilisés par les entreprises?\n- Que sont les différents types d'algorithmes utilisés pour classer les résultats?\n- Quelles sont les principales méthodes utilisées pour optimiser les pages web?\n- Quel est le rôle du code HTML dans la mise en forme des pages web?\n- Quelle est la structure de données qui permet de rendre les pages web efficaces?\n- Quelles sont les différentes technologies utilisées pour créer des applications Web?\n- Quelles sont les différences entre les technologies Web et les technologies de base?\n- Quelles sont les technologies de production Web?\n- Quelles sont les technologies de développement Web?\n- Quels sont les outils de développement Web disponibles pour les débutants?\n- Quelles sont les meilleures pratiques pour la conception de sites Web?\n- Quelles sont les meilleures pratiques pour la gestion des ressources Web?\n- Quelles sont les meilleures pratiques pour la sécurité Web?\n- Quelles sont les meilleures pratiques pour la performance Web?\n- Quelles sont les meilleures pratiques pour la réutilisation des ressources Web?\n- Quelles sont les meilleures pratiques pour la maintenance et la continuité de service Web?",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    },
+    {
+      "title": "",
+      "objectives": [
+        "Comprendre en profondeur : ",
+        "Maîtriser les enjeux de notebooklm"
+      ],
+      "key_concepts": [
+        "",
+        "notebooklm"
+      ],
+      "sections": [
+        {
+          "title": "Cours Magistral",
+          "content": "Créer un logiciel informatique à partir d'un modèle de données\n\n1. Introduction aux concepts fondamentaux du développement de logiciels informatiques (LISP)\n- L’environnement de développement LISP\n- Les langages de programmation\n- Le concept de fonction\n- La notion de type\n- Les structures de données\n\n2. Mise en place d’une base de données\n- Les bases de données relationnelles\n- Les bases de données NoSQL\n- Les bases de données graphiques\n\n3. Conception d’un système informatique\n- Le schéma de conception\n- Les principes de conception\n- Les étapes de conception\n- Les élaborations de code source\n\n4. Génération de code source\n- Les compilateurs\n- Les générateurs de code\n- Les compilateurs adaptés à différentes technologies\n- Les outils de génération automatique\n\n5. Préparation des données pour la création d’un système informatique\n- Les bases de données\n- Les fichiers CSV\n- Les formats de données\n- Les formats de fichier\n\n6. Implémentation de la logique de traitement\n- Les fonctions\n- Les procédures\n- Les modules\n- Les bibliothèques\n- Les liens avec les autres composants\n\n7. Tests de validation\n- Les tests unitaires\n- Les tests de sécurité\n- Les tests de performance\n\n8. Utilisation de l’application\n- Les paramètres de configuration\n- Les options de ligne de commande\n- Les commandes de gestion de l’application\n- Les opérations courantes\n- Les modes d’utilisation\n\n9. Maintenance et mise à jour\n- Les modifications apportées à l’application\n- Les modifications apportées aux fichiers sources\n- Les modifications apportées aux configurations\n- Les mises à jour de l’application\n\n10. Exemples pratiques\n- Une application simple\n- Une application complexe\n- Une application web\n\n11. Conclusion\n- Les avantages de la création d’un système informatique\n- Les difficultés à prendre en charge\n- Les outils disponibles pour aider à créer des systèmes informatiques\n\nVous pouvez utiliser cette leçon comme une introduction ou comme une présentation complète de la construction d’un logiciel informatique.",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    }
+  ],
+  "quiz": [],
+  "schedule": []
+}

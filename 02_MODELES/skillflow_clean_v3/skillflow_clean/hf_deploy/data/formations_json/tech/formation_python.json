@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925482",
+    "cle": "python",
+    "nb_sources": 6,
+    "nb_chapitres": 6,
+    "nb_sections": 18,
+    "nb_quiz": 15,
+    "sources_noms": [
+      "Python.org",
+      "Real Python",
+      "W3Schools",
+      "Coursera",
+      "GeeksforGeeks",
+      "Stack Overflow"
+    ]
+  },
+  "sujet": "Python — Programmation Complète",
+  "domaine": "tech",
+  "niveau": "débutant à avancé",
+  "description": "Python est un langage de programmation interprété, orienté objet et à typage dynamique. Créé par Guido van Rossum en 1991, il est devenu le langage le plus populaire au monde grâce à sa syntaxe claire, sa vaste bibliothèque standard et son écosystème riche. Python est utilisé en développement web (Django, Flask), en data science (Pandas, NumPy), en intelligence artificielle (TensorFlow, PyTorch), en automatisation et en DevOps.",
+  "urls_sources": [
+    "https://docs.python.org/3/tutorial/",
+    "https://realpython.com/",
+    "https://www.w3schools.com/python/",
+    "https://www.coursera.org/specializations/python",
+    "https://www.geeksforgeeks.org/python-programming-language/",
+    "https://stackoverflow.com/questions/tagged/python"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux de Python : Variables, Types et Opérateurs",
+      "introduction": "Python utilise un typage dynamique fort. Les variables sont créées par affectation sans déclaration de type explicite. Python supporte les types primitifs (int, float, str, bool) et les structures de données complexes (list, dict, tuple, set). La gestion mémoire est automatique via le ramasse-miettes (garbage collector) avec comptage de références.",
+      "sections": [
+        {
+          "titre": "Variables et Typage Dynamique",
+          "contenu": "En Python, une variable est un nom qui référence un objet en mémoire. Contrairement à C ou Java, il n'est pas nécessaire de déclarer le type :\n\n```python\n# Typage dynamique\nnom = \"Alice\"          # str\nage = 25               # int\ntaille = 1.72          # float\nest_etudiant = True    # bool\n\n# Vérification de type\nprint(type(nom))       # <class 'str'>\nprint(isinstance(age, int))  # True\n\n# Conversion de types (casting)\nprix_str = \"42.5\"\nprix_float = float(prix_str)  # 42.5\nprix_int = int(prix_float)    # 42\n```\n\nPython utilise le comptage de références pour la gestion mémoire. Chaque objet possède un compteur qui s'incrémente quand une variable le référence et se décrémente quand la référence est supprimée. Quand le compteur atteint zéro, la mémoire est libérée automatiquement.",
+          "points_cles": [
+            "Python utilise le typage dynamique : le type est déterminé à l'exécution, pas à la compilation",
+            "Les variables sont des références vers des objets, pas des conteneurs de valeurs",
+            "La fonction type() retourne le type d'un objet, isinstance() vérifie l'appartenance à un type",
+            "Le casting (conversion de type) se fait avec int(), float(), str(), bool()"
+          ],
+          "source": "Python.org — Documentation officielle",
+          "exemple": "# Démonstration du typage dynamique\nx = 10        # x référence un int\nx = 'hello'   # x référence maintenant un str\nx = [1, 2, 3] # x référence maintenant une list"
+        },
+        {
+          "titre": "Types Numériques et Opérateurs",
+          "contenu": "Python supporte trois types numériques : int (précision arbitraire), float (double précision IEEE 754) et complex :\n\n```python\n# Opérateurs arithmétiques\na, b = 17, 5\nprint(a + b)   # 22  — Addition\nprint(a - b)   # 12  — Soustraction\nprint(a * b)   # 85  — Multiplication\nprint(a / b)   # 3.4 — Division réelle\nprint(a // b)  # 3   — Division entière\nprint(a % b)   # 2   — Modulo (reste)\nprint(a ** b)  # 1419857 — Puissance\n\n# Opérateurs de comparaison\nprint(a > b)   # True\nprint(a == b)  # False\nprint(a != b)  # True\n\n# Opérateurs logiques\nx = True\ny = False\nprint(x and y)  # False\nprint(x or y)   # True\nprint(not x)     # False\n\n# Précision arbitraire des int\ngrand_nombre = 10 ** 100  # Pas de dépassement !\n```\n\nContrairement à C/Java, les entiers Python n'ont pas de limite de taille. Python gère automatiquement l'allocation mémoire pour les grands nombres.",
+          "points_cles": [
+            "Les entiers Python ont une précision arbitraire (pas de overflow comme en C/Java)",
+            "La division / retourne toujours un float, // retourne la division entière",
+            "Les opérateurs logiques sont 'and', 'or', 'not' (pas &&, ||, ! comme en C)",
+            "L'opérateur ** calcule la puissance (2**10 = 1024)"
+          ],
+          "source": "Python.org — Types numériques",
+          "exemple": "# Calcul de la factorielle avec précision arbitraire\nimport math\nprint(math.factorial(100))  # 93326215443944152681699238856266700490715968264381621468592963895217599993229915608941463976156518286253697920827223758251185210916864000000000000000000000000"
+        },
+        {
+          "titre": "Chaînes de Caractères et Formatage",
+          "contenu": "Les chaînes Python sont des séquences immuables de caractères Unicode. Python 3 utilise UTF-8 par défaut :\n\n```python\n# Création de chaînes\nnom = 'Alice'\nmessage = \"Bonjour le monde\"\nmulti_ligne = '''Ceci est\nun texte\nsur plusieurs lignes'''\n\n# Méthodes principales\nprint(nom.upper())      # 'ALICE'\nprint(nom.lower())      # 'alice'\nprint(message.split())  # ['Bonjour', 'le', 'monde']\nprint(' - '.join(['a', 'b', 'c']))  # 'a - b - c'\nprint(message.replace('monde', 'Python'))  # 'Bonjour le Python'\n\n# F-strings (Python 3.6+) — méthode recommandée\nage = 25\nprint(f\"{nom} a {age} ans\")  # 'Alice a 25 ans'\nprint(f\"Pi = {3.14159:.2f}\")  # 'Pi = 3.14'\n\n# Slicing\ntexte = 'Python'\nprint(texte[0:3])   # 'Pyt'\nprint(texte[-3:])   # 'hon'\nprint(texte[::-1])  # 'nohtyP' (inverse)\n```",
+          "points_cles": [
+            "Les chaînes sont immuables : chaque modification crée une nouvelle chaîne",
+            "Les f-strings (f'...') sont la méthode de formatage recommandée depuis Python 3.6",
+            "Le slicing [start:stop:step] fonctionne sur toutes les séquences",
+            "Les chaînes supportent l'encodage Unicode nativement en Python 3"
+          ],
+          "source": "Real Python — String Formatting",
+          "exemple": "# Validation d'email simple\nemail = 'user@example.com'\nis_valid = '@' in email and '.' in email.split('@')[1]\nprint(f'{email} est valide: {is_valid}')  # True"
+        }
+      ],
+      "exercice": {
+        "titre": "Calculatrice de Statistiques",
+        "difficulte": "Débutant",
+        "duree": "30 min",
+        "enonce": "Créez un programme Python qui :\n1. Demande à l'utilisateur d'entrer une liste de nombres séparés par des virgules\n2. Calcule la moyenne, la médiane, le minimum et le maximum\n3. Affiche les résultats formatés avec 2 décimales\n\nExemple d'exécution :\n```\nEntrez des nombres : 12, 45, 67, 23, 89, 34\nMoyenne : 45.00\nMédiane : 39.50\nMin : 12\nMax : 89\n```",
+        "solution": "# Solution complète\ndef calculer_stats(nombres):\n    n = len(nombres)\n    moyenne = sum(nombres) / n\n    \n    # Calcul de la médiane\n    tri = sorted(nombres)\n    if n % 2 == 0:\n        mediane = (tri[n//2 - 1] + tri[n//2]) / 2\n    else:\n        mediane = tri[n//2]\n    \n    return {\n        'moyenne': moyenne,\n        'mediane': mediane,\n        'min': min(nombres),\n        'max': max(nombres)\n    }\n\n# Programme principal\nentree = input('Entrez des nombres séparés par des virgules : ')\nnombres = [float(x.strip()) for x in entree.split(',')]\nstats = calculer_stats(nombres)\n\nprint(f\"Moyenne : {stats['moyenne']:.2f}\")\nprint(f\"Médiane : {stats['mediane']:.2f}\")\nprint(f\"Min : {stats['min']}\")\nprint(f\"Max : {stats['max']}\")",
+        "criteres": [
+          "✓ Parsing correct des entrées utilisateur",
+          "✓ Calcul de médiane correct (cas pair et impair)",
+          "✓ Formatage des résultats avec f-strings",
+          "✓ Gestion de la conversion str → float"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quel est le résultat de `type(3.14)` en Python ?",
+          "options": [
+            "<class 'int'>",
+            "<class 'float'>",
+            "<class 'decimal'>",
+            "<class 'number'>"
+          ],
+          "reponse": "<class 'float'>",
+          "explication": "En Python, 3.14 est un littéral flottant (float). Les nombres avec un point décimal sont automatiquement de type float, qui utilise la représentation IEEE 754 double précision."
+        },
+        {
+          "question": "Que retourne `17 // 5` en Python ?",
+          "options": [
+            "3.4",
+            "3",
+            "4",
+            "2"
+          ],
+          "reponse": "3",
+          "explication": "L'opérateur // effectue la division entière (floor division). Il retourne la partie entière du quotient, arrondi vers le bas. 17 / 5 = 3.4, donc 17 // 5 = 3."
+        },
+        {
+          "question": "Les chaînes Python sont-elles mutables ou immuables ?",
+          "options": [
+            "Mutables",
+            "Immuables",
+            "Dépend du contenu",
+            "Dépend de la version"
+          ],
+          "reponse": "Immuables",
+          "explication": "Les chaînes Python sont immuables (immutable). Toute opération qui semble modifier une chaîne crée en réalité un nouvel objet str en mémoire."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Structures de Données : Listes, Dictionnaires, Tuples et Sets",
+      "introduction": "Python fournit quatre structures de données fondamentales, chacune optimisée pour des cas d'usage spécifiques : les listes (séquences mutables ordonnées), les dictionnaires (tables de hachage clé-valeur), les tuples (séquences immuables) et les sets (ensembles sans doublons).",
+      "sections": [
+        {
+          "titre": "Listes et Compréhensions de Listes",
+          "contenu": "Les listes sont les structures les plus utilisées en Python. Elles sont mutables, ordonnées et acceptent des éléments de types différents :\n\n```python\n# Création et manipulation\nfruits = ['pomme', 'banane', 'cerise']\nfruits.append('orange')     # Ajout en fin\nfruits.insert(1, 'kiwi')    # Insertion à l'index 1\nfruits.remove('banane')     # Suppression par valeur\ndernier = fruits.pop()      # Retrait du dernier élément\n\n# Compréhensions de listes — syntaxe puissante\ncarres = [x**2 for x in range(10)]  # [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]\npairs = [x for x in range(20) if x % 2 == 0]  # Filtrage\nmatrice = [[i*j for j in range(3)] for i in range(3)]  # Liste 2D\n\n# Slicing avancé\nnombres = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\nprint(nombres[2:7])    # [2, 3, 4, 5, 6]\nprint(nombres[::2])    # [0, 2, 4, 6, 8] — pas de 2\nprint(nombres[::-1])   # [9, 8, 7, ..., 0] — inverse\n```\n\nComplexité temporelle : append() est O(1) amorti, insert(0) est O(n), recherche par index est O(1), recherche par valeur est O(n).",
+          "points_cles": [
+            "Les listes sont mutables et ordonnées, acceptent les doublons",
+            "Les compréhensions de listes sont plus rapides et lisibles que les boucles for classiques",
+            "Le slicing crée une nouvelle liste (copie superficielle)",
+            "append() est O(1) amorti, insert(0) est O(n) — préférer collections.deque pour les insertions en tête"
+          ],
+          "source": "Python.org — Data Structures",
+          "exemple": "# Filtrer et transformer une liste d'étudiants\netudiants = [('Alice', 85), ('Bob', 92), ('Charlie', 67), ('Diana', 95)]\nreussis = [nom for nom, note in etudiants if note >= 70]\nprint(reussis)  # ['Alice', 'Bob', 'Diana']"
+        },
+        {
+          "titre": "Dictionnaires et Opérations Avancées",
+          "contenu": "Les dictionnaires sont des tables de hachage implémentant le mapping clé → valeur. Depuis Python 3.7, ils préservent l'ordre d'insertion :\n\n```python\n# Création\netudiant = {\n    'nom': 'Alice',\n    'age': 22,\n    'notes': [15, 18, 12, 16],\n    'actif': True\n}\n\n# Accès sécurisé\nprint(etudiant.get('email', 'non renseigné'))  # 'non renseigné'\n\n# Itération\nfor cle, valeur in etudiant.items():\n    print(f\"{cle}: {valeur}\")\n\n# Compréhension de dictionnaire\ncarres = {x: x**2 for x in range(6)}\n# {0: 0, 1: 1, 2: 4, 3: 9, 4: 16, 5: 25}\n\n# Fusion (Python 3.9+)\ndefauts = {'theme': 'clair', 'langue': 'fr'}\nuser_prefs = {'theme': 'sombre'}\nconfig = defauts | user_prefs  # {'theme': 'sombre', 'langue': 'fr'}\n\n# defaultdict pour comptage\nfrom collections import defaultdict\ncompteur = defaultdict(int)\nfor mot in 'hello world hello python'.split():\n    compteur[mot] += 1\n# {'hello': 2, 'world': 1, 'python': 1}\n```",
+          "points_cles": [
+            "Les dictionnaires préservent l'ordre d'insertion depuis Python 3.7+",
+            "Utiliser .get(key, default) pour éviter les KeyError",
+            "L'opérateur | fusionne deux dictionnaires (Python 3.9+)",
+            "defaultdict simplifie le comptage et le regroupement"
+          ],
+          "source": "Real Python — Dictionaries",
+          "exemple": "# Compter la fréquence des mots dans un texte\nfrom collections import Counter\ntexte = 'le chat mange le poisson et le chat dort'\nfreq = Counter(texte.split())\nprint(freq.most_common(3))  # [('le', 3), ('chat', 2), ('mange', 1)]"
+        },
+        {
+          "titre": "Tuples et Sets",
+          "contenu": "Les tuples sont des séquences immuables, souvent utilisés pour des données fixes. Les sets sont des collections non ordonnées sans doublons :\n\n```python\n# Tuples — immuables\ncoordonnees = (48.8566, 2.3522)  # Paris\nr, g, b = 255, 128, 0  # Unpacking\n\n# Named tuples pour plus de lisibilité\nfrom collections import namedtuple\nPoint = namedtuple('Point', ['x', 'y'])\np = Point(3, 4)\nprint(p.x, p.y)  # 3 4\n\n# Sets — pas de doublons\nensemble = {1, 2, 3, 4, 5}\nautres = {4, 5, 6, 7, 8}\n\nprint(ensemble & autres)  # {4, 5} — Intersection\nprint(ensemble | autres)  # {1, 2, 3, 4, 5, 6, 7, 8} — Union\nprint(ensemble - autres)  # {1, 2, 3} — Différence\nprint(ensemble ^ autres)  # {1, 2, 3, 6, 7, 8} — Diff. symétrique\n\n# Dédoublonnage rapide\nliste_avec_doublons = [1, 2, 2, 3, 3, 3, 4]\nuniques = list(set(liste_avec_doublons))  # [1, 2, 3, 4]\n```",
+          "points_cles": [
+            "Les tuples sont immuables et donc hashables (utilisables comme clés de dictionnaire)",
+            "Les named tuples ajoutent de la lisibilité sans overhead significatif",
+            "Les sets supportent les opérations ensemblistes (union, intersection, différence)",
+            "Convertir en set est le moyen le plus rapide de supprimer les doublons O(n)"
+          ],
+          "source": "Python.org — Sets et Tuples",
+          "exemple": "# Trouver les éléments communs entre deux listes\nclasse_a = ['Alice', 'Bob', 'Charlie', 'Diana']\nclasse_b = ['Charlie', 'Eve', 'Alice', 'Frank']\ncommuns = set(classe_a) & set(classe_b)\nprint(communs)  # {'Alice', 'Charlie'}"
+        }
+      ],
+      "exercice": {
+        "titre": "Gestionnaire de Contacts",
+        "difficulte": "Intermédiaire",
+        "duree": "45 min",
+        "enonce": "Créez un gestionnaire de contacts en Python utilisant un dictionnaire de dictionnaires :\n1. Fonction ajouter_contact(nom, email, telephone)\n2. Fonction rechercher(terme) qui cherche dans nom et email\n3. Fonction supprimer(nom)\n4. Fonction afficher_tous() formaté en tableau\n5. Détection des doublons par email",
+        "solution": "contacts = {}\n\ndef ajouter_contact(nom, email, telephone):\n    # Vérifier doublon email\n    for c in contacts.values():\n        if c['email'] == email:\n            return f'Erreur: email {email} déjà utilisé'\n    contacts[nom] = {'email': email, 'telephone': telephone}\n    return f'Contact {nom} ajouté'\n\ndef rechercher(terme):\n    terme = terme.lower()\n    return {\n        nom: info for nom, info in contacts.items()\n        if terme in nom.lower() or terme in info['email'].lower()\n    }\n\ndef supprimer(nom):\n    return contacts.pop(nom, None) is not None\n\ndef afficher_tous():\n    print(f\"{'Nom':<20} {'Email':<30} {'Téléphone':<15}\")\n    print('-' * 65)\n    for nom, info in sorted(contacts.items()):\n        print(f\"{nom:<20} {info['email']:<30} {info['telephone']:<15}\")\n\n# Test\najouter_contact('Alice Dupont', 'alice@mail.com', '0612345678')\najouter_contact('Bob Martin', 'bob@mail.com', '0698765432')\nafficher_tous()\nprint(rechercher('alice'))",
+        "criteres": [
+          "✓ Détection des doublons par email fonctionnelle",
+          "✓ Recherche insensible à la casse",
+          "✓ Affichage formaté en colonnes alignées",
+          "✓ Gestion des cas limites (contact inexistant)"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quelle est la différence principale entre une liste et un tuple ?",
+          "options": [
+            "Le tuple est plus rapide",
+            "La liste est immuable",
+            "Le tuple est immuable",
+            "Pas de différence"
+          ],
+          "reponse": "Le tuple est immuable",
+          "explication": "Un tuple ne peut pas être modifié après sa création (on ne peut pas ajouter, supprimer ou modifier ses éléments). Une liste est mutable. Les tuples sont légèrement plus rapides et peuvent servir de clés de dictionnaire."
+        },
+        {
+          "question": "Comment supprimer les doublons d'une liste Python de la façon la plus efficace ?",
+          "options": [
+            "Boucle for avec if",
+            "list(set(ma_liste))",
+            "ma_liste.unique()",
+            "ma_liste.distinct()"
+          ],
+          "reponse": "list(set(ma_liste))",
+          "explication": "Convertir en set supprime automatiquement les doublons en O(n). Cependant, cela ne préserve pas l'ordre. Pour garder l'ordre (Python 3.7+) : list(dict.fromkeys(ma_liste))."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titre": "Fonctions, Décorateurs et Programmation Fonctionnelle",
+      "introduction": "Les fonctions sont des blocs de code réutilisables. Python supporte les fonctions de première classe (passables en argument), les closures, les décorateurs et les outils de programmation fonctionnelle comme map, filter et functools.",
+      "sections": [
+        {
+          "titre": "Fonctions : Paramètres, Args et Kwargs",
+          "contenu": "Python offre une grande flexibilité pour les paramètres de fonctions :\n\n```python\n# Paramètres par défaut\ndef saluer(nom, message='Bonjour'):\n    return f'{message}, {nom} !'\n\n# *args — nombre variable d'arguments positionnels\ndef somme(*args):\n    return sum(args)\n\nprint(somme(1, 2, 3, 4))  # 10\n\n# **kwargs — arguments nommés variables\ndef creer_profil(**kwargs):\n    return {k: v for k, v in kwargs.items()}\n\nprofil = creer_profil(nom='Alice', age=25, ville='Paris')\n\n# Combinaison complète\ndef fonction_flexible(obligatoire, *args, option=True, **kwargs):\n    print(f'Obligatoire: {obligatoire}')\n    print(f'Args: {args}')\n    print(f'Option: {option}')\n    print(f'Kwargs: {kwargs}')\n\n# Annotations de type (Python 3.5+)\ndef calculer_moyenne(notes: list[float]) -> float:\n    return sum(notes) / len(notes)\n```",
+          "points_cles": [
+            "*args capture les arguments positionnels en tuple, **kwargs en dictionnaire",
+            "L'ordre des paramètres est : positionnels, *args, nommés avec défaut, **kwargs",
+            "Les annotations de type ne sont PAS enforçées à l'exécution, elles sont informatives",
+            "Les valeurs par défaut mutables (list, dict) sont partagées entre appels — piège classique !"
+          ],
+          "source": "Python.org — Tutorial Functions",
+          "exemple": "# Piège classique : défaut mutable\ndef mauvais(liste=[]):\n    liste.append(1)\n    return liste\n\nprint(mauvais())  # [1]\nprint(mauvais())  # [1, 1] ← Même liste !\n\n# Solution :\ndef bon(liste=None):\n    if liste is None:\n        liste = []\n    liste.append(1)\n    return liste"
+        },
+        {
+          "titre": "Décorateurs et Closures",
+          "contenu": "Les décorateurs sont des fonctions qui modifient le comportement d'autres fonctions. Ils utilisent le pattern des closures :\n\n```python\nimport time\nimport functools\n\n# Décorateur de mesure de performance\ndef timer(func):\n    @functools.wraps(func)\n    def wrapper(*args, **kwargs):\n        start = time.perf_counter()\n        result = func(*args, **kwargs)\n        elapsed = time.perf_counter() - start\n        print(f'{func.__name__} a pris {elapsed:.4f}s')\n        return result\n    return wrapper\n\n@timer\ndef traitement_lourd(n):\n    return sum(i**2 for i in range(n))\n\nresultat = traitement_lourd(1_000_000)\n# traitement_lourd a pris 0.1234s\n\n# Décorateur avec paramètres\ndef repeter(fois):\n    def decorateur(func):\n        @functools.wraps(func)\n        def wrapper(*args, **kwargs):\n            for _ in range(fois):\n                result = func(*args, **kwargs)\n            return result\n        return wrapper\n    return decorateur\n\n@repeter(3)\ndef dire_bonjour(nom):\n    print(f'Bonjour {nom}')\n```",
+          "points_cles": [
+            "Un décorateur est une fonction qui prend une fonction et retourne une fonction modifiée",
+            "Toujours utiliser @functools.wraps pour préserver __name__ et __doc__",
+            "Les décorateurs avec paramètres nécessitent trois niveaux d'imbrication",
+            "Python inclut des décorateurs built-in : @property, @staticmethod, @classmethod"
+          ],
+          "source": "Real Python — Decorators",
+          "exemple": "# Décorateur de cache (memoization)\nfrom functools import lru_cache\n\n@lru_cache(maxsize=128)\ndef fibonacci(n):\n    if n < 2:\n        return n\n    return fibonacci(n-1) + fibonacci(n-2)\n\nprint(fibonacci(100))  # Instantané grâce au cache"
+        },
+        {
+          "titre": "Programmation Fonctionnelle : Lambda, Map, Filter",
+          "contenu": "Python supporte les paradigmes de programmation fonctionnelle avec les fonctions lambda et les fonctions d'ordre supérieur :\n\n```python\n# Lambda — fonction anonyme sur une ligne\ncarre = lambda x: x ** 2\nprint(carre(5))  # 25\n\n# map() — appliquer une fonction à chaque élément\nnombres = [1, 2, 3, 4, 5]\ncarres = list(map(lambda x: x**2, nombres))  # [1, 4, 9, 16, 25]\n\n# filter() — filtrer selon une condition\npairs = list(filter(lambda x: x % 2 == 0, nombres))  # [2, 4]\n\n# reduce() — accumulation\nfrom functools import reduce\nproduit = reduce(lambda a, b: a * b, nombres)  # 120\n\n# sorted() avec clé personnalisée\netudiants = [('Alice', 85), ('Bob', 92), ('Charlie', 67)]\npar_note = sorted(etudiants, key=lambda x: x[1], reverse=True)\n# [('Bob', 92), ('Alice', 85), ('Charlie', 67)]\n\n# Préférer les compréhensions aux map/filter\ncarres = [x**2 for x in nombres]         # Plus lisible que map\npairs = [x for x in nombres if x % 2 == 0]  # Plus lisible que filter\n```",
+          "points_cles": [
+            "Les lambdas sont limitées à une seule expression, pas de statements",
+            "Les compréhensions de listes sont généralement préférées à map/filter en Python",
+            "reduce() n'est plus un built-in, il faut l'importer de functools",
+            "sorted() accepte une clé pour personnaliser le tri"
+          ],
+          "source": "Python.org — Functional Programming",
+          "exemple": "# Pipeline de transformation de données\ndata = ['  Alice ', 'BOB  ', '  charlie']\nresult = list(map(str.strip, map(str.title, data)))\nprint(result)  # ['Alice', 'Bob', 'Charlie']"
+        }
+      ],
+      "exercice": {
+        "titre": "Décorateur de Validation d'Arguments",
+        "difficulte": "Avancé",
+        "duree": "40 min",
+        "enonce": "Créez un décorateur `@valider_types` qui vérifie automatiquement les types des arguments basé sur les annotations :\n```python\n@valider_types\ndef addition(a: int, b: int) -> int:\n    return a + b\n\naddition(3, 5)     # OK → 8\naddition('3', 5)   # Lève TypeError\n```",
+        "solution": "import functools\nimport inspect\n\ndef valider_types(func):\n    @functools.wraps(func)\n    def wrapper(*args, **kwargs):\n        sig = inspect.signature(func)\n        params = list(sig.parameters.values())\n        \n        # Vérifier les args positionnels\n        for i, arg in enumerate(args):\n            if i < len(params):\n                expected = params[i].annotation\n                if expected != inspect.Parameter.empty:\n                    if not isinstance(arg, expected):\n                        raise TypeError(\n                            f\"Argument '{params[i].name}': \"\n                            f\"attendu {expected.__name__}, \"\n                            f\"reçu {type(arg).__name__}\"\n                        )\n        \n        # Vérifier les kwargs\n        for name, value in kwargs.items():\n            param = sig.parameters.get(name)\n            if param and param.annotation != inspect.Parameter.empty:\n                if not isinstance(value, param.annotation):\n                    raise TypeError(\n                        f\"Argument '{name}': \"\n                        f\"attendu {param.annotation.__name__}, \"\n                        f\"reçu {type(value).__name__}\"\n                    )\n        \n        return func(*args, **kwargs)\n    return wrapper",
+        "criteres": [
+          "✓ Vérifie les types args positionnels et kwargs",
+          "✓ Lève TypeError avec message descriptif",
+          "✓ Ignore les paramètres sans annotation",
+          "✓ Utilise @functools.wraps correctement"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Que fait `@functools.wraps(func)` dans un décorateur ?",
+          "options": [
+            "Exécute la fonction",
+            "Préserve les métadonnées de la fonction originale",
+            "Rend la fonction plus rapide",
+            "Cache les résultats"
+          ],
+          "reponse": "Préserve les métadonnées de la fonction originale",
+          "explication": "@functools.wraps copie __name__, __doc__, __dict__ et d'autres attributs de la fonction originale vers la fonction wrapper, ce qui est important pour la documentation et le debugging."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titre": "Programmation Orientée Objet (POO)",
+      "introduction": "Python est un langage multi-paradigme qui supporte pleinement la POO avec classes, héritage, polymorphisme, encapsulation et classes abstraites. La POO en Python est flexible grâce aux propriétés, aux méthodes spéciales (dunder) et au protocole MRO pour l'héritage multiple.",
+      "sections": [
+        {
+          "titre": "Classes, Objets et Méthodes Spéciales",
+          "contenu": "Les classes Python utilisent la convention de nommage PascalCase et supportent les méthodes spéciales (dunder methods) :\n\n```python\nclass CompteBancaire:\n    # Variable de classe (partagée)\n    taux_interet = 0.02\n    \n    def __init__(self, titulaire: str, solde: float = 0):\n        self.titulaire = titulaire\n        self._solde = solde  # Convention : attribut protégé\n        self._historique = []\n    \n    @property\n    def solde(self):\n        return self._solde\n    \n    def deposer(self, montant: float):\n        if montant <= 0:\n            raise ValueError('Le montant doit être positif')\n        self._solde += montant\n        self._historique.append(f'+{montant}€')\n    \n    def retirer(self, montant: float):\n        if montant > self._solde:\n            raise ValueError('Solde insuffisant')\n        self._solde -= montant\n        self._historique.append(f'-{montant}€')\n    \n    def __str__(self):\n        return f'Compte de {self.titulaire}: {self._solde:.2f}€'\n    \n    def __repr__(self):\n        return f'CompteBancaire({self.titulaire!r}, {self._solde})'\n    \n    def __len__(self):\n        return len(self._historique)\n\ncompte = CompteBancaire('Alice', 1000)\ncompte.deposer(500)\ncompte.retirer(200)\nprint(compte)  # Compte de Alice: 1300.00€\nprint(len(compte))  # 2 opérations\n```",
+          "points_cles": [
+            "__init__ est le constructeur, __str__ est pour print(), __repr__ est pour le debugging",
+            "@property permet de créer des attributs calculés avec getter/setter",
+            "Convention Python : _attribut = protégé, __attribut = name mangling",
+            "Python n'a pas de vrai privé, c'est une convention de nommage"
+          ],
+          "source": "Python.org — Classes",
+          "exemple": "# Utilisation de __repr__ pour debugging\ncompte = CompteBancaire('Bob', 500)\nprint(repr(compte))  # CompteBancaire('Bob', 500)"
+        },
+        {
+          "titre": "Héritage et Polymorphisme",
+          "contenu": "Python supporte l'héritage simple et multiple, avec le MRO (Method Resolution Order) basé sur l'algorithme C3 :\n\n```python\nfrom abc import ABC, abstractmethod\n\n# Classe abstraite\nclass Forme(ABC):\n    @abstractmethod\n    def aire(self) -> float:\n        pass\n    \n    @abstractmethod\n    def perimetre(self) -> float:\n        pass\n    \n    def description(self):\n        return f'{self.__class__.__name__}: aire={self.aire():.2f}, périmètre={self.perimetre():.2f}'\n\nclass Rectangle(Forme):\n    def __init__(self, largeur, hauteur):\n        self.largeur = largeur\n        self.hauteur = hauteur\n    \n    def aire(self):\n        return self.largeur * self.hauteur\n    \n    def perimetre(self):\n        return 2 * (self.largeur + self.hauteur)\n\nclass Cercle(Forme):\n    def __init__(self, rayon):\n        self.rayon = rayon\n    \n    def aire(self):\n        import math\n        return math.pi * self.rayon ** 2\n    \n    def perimetre(self):\n        import math\n        return 2 * math.pi * self.rayon\n\n# Polymorphisme\nformes = [Rectangle(5, 3), Cercle(4)]\nfor forme in formes:\n    print(forme.description())\n```",
+          "points_cles": [
+            "ABC (Abstract Base Class) force l'implémentation des méthodes abstraites",
+            "Le polymorphisme permet de traiter des objets de types différents de façon uniforme",
+            "super() appelle la méthode de la classe parente selon le MRO",
+            "Python utilise le duck typing : 'if it quacks like a duck...'"
+          ],
+          "source": "Real Python — OOP",
+          "exemple": "# Duck typing en action\ndef calculer_aire_totale(formes):\n    return sum(f.aire() for f in formes)  # Fonctionne tant que .aire() existe"
+        }
+      ],
+      "exercice": {
+        "titre": "Système de Gestion de Bibliothèque",
+        "difficulte": "Intermédiaire",
+        "duree": "50 min",
+        "enonce": "Créez un système de bibliothèque avec :\n- Classe `Livre` (titre, auteur, isbn, disponible)\n- Classe `Membre` (nom, id, livres_empruntes)\n- Classe `Bibliotheque` (catalogue, membres)\n  - emprunter(membre_id, isbn)\n  - retourner(membre_id, isbn)\n  - rechercher(terme) → liste de livres\n  - rapport() → statistiques",
+        "solution": "class Livre:\n    def __init__(self, titre, auteur, isbn):\n        self.titre = titre\n        self.auteur = auteur\n        self.isbn = isbn\n        self.disponible = True\n    \n    def __str__(self):\n        status = '✓ Disponible' if self.disponible else '✗ Emprunté'\n        return f'{self.titre} par {self.auteur} [{status}]'\n\nclass Membre:\n    def __init__(self, nom, membre_id):\n        self.nom = nom\n        self.id = membre_id\n        self.livres_empruntes = []\n\nclass Bibliotheque:\n    def __init__(self):\n        self.catalogue = {}\n        self.membres = {}\n    \n    def ajouter_livre(self, livre):\n        self.catalogue[livre.isbn] = livre\n    \n    def inscrire_membre(self, membre):\n        self.membres[membre.id] = membre\n    \n    def emprunter(self, membre_id, isbn):\n        membre = self.membres.get(membre_id)\n        livre = self.catalogue.get(isbn)\n        if not membre: return 'Membre inconnu'\n        if not livre: return 'Livre inconnu'\n        if not livre.disponible: return 'Livre indisponible'\n        if len(membre.livres_empruntes) >= 3: return 'Limite atteinte'\n        livre.disponible = False\n        membre.livres_empruntes.append(isbn)\n        return f'{membre.nom} a emprunté \"{livre.titre}\"'\n    \n    def retourner(self, membre_id, isbn):\n        membre = self.membres.get(membre_id)\n        livre = self.catalogue.get(isbn)\n        if isbn in membre.livres_empruntes:\n            membre.livres_empruntes.remove(isbn)\n            livre.disponible = True\n            return f'{membre.nom} a retourné \"{livre.titre}\"'\n        return 'Ce livre n\\'a pas été emprunté'\n    \n    def rechercher(self, terme):\n        terme = terme.lower()\n        return [l for l in self.catalogue.values()\n                if terme in l.titre.lower() or terme in l.auteur.lower()]\n    \n    def rapport(self):\n        total = len(self.catalogue)\n        dispo = sum(1 for l in self.catalogue.values() if l.disponible)\n        return f'Livres: {total}, Disponibles: {dispo}, Empruntés: {total-dispo}'",
+        "criteres": [
+          "✓ Encapsulation correcte des données",
+          "✓ Validation des opérations (disponibilité, limite d'emprunts)",
+          "✓ Recherche insensible à la casse",
+          "✓ Méthodes __str__ et rapport()"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quel est le rôle de la méthode __init__ en Python ?",
+          "options": [
+            "Créer la classe",
+            "Initialiser l'instance",
+            "Détruire l'objet",
+            "Cloner l'objet"
+          ],
+          "reponse": "Initialiser l'instance",
+          "explication": "__init__ est appelé automatiquement après la création de l'objet (par __new__). Il initialise les attributs de l'instance. Ce n'est pas techniquement un constructeur mais un initialiseur."
+        },
+        {
+          "question": "Que signifie le 'duck typing' en Python ?",
+          "options": [
+            "Typage statique strict",
+            "Si ça ressemble à un canard et fait coin-coin, c'est un canard",
+            "Conversion automatique de types",
+            "Typage basé sur les classes"
+          ],
+          "reponse": "Si ça ressemble à un canard et fait coin-coin, c'est un canard",
+          "explication": "Le duck typing signifie que Python se soucie du comportement (méthodes/attributs) d'un objet, pas de son type spécifique. Si un objet a une méthode .aire(), on peut l'utiliser comme une Forme, même s'il n'hérite pas de Forme."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titre": "Gestion des Fichiers, Exceptions et Modules",
+      "introduction": "La gestion des fichiers, des erreurs et l'organisation en modules sont essentielles pour écrire du code Python robuste et maintenable en production.",
+      "sections": [
+        {
+          "titre": "Lecture/Écriture de Fichiers",
+          "contenu": "Python fournit des fonctions built-in pour manipuler les fichiers, avec le gestionnaire de contexte `with` qui garantit la fermeture :\n\n```python\n# Écriture\nwith open('donnees.txt', 'w', encoding='utf-8') as f:\n    f.write('Ligne 1\\n')\n    f.write('Ligne 2\\n')\n\n# Lecture complète\nwith open('donnees.txt', 'r', encoding='utf-8') as f:\n    contenu = f.read()\n\n# Lecture ligne par ligne (efficace en mémoire)\nwith open('gros_fichier.txt', 'r') as f:\n    for ligne in f:  # Itérateur, ne charge pas tout en mémoire\n        print(ligne.strip())\n\n# JSON\nimport json\ndonnees = {'nom': 'Alice', 'notes': [15, 18, 12]}\n\nwith open('etudiant.json', 'w', encoding='utf-8') as f:\n    json.dump(donnees, f, ensure_ascii=False, indent=2)\n\nwith open('etudiant.json', 'r', encoding='utf-8') as f:\n    charge = json.load(f)\n\n# CSV avec le module csv\nimport csv\nwith open('notes.csv', 'w', newline='', encoding='utf-8') as f:\n    writer = csv.writer(f)\n    writer.writerow(['Nom', 'Note', 'Mention'])\n    writer.writerow(['Alice', 18, 'TB'])\n```",
+          "points_cles": [
+            "Toujours utiliser `with` pour la gestion de fichiers (fermeture automatique garantie)",
+            "Spécifier encoding='utf-8' pour éviter les problèmes d'encodage",
+            "Itérer sur un fichier avec `for line in f` ne charge pas tout en mémoire",
+            "json.dump() écrit dans un fichier, json.dumps() retourne une chaîne"
+          ],
+          "source": "Python.org — File I/O",
+          "exemple": "# Pathlib — gestion moderne des chemins\nfrom pathlib import Path\n\nfichier = Path('data') / 'resultats.json'\nfichier.parent.mkdir(parents=True, exist_ok=True)\nfichier.write_text(json.dumps(data), encoding='utf-8')"
+        },
+        {
+          "titre": "Exceptions et Gestion d'Erreurs",
+          "contenu": "Python utilise un système d'exceptions hiérarchique pour la gestion des erreurs :\n\n```python\n# Try/except complet\ntry:\n    resultat = 10 / 0\nexcept ZeroDivisionError as e:\n    print(f'Division par zéro: {e}')\nexcept (TypeError, ValueError) as e:\n    print(f'Erreur de type/valeur: {e}')\nexcept Exception as e:\n    print(f'Erreur inattendue: {e}')\nelse:\n    print('Pas d\\'erreur')  # Exécuté si pas d'exception\nfinally:\n    print('Toujours exécuté')  # Nettoyage\n\n# Exceptions personnalisées\nclass SoldeInsuffisant(Exception):\n    def __init__(self, solde, montant):\n        self.solde = solde\n        self.montant = montant\n        super().__init__(f'Solde {solde}€ insuffisant pour {montant}€')\n\ndef retirer(solde, montant):\n    if montant > solde:\n        raise SoldeInsuffisant(solde, montant)\n    return solde - montant\n\ntry:\n    retirer(100, 150)\nexcept SoldeInsuffisant as e:\n    print(e)  # Solde 100€ insuffisant pour 150€\n```",
+          "points_cles": [
+            "else s'exécute si aucune exception n'est levée, finally s'exécute toujours",
+            "Créer des exceptions personnalisées pour les erreurs métier spécifiques",
+            "Ne jamais utiliser except sans type (bare except) sauf pour du logging",
+            "raise sans argument dans un except re-lève l'exception originale"
+          ],
+          "source": "Python.org — Errors and Exceptions",
+          "exemple": "# Context manager personnalisé pour logging\nimport logging\n\nclass LogOnError:\n    def __enter__(self):\n        return self\n    def __exit__(self, exc_type, exc_val, exc_tb):\n        if exc_type:\n            logging.error(f'{exc_type.__name__}: {exc_val}')\n        return False  # Ne pas supprimer l'exception"
+        }
+      ],
+      "exercice": {
+        "titre": "Analyseur de Logs",
+        "difficulte": "Intermédiaire",
+        "duree": "45 min",
+        "enonce": "Créez un analyseur de fichier de logs qui :\n1. Lit un fichier de logs ligne par ligne\n2. Parse chaque ligne (date, niveau, message)\n3. Compte les erreurs par type (ERROR, WARNING, INFO)\n4. Génère un rapport JSON avec les statistiques\n5. Gère les fichiers manquants et les lignes malformées",
+        "solution": "import json\nfrom collections import Counter\nfrom datetime import datetime\n\ndef analyser_logs(fichier_path):\n    stats = Counter()\n    erreurs = []\n    lignes_invalides = 0\n    \n    try:\n        with open(fichier_path, 'r', encoding='utf-8') as f:\n            for num, ligne in enumerate(f, 1):\n                ligne = ligne.strip()\n                if not ligne:\n                    continue\n                try:\n                    # Format attendu: [2024-01-15 10:30:00] ERROR: message\n                    parts = ligne.split('] ', 1)\n                    date_str = parts[0].strip('[')\n                    niveau, message = parts[1].split(': ', 1)\n                    stats[niveau] += 1\n                    if niveau == 'ERROR':\n                        erreurs.append({'ligne': num, 'message': message})\n                except (ValueError, IndexError):\n                    lignes_invalides += 1\n    except FileNotFoundError:\n        return {'erreur': f'Fichier non trouvé: {fichier_path}'}\n    \n    rapport = {\n        'fichier': fichier_path,\n        'total_lignes': sum(stats.values()) + lignes_invalides,\n        'statistiques': dict(stats),\n        'erreurs_critiques': erreurs[:10],\n        'lignes_invalides': lignes_invalides,\n        'analyse_date': datetime.now().isoformat()\n    }\n    \n    with open('rapport_logs.json', 'w', encoding='utf-8') as f:\n        json.dump(rapport, f, ensure_ascii=False, indent=2)\n    \n    return rapport",
+        "criteres": [
+          "✓ Gestion de FileNotFoundError",
+          "✓ Parsing robuste avec gestion des lignes invalides",
+          "✓ Comptage correct par niveau de log",
+          "✓ Export JSON du rapport"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quelle est la différence entre `json.dump()` et `json.dumps()` ?",
+          "options": [
+            "Aucune différence",
+            "dump() écrit dans un fichier, dumps() retourne une string",
+            "dumps() est plus rapide",
+            "dump() gère l'Unicode"
+          ],
+          "reponse": "dump() écrit dans un fichier, dumps() retourne une string",
+          "explication": "json.dump(data, file) écrit directement dans un objet fichier. json.dumps(data) (s pour 'string') sérialise en chaîne de caractères et la retourne."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "titre": "Bibliothèques Essentielles et Projets Pratiques",
+      "introduction": "L'écosystème Python dispose de bibliothèques puissantes pour la manipulation de données, le web scraping, les requêtes HTTP et l'automatisation. Ce chapitre couvre les bibliothèques les plus utilisées dans l'industrie.",
+      "sections": [
+        {
+          "titre": "Requests, BeautifulSoup et APIs REST",
+          "contenu": "```python\nimport requests\nfrom bs4 import BeautifulSoup\n\n# Requêtes HTTP simples\nresponse = requests.get('https://api.github.com/users/python')\nif response.status_code == 200:\n    data = response.json()\n    print(f\"Repos: {data['public_repos']}\")\n\n# POST avec données JSON\npayload = {'titre': 'Nouveau post', 'contenu': 'Hello'}\nresponse = requests.post('https://api.example.com/posts', json=payload)\n\n# Web scraping avec BeautifulSoup\nhtml = '<html><body><h1>Titre</h1><p class=\"intro\">Intro</p></body></html>'\nsoup = BeautifulSoup(html, 'html.parser')\ntitre = soup.find('h1').text  # 'Titre'\nintro = soup.find('p', class_='intro').text  # 'Intro'\n\n# Sessions pour les cookies/auth\nwith requests.Session() as session:\n    session.headers.update({'Authorization': 'Bearer TOKEN'})\n    r = session.get('https://api.example.com/protected')\n```",
+          "points_cles": [
+            "requests simplifie les appels HTTP par rapport à urllib",
+            "response.json() parse automatiquement les réponses JSON",
+            "BeautifulSoup parse le HTML/XML pour l'extraction de données",
+            "Utiliser Session() pour réutiliser les connexions et tokens"
+          ],
+          "source": "Requests Documentation",
+          "exemple": "# Appel API météo\nurl = 'https://api.open-meteo.com/v1/forecast'\nparams = {'latitude': 48.86, 'longitude': 2.35, 'current_weather': True}\nmeteo = requests.get(url, params=params).json()\nprint(f\"Paris: {meteo['current_weather']['temperature']}°C\")"
+        },
+        {
+          "titre": "Pandas pour la Manipulation de Données",
+          "contenu": "```python\nimport pandas as pd\n\n# Création de DataFrame\netudiants = pd.DataFrame({\n    'nom': ['Alice', 'Bob', 'Charlie', 'Diana'],\n    'age': [22, 25, 23, 21],\n    'note': [18, 15, 12, 19],\n    'ville': ['Paris', 'Lyon', 'Paris', 'Marseille']\n})\n\n# Statistiques descriptives\nprint(etudiants.describe())\nprint(etudiants['note'].mean())    # 16.0\nprint(etudiants['note'].median())  # 16.5\n\n# Filtrage\nparis = etudiants[etudiants['ville'] == 'Paris']\nbons = etudiants[etudiants['note'] >= 15]\n\n# Groupby — agrégation\npar_ville = etudiants.groupby('ville').agg({\n    'note': ['mean', 'max'],\n    'age': 'mean'\n})\n\n# Lecture/écriture CSV\ndf = pd.read_csv('data.csv', encoding='utf-8')\ndf.to_csv('output.csv', index=False)\n\n# Lecture Excel\ndf = pd.read_excel('rapport.xlsx', sheet_name='Résultats')\n```",
+          "points_cles": [
+            "DataFrame est le type principal de Pandas (tableau 2D avec colonnes nommées)",
+            "Le filtrage booléen df[condition] crée un nouveau DataFrame",
+            "groupby() permet l'agrégation SQL-like en Python",
+            "Pandas lit CSV, Excel, JSON, SQL, Parquet et plus"
+          ],
+          "source": "Pandas Documentation",
+          "exemple": "# Analyse rapide d'un fichier CSV\nimport pandas as pd\ndf = pd.read_csv('ventes.csv')\nprint(df.groupby('produit')['montant'].sum().sort_values(ascending=False))"
+        }
+      ],
+      "exercice": {
+        "titre": "Dashboard de Données avec Pandas",
+        "difficulte": "Avancé",
+        "duree": "60 min",
+        "enonce": "Créez un script qui :\n1. Télécharge des données JSON d'une API publique\n2. Les convertit en DataFrame Pandas\n3. Effectue des analyses statistiques\n4. Génère un rapport HTML avec tableaux et graphiques matplotlib\n5. Exporte en CSV et JSON",
+        "solution": "import pandas as pd\nimport json\n\n# Données d'exemple (simulant une API)\ndata = [\n    {'produit': 'Laptop', 'ventes': 150, 'prix': 999, 'region': 'Europe'},\n    {'produit': 'Phone', 'ventes': 300, 'prix': 699, 'region': 'Asie'},\n    {'produit': 'Tablet', 'ventes': 100, 'prix': 499, 'region': 'Europe'},\n    {'produit': 'Laptop', 'ventes': 200, 'prix': 999, 'region': 'Asie'},\n    {'produit': 'Phone', 'ventes': 250, 'prix': 699, 'region': 'Europe'},\n]\n\ndf = pd.DataFrame(data)\ndf['chiffre_affaires'] = df['ventes'] * df['prix']\n\n# Analyses\npar_produit = df.groupby('produit').agg(\n    total_ventes=('ventes', 'sum'),\n    ca_total=('chiffre_affaires', 'sum'),\n    prix_moyen=('prix', 'mean')\n).sort_values('ca_total', ascending=False)\n\npar_region = df.groupby('region')['chiffre_affaires'].sum()\n\n# Export\npar_produit.to_csv('rapport_produits.csv')\npar_region.to_json('rapport_regions.json')\n\nprint('=== Rapport Ventes ===')\nprint(par_produit)\nprint(f'\\nCA Total: {df[\"chiffre_affaires\"].sum():,.0f}€')",
+        "criteres": [
+          "✓ Transformation correcte en DataFrame",
+          "✓ Calculs d'agrégation corrects",
+          "✓ Exports multi-formats",
+          "✓ Affichage formaté lisible"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quelle méthode Pandas permet de regrouper et agréger des données comme SQL GROUP BY ?",
+          "options": [
+            "df.merge()",
+            "df.groupby()",
+            "df.pivot()",
+            "df.sort()"
+          ],
+          "reponse": "df.groupby()",
+          "explication": "groupby() partitionne le DataFrame par valeurs d'une colonne, puis permet d'appliquer des fonctions d'agrégation (sum, mean, count, etc.) à chaque groupe, similaire à GROUP BY en SQL."
+        }
+      ]
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Citez 3 types de données immuables en Python",
+      "reponse": "int, str, tuple (aussi float, frozenset, bytes)"
+    },
+    {
+      "question": "Quelle est la complexité de la recherche dans un dictionnaire Python ?",
+      "reponse": "O(1) en moyenne grâce à la table de hachage, O(n) dans le pire cas"
+    },
+    {
+      "question": "Expliquez la différence entre une shallow copy et une deep copy",
+      "reponse": "La shallow copy (copy.copy) copie l'objet mais pas les objets imbriqués. La deep copy (copy.deepcopy) copie récursivement tous les objets."
+    },
+    {
+      "question": "Qu'est-ce qu'un context manager en Python ?",
+      "reponse": "Un objet qui définit __enter__ et __exit__ pour gérer des ressources (fichiers, connexions). Utilisé avec le mot-clé 'with'."
+    },
+    {
+      "question": "Comment fonctionne la résolution de méthodes (MRO) en héritage multiple ?",
+      "reponse": "Python utilise l'algorithme C3 Linearization. L'ordre peut être consulté avec MaClasse.__mro__ ou MaClasse.mro()."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation Officielle Python",
+      "url": "https://docs.python.org/3/",
+      "type": "documentation"
+    },
+    {
+      "nom": "Real Python Tutorials",
+      "url": "https://realpython.com/",
+      "type": "tutoriels"
+    },
+    {
+      "nom": "Python sur Coursera (University of Michigan)",
+      "url": "https://www.coursera.org/specializations/python",
+      "type": "cours"
+    },
+    {
+      "nom": "Automate the Boring Stuff",
+      "url": "https://automatetheboringstuff.com/",
+      "type": "livre gratuit"
+    },
+    {
+      "nom": "Python GitHub Trending",
+      "url": "https://github.com/trending/python",
+      "type": "projets"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+$color-primary: #E8610A;
+$color-secondary: #03787C;
+$color-success: #10B981;
+$color-warning: #F59E0B;
+$color-danger: #EF4444;
+$color-info: #3B82F6;
+$color-white: #FFFFFF;
+$color-gray-100: #F3F4F6;
+
+.statCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background: $color-white;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+  }
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  font-size: 24px;
+  flex-shrink: 0;
+
+  .statCard.primary & {
+    background: rgba(232, 97, 10, 0.1);
+    color: $color-primary;
+  }
+
+  .statCard.secondary & {
+    background: rgba(3, 120, 124, 0.1);
+    color: $color-secondary;
+  }
+
+  .statCard.success & {
+    background: rgba(16, 185, 129, 0.1);
+    color: $color-success;
+  }
+
+  .statCard.warning & {
+    background: rgba(245, 158, 11, 0.1);
+    color: $color-warning;
+  }
+
+  .statCard.danger & {
+    background: rgba(239, 68, 68, 0.1);
+    color: $color-danger;
+  }
+
+  .statCard.info & {
+    background: rgba(59, 130, 246, 0.1);
+    color: $color-info;
+  }
+}
+
+.content {
+  flex: 1;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #6B7280;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1F2937;
+  line-height: 1.2;
+}
+
+.trend {
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 8px;
+
+  &.up {
+    color: $color-success;
+  }
+
+  &.down {
+    color: $color-danger;
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-extension-manifest.schema.json",
+  "id": "618e472d-872f-4a9c-a1d2-763459c01f82",
+  "alias": "SkillFlowNavApplicationCustomizer",
+  "componentType": "Extension",
+  "extensionType": "ApplicationCustomizer",
+  "name": "SkillFlow Global Navigation",
+  "description": "Global header with portal navigation for SkillFlow LMS",
+  "requiresCustomScript": true,
+  "version": "1.0.1.0",
+  "properties": {}
+}

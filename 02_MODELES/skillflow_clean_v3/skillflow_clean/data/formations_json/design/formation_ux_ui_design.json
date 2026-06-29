@@ -1,0 +1,443 @@
+{
+  "meta": {
+    "version": "6.0",
+    "generateur": "SkillFlow Dataset Generator v6",
+    "date_creation": "2026-03-31T12:27:43.577967",
+    "cle": "ux_ui_design",
+    "nb_sources": 5,
+    "nb_chapitres": 4,
+    "nb_sections": 12,
+    "nb_quiz": 10,
+    "sources_noms": [
+      "Wikipedia FR",
+      "Wikipedia FR",
+      "Wikipedia FR",
+      "Coursera",
+      "edX"
+    ]
+  },
+  "sujet": "UX/UI design — conception d'interfaces centrée utilisateur",
+  "domaine": "design",
+  "niveau": "débutant à intermédiaire",
+  "description": "L'expérience utilisateur (EU) est la qualité du vécu de l'utilisateur dans des environnements numériques ou physiques. C'est une notion de plus en plus courante là où l'on utilisait, encore récemment, les notions d'ergonomie des logiciels et d'utilisabilité.",
+  "urls_sources": [
+    "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_utilisateur",
+    "https://fr.wikipedia.org/wiki/Interface_utilisateur",
+    "https://fr.wikipedia.org/wiki/D%C3%A9marche_design",
+    "https://www.coursera.org/learn/foundations-user-experience-design",
+    "https://www.edx.org/learn/ux-design"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux UX : recherche, personas et parcours",
+      "introduction": "L'expérience utilisateur (EU) est la qualité du vécu de l'utilisateur dans des environnements numériques ou physiques. C'est une notion de plus en plus courante là où l'on utilisait, encore récemment, les notions d'ergonomie des logiciels et d'utilisabilité.",
+      "sections": [
+        {
+          "titre": "Contenu",
+          "contenu": "L'expérience utilisateur (EU) (en anglais, user experience, abrégé en « UX ») est la qualité du vécu de l'utilisateur dans des environnements numériques ou physiques. C'est une notion de plus en plus courante là où l'on utilisait, encore récemment, les notions d'ergonomie des logiciels et d'utilisabilité.",
+          "points_cles": [
+            "L'expérience utilisateur (EU) (en anglais, user experience, abrégé en « UX ») est la qualité du vécu de l'utilisateur dans des environnement.",
+            "C'est une notion de plus en plus courante là où l'on utilisait, encore récemment, les notions d'ergonomie des logiciels et d'utilisabilité.."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "La notion d’expérience utilisateur marque une évolution disciplinaire (pluridisciplinaire), méthodologique et conceptuelle dans la façon de concevoir la relation de l'utilisateur aux produits et aux systèmes techniques, d'une part, et de considérer leur qualité « ergonomique », d'autre part. Cette évolution passe par la prise en compte des caractéristiques non instrumentales (non liées à l'efficacité, la sécurité ou la fiabilité) des produits et des systèmes techniques, soit l'apparence, l'esthétique, le plaisir, l'émotion, etc.. Donald Norman, professeur émérite en sciences cognitives de l'université de Californie à San Diego, invente le terme dans les années 1990, dans l'ouvrage The Design of Everyday Things (en). Il y développe l'idée d'une « conception centrée utilisateur ». L'idée consiste à considérer l'ensemble des caractéristiques et des besoins des utilisateurs lors du développement des produits, et à faire participer ceux-ci activement au processus de leur conception. Norman souhaite ainsi étendre le champ trop étroit de l’utilisabilité afin de couvrir tous les aspects de l’expérience d’un individu avec un produit ou un système. Norman explique d’ailleurs l’invention du terme, dans un échange privé avec Peter Merholz, cité par Aurélien Tabard et Alain Mille :",
+          "points_cles": [
+            "La notion d’expérience utilisateur marque une évolution disciplinaire (pluridisciplinaire), méthodologique et conceptuelle dans la façon de .",
+            "Cette évolution passe par la prise en compte des caractéristiques non instrumentales (non liées à l'efficacité, la sécurité ou la fiabilité).",
+            "Donald Norman, professeur émérite en sciences cognitives de l'université de Californie à San Diego, invente le terme dans les années 1990, d.",
+            "Il y développe l'idée d'une « conception centrée utilisateur »."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "« J’ai inventé l’expression car je pensais que Interface Humaine (Human Interface) et utilisabilité (usability) étaient trop limités : je voulais couvrir tous les aspects de l’expérience d’une personne avec un système, en considérant le design industriel, le graphisme, l’interface, l’interaction physique et le manuel. Depuis, l’expression s’est diffusée énormément, tellement qu’elle a commencé à perdre de son sens. »",
+          "points_cles": [
+            "« J’ai inventé l’expression car je pensais que Interface Humaine (Human Interface) et utilisabilité (usability) étaient trop limités : je vo.",
+            "Depuis, l’expression s’est diffusée énormément, tellement qu’elle a commencé à perdre de son sens."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Fondamentaux UX : recherche, personas et parcours",
+        "difficulte": "Débutant",
+        "duree": "30 min",
+        "enonce": "Mettez en pratique les concepts de 'Fondamentaux UX : recherche, personas et parcours' dans le cadre de votre apprentissage de UX/UI design — conception d'interfaces centrée utilisateur.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Fondamentaux UX : recherche, personas et parcours'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser fondamentaux ux : recherche, personas et parcours",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "L'expérience utilisateur (EU) est la qualité du vécu de l'utilisateur dans des environnements numériques ou physiques. C'est une notion de plus en plus courante là où l'on utilisait, encore récemment, les notions d'ergonomie des logiciels et d'utilisabilité.",
+      "source_principale": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_utilisateur"
+    },
+    {
+      "numero": 2,
+      "titre": "Principes UI : couleurs, typographie et composition",
+      "introduction": "L’interface utilisateur est un dispositif matériel ou logiciel qui permet à un usager d'interagir avec un produit informatique. C'est une interface informatique qui coordonne les interactions homme-machine, en permettant à l'usager humain de contrôler le produit et d'échanger des informations avec le produit.",
+      "sections": [
+        {
+          "titre": "Contenu",
+          "contenu": "« J’ai inventé l’expression car je pensais que Interface Humaine (Human Interface) et utilisabilité (usability) étaient trop limités : je voulais couvrir tous les aspects de l’expérience d’une personne avec un système, en considérant le design industriel, le graphisme, l’interface, l’interaction physique et le manuel. Depuis, l’expression s’est diffusée énormément, tellement qu’elle a commencé à perdre de son sens. »",
+          "points_cles": [
+            "« J’ai inventé l’expression car je pensais que Interface Humaine (Human Interface) et utilisabilité (usability) étaient trop limités : je vo.",
+            "Depuis, l’expression s’est diffusée énormément, tellement qu’elle a commencé à perdre de son sens."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "Popularisée dans les années 2000, l'UX a été abordée de diverses manières et de nombreuses définitions ont été suggérées, sans donner lieu à un réel consensus. Cette absence de consensus a été soulignée par Barcenilla et Bastien, de l'Université de Metz :",
+          "points_cles": [
+            "Popularisée dans les années 2000, l'UX a été abordée de diverses manières et de nombreuses définitions ont été suggérées, sans donner lieu à.",
+            "Cette absence de consensus a été soulignée par Barcenilla et Bastien, de l'Université de Metz :."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "« La notion d’expérience utilisateur peut être envisagée dans un premier temps comme un cadre intégrateur, inclusif et holistique des différentes composantes relatives à l’interaction utilisateur/produit qui constituent autant de variables permettant de rendre compte de l’expérience subjective de l’utilisateur. Cependant, il n’y a pas une approche « expérience de l’utilisateur » mais des approches, étant donné la diversité de points de vue disciplinaires, méthodologiques et conceptuels sur le sujet. Il est donc difficile de trouver un consensus permettant d’arriver à une définition unique de ce qu’on peut entendre par « expérience de l’utilisateur ». »",
+          "points_cles": [
+            "« La notion d’expérience utilisateur peut être envisagée dans un premier temps comme un cadre intégrateur, inclusif et holistique des différ.",
+            "Cependant, il n’y a pas une approche « expérience de l’utilisateur » mais des approches, étant donné la diversité de points de vue disciplin.",
+            "Il est donc difficile de trouver un consensus permettant d’arriver à une définition unique de ce qu’on peut entendre par « expérience de l’u."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Principes UI : couleurs, typographie et composition",
+        "difficulte": "Débutant",
+        "duree": "45 min",
+        "enonce": "Mettez en pratique les concepts de 'Principes UI : couleurs, typographie et composition' dans le cadre de votre apprentissage de UX/UI design — conception d'interfaces centrée utilisateur.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Principes UI : couleurs, typographie et composition'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser principes ui : couleurs, typographie et composition",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "L’interface utilisateur est un dispositif matériel ou logiciel qui permet à un usager d'interagir avec un produit informatique. C'est une interface informatique qui coordonne les interactions homme-machine, en permettant à l'usager humain de contrôler le produit et d'échanger des informations avec l",
+      "source_principale": "https://fr.wikipedia.org/wiki/Interface_utilisateur"
+    },
+    {
+      "numero": 3,
+      "titre": "Prototypage avec Figma et design system",
+      "introduction": "La démarche design, ou conception créative, est une méthode de gestion de l'innovation qui se veut une synthèse entre pensée analytique et pensée intuitive. Elle relève du design collaboratif, pratique du design qui implique les usagers dans un processus de co-créativité.",
+      "sections": [
+        {
+          "titre": "Contenu",
+          "contenu": "« La notion d’expérience utilisateur peut être envisagée dans un premier temps comme un cadre intégrateur, inclusif et holistique des différentes composantes relatives à l’interaction utilisateur/produit qui constituent autant de variables permettant de rendre compte de l’expérience subjective de l’utilisateur. Cependant, il n’y a pas une approche « expérience de l’utilisateur » mais des approches, étant donné la diversité de points de vue disciplinaires, méthodologiques et conceptuels sur le sujet. Il est donc difficile de trouver un consensus permettant d’arriver à une définition unique de ce qu’on peut entendre par « expérience de l’utilisateur ». »",
+          "points_cles": [
+            "« La notion d’expérience utilisateur peut être envisagée dans un premier temps comme un cadre intégrateur, inclusif et holistique des différ.",
+            "Cependant, il n’y a pas une approche « expérience de l’utilisateur » mais des approches, étant donné la diversité de points de vue disciplin.",
+            "Il est donc difficile de trouver un consensus permettant d’arriver à une définition unique de ce qu’on peut entendre par « expérience de l’u."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "Une première définition a été proposée par Lauralee Alben en 1996, pour qui l'UX regroupe « tous les aspects liés à la manière dont les gens utilisent un produit interactif : la sensation du produit dans leurs mains, la compréhension de son fonctionnement, le ressenti durant l’usage, l’accomplissement de leurs buts mais également son adéquation avec le contexte global dans lequel ils l’utilisent ». En 2003, Arhippainen et Tähti proposent de définir l'UX comme le « résultat de l'interaction de cinq catégories de facteurs : sociaux, culturels, ceux liés aux caractéristiques de l'utilisateur, ceux liés au contexte et ceux liés aux caractéristiques du produit ». Cette définition suggère la prise en considération du contexte et de la motivation du sujet. Semblablement, en 2006, Hassenzahl et Tractinsky définissent l'UX comme « la conséquence de l'état interne de l'utilisateur (prédispositions, attentes, besoins, motivations, humeur, etc.), des caractéristiques du système (exemple : complexité, objectif, utilisabilité, fonctionnalité, etc.) et du contexte (ou environnement) dans lequel ont lieu les interactions ». Mahlke identifie lui trois dimensions à l'UX : la perception des qualités instrumentales (utilisabilité) ; la perception des qualités non instrumentales (esthétique, valeur véhiculées, facteurs motivationnels, etc.) ; et les réactions émotionnelles (sentiments subjectifs, expressions motrices et comportementales, réactions physiologiques, évaluations cognitives, etc.)[réf",
+          "points_cles": [
+            "Une première définition a été proposée par Lauralee Alben en 1996, pour qui l'UX regroupe « tous les aspects liés à la manière dont les gens.",
+            "En 2003, Arhippainen et Tähti proposent de définir l'UX comme le « résultat de l'interaction de cinq catégories de facteurs : sociaux, cultu.",
+            "Cette définition suggère la prise en considération du contexte et de la motivation du sujet.",
+            "Semblablement, en 2006, Hassenzahl et Tractinsky définissent l'UX comme « la conséquence de l'état interne de l'utilisateur (prédispositions."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Modèles théoriques",
+          "contenu": "Les modèles théoriques de l'expérience utilisateur sont généralement mobilisés dans les travaux scientifiques et peuvent concerner plusieurs disciplines comme les sciences cognitives, les sciences de gestion, ou les sciences de l'information et de la communication. Ces modèles sont également utilisés par des professionnels dans le cadre de la conception des interface homme machines ou plus récemment dans la réalisation de pages internet. Il existe de nombreux modèles dans la littérature néanmoins, trois modèles principaux sont fréquemment cités : le modèle d’ Hassenzahl, le modèle de Mahlke et le modèle de Karapanos.",
+          "points_cles": [
+            "Les modèles théoriques de l'expérience utilisateur sont généralement mobilisés dans les travaux scientifiques et peuvent concerner plusieurs.",
+            "Ces modèles sont également utilisés par des professionnels dans le cadre de la conception des interface homme machines ou plus récemment dan.",
+            "Il existe de nombreux modèles dans la littérature néanmoins, trois modèles principaux sont fréquemment cités : le modèle d’ Hassenzahl, le m."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Prototypage avec Figma et design system",
+        "difficulte": "Intermédiaire",
+        "duree": "60 min",
+        "enonce": "Mettez en pratique les concepts de 'Prototypage avec Figma et design system' dans le cadre de votre apprentissage de UX/UI design — conception d'interfaces centrée utilisateur.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Prototypage avec Figma et design system'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser prototypage avec figma et design system",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "La démarche design, ou conception créative, est une méthode de gestion de l'innovation qui se veut une synthèse entre pensée analytique et pensée intuitive. Elle relève du design collaboratif, pratique du design qui implique les usagers dans un processus de co-créativité.",
+      "source_principale": "https://fr.wikipedia.org/wiki/D%C3%A9marche_design"
+    },
+    {
+      "numero": 4,
+      "titre": "Tests utilisateurs, accessibilité et handoff développeur",
+      "introduction": "ProposÃ© par Google. Foundations of User Experience (UX) Design est le premier d'une sÃ©rie de sept cours qui vous dotera des ... Inscrivez-vous gratuitement.",
+      "sections": [
+        {
+          "titre": "Modèles théoriques",
+          "contenu": "Les modèles théoriques de l'expérience utilisateur sont généralement mobilisés dans les travaux scientifiques et peuvent concerner plusieurs disciplines comme les sciences cognitives, les sciences de gestion, ou les sciences de l'information et de la communication. Ces modèles sont également utilisés par des professionnels dans le cadre de la conception des interface homme machines ou plus récemment dans la réalisation de pages internet. Il existe de nombreux modèles dans la littérature néanmoins, trois modèles principaux sont fréquemment cités : le modèle d’ Hassenzahl, le modèle de Mahlke et le modèle de Karapanos.",
+          "points_cles": [
+            "Les modèles théoriques de l'expérience utilisateur sont généralement mobilisés dans les travaux scientifiques et peuvent concerner plusieurs.",
+            "Ces modèles sont également utilisés par des professionnels dans le cadre de la conception des interface homme machines ou plus récemment dan.",
+            "Il existe de nombreux modèles dans la littérature néanmoins, trois modèles principaux sont fréquemment cités : le modèle d’ Hassenzahl, le m."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "Le modèle d’Hassenzahl : de la perspective du concepteur à la perspective de l’utilisateur Le modèle d’Hassenzahl (2003) souligne la différence prépondérante existant entre la perspective du concepteur et la perspective de l’utilisateur. Le concepteur, ou le producteur par son degré d’expertise ou ses connaissances va élaborer les dispositifs sans pouvoir se projeter objectivement à la place de l’utilisateur. Son jugement et a fortiori sa production peut être biaisée par ses propres représentations. Le concepteur choisit et combine des éléments (contenu, graphisme, design, fonctionnalités, modalités d’interaction) pour donner au produit un caractère particulier. Cependant, celui-ci est subjectif et traduit seulement l’intention du concepteur. Il n’est pas assuré que l’utilisateur perçoive et apprécie le produit de la manière souhaitée. C’est justement l’étude UX qui va garantir l’adéquation entre les points de vue du concepteur et de l’utilisateur. (Lallemand, Gronier, 2015).",
+          "points_cles": [
+            "Le modèle d’Hassenzahl : de la perspective du concepteur à la perspective de l’utilisateur Le modèle d’Hassenzahl (2003) souligne la différe.",
+            "Le concepteur, ou le producteur par son degré d’expertise ou ses connaissances va élaborer les dispositifs sans pouvoir se projeter objectiv.",
+            "Son jugement et a fortiori sa production peut être biaisée par ses propres représentations.",
+            "Le concepteur choisit et combine des éléments (contenu, graphisme, design, fonctionnalités, modalités d’interaction) pour donner au produit ."
+          ],
+          "source": "Wikipedia FR — Expérience utilisateur",
+          "exemple": ""
+        },
+        {
+          "titre": "Contenu",
+          "contenu": "L’interface utilisateur (en anglais UI pour user interface) est un dispositif matériel ou logiciel qui permet à un usager d'interagir avec un produit informatique. C'est une interface informatique qui coordonne les interactions homme-machine, en permettant à l'usager humain de contrôler le produit et d'échanger des informations avec le produit. Parmi les exemples d’interface utilisateur figurent les aspects interactifs des systèmes d’exploitation informatiques, des logiciels informatiques, des smartphones et, dans le domaine du design industriel, les commandes des opérateurs de machines lourdes et les commandes de processus. Les principales considérations de conception lors de la création d'interfaces utilisateur impliquent des disciplines telles que l'ergonomie et la psychologie. Généralement, l'objectif lors de la conception d' interface utilisateur est de produire une interface utilisateur qui facilite l'efficacité et la convivialité pour faire fonctionner une machine ou un logiciel de manière à obtenir le résultat souhaité. Cela signifie généralement que l'opérateur doit fournir un minimum d'entrées pour obtenir le rendement souhaité et que la machine minimise les sorties non souhaitées pour l'homme. Les interfaces utilisateur sont généralement composées d'une ou de plusieurs couches, dont une interface homme-machine (IHM). Les machines peuvent contenir un matériel d'entrée physique tel qu'un clavier, une souris ou une console de jeux et un matériel de sortie tel qu'un éc",
+          "points_cles": [
+            "L’interface utilisateur (en anglais UI pour user interface) est un dispositif matériel ou logiciel qui permet à un usager d'interagir avec u.",
+            "C'est une interface informatique qui coordonne les interactions homme-machine, en permettant à l'usager humain de contrôler le produit et d'.",
+            "Parmi les exemples d’interface utilisateur figurent les aspects interactifs des systèmes d’exploitation informatiques, des logiciels informa.",
+            "Les principales considérations de conception lors de la création d'interfaces utilisateur impliquent des disciplines telles que l'ergonomie ."
+          ],
+          "source": "Wikipedia FR — Interface utilisateur",
+          "exemple": ""
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Tests utilisateurs, accessibilité et handoff développeur",
+        "difficulte": "Avancé",
+        "duree": "90 min",
+        "enonce": "Mettez en pratique les concepts de 'Tests utilisateurs, accessibilité et handoff développeur' dans le cadre de votre apprentissage de UX/UI design — conception d'interfaces centrée utilisateur.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Tests utilisateurs, accessibilité et handoff développeur'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser tests utilisateurs, accessibilité et handoff développeur",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "ProposÃ© par Google. Foundations of User Experience (UX) Design est le premier d'une sÃ©rie de sept cours qui vous dotera des ... Inscrivez-vous gratuitement.",
+      "source_principale": "https://www.coursera.org/learn/foundations-user-experience-design"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Différence UX et UI ?",
+      "reponse": "UX : expérience globale, fonctionnalité, recherche. UI : aspect visuel, composants, couleurs. UX d'abord."
+    },
+    {
+      "question": "Qu'est-ce que le Design Thinking ?",
+      "reponse": "Empathize → Define → Ideate → Prototype → Test. Méthode itérative centrée sur l'utilisateur."
+    },
+    {
+      "question": "Qu'est-ce qu'un wireframe ?",
+      "reponse": "Maquette basse fidélité. Structure contenu et navigation sans design visuel. Rapide à créer."
+    },
+    {
+      "question": "Qu'est-ce que la règle des 8px ?",
+      "reponse": "Espacements en multiples de 8px. Cohérence visuelle et facilitation du handoff développeur."
+    },
+    {
+      "question": "Qu'est-ce que la loi de Fitts ?",
+      "reponse": "Le temps pour atteindre une cible dépend de sa distance et taille. Boutons importants = grands."
+    },
+    {
+      "question": "Qu'est-ce qu'un design system ?",
+      "reponse": "Bibliothèque de composants réutilisables avec règles documentées. Cohérence et vitesse de production."
+    },
+    {
+      "question": "Différence prototype lo-fi et hi-fi ?",
+      "reponse": "Lo-fi : teste structure et flux. Hi-fi : ressemble au produit final, teste visuels et interactions."
+    },
+    {
+      "question": "Qu'est-ce que le WCAG ?",
+      "reponse": "Web Content Accessibility Guidelines. Niveau AA recommandé. Couvre perception, utilisation, compréhension."
+    },
+    {
+      "question": "Ratio de contraste minimum WCAG AA ?",
+      "reponse": "4.5:1 pour texte normal. 3:1 pour texte large et composants d'interface."
+    },
+    {
+      "question": "Qu'est-ce que l'affordance ?",
+      "reponse": "Propriété qui suggère comment utiliser un objet. Bouton en relief → cliquable. Design intuitif."
+    }
+  ],
+  "plan_7_jours": [
+    {
+      "jour": 1,
+      "label": "Lundi",
+      "theme": "Fondamentaux UX : recherche, personas et parcours",
+      "objectif": "Maîtriser le chapitre 1 : Fondamentaux UX : recherche, personas et parcours",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 2,
+      "label": "Mardi",
+      "theme": "Principes UI : couleurs, typographie et composition",
+      "objectif": "Maîtriser le chapitre 2 : Principes UI : couleurs, typographie et composition",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 3,
+      "label": "Mercredi",
+      "theme": "Prototypage avec Figma et design system",
+      "objectif": "Maîtriser le chapitre 3 : Prototypage avec Figma et design system",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 4,
+      "label": "Jeudi",
+      "theme": "Tests utilisateurs, accessibilité et handoff développeur",
+      "objectif": "Maîtriser le chapitre 4 : Tests utilisateurs, accessibilité et handoff développeur",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 5,
+      "label": "Vendredi",
+      "theme": "Révision et exercices consolidés",
+      "objectif": "Revoir les points difficiles et compléter les exercices",
+      "activites": [
+        "Révision ciblée",
+        "Exercices supplémentaires",
+        "Fiche résumé personnelle"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 6,
+      "label": "Samedi",
+      "theme": "Projet intégratif",
+      "objectif": "Réaliser un mini-projet complet sur UX/UI design — conception d'interfaces centrée utilisateur",
+      "activites": [
+        "Définition du scope",
+        "Implémentation",
+        "Documentation"
+      ],
+      "duree": "3-4h"
+    },
+    {
+      "jour": 7,
+      "label": "Dimanche",
+      "theme": "Évaluation finale et approfondissement",
+      "objectif": "Valider les acquis et planifier la suite",
+      "activites": [
+        "Quiz final",
+        "Correction et analyse",
+        "Ressources pour aller plus loin"
+      ],
+      "duree": "2-3h"
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Expérience utilisateur",
+      "url": "https://fr.wikipedia.org/wiki/Exp%C3%A9rience_utilisateur",
+      "source": "Wikipedia FR"
+    },
+    {
+      "nom": "Interface utilisateur",
+      "url": "https://fr.wikipedia.org/wiki/Interface_utilisateur",
+      "source": "Wikipedia FR"
+    },
+    {
+      "nom": "Démarche design",
+      "url": "https://fr.wikipedia.org/wiki/D%C3%A9marche_design",
+      "source": "Wikipedia FR"
+    },
+    {
+      "nom": "Principes de conception de lâexpÃ©rience utilisateur (UX)",
+      "url": "https://www.coursera.org/learn/foundations-user-experience-design",
+      "source": "Coursera"
+    },
+    {
+      "nom": "Learn UX design",
+      "url": "https://www.edx.org/learn/ux-design",
+      "source": "edX"
+    }
+  ]
+}

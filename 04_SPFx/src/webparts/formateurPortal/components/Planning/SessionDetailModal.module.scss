@@ -1,0 +1,247 @@
+@import '../_beeExpertTokens.scss';
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(27, 37, 89, 0.4);
+  backdrop-filter: blur(8px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  animation: modalFadeIn 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.modalContent {
+  background-color: $bee-bg;
+  width: 95%;
+  max-width: 1200px;
+  max-height: 90vh;
+  border-radius: $bee-radius-full;
+  box-shadow: 0 40px 100px -20px rgba(0, 0, 0, 0.25);
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  font-family: $bee-font;
+}
+
+.closeBtn {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: $bee-white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 100;
+  box-shadow: $bee-shadow-sm;
+  transition: all 0.2s;
+  color: $bee-ink-primary;
+
+  &:hover { transform: rotate(90deg); color: $bee-gold; }
+}
+
+// ─── LEFT SIDEBAR (VERTICAL) ───
+.sidebar {
+  width: 320px;
+  background-color: $bee-white;
+  padding: 40px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  border-right: 1px solid $bee-border;
+  flex-shrink: 0;
+}
+
+.sideHeader {
+  .tag {
+    background-color: $bee-info-bg;
+    color: $bee-info;
+    padding: 4px 12px;
+    border-radius: $bee-radius-full;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  h2 {
+    margin-top: 12px;
+    font-size: 22px;
+    font-weight: 800;
+    color: $bee-ink-primary;
+    line-height: 1.2;
+  }
+}
+
+.statList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.statItem {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  
+  .statIcon {
+    width: 44px;
+    height: 44px;
+    border-radius: $bee-radius-lg;
+    background-color: $bee-bg;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $bee-ink-muted;
+  }
+
+  .statInfo {
+    .label { font-size: 12px; color: $bee-ink-placeholder; font-weight: 600; }
+    .value { font-size: 15px; color: $bee-ink-primary; font-weight: 700; }
+  }
+}
+
+// ─── MAIN CONTENT AREA ───
+.mainScroll {
+  flex: 1;
+  padding: 40px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+// ─── HORIZONTAL CARDS ───
+.summaryGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.infoCard {
+  background-color: $bee-white;
+  padding: 24px;
+  border-radius: $bee-radius-xl;
+  box-shadow: $bee-shadow-sm;
+  
+  h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: $bee-ink-primary;
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-weight: 700;
+    
+    svg { color: $bee-gold; }
+  }
+}
+
+.participantAvatars {
+  display: flex;
+  align-items: center;
+  margin-top: 10px;
+
+  .avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid $bee-white;
+    background-color: $bee-border;
+    margin-right: -8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: 700;
+    color: $bee-ink-primary;
+  }
+}
+
+// ─── DEPTH LAYOUT (LIST/TIMELINE) ───
+.timelineSection {
+  background-color: $bee-white;
+  border-radius: $bee-radius-xl;
+  padding: 32px;
+  box-shadow: $bee-shadow-sm;
+
+  h4 { color: $bee-ink-primary; font-weight: 700; margin-bottom: 24px; }
+}
+
+.timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.timelineItem {
+  display: flex;
+  gap: 20px;
+  padding-bottom: 24px;
+  position: relative;
+
+  &:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 20px;
+    top: 40px;
+    bottom: 0;
+    width: 2px;
+    background-color: $bee-bg;
+  }
+
+  .dot {
+    width: 44px;
+    height: 44px;
+    background-color: $bee-bg;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: $bee-info;
+  }
+
+  .content {
+    .time { font-size: 12px; color: $bee-ink-placeholder; font-weight: 600; }
+    .title { font-size: 15px; color: $bee-ink-primary; font-weight: 700; margin-top: 2px; }
+    .desc { font-size: 13px; color: $bee-ink-muted; margin-top: 4px; line-height: 1.4; }
+  }
+}
+
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@media (max-width: 768px) {
+  .modalContent {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+  
+  .sidebar {
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid #E2E8F0;
+    padding: 24px;
+  }
+  
+  .mainScroll {
+    padding: 24px;
+    overflow-y: visible;
+  }
+  
+  .summaryGrid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,571 @@
+% ============================================================
+%  Chapitre 1 : Étude préalable
+%  SkillFlow AI 2026
+%  Corrections appliquées :
+%    C1-01 → Socratic Mode (syntaxe LaTeX corrigée)
+%    C1-03 → Fallback OCR double mécanisme
+%    C1-04 → SkillBot Hybrid RAG
+%    C1-02 → Déjà appliqué (validation séquentielle SPFx)
+% ============================================================
+
+\chapter{Étude préalable}
+
+% ─────────────────────────────────────────────────────────────
+\section*{Introduction}
+\phantomsection
+\addcontentsline{toc}{section}{Introduction}
+
+\lettrine{C}e chapitre présente le contexte général du projet \textbf{SkillFlow}.
+Il introduit l'organisme d'accueil, analyse les limites de l'existant et définit
+la problématique ainsi que les besoins fonctionnels, techniques de la solution
+proposée et la méthodologie de travail.
+
+% ─────────────────────────────────────────────────────────────
+\section{Présentation de la société}
+
+Alight MEA Tunisie est une filiale du groupe américain \textbf{Alight Solutions}
+(NYSE : ALIT), créée en 2013 et spécialisée dans le développement logiciel et le
+conseil en technologies de l'information. La société se positionne comme un actor
+majeur de l'écosystème \textbf{Microsoft}, avec une expertise reconnue sur
+\textbf{SharePoint}, \textbf{Office 365}, \textbf{Power Platform} et
+\textbf{Azure}, ce qui constitue un atout majeur pour notre projet qui s'appuie
+entièrement sur ces technologies.
+
+\subsection{Description}
+
+\begin{figure}[ht]
+  \centering
+  \fbox{\includegraphics[scale=0.4]{images/images.png}}
+  \caption{Logo Alight MEA Tunisie.}
+  \label{fig:logo-alight}
+\end{figure}
+
+\textbf{Alight MEA Tunisie} est implantée à Tunis comme hub stratégique pour la
+région MEA. Elle emploie plus de 200 collaborateurs (consultants, ingénieurs,
+gestionnaires RH) et opère principalement dans le conseil et la gestion
+externalisée des avantages sociaux et des rémunérations.
+
+La société concentre son activité autour de plusieurs pôles de compétences :
+
+\begin{itemize}
+  \item \textbf{Workflows} et \textbf{automatisation des processus métier}
+  \item \textbf{Connectivité SharePoint/SAP}
+  \item \textbf{Développement d'applications} sur mesure
+  \item \textbf{Cloud computing} (Azure) et \textbf{mobilité}
+\end{itemize}
+
+Le projet \textbf{SkillFlow} s'inscrit dans la stratégie de transformation
+digitale du département \textbf{Learning \& Development (L\&D)}, qui relève du
+pôle \textbf{Ressources Humaines}. Ce département est chargé de la montée en
+compétences des collaborateurs et de la gestion des formations.
+
+\subsection{Organigramme de la société}
+
+L'organigramme ci-dessous illustre la structure hiérarchique d'Alight MEA Tunisie.
+À sa tête se trouve \textbf{Bayrem Helal} (General Manager). Le département
+\textbf{Learning \& Development (L\&D)} travaille en étroite collaboration avec
+le pôle \textbf{Engineering} dirigé par \textbf{Hounaida Zemzem} (Scrum Master),
+ce qui facilite l'intégration technique des solutions développées.
+
+\begin{figure}[H]
+  \centering
+  \fbox{\includegraphics[width=0.7\textwidth]{images/Bayrem Helal Chief Executive Officer.png}}
+  \caption{Organigramme général d'Alight MEA Tunisie (source : document interne)}
+  \label{fig:organigramme-alight}
+\end{figure}
+
+% ─────────────────────────────────────────────────────────────
+\section{Description de l'existant}
+
+L'analyse de l'environnement de travail actuel est une étape fondamentale pour
+identifier les lacunes du système en place et justifier les choix technologiques
+de la solution proposée.
+
+\subsection{Étude de l'existant}
+
+Au sein d'Alight MEA Tunisie, la gestion des formations repose entièrement sur
+des outils génériques qui n'ont pas été conçus pour cet usage. Lorsqu'un employé
+souhaite suivre une formation, il rédige une demande par e-mail et l'envoie à son
+manager, qui la transmet à son tour à la direction des ressources humaines. Ce
+processus, bien que simple en apparence, ne permet aucun suivi centralisé : les
+messages peuvent se perdre, rester sans réponse ou être oubliés dans une boîte de
+réception surchargée.
+
+Le catalogue des formations disponibles est quant à lui géré dans un fichier Excel
+d'environ 4~Mo, diffusé périodiquement par e-mail aux différents responsables.
+Chaque destinataire en possède donc sa propre copie, souvent désynchronisée des
+autres, ce qui rend impossible l'identification d'une version à jour et commune à
+tous.
+
+Le suivi des présences lors des sessions de formation se fait sur des feuilles
+d'émargement papier, qui sont ensuite ressaisies manuellement dans des fichiers
+Excel. Cette double saisie est non seulement chronophage, mais elle introduit
+également des risques d'erreurs et de pertes d'information. Enfin, les certificats
+obtenus par les employés à l'issue de leurs formations sont simplement déposés dans
+des dossiers partagés, sans aucune indexation ni lien avec le profil du
+collaborateur concerné, ce qui empêche toute exploitation stratégique des
+compétences acquises.
+
+\subsection{Critique de l'existant}
+
+L'analyse du fonctionnement actuel révèle plusieurs lacunes structurelles majeures,
+qui compromettent à la fois l'efficacité opérationnelle et la fiabilité des données.
+
+\paragraph{Absence de système centralisé :}
+Les demandes de formation circulent par courriel, sans interface dédiée ni vue
+d'ensemble. Cette dispersion empêche les employés comme les responsables RH de
+suivre l'avancement des dossiers de manière transparente et actualisée.
+
+\paragraph{Difficulté de cohérence des données :}
+Le catalogue des formations est géré au moyen de fichiers Excel partagés, dont les
+versions divergent rapidement d'un utilisateur à l'autre. Il en résulte des
+incohérences fréquentes et une perte de confiance dans les informations diffusées.
+
+\paragraph{Manque de productivité :}
+La saisie manuelle des présences à partir de feuilles d'émargement papier, ainsi
+que le classement manuel des certificats, alourdissent considérablement le travail
+des équipes administratives et augmentent les risques d'erreur ou de perte de
+documents.
+
+\paragraph{Absence d'intégration globale :}
+Ces différents outils --- courriels, tableurs, dossiers partagés --- fonctionnent
+en complète indépendance. Cette absence de lien entre eux isole l'information et
+réduit fortement la capacité des managers et des responsables RH à piloter le plan
+de formation de manière cohérente et stratégique.
+
+% ─────────────────────────────────────────────────────────────
+\section{Problématique}
+
+Face aux lacunes identifiées dans l'analyse de l'existant --- absence de
+centralisation, dispersion des données, absence de contrôle budgétaire et de
+traçabilité --- une question structurante émerge naturellement pour orienter nos
+travaux.
+
+\begin{quote}
+\textit{Comment concevoir une plateforme intégrée, exploitant pleinement
+l'écosystème Microsoft~365 déjà en place, afin d'automatiser et de fiabiliser
+l'ensemble du cycle de vie de la formation, depuis la demande initiale jusqu'à
+l'analyse stratégique du retour sur investissement~?}
+\end{quote}
+
+Cette question conduit naturellement à envisager plusieurs défis complémentaires.
+Il s'agit d'abord de garantir une centralisation cohérente des catalogues, des
+demandes et des sessions, afin d'éviter que les données soient éparpillées et
+difficilement accessibles. Il convient également d'intégrer un contrôle budgétaire
+au sein même du workflow d'approbation, condition essentielle pour la maîtrise des
+dépenses de formation. Enfin, l'articulation entre assistance humaine et
+intelligence artificielle se pose dans une double perspective : aide à l'apprenant
+et mesure de l'impact stratégique des formations suivies. C'est à cette dernière
+interrogation que ce travail tentera d'apporter des éléments de réponse.
+
+% ─────────────────────────────────────────────────────────────
+\section{Solution proposée}
+
+L'idée est de concevoir en interne une plateforme écosystémique nommée
+\textbf{SkillFlow}, intégrée nativement à l'environnement de travail. Cette
+stratégie utilise l'infrastructure existante pour créer un parcours de formation
+totalement fluide et maîtrisé. Dans ce cadre, l'application donne à la société la
+possibilité de :
+
+\begin{itemize}
+  \item \textbf{Fluidifier le parcours de formation :} orchestrer le passage
+        transparent d'une sélection dans le \textit{catalogue intelligent} vers une
+        \textit{demande formalisée}, jusqu'à la planification concrète de la
+        \textit{session de formation}.
+
+  \item \textbf{Automatiser la chaîne de validation :} intégrer un circuit
+        d'approbation intelligent qui assure la \textit{vérification budgétaire} en
+        temps réel avant toute validation finale par les responsables.
+
+  \item \textbf{Optimiser la gestion opérationnelle :} piloter l'organisation des
+        sessions, le suivi des présences et la clôture administrative de manière
+        centralisée, garantissant une exécution sans faille des plans de formation.
+
+  \item \textbf{Personnaliser l'assistance et le tutorat :} accompagner l'apprenant
+        via une intelligence artificielle capable de recommander les meilleurs
+        parcours et de servir de tuteur interactif durant l'apprentissage.
+
+  \item \textbf{Innover par l'automatisation du contenu :} transformer les besoins
+        en modules pédagogiques structurés de manière quasi instantanée, augmentant
+        ainsi la réactivité face aux nouveaux enjeux métiers.
+
+  \item \textbf{Assurer un pilotage stratégique (BI) :} offrir une visibilité
+        complète sur la progression des dossiers et la santé financière du plan de
+        formation via un tableau de bord analytique interactif.
+
+  \item \textbf{Valoriser les compétences et l'engagement :} renforcer la motivation
+        par un système de gamification récompensant l'assiduité des apprenants et
+        l'excellence des formateurs internes.
+\end{itemize}
+
+\section{Objectifs du projet}
+
+L'objectif général est de transformer radicalement la gestion de la formation chez
+Alight MEA en unifiant les processus au sein d'un écosystème numérique unique.
+Cette approche permet de supprimer les ruptures d'information entre le catalogue,
+le budget et la gestion des sessions, tout en garantissant une transparence totale
+et une réduction significative des délais de traitement administratif.
+
+\textbf{Objectifs opérationnels}
+
+Afin d'atteindre cette vision, six objectifs opérationnels ont été définis. Ils
+couvrent l'ensemble du cycle de vie de la formation, de la soumission d'une
+demande jusqu'à l'analyse stratégique des résultats.
+
+\begin{enumerate}
+    \item \textbf{Dématérialiser et tracer l'intégralité du parcours} : chaque
+          demande, validation, session et certification doit être enregistrée dans
+          un système unique, consultable en temps réel par tous les acteurs
+          concernés (employé, manager, RH, formateur).
+
+    \item \textbf{Automatiser les contrôles budgétaires} : les validations de
+          demandes doivent être conditionnées à la disponibilité effective des
+          fonds, avec des alertes automatiques déclenchées dès qu'un seuil critique
+          (80\,\%, puis 100\,\%) est atteint.
+
+    \item \textbf{Réduire les délais de traitement administratif} : la suppression
+          des ressaisies manuelles (émargements papier, certificats) et
+          l'automatisation des notifications doivent diminuer significativement le
+          temps entre la soumission d'une demande et sa validation finale.
+
+    \item \textbf{Personnaliser l'accompagnement des apprenants via l'IA} : chaque
+          employé doit bénéficier de recommandations de formations adaptées à son
+          profil et disposer d'un assistant conversationnel (SkillBot) capable de
+          répondre à ses questions en langage naturel.
+
+    \item \textbf{Générer automatiquement des contenus pédagogiques} : les
+          formateurs internes doivent pouvoir produire des supports de cours
+          structurés (plan, quiz, exercices) à partir d'un simple intitulé, sans
+          effort de rédaction manuelle.
+
+    \item \textbf{Piloter la stratégie de formation par la donnée} : les
+          responsables RH doivent disposer de tableaux de bord interactifs (Power
+          BI) mesurant le ROI des formations, la consommation budgétaire et
+          l'engagement des collaborateurs.
+\end{enumerate}
+
+% ─────────────────────────────────────────────────────────────
+\section{Identification des besoins}
+
+Cette section a pour objectif d'identifier l'ensemble des parties prenantes qui
+interagiront avec la plateforme SkillFlow AI, ainsi que leurs besoins fonctionnels
+et techniques. Une compréhension précise des attentes de chaque acteur est
+indispensable pour concevoir une solution adaptée aux usages réels de l'organisation.
+
+\subsection{Acteurs du système}
+
+\begin{itemize}
+  \item \textbf{Employé :} Consulte le catalogue, soumet des demandes de formation,
+        gère son profil de compétences et interagit avec l'IA pour son apprentissage.
+  \item \textbf{Manager :} Approuve ou refuse les demandes de son équipe, suit la
+        consommation budgétaire départementale et analyse les écarts de compétences.
+  \item \textbf{Administrateur :} Gère le catalogue global, supervise les
+        sessions, administre les utilisateurs et configure les paramètres du système.
+  \item \textbf{RH / Responsable RH :} Définit les budgets annuels, valide les demandes
+        stratégiques et analyse le retour sur investissement (ROI) via les outils
+        décisionnels.
+  \item \textbf{Formateur :} Anime les sessions, valide la présence des participants
+        et gère son portefeuille de badges et de récompenses via son portail dédié.
+\end{itemize}
+
+% ============================================================
+%  BESOINS FONCTIONNELS ET NON FONCTIONNELS
+%  Style exact : Rapport Chahd Zhaira + Rapport PFE VF 2025
+%  Basé sur les diagrammes UML fournis + vérité du code
+% ============================================================
+
+\subsection{Besoins fonctionnels}
+
+Les besoins fonctionnels diffèrent d'un projet à l'autre ; ils spécifient ce que le
+système doit fournir pour gérer un processus de travail et une série de tâches
+préétablies, en correspondance avec les besoins des utilisateurs. Ainsi, nous allons
+détailler tous les besoins fonctionnels à réaliser pour notre application.
+
+\begin{itemize}
+
+  \item Le développement et la mise en place du système de gestion des
+        utilisateurs et des accès :
+    \begin{itemize}
+      \item[--] Créer, modifier et désactiver un compte utilisateur.
+      \item[--] Attribuer un rôle à chaque utilisateur (Employé, Manager,
+                Responsable~RH, Formateur, Administrateur).
+      \item[--] Contrôler dynamiquement l'accès aux fonctionnalités selon
+                le rôle détecté via Azure~Active~Directory.
+      \item[--] Consulter les journaux d'audit de la plateforme.
+    \end{itemize}
+
+  \item Le développement et la mise en place du système de gestion du
+        catalogue et des recommandations :
+    \begin{itemize}
+      \item[--] Consulter le catalogue des formations disponibles et
+                filtrer les résultats par domaine.
+      \item[--] Accéder à la fiche détaillée d'une formation.
+      \item[--] Proposer l'ajout d'une nouvelle formation au catalogue.
+      \item[--] Valider ou rejeter une proposition et la publier au
+                catalogue officiel.
+      \item[--] Recevoir des recommandations de formations personnalisées
+                selon le profil, le budget restant et les formations
+                suivies par les collègues du même département.
+      \item[--] Exporter les données du catalogue au format Excel depuis
+                le tableau de bord d'accueil.
+    \end{itemize}
+
+  \item Le développement et la mise en place du système de gestion des
+        demandes de formation :
+    \begin{itemize}
+      \item[--] Soumettre une demande de formation en renseignant le titre,
+                le coût estimé et une justification.
+      \item[--] Joindre un document justificatif à la demande.
+      \item[--] Modifier ou supprimer une demande tant qu'elle n'a pas
+                encore été traitée.
+      \item[--] Suivre l'état d'avancement de chaque demande
+                .
+      \item[--] Approuver ou rejeter une demande au premier niveau
+                (Manager) avec motif obligatoire en cas de refus.
+      \item[--] Approuver ou rejeter une demande au second niveau
+                (Responsable~RH) après vérification du solde budgétaire.
+      \item[--] Recevoir des notifications automatiques par courriel à
+                chaque changement de statut.
+    \end{itemize}
+
+  \item Le développement et la mise en place du système de gestion
+        budgétaire :
+    \begin{itemize{}}
+      \item[--] Définir et allouer les enveloppes budgétaires par
+                département.
+      \item[--] Consulter le solde budgétaire disponible en temps réel.
+      \item[--] Bloquer automatiquement toute validation dépassant
+                l'enveloppe disponible.
+      \item[--] Recevoir des alertes automatiques lorsque la consommation
+                atteint 80\,\% puis 100\,\% du budget alloué.
+      \item[--] Consulter les tableaux de bord analytiques (consommation
+                par département, ROI, délai moyen de traitement) via
+                Power~BI.
+    \end{itemize}
+
+  \item Le développement et la mise en place du système de gestion des
+        sessions de formation :
+    \begin{itemize}
+      \item[--] Créer une session de formation avec ses détails logistiques
+                (formateur, date, lieu, capacité maximale).
+      \item[--] Proposer une session à un formateur et le notifier par
+                courriel.
+      \item[--] Accepter ou refuser une session proposée, avec motif
+                obligatoire en cas de refus.
+      \item[--] Consulter le calendrier des sessions confirmées.
+      \item[--] S'inscrire à une session de formation.
+      \item[--] Consulter la liste des participants inscrits et enregistrer
+                leurs présences.
+      \item[--] Ajouter des ressources complémentaires à une session.
+    \end{itemize}
+
+  \item Le développement et la mise en place du système d'intelligence
+        artificielle SkillFlow~AI :
+    \begin{itemize}
+      \item[--] Interagir avec l'assistant conversationnel SkillBot pour
+                obtenir des réponses contextualisées sur le catalogue,
+                les demandes en cours et le profil de compétences.
+      \item[--] Générer automatiquement un support de formation structuré
+                (plan de cours, quiz, fiches de révision, exercices
+                pratiques) à partir d'un simple intitulé.
+      \item[--] Activer le mode socratique du générateur de formation,
+                qui adopte une posture de questionnement guidé pour
+                favoriser l'apprentissage actif du participant.
+      \item[--] Téléverser un certificat professionnel ou un curriculum
+                vit\ae{} et en extraire automatiquement les informations
+                clés (intitulé, organisme, date) via le moteur OCR.
+      \item[--] Valider ou corriger les données extraites avant leur
+                enregistrement dans le profil de compétences.
+    \end{itemize}
+
+\end{itemize}
+
+
+% ────────────────────────────────────────────────────────────
+\subsection{Besoins non fonctionnels}
+% ────────────────────────────────────────────────────────────
+
+La plateforme SkillFlow doit se conformer aux exigences techniques, de
+performance et de qualité définies par les besoins non fonctionnels. Voici
+les critères généraux d'évaluation utilisés pour juger le fonctionnement
+du système. On peut citer :
+
+\begin{itemize}
+
+  \item \textbf{Sécurité :} La sécurité de l'application repose sur
+        plusieurs piliers complémentaires. L'authentification est entièrement
+        déléguée à Azure~Active~Directory via le contexte natif SPFx, sans
+        qu'aucun mot de passe ne soit stocké dans l'application. Les
+        permissions sont appliquées par rôle et masquent dynamiquement les
+        fonctionnalités non autorisées. Chaque action critique est
+        journalisée avec son horodatage dans un fichier d'audit au format
+        JSON, géré par le microservice SkillGuard~Sentinel, qui assure
+        également la protection contre les injections de prompts et la
+        limitation du nombre de requêtes par adresse~IP.
+
+  \item \textbf{Intégrité des données :} Le système garantit la cohérence
+        des données à chaque étape. Le solde budgétaire est vérifié avant
+        toute écriture dans SharePoint~; si l'opération échoue, aucun
+        montant n'est déduit. Les formations ne sont jamais supprimées
+        physiquement mais simplement désactivées, préservant ainsi
+        l'historique des compétences acquises. La cohérence des dates,
+        des capacités et des disponibilités des formateurs est validée
+        avant toute création de session.
+
+  \item \textbf{Fiabilité et continuité de service :} En cas
+        d'indisponibilité du microservice OCR hébergé sur
+        Hugging~Face~Spaces, le système bascule automatiquement vers
+        Tesseract.js exécuté localement dans le navigateur~; si ce
+        second recours échoue, un formulaire de saisie manuelle est
+        activé. De même, si le service du chatbot ne répond pas,
+        l'assistant fournit des réponses directement depuis les données
+        SharePoint pour les intentions reconnues, ou affiche un message
+        d'indisponibilité pour les questions générales.
+
+  \item \textbf{Performance :} Les requêtes SharePoint du moteur de
+        recommandation sont exécutées en parallèle afin de minimiser
+        le temps de chargement côté client. Le modèle de langage est
+        chargé en quantification 4-bit sur Hugging~Face~Spaces pour
+        garantir un temps d'inférence raisonnable sans infrastructure
+        GPU dédiée côté entreprise.
+
+  \item \textbf{Ergonomie :} L'interface est développée avec les composants
+        Fluent~UI de Microsoft, assurant une cohérence visuelle avec les
+        outils déjà utilisés au quotidien par les collaborateurs (Outlook,
+        Teams, SharePoint). Chaque portail est adapté dynamiquement au
+        profil de l'utilisateur connecté et n'affiche que les
+        fonctionnalités auxquelles il a accès.
+
+  \item \textbf{Maintenabilité :} L'architecture repose sur des services
+        TypeScript isolés, un par domaine métier, ce qui permet de faire
+        évoluer ou de remplacer un composant sans impact sur les autres.
+        Les paramètres du moteur de recommandation sont externalisés dans
+        un fichier de configuration dédié, ce qui facilite les ajustements
+        sans modification du code source.
+
+  \item \textbf{Conformité :} Les données restent intégralement hébergées
+        dans le tenant Microsoft~365 de l'entreprise, conformément aux
+        exigences RGPD et à la politique de souveraineté des données
+        d'Alight~MEA. Aucune donnée RH ne transite vers une infrastructure
+        externe non maîtrisée par l'organisation.
+
+\end{itemize}
+% ─────────────────────────────────────────────────────────────
+\section{Choix méthodologiques et formalisme adopté}
+
+La réussite d'un projet de développement logiciel repose en grande partie sur le
+choix d'une méthodologie adaptée à son contexte et à ses contraintes. Cette section
+présente et justifie les choix méthodologiques retenus pour la conduite du projet
+SkillFlow, ainsi que le formalisme de modélisation adopté pour la conception.
+
+\subsection{Méthodologie adoptée : Agile Scrum}
+
+Étant donné que la phase du choix de la méthodologie de travail et l'approche de
+développement est bien critique et influe sur la qualité du produit livré ainsi que
+sur la stratégie de travail.
+
+\subsubsection{Comparaison entre méthodologie agile et classique}
+
+Afin de fixer une méthode particulière, nous avons effectué une étude comparative
+entre les deux méthodologies présentée par le tableau~\ref{tab:comparatif}.
+
+\begin{table}[H]
+\centering
+\caption{Comparaison entre méthodologie Agile et classique}
+\label{tab:comparatif}
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\bfseries}p{3.5cm}|p{5.5cm}|p{5.5cm}|}
+\hline
+\textbf{Critère}
+  & \textbf{Méthodologie Agile (Scrum)}
+  & \textbf{Méthodologie classique (Cycle en V)} \\
+\hline
+Flexibilité face aux changements
+  & Très flexible, s'adapte facilement
+  & Faible, modifications difficiles \\
+\hline
+Livraison des fonctionnalités
+  & Progressive et régulière
+  & Uniquement à la fin du cycle \\
+\hline
+Planification
+  & Évolutive et ajustable
+  & Fixe dès le départ \\
+\hline
+Gestion des risques
+  & Évalués et traités en continu
+  & Identifiés principalement au début \\
+\hline
+Réactivité
+  & Très réactive aux changements
+  & Moins réactive \\
+\hline
+\end{tabular}
+\end{table}
+
+Le choix de la \textbf{méthodologie Agile Scrum} pour piloter le projet SkillFlow
+se justifie par plusieurs raisons opérationnelles. Premièrement, le projet étant
+développé en groupe, Scrum permet une répartition claire des tâches entre les
+membres de l'équipe ainsi qu'un suivi régulier de l'avancement grâce aux réunions
+quotidiennes. Deuxièmement, cette approche offre une grande flexibilité face aux
+évolutions des exigences, autorisant des ajustements du contenu des sprints sans
+remettre en cause la planification globale. Troisièmement, la familiarité de cette
+méthodologie au sein d'Alight MEA facilite les échanges avec l'équipe encadrante
+et garantit une meilleure intégration du projet dans l'environnement existant.
+
+\subsubsection{Principes de Scrum}
+
+Scrum repose sur des cycles de développement courts appelés \textbf{sprints}
+(2 à 3 semaines). Il définit trois rôles principaux :
+
+\begin{table}[H]
+\centering
+\caption{Attribution des rôles Scrum}
+\begin{tabular}{|p{4cm}|p{3cm}|p{7cm}|}
+\hline
+\textbf{Rôle} & \textbf{Responsable} & \textbf{Responsabilité} \\
+\hline
+Product Owner      & Hamza Oueslati & Vision produit, priorisation du backlog \\
+\hline
+Scrum Master       & Chahd Zhaira   & Garant de la méthode, levée des obstacles \\
+\hline
+Équipe de développement & Galai Doua & Réalisation des fonctionnalités \\
+\hline
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \fbox{\includegraphics[width=0.7\textwidth]{images/SCRUM_METHODOLOGY.jpg}}
+  \caption{Processus Scrum}
+  \label{fig:scrum}
+\end{figure}
+
+Les principaux événements Scrum sont : le Sprint Planning, le Daily Scrum, la
+Sprint Review et la Sprint Rétrospective. Les artefacts incluent le Product
+Backlog, le Sprint Backlog et l'Incrément livrable en fin de sprint.
+
+\subsection{Formalisme de modélisation : UML 2.0}
+ 
+Le langage \textbf{UML~2.0} a été retenu pour sa rigueur et sa lisibilité. Il a
+permis de produire trois types de diagrammes : les diagrammes de cas
+d'utilisation (interactions acteurs/système), les diagrammes de classes (structure
+statique des entités métier) et les diagrammes de séquence (dynamique des
+échanges entre composants).
+% ─────────────────────────────────────────────────────────────
+\section*{Conclusion}
+\phantomsection
+\addcontentsline{toc}{section}{Conclusion}
+
+Ce chapitre a jeté les bases du projet \textbf{SkillFlow} : analyse de l'existant,
+identification des failles structurelles, définition du problème et expression des
+besoins fonctionnels et non fonctionnels.
+
+Les choix méthodologiques retenus sont la méthodologie Agile Scrum, pour sa
+flexibilité et son adaptation continue aux retours utilisateurs, et le formalisme
+UML~2.0, pour une modélisation rigoureuse et une communication claire entre les
+parties prenantes.
+
+Le chapitre suivant présente l'état de l'art des solutions de gestion de formation
+existantes, les choix architecturaux et technologiques retenus, ainsi que la
+planification détaillée du projet.

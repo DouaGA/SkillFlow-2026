@@ -1,0 +1,54 @@
+// BeeExpert Design System Tokens
+// Derived from the provided professional HTML/CSS template
+
+$bee-navy: #0A192F;
+$bee-navy-light: #1B2A47;
+$bee-navy-dark: #050C19;
+
+$bee-gold: #F5A623;
+$bee-gold-light: #FF7D29;
+$bee-gold-dark: #B34D0A;
+
+$bee-white: #FFFFFF;
+$bee-bg: #F4F7FE;
+$bee-bg-secondary: #EEF2FB;
+
+$bee-border: #E0E5F2;
+$bee-border-dark: #CDD3E8;
+
+$bee-ink-primary: #1B2559;
+$bee-ink-secondary: #2D3869;
+$bee-ink-muted: #707EAE;
+$bee-ink-placeholder: #A3AED0;
+
+$bee-ok: #05CD99;
+$bee-ok-bg: #E6FAF5;
+$bee-ok-text: #02956E;
+
+$bee-warn: #FFB547;
+$bee-warn-bg: #FFF8EC;
+$bee-warn-text: #8A5A00;
+
+$bee-err: #EE5D50;
+$bee-err-bg: #FEE9E7;
+$bee-err-text: #C0392B;
+
+$bee-info: #4318FF;
+$bee-info-bg: #EEE9FF;
+$bee-info-text: #2F09E0;
+
+// Spacing & Radius
+$bee-radius: 10px;
+$bee-radius-md: 12px;
+$bee-radius-lg: 14px;
+$bee-radius-xl: 18px;
+$bee-radius-full: 30px;
+
+// Shadows
+$bee-shadow-sm: 0 1px 4px rgba(27, 37, 89, 0.07), 0 1px 2px rgba(27, 37, 89, 0.04);
+$bee-shadow-md: 0 4px 20px rgba(27, 37, 89, 0.10), 0 2px 6px rgba(27, 37, 89, 0.05);
+$bee-shadow-lg: 0 14px 40px rgba(27, 37, 89, 0.14), 0 4px 12px rgba(27, 37, 89, 0.07);
+
+// Typography
+// Typography (Note: Poppins should be loaded via SPComponentLoader in the webpart's onInit)
+$bee-font: 'Poppins', sans-serif;

@@ -1,0 +1,51 @@
+sequenceDiagram
+    autonumber
+    actor E as Employe
+    actor M as Manager
+    actor A as Admin
+    participant I as IHM SkillFlow (SPFx)
+    participant S as Services (TS/IA)
+    participant SP as SharePoint / Flux
+
+    Note over M, A: FLUX 1 - Proposition de Catalogue
+    M->>I: Proposer une nouvelle formation
+    I->>S: Soumettre proposition (Details + Justification)
+    S->>SP: Creer dans PropositionsCatalogue
+    SP-->>A: Notification Nouvelle formation a valider
+    A->>I: Examiner la proposition
+    alt Proposition Rejetee
+        A->>I: Cliquer sur Rejeter
+        I->>SP: Statut Rejete
+        SP-->>M: Notification de refus
+    else Proposition Approuvee
+        A->>I: Cliquer sur Approuver
+        I->>SP: Ajouter au Catalogue Officiel
+        SP-->>M: Notification Formation publiee
+    end
+
+    Note over A, SP: FLUX 2 - Planification de Session
+    A->>I: Creer une session pour un cours
+    I->>S: Verifier disponibilite Formateur
+    S->>SP: Requete planning Formateurs
+    alt Formateur Indisponible
+        SP-->>I: Conflit detecte (Date/Heure)
+        I-->>A: Erreur Formateur deja occupe
+    else Formateur Libre
+        A->>I: Confirmer la planification
+        I->>SP: Creer entree dans Sessions
+        SP-->>A: Session planifiee (QR Code genere)
+    end
+
+    Note over E, SP: FLUX 3 - Demande de Participation
+    E->>I: Demander a suivre une session
+    I->>S: Verifier Budget et Places
+    S->>SP: Requete Solde Budget + Places dispo
+    alt Budget Insuffisant ou Session Complete
+        SP-->>I: Erreur (Budget/Places)
+        I-->>E: Alerte Action impossible
+    else Validation autorisee
+        E->>I: Confirmer la demande
+        I->>SP: Creer DemandeParticipation (Pending)
+        Note right of SP: Workflow approbation (Manager puis RH)
+        SP-->>E: Notification Demande en cours de traitement
+    end

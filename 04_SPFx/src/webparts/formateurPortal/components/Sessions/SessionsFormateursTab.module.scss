@@ -1,0 +1,332 @@
+.container {
+  padding: 24px;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.header {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  h2 {
+    margin: 0;
+    font-size: 2rem;
+    color: #1a1a1a;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    svg {
+      color: #007bff;
+    }
+  }
+
+  .createButton {
+    padding: 10px 20px;
+    background: #28a745;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background: #218838;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.errorMessage {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 12px 16px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+
+  svg {
+    flex-shrink: 0;
+  }
+}
+
+.formationForm {
+  background: white;
+  padding: 24px;
+  border-radius: 12px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+  h3 {
+    margin: 0 0 20px 0;
+    font-size: 1.3rem;
+    color: #1a1a1a;
+  }
+
+  .formGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-bottom: 20px;
+
+    .formGroup {
+      label {
+        display: block;
+        font-weight: 500;
+        color: #666;
+        margin-bottom: 6px;
+        font-size: 0.9rem;
+      }
+
+      input {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        font-size: 0.9rem;
+        font-family: inherit;
+
+        &:focus {
+          outline: none;
+          border-color: #007bff;
+          box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+        }
+      }
+    }
+  }
+
+  .formActions {
+    display: flex;
+    gap: 12px;
+
+    button {
+      padding: 12px 24px;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+
+      &.submitButton {
+        background: #28a745;
+        color: white;
+        flex: 1;
+
+        &:hover {
+          background: #218838;
+        }
+      }
+
+      &.cancelButton {
+        background: #e9ecef;
+        color: #1a1a1a;
+
+        &:hover {
+          background: #dee2e6;
+        }
+      }
+    }
+  }
+}
+
+.sessionsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 20px;
+
+  .sessionCard {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+
+    &:hover {
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+      transform: translateY(-4px);
+    }
+
+    .cardHeader {
+      padding: 16px;
+      border-bottom: 2px solid #f0f0f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+
+      h3 {
+        margin: 0;
+        font-size: 1.1rem;
+        color: #1a1a1a;
+        flex: 1;
+      }
+
+      .statut {
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        white-space: nowrap;
+
+        &.statut-programmée {
+          background: #e3f2fd;
+          color: #1565c0;
+        }
+
+        &.statut-confirmée {
+          background: #f3e5f5;
+          color: #6a1b9a;
+        }
+
+        &.statut-terminée {
+          background: #e8f5e9;
+          color: #2e7d32;
+        }
+
+        &.statut-annulée {
+          background: #ffebee;
+          color: #c62828;
+        }
+      }
+    }
+
+    .cardDetails {
+      padding: 16px;
+      flex: 1;
+
+      .detail {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 8px;
+        font-size: 0.9rem;
+        color: #666;
+
+        svg {
+          color: #007bff;
+          flex-shrink: 0;
+        }
+      }
+    }
+
+    .cardActions {
+      padding: 16px;
+      border-top: 1px solid #f0f0f0;
+      display: flex;
+      gap: 8px;
+
+      button {
+        flex: 1;
+        padding: 10px;
+        border: none;
+        border-radius: 6px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+
+        &.qrPlaceholder {
+          background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+          color: white;
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          font-weight: 500;
+          padding: 10px 14px;
+          border-radius: 6px;
+          border: none;
+          cursor: default;
+
+          svg {
+            animation: pulse 2s infinite;
+          }
+        }
+
+        &.moreButton {
+          background: #e9ecef;
+          color: #1a1a1a;
+
+          &:hover {
+            background: #dee2e6;
+          }
+        }
+      }
+    }
+  }
+
+  .emptyState {
+    grid-column: 1 / -1;
+    background: white;
+    border-radius: 12px;
+    padding: 48px 24px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+    svg {
+      color: #007bff;
+      margin-bottom: 12px;
+      opacity: 0.5;
+    }
+
+    h3 {
+      margin: 12px 0;
+      font-size: 1.3rem;
+      color: #1a1a1a;
+    }
+
+    p {
+      color: #666;
+      margin: 0;
+    }
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.loading {
+  text-align: center;
+  padding: 48px 24px;
+  font-size: 1.1rem;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+
+    h2 {
+      font-size: 1.5rem;
+    }
+
+    .createButton {
+      width: 100%;
+    }
+  }
+
+  .sessionsList {
+    grid-template-columns: 1fr;
+  }
+}

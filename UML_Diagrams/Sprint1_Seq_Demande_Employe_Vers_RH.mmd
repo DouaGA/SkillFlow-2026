@@ -1,0 +1,73 @@
+sequenceDiagram
+    autonumber
+    actor EMP as Utilisateur (Employé)
+    actor MGR as Utilisateur (Manager)
+    actor RH as Utilisateur (RH)
+    
+    participant PF as Vue (Portail React)
+    participant PNP as Contrôleur (Service PnPjs)
+    participant SP as Modèle (SharePoint DB)
+
+    rect rgb(240, 248, 255)
+        Note over EMP, SP: Phase 1 : Soumission par l'Employé
+        EMP->>PF: Sélectionne formation et soumet Motif
+        PF->>PNP: addDemande(EmployéID, FormationID, Motif)
+        PNP->>SP: POST /Demandes_Formation
+        Note right of SP: Statut: 'En attente Manager'
+        SP-->>PNP: 201 Created
+        PNP-->>PF: Succès (Demande ID)
+        PF-->>EMP: Afficher "Demande envoyée"
+    end
+
+    rect rgb(255, 250, 240)
+        Note over MGR, SP: Phase 2 : Approbation Niveau 1 (Manager)
+        MGR->>PF: Consulte "Requêtes de l'équipe"
+        PF->>PNP: getDemandesParManager(MGR_ID)
+        PNP->>SP: GET /Items?$filter=Statut eq 'En attente Manager'
+        SP-->>PNP: JSON Array Data
+        PNP-->>PF: Données formatées
+        PF-->>MGR: Affiche la liste des demandes
+        
+        alt Validé par Manager
+            MGR->>PF: Clique sur "Approuver"
+            PF->>PNP: updateStatut(Demande_ID, 'En attente RH')
+            PNP->>SP: PATCH /Demandes_Formation
+            SP-->>PNP: 204 No Content
+            PNP-->>PF: Mise à jour réussie
+            PF-->>MGR: Notification "Transmis aux RH"
+        else Rejeté par Manager
+            MGR->>PF: Clique "Refuser"
+            PF->>PNP: updateStatut(Demande_ID, 'Rejetée')
+            PNP->>SP: PATCH /Demandes_Formation
+            SP-->>PNP: 204 No Content
+        end
+    end
+
+    rect rgb(245, 245, 245)
+        Note over RH, SP: Phase 3 : Validation Finale (RH/Admin)
+        RH->>PF: Consulte "Validation des Demandes"
+        PF->>PNP: getDemandesEnAttenteRH()
+        PNP->>SP: GET /Items?$filter=Statut eq 'En attente RH'
+        SP-->>PNP: JSON Array Data
+        PNP-->>PF: Données formatées
+        PF-->>RH: Affiche la table de validation
+        
+        alt Budget et Conformité OK
+            RH->>PF: Clique "Approuver Définitivement"
+            PF->>PNP: updateDemandeFinale(Demande_ID, 'Approuvée')
+            PNP->>SP: PATCH /Demandes_Formation
+            SP-->>PNP: 204 No Content
+            
+            Note over PNP, SP: Action automatique : Inscription
+            PNP->>SP: POST /Inscriptions (EmployeID, FormationID)
+            SP-->>PNP: 201 Created
+            
+            PNP-->>PF: Succès global
+            PF-->>RH: "Demande Finalisée"
+        else Budget insuffisant
+            RH->>PF: Clique "Refuser"
+            PF->>PNP: updateDemandeFinale(Demande_ID, 'Rejetée')
+            PNP->>SP: PATCH /Demandes_Formation
+            SP-->>PNP: 204 No Content
+        end
+    end

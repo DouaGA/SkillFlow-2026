@@ -1,0 +1,114 @@
+{
+  "titre": "Deep Learning — Réseaux de Neurones Avancés",
+  "description": "Maîtrisez le Deep Learning : réseaux convolutifs (CNN), récurrents (RNN/LSTM), Transformers et techniques d entraînement avancées avec PyTorch.",
+  "objectifs": [
+    "Comprendre les architectures CNN, RNN, LSTM et Transformer",
+    "Implémenter des modèles avec PyTorch",
+    "Appliquer le transfer learning et le fine-tuning",
+    "Optimiser l entraînement avec les techniques modernes"
+  ],
+  "niveau": "Avancé",
+  "duree_estimee_heures": 35,
+  "domaine": "tech",
+  "ressources": [
+    {"type": "documentation", "url": "https://pytorch.org/docs/stable/", "titre": "Documentation officielle PyTorch"},
+    {"type": "video", "url": "https://youtube.com/results?search_query=deep+learning+pytorch", "titre": "Tutoriels Deep Learning PyTorch"},
+    {"type": "cours-en-ligne", "url": "https://www.deeplearning.ai/", "titre": "DeepLearning.AI — Andrew Ng"}
+  ],
+  "chapitres": [
+    {
+      "titre": "Fondamentaux du Deep Learning",
+      "description": "Bases mathématiques et architectures fondamentales",
+      "sections": [
+        {
+          "titre": "Perceptron et réseaux denses (MLP)",
+          "contenu": "Le Deep Learning repose sur des réseaux de neurones artificiels organisés en couches successives. Chaque neurone effectue une transformation : y = f(Wx + b) où W sont les poids, x l entrée, b le biais et f la fonction d activation.\n\nFONCTIONS D ACTIVATION :\n- ReLU : f(x) = max(0, x) — standard pour les couches cachées, résout le vanishing gradient\n- Sigmoid : f(x) = 1/(1+e^-x) — sortie entre 0 et 1, utilisée en classification binaire\n- Softmax : normalise un vecteur en distribution de probabilités (classification multi-classe)\n- GELU : utilisée dans les Transformers modernes (BERT, GPT)\n\nIMPLÉMENTATION PYTORCH :\nimport torch\nimport torch.nn as nn\n\nclass MLP(nn.Module):\n    def __init__(self, input_dim, hidden_dim, output_dim):\n        super().__init__()\n        self.layers = nn.Sequential(\n            nn.Linear(input_dim, hidden_dim),\n            nn.ReLU(),\n            nn.Dropout(0.3),\n            nn.Linear(hidden_dim, hidden_dim),\n            nn.ReLU(),\n            nn.Linear(hidden_dim, output_dim)\n        )\n    def forward(self, x):\n        return self.layers(x)\n\nRÉTROPROPAGATION :\nL algorithme de backpropagation calcule les gradients de la loss par rapport à chaque poids via la règle de la chaîne. PyTorch gère cela automatiquement avec autograd :\nloss = criterion(output, target)\nloss.backward()  # Calcule tous les gradients\noptimizer.step()  # Met à jour les poids\n\nOPTIMISEURS :\n- SGD : basique, momentum recommandé (0.9)\n- Adam : adaptatif, lr=1e-3, bon par défaut\n- AdamW : Adam + weight decay découplé, standard en 2026\n- Scheduler : ReduceLROnPlateau, CosineAnnealing pour ajuster le learning rate",
+          "ressources": []
+        },
+        {
+          "titre": "Réseaux Convolutifs (CNN)",
+          "contenu": "Les CNN sont conçus pour traiter des données structurées spatialement (images, séries temporelles). Ils exploitent trois idées clés : convolutions locales, partage de poids et sous-échantillonnage.\n\nCOUCHES DE CONVOLUTION :\nUn filtre (kernel) de taille 3x3 glisse sur l image et calcule un produit scalaire local. Chaque filtre détecte un motif spécifique (bords, textures, formes).\n- Conv2d(in_channels, out_channels, kernel_size, stride, padding)\n- Formule de sortie : H_out = (H_in + 2*padding - kernel_size) / stride + 1\n\nARCHITECTURES CLASSIQUES :\n1. LeNet-5 (1998) : 2 conv + 3 FC, reconnaissance de chiffres (MNIST)\n2. AlexNet (2012) : ReLU + Dropout + GPU, révolution ImageNet\n3. VGG-16 (2014) : 16 couches, filtres 3x3 empilés\n4. ResNet (2015) : skip connections, résout le degradation problem\n   - Bloc résiduel : output = F(x) + x (shortcut connection)\n   - Permet d entraîner des réseaux de 152+ couches\n5. EfficientNet (2019) : compound scaling (profondeur + largeur + résolution)\n\nIMPLÉMENTATION RESNET PYTORCH :\nclass ResidualBlock(nn.Module):\n    def __init__(self, channels):\n        super().__init__()\n        self.conv1 = nn.Conv2d(channels, channels, 3, padding=1)\n        self.bn1 = nn.BatchNorm2d(channels)\n        self.conv2 = nn.Conv2d(channels, channels, 3, padding=1)\n        self.bn2 = nn.BatchNorm2d(channels)\n    def forward(self, x):\n        residual = x\n        out = F.relu(self.bn1(self.conv1(x)))\n        out = self.bn2(self.conv2(out))\n        return F.relu(out + residual)  # Skip connection\n\nTRANSFER LEARNING :\nmodel = torchvision.models.resnet50(pretrained=True)\nfor param in model.parameters():\n    param.requires_grad = False  # Geler les couches pré-entraînées\nmodel.fc = nn.Linear(2048, num_classes)  # Remplacer la dernière couche\n\nDATA AUGMENTATION :\ntransform = transforms.Compose([\n    transforms.RandomHorizontalFlip(),\n    transforms.RandomRotation(15),\n    transforms.ColorJitter(brightness=0.2),\n    transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])\n])",
+          "ressources": []
+        },
+        {
+          "titre": "Réseaux Récurrents (RNN/LSTM/GRU)",
+          "contenu": "Les RNN traitent des séquences en maintenant un état caché (hidden state) qui capture le contexte temporel. À chaque pas t, le réseau combine l entrée x_t avec l état précédent h_{t-1}.\n\nPROBLÈME DU VANISHING GRADIENT :\nLes RNN simples perdent l information sur les longues séquences car les gradients diminuent exponentiellement lors de la rétropropagation dans le temps (BPTT).\n\nLSTM (Long Short-Term Memory) :\nSolution au vanishing gradient avec 3 portes (gates) :\n- Forget gate : f_t = sigmoid(W_f * [h_{t-1}, x_t]) — que oublier\n- Input gate : i_t = sigmoid(W_i * [h_{t-1}, x_t]) — que mémoriser\n- Output gate : o_t = sigmoid(W_o * [h_{t-1}, x_t]) — que produire\n- Cell state : C_t = f_t * C_{t-1} + i_t * tanh(W_c * [h_{t-1}, x_t])\n\nGRU (Gated Recurrent Unit) :\nVersion simplifiée du LSTM avec 2 portes (reset et update). Plus rapide à entraîner, performances comparables sur la plupart des tâches.\n\nIMPLÉMENTATION PYTORCH :\nclass TextClassifier(nn.Module):\n    def __init__(self, vocab_size, embed_dim, hidden_dim, num_classes):\n        super().__init__()\n        self.embedding = nn.Embedding(vocab_size, embed_dim)\n        self.lstm = nn.LSTM(embed_dim, hidden_dim, num_layers=2,\n                           batch_first=True, bidirectional=True, dropout=0.3)\n        self.fc = nn.Linear(hidden_dim * 2, num_classes)  # *2 pour bidirectionnel\n    def forward(self, x):\n        embedded = self.embedding(x)\n        lstm_out, (hidden, cell) = self.lstm(embedded)\n        hidden = torch.cat((hidden[-2], hidden[-1]), dim=1)\n        return self.fc(hidden)\n\nAPPLICATIONS :\n- NLP : classification de texte, analyse de sentiment, traduction\n- Séries temporelles : prédiction financière, météo, capteurs IoT\n- Audio : reconnaissance vocale, génération de musique",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Architectures Modernes et Pratiques",
+      "description": "Transformers, entraînement avancé et déploiement",
+      "sections": [
+        {
+          "titre": "Transformers et Attention",
+          "contenu": "Le mécanisme d attention (Vaswani et al., 2017) a révolutionné le Deep Learning. Au lieu de traiter séquentiellement comme les RNN, les Transformers traitent toute la séquence en parallèle.\n\nSELF-ATTENTION :\nPour chaque token, on calcule :\n- Query (Q), Key (K), Value (V) = projections linéaires de l entrée\n- Attention(Q,K,V) = softmax(QK^T / sqrt(d_k)) * V\n- Le score QK^T mesure la pertinence de chaque token par rapport aux autres\n\nMULTI-HEAD ATTENTION :\nPlusieurs têtes d attention en parallèle capturent différents types de relations :\nMultiHead(Q,K,V) = Concat(head_1, ..., head_h) * W_O\noù head_i = Attention(QW_i^Q, KW_i^K, VW_i^V)\n\nARCHITECTURE TRANSFORMER :\n1. Encoder : N couches de (Multi-Head Attention + Feed-Forward + LayerNorm + Residual)\n2. Decoder : idem + Masked Attention + Cross-Attention sur l encoder\n3. Positional Encoding : sinusoïdal ou appris, encode la position des tokens\n\nMODÈLES PRÉ-ENTRAÎNÉS :\n- BERT (Google) : encoder-only, bidirectionnel, MLM + NSP\n- GPT (OpenAI) : decoder-only, autorégressif, génération de texte\n- T5 (Google) : encoder-decoder, text-to-text, polyvalent\n- LLaMA (Meta) : decoder-only, open-source, efficace\n\nHUGGINGFACE TRANSFORMERS :\nfrom transformers import AutoTokenizer, AutoModel\ntokenizer = AutoTokenizer.from_pretrained('bert-base-uncased')\nmodel = AutoModel.from_pretrained('bert-base-uncased')\ninputs = tokenizer('Deep Learning is powerful', return_tensors='pt')\noutputs = model(**inputs)\n# outputs.last_hidden_state : [batch, seq_len, hidden_dim]",
+          "ressources": []
+        },
+        {
+          "titre": "Techniques d entraînement avancées",
+          "contenu": "L entraînement efficace de modèles profonds nécessite des techniques spécialisées pour la régularisation, l optimisation et la gestion des ressources.\n\nRÉGULARISATION :\n- Dropout : désactive aléatoirement des neurones pendant l entraînement (p=0.1 à 0.5)\n- Weight Decay : pénalise les poids élevés (L2 regularization), AdamW l implémente correctement\n- Label Smoothing : remplace les one-hot par des distributions lissées (0.1 typique)\n- Early Stopping : arrête l entraînement quand la validation loss stagne\n\nBATCH NORMALIZATION vs LAYER NORMALIZATION :\n- BatchNorm : normalise par batch, instable avec petits batches, standard en CNN\n- LayerNorm : normalise par sample, stable, standard en Transformers\n\nMIXED PRECISION TRAINING :\nfrom torch.cuda.amp import autocast, GradScaler\nscaler = GradScaler()\nwith autocast():  # FP16 pour le forward pass\n    output = model(input)\n    loss = criterion(output, target)\nscaler.scale(loss).backward()  # Gradients en FP32\nscaler.step(optimizer)\n# 2x plus rapide, 50% moins de mémoire GPU\n\nGRADIENT ACCUMULATION :\nPour simuler de grands batch sizes sans GPU :\nfor i, (input, target) in enumerate(loader):\n    loss = model(input, target) / accum_steps\n    loss.backward()\n    if (i + 1) % accum_steps == 0:\n        optimizer.step()\n        optimizer.zero_grad()\n\nDISTRIBUTED TRAINING :\n- DataParallel : simple mais inefficace (GIL Python)\n- DistributedDataParallel (DDP) : multi-process, communication NCCL\n- FSDP : sharde le modèle sur plusieurs GPU (modèles très grands)",
+          "ressources": []
+        },
+        {
+          "titre": "Applications et déploiement",
+          "contenu": "Le Deep Learning s applique dans de nombreux domaines. Le déploiement en production nécessite des optimisations spécifiques.\n\nVISION PAR ORDINATEUR :\n- Classification : ResNet, EfficientNet, ViT (Vision Transformer)\n- Détection d objets : YOLO v8, DETR (Transformer-based)\n- Segmentation : U-Net (médical), Mask R-CNN (instance segmentation)\n- Génération : GANs (StyleGAN), Diffusion Models (Stable Diffusion, DALL-E)\n\nNLP (Traitement du Langage) :\n- Classification de texte : BERT + classification head\n- Question-Answering : extractif (BERT) ou génératif (GPT)\n- Résumé : T5, BART, Pegasus\n- Chatbots : GPT-4, Claude, LLaMA fine-tuné avec RLHF\n\nOPTIMISATION POUR LE DÉPLOIEMENT :\n1. Quantization : réduire FP32 vers INT8 (4x plus petit, 2-3x plus rapide)\n   model_int8 = torch.quantization.quantize_dynamic(model, {nn.Linear}, dtype=torch.qint8)\n2. ONNX Export : format universel pour l inférence\n   torch.onnx.export(model, dummy_input, 'model.onnx')\n3. TorchScript : compilation JIT\n   scripted = torch.jit.script(model)\n4. Pruning : supprimer les poids proches de zéro (30-50% sans perte de qualité)\n\nMLOPS :\n- MLflow : tracking des expériences (métriques, hyperparamètres, artefacts)\n- Weights & Biases : visualisation et collaboration\n- DVC : versioning des données et des modèles\n- Docker + Kubernetes : déploiement scalable en production",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle fonction d activation est standard dans les couches cachées des réseaux modernes ?",
+      "reponses": [
+        {"texte": "ReLU (Rectified Linear Unit)", "correct": true},
+        {"texte": "Sigmoid", "correct": false},
+        {"texte": "Tanh", "correct": false},
+        {"texte": "Linéaire", "correct": false}
+      ],
+      "explication": "ReLU est devenue la fonction d activation standard car elle résout le problème du vanishing gradient et est très rapide à calculer : f(x) = max(0, x)."
+    },
+    {
+      "question": "Quel est le rôle des skip connections dans ResNet ?",
+      "reponses": [
+        {"texte": "Permettre l entraînement de réseaux très profonds (100+ couches)", "correct": true},
+        {"texte": "Accélérer l inférence en sautant des couches", "correct": false},
+        {"texte": "Réduire le nombre de paramètres", "correct": false},
+        {"texte": "Augmenter la taille du batch", "correct": false}
+      ],
+      "explication": "Les skip connections ajoutent l entrée d un bloc à sa sortie (output = F(x) + x), permettant aux gradients de circuler directement et résolvant le degradation problem."
+    },
+    {
+      "question": "Quelle est la différence principale entre LSTM et GRU ?",
+      "reponses": [
+        {"texte": "GRU a 2 portes au lieu de 3, plus simple et souvent aussi performant", "correct": true},
+        {"texte": "LSTM est plus rapide que GRU", "correct": false},
+        {"texte": "GRU ne peut pas traiter de longues séquences", "correct": false},
+        {"texte": "LSTM est une version plus récente de GRU", "correct": false}
+      ],
+      "explication": "LSTM utilise 3 portes (forget, input, output) et un cell state séparé, tandis que GRU simplifie à 2 portes (reset, update) en fusionnant le cell state et le hidden state."
+    },
+    {
+      "question": "Comment fonctionne le mécanisme de self-attention dans les Transformers ?",
+      "reponses": [
+        {"texte": "Chaque token calcule un score de pertinence avec tous les autres tokens via Q, K, V", "correct": true},
+        {"texte": "Le réseau traite les tokens un par un séquentiellement", "correct": false},
+        {"texte": "Seuls les tokens voisins sont pris en compte", "correct": false},
+        {"texte": "L attention est calculée uniquement sur le dernier token", "correct": false}
+      ],
+      "explication": "Self-attention calcule Attention(Q,K,V) = softmax(QK^T/sqrt(d_k))*V. Le produit QK^T donne un score de pertinence entre chaque paire de tokens, permettant au modèle de capturer des dépendances longue distance."
+    },
+    {
+      "question": "Quelle technique permet de réduire la taille d un modèle de 75% pour le déploiement ?",
+      "reponses": [
+        {"texte": "Quantization (FP32 vers INT8)", "correct": true},
+        {"texte": "Dropout", "correct": false},
+        {"texte": "Batch Normalization", "correct": false},
+        {"texte": "Data Augmentation", "correct": false}
+      ],
+      "explication": "La quantization convertit les poids de FP32 (32 bits) vers INT8 (8 bits), réduisant la taille de 4x et accélérant l inférence de 2-3x, avec une perte de précision minimale."
+    }
+  ]
+}

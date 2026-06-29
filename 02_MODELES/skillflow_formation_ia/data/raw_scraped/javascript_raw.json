@@ -1,0 +1,30 @@
+{
+    "sujet": "javascript",
+    "timestamp": "2026-04-01T12:45:56.692007",
+    "sources": {
+        "wikipedia_fr": {
+            "title": "JavaScript",
+            "summary": "\n\nJavaScript est un langage de programmation de scripts principalement employé dans les pages web interactives et à ce titre est une partie essentielle des applications web. Avec les langages HTML et CSS, JavaScript est au cœur des langages utilisés par les développeurs web[4]. Une grande majorité des sites web l'utilisent[5] et la majorité des navigateurs web disposent d'un moteur JavaScript[6] pour l'interpréter.\n\nJavaScript est aussi employé pour les serveurs Web[7] avec l'utilisation (par exemple) de Node.js[8] ou de Deno[9].\n\n",
+            "sections": []
+        },
+        "mdn": {
+            "title": "JavaScript",
+            "summary": "Cette page a Ã©tÃ© traduite Ã  partir de l'anglais par la\n          communautÃ©.\n          Vous pouvez contribuer en rejoignant la communautÃ© francophone sur\n            MDN Web Docs.",
+            "sections": [
+                {
+                    "title": "Tutoriels pour les dÃ©butantÂ·eÂ·s",
+                    "content": "Nos modules principaux pour apprendre le dÃ©veloppement web proposent des tutoriels modernes et Ã  jour sur les bases de JavaScript.\n"
+                },
+                {
+                    "title": "RÃ©fÃ©rence",
+                    "content": "Consultez la rÃ©fÃ©rence JavaScript complÃ¨te.\n"
+                }
+            ]
+        },
+        "openclassrooms": {
+            "title": "Créez des pages web dynamiques avec JavaScript",
+            "summary": "Manipulez le DOM, rendez votre page web dynamique, utilisez une API HTTP pour interagir avec un service web, et utilisez des librairies pour enrichir votre page web.",
+            "sections": []
+        }
+    }
+}

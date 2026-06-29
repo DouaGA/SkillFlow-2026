@@ -1,0 +1,225 @@
+/* ══════════════════════════════════════════════════════
+   SKILLFLOW — NAVIGATION TABS BEEXPERT
+   Navy #1B2559 · Or/Gold #F5A623 · Blanc · Gris clair
+   ══════════════════════════════════════════════════════ */
+
+/* GLOBAL STYLING */
+:global {
+  /* Ensure our navbar container spans full width */
+  #SkillFlowNavBar_Container {
+    width: 100% !important;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hide SharePoint's default suite bar */
+  #suiteBarDelta {
+    display: none !important;
+  }
+
+  /* Adjust main content if needed */
+  #contentBox {
+    margin-top: 0;
+  }
+}
+
+:host ::ng-deep {
+  --navy: #1B2559;
+  --navy2: #232D6B;
+  --gold: #F5A623;
+  --gold2: #E8961A;
+  --gold-light: #FFF3DC;
+  --gold-mid: #FFE4A8;
+  --white: #FFFFFF;
+  --bg: #F4F7FE;
+  --bg2: #EEF2FB;
+  --border: #E0E5F2;
+  --ink: #1B2559;
+  --ink2: #2D3869;
+  --ink3: #707EAE;
+  --ink4: #A3AED0;
+  --f: 'Poppins', sans-serif;
+  --r: 10px;
+  --rl: 14px;
+  --rxl: 18px;
+  --r2xl: 24px;
+  --r3xl: 30px;
+  --sh: 0 1px 4px rgba(27, 37, 89, 0.06), 0 1px 2px rgba(27, 37, 89, 0.04);
+  --shm: 0 4px 20px rgba(27, 37, 89, 0.1), 0 2px 6px rgba(27, 37, 89, 0.06);
+  --shl: 0 14px 40px rgba(27, 37, 89, 0.14), 0 4px 12px rgba(27, 37, 89, 0.07);
+}
+
+/* ── TAB NAVIGATION BAR ── */
+.beTabs {
+  background: var(--navy);
+  padding: 8px 18px;
+  display: flex;
+  gap: 3px;
+  flex-wrap: wrap;
+  align-items: center;
+  border-bottom: 3px solid var(--gold);
+  font-family: var(--f);
+  box-shadow: var(--shm);
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+}
+
+.beTabsLogo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-right: 18px;
+  flex-shrink: 0;
+}
+
+.beeHexSm {
+  width: 28px;
+  height: 28px;
+  background: var(--gold);
+  clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 900;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.beTabsBrand {
+  font-size: 13px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.2px;
+
+  b {
+    color: var(--gold);
+  }
+}
+
+/* ── TAB BUTTONS ── */
+.beTnb {
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid transparent;
+  color: rgba(255, 255, 255, 0.45);
+  font-family: var(--f);
+  transition: all 0.14s ease;
+  letter-spacing: 0.1px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+
+  &:hover {
+    color: rgba(255, 255, 255, 0.8);
+    background: rgba(255, 255, 255, 0.08);
+  }
+
+  &.on {
+    color: var(--gold);
+    background: rgba(245, 166, 35, 0.12);
+    border-color: rgba(245, 166, 35, 0.22);
+  }
+}
+
+/* ── HIERARCHICAL NAVIGATION ── */
+.beHeaderContainer {
+  display: flex;
+  flex-direction: column;
+  background: var(--navy);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bePortal {
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 700;
+
+  &:hover {
+    color: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.1);
+  }
+
+  &.on {
+    color: var(--gold);
+    background: rgba(245, 166, 35, 0.15);
+    border-color: var(--gold);
+    border-bottom: 3px solid var(--gold);
+  }
+}
+
+/* ── SUB-TABS ROW ── */
+.beSubTabs {
+  background: linear-gradient(90deg, var(--navy) 0%, var(--navy2) 100%);
+  padding: 10px 18px;
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+  border-bottom: 2px solid var(--gold-mid);
+  font-family: var(--f);
+  animation: slideDown 0.3s ease;
+}
+
+.beSubTab {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  background: transparent;
+  border: 1px solid transparent;
+  color: rgba(255, 255, 255, 0.55);
+  font-family: var(--f);
+  transition: all 0.16s ease;
+  letter-spacing: 0.1px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+
+  &:hover {
+    color: rgba(255, 255, 255, 0.85);
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+  }
+
+  &.active {
+    color: var(--gold);
+    background: rgba(245, 166, 35, 0.18);
+    border-color: rgba(245, 166, 35, 0.3);
+    border-bottom: 2px solid var(--gold);
+  }
+}
+
+/* ── ANIMATIONS ── */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

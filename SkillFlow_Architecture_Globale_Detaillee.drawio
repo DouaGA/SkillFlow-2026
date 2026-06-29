@@ -1,0 +1,287 @@
+<mxfile host="app.diagrams.net" agent="SkillFlow AI" version="21.1.2">
+  <diagram id="detailed_uc" name="Global Detaille">
+    <mxGraphModel dx="1600" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="2000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="sys" value="Système SkillFlow IA (Modèle Global Détaillé avec Inclusions)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;startSize=40;fontSize=16;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="250" y="40" width="850" height="2110" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Employé" value="Employé" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="150" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Manager" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="450" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Formateur" value="Formateur" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="100" y="750" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_RH" value="RH" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="1180" y="600" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Admin" value="Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" parent="1" vertex="1">
+          <mxGeometry x="1180" y="900" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mod_0" value="Gestion de Formation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="60" y="285.0" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_Employé_0" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_Employé" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_0" value="Consulter catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="40" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_0" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_0" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_1" value="Rechercher formation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="110" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_1" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_2" value="Sélectionner session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="180" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_2" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_3" value="Envoyer demande" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="250" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_3" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_4" value="Consulter statut" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="320" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_4" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_4" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_5" value="Lancer formation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="390" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_5" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_5" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_6" value="Historique et dev." style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="460" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_6" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_6" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_0_7" value="Profil de compétences" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="530" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_0_7" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_0_7" target="mod_0" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mod_1" value="Gestion Equipes et Talents" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="60" y="745.0" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_Manager_1" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_Manager" target="mod_1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_1_0" value="Visualiser équipe (9-Box)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="640" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1_0" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_1_0" target="mod_1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_1_1" value="Proposer formation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="710" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_1_1" target="mod_1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_1_2" value="Valider demandes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="780" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_1_2" target="mod_1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_1_3" value="Montée en compétences" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="850" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_1_3" target="mod_1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mod_2" value="Gestion de Session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="60" y="1100.0" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_Formateur_2" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_Formateur" target="mod_2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_RH_2" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_RH" target="mod_2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_2_0" value="Planifier session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="960" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2_0" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_2_0" target="mod_2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_2_1" value="Assigner Formateur" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1030" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_2_1" target="mod_2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_2_2" value="Gérer présences" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1100" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_2_2" target="mod_2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_2_3" value="Clôturer session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1170" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_2_3" target="mod_2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_2_4" value="Évaluations" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1240" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2_4" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_2_4" target="mod_2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mod_3" value="Gestion du Budget" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="60" y="1455.0" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_RH_3" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_RH" target="mod_3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_3_0" value="Allouer budget" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1350" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3_0" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_3_0" target="mod_3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_3_1" value="Suivre consommation API" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1420" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_3_1" target="mod_3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_3_2" value="Alertes surcoût" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1490" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_3_2" target="mod_3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_3_3" value="Financement externe" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1560" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_3_3" target="mod_3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mod_4" value="Gestion AI + BI" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="60" y="1775.0" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_Admin_4" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_Admin" target="mod_4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_RH_4" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_RH" target="mod_4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_4_0" value="Configurer moteur AI" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1670" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4_0" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_4_0" target="mod_4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_4_1" value="Dashboard BI" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1740" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_4_1" target="mod_4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_4_2" value="Rapports ROI" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1810" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_4_2" target="mod_4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_4_3" value="Plans carrières prédictifs" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1880" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4_3" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_4_3" target="mod_4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="mod_5" value="Gestion Utilisateurs" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="60" y="2060.0" width="200" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rel_Admin_5" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=2;" parent="1" source="act_Admin" target="mod_5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_5_0" value="Gérer comptes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="1990" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5_0" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_5_0" target="mod_5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_5_1" value="Assigner permissions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="2060" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5_1" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_5_1" target="mod_5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="sub_5_2" value="Profils départements" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="sys" vertex="1">
+          <mxGeometry x="450" y="2130" width="220" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5_2" value="" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=14;strokeColor=#000000;strokeWidth=1.5;rounded=0;" parent="sys" source="sub_5_2" target="mod_5" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

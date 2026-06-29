@@ -1,0 +1,255 @@
+@import '../_designTokens.scss';
+
+.calendrier {
+  padding: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: $font-family-base;
+}
+
+.headerGrid {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.titleSection {
+  h1 { 
+    font-size: 24px; 
+    font-weight: 800; 
+    color: $color-navy; 
+    margin: 0 0 4px 0; 
+  }
+  p { font-size: 14px; color: #64748b; margin: 0; }
+}
+
+.viewControls {
+  display: flex;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 12px;
+}
+
+.viewBtn {
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &.active {
+    background: white;
+    color: $color-teal;
+    box-shadow: $shadow-sm;
+  }
+}
+
+.navigationBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  background: white;
+  padding: 16px 24px;
+  border-radius: 16px;
+  box-shadow: $shadow-sm;
+  border: 1px solid #f1f5f9;
+}
+
+.navGroup {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.currentPeriod {
+  font-size: 18px;
+  font-weight: 700;
+  color: $color-navy;
+  text-transform: capitalize;
+  min-width: 200px;
+  text-align: center;
+}
+
+.navIconBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: 1px solid #f1f5f9;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: $color-teal;
+    color: white;
+    border-color: $color-teal;
+  }
+}
+
+.todayBtn {
+  background: #f0fdfa;
+  color: $color-teal;
+  border: 1px solid #ccfbf1;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  &:hover { background: #ccfbf1; }
+}
+
+// MONTH VIEW STYLES
+.calendarGrid {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: $shadow-md;
+  border: 1px solid #f1f5f9;
+}
+
+.weekDaysRow {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  background: #f8fafc;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.weekDayHeader {
+  padding: 16px;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+}
+
+.daysGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.dayCell {
+  min-height: 140px;
+  padding: 12px;
+  border-right: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.2s;
+
+  &:hover { background: #fafcfe; }
+  &.otherMonth { background: #fcfdfe; opacity: 0.5; }
+  &.isToday { background: #f0fdfa; .dayNum { background: $color-teal; color: white; } }
+}
+
+.dayHeader {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.dayNum {
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.eventsList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+// EVENT STYLES
+.event {
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.1s;
+  border-left: 3px solid transparent;
+
+  &:hover { transform: scale(1.02); }
+}
+
+.eventTech { background: #eff6ff; color: #2563eb; border-left-color: #3b82f6; }
+.eventSoft { background: #f0fdf4; color: #166534; border-left-color: #22c55e; }
+.eventMgmt { background: #fffbeb; color: #92400e; border-left-color: #f59e0b; }
+.eventDefault { background: #f1f5f9; color: #475569; border-left-color: #94a3b8; }
+
+.eventTitle {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 2px;
+}
+
+.eventDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.eventTime {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10px;
+  opacity: 0.8;
+}
+
+.loadingOverlay {
+  padding: 60px;
+  text-align: center;
+  color: #94a3b8;
+}
+
+.badgeInsight {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #1e293b;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+
+  svg { color: #14b8a6; }
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  margin: 0 auto 16px;
+  border: 3px solid #f1f5f9;
+  border-top-color: #14b8a6;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.calendarContainer {
+  margin-top: 16px;
+}

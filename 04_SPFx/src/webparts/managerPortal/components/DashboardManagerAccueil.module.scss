@@ -1,0 +1,282 @@
+@import '../../../shared/styles/designTokens';
+
+.accueil {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 24px;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.welcomeCard {
+  background: linear-gradient(135deg, #1B2559 0%, #2D3E8F 100%);
+  border-radius: 16px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  color: white;
+  min-height: 200px;
+
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 70%);
+    border-radius: 50%;
+  }
+}
+
+.welcomeContent {
+  flex: 1;
+  z-index: 2;
+  max-width: 60%;
+}
+
+.badgeWrapper {
+  margin-bottom: 16px;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(4px);
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  color: rgba(255,255,255,0.9);
+}
+
+.welcomeTitle {
+  font-size: 32px;
+  font-weight: 800;
+  margin: 0 0 12px 0;
+  line-height: 1.2;
+}
+
+.welcomeText {
+  font-size: 15px;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.welcomeVisual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.8;
+  z-index: 1;
+}
+
+.welcomeActions {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  z-index: 3;
+}
+
+.createTeamBtn {
+  background: #5B63F5;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 16px rgba(91, 99, 245, 0.3);
+
+  &:hover {
+    background: #4B53E5;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(91, 99, 245, 0.4);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: $sf-navy;
+  margin: 0 0 20px 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.navSection {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.navGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.navCard {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid $sf-gray-200;
+  border-left: 4px solid;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  flex: 1;
+
+  &:hover {
+    background: var(--hover-bg, $sf-gray-50);
+    transform: translateX(4px);
+    box-shadow: $sf-shadow-sm;
+    border-left-width: 5px;
+  }
+}
+
+.navCardIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background: var(--hover-bg, $sf-gray-50);
+  flex-shrink: 0;
+}
+
+.navCardContent {
+  flex: 1;
+}
+
+.navCardTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: $sf-navy;
+  margin: 0 0 4px 0;
+}
+
+.navCardDesc {
+  font-size: 13px;
+  color: $sf-gray-600;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.navCardArrow {
+  flex-shrink: 0;
+  color: $sf-gray-400;
+  transition: all 0.2s ease;
+}
+
+.navCard:hover .navCardArrow {
+  color: $sf-gold;
+  transform: translateX(4px);
+}
+
+.quickActionsSection {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 12px;
+}
+
+.quickActionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border: 2px solid $sf-gray-200;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-weight: 600;
+  color: $sf-navy;
+
+  &:hover {
+    border-color: $sf-gold;
+    background: $sf-gold-pale;
+    transform: translateY(-2px);
+  }
+}
+
+.qaLabel {
+  text-align: left;
+}
+
+.qaBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  background: $sf-gold;
+  color: white;
+  border-radius: 50%;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .accueil {
+    gap: 24px;
+    padding: 16px;
+  }
+
+  .welcomeCard {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px;
+    min-height: auto;
+  }
+
+  .welcomeContent {
+    max-width: 100%;
+  }
+
+  .welcomeTitle {
+    font-size: 24px;
+  }
+
+  .navGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .quickActions {
+    grid-template-columns: 1fr;
+  }
+}

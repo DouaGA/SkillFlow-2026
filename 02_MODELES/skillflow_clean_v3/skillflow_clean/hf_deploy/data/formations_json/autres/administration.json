@@ -1,0 +1,198 @@
+{
+  "title": "Administration Système et Réseaux",
+  "icon": "🔐",
+  "domain": "Infrastructure & DevOps",
+  "prereqs": "Notions de base informatique",
+  "description": "Maîtrisez l'administration de systèmes (Windows, Linux) et la gestion des réseaux d'entreprise.",
+  "careers": [
+    "Administrateur Système",
+    "Administrateur Réseau",
+    "DevOps Engineer",
+    "Ingénieur Infrastructure"
+  ],
+  "chapters": [
+    {
+      "title": "Fondamentaux de l'Administration",
+      "objectives": [
+        "Comprendre les rôles de l'administrateur système",
+        "Maîtriser la gestion des utilisateurs et des permissions",
+        "Connaître les meilleures pratiques de sécurité"
+      ],
+      "key_concepts": [
+        "Utilisateurs et groupes",
+        "Permissions et droits d'accès",
+        "Authentification",
+        "Audit et logging",
+        "Stratégies de sécurité"
+      ],
+      "sections": [
+        {
+          "title": "Rôles et responsabilités",
+          "content": "L'administrateur système est responsable de :\n\nGestion des ressources :\n- Installation et maintenance des serveurs\n- Gestion du stockage et de la capacité\n- Optimisation des performances\n- Planning de croissance\n\nSécurité :\n- Gestion des accès utilisateurs\n- Configuration des pare-feu\n- Gestion des certificates et VPN\n- Sauvegarde et récupération après sinistre\n\nSupport :\n- Assistance aux utilisateurs\n- Résolution de problèmes\n- Maintien de la disponibilité\n- Gestion des tickets d'incident\n\nConformité :\n- Respect des normes (ISO, SOX, GDPR)\n- Documentation des configurations\n- Audits et rapports",
+          "code": ""
+        },
+        {
+          "title": "Gestion des utilisateurs",
+          "content": "Création d'utilisateurs :\n- Définir un identifiant unique (username)\n- Assigner des groupes appropriés\n- Définir un répertoire personnel\n- Configurer les permissions d'accès\n\nBonnes pratiques :\n- Utiliser des noms standardisés (prénom.nom)\n- Forcer le changement de mot de passe initial\n- Implémenter l'authentification multi-facteur (MFA)\n- Désactiver les comptes inutilisés plutôt que de les supprimer\n- Maintenir un registre des droits d'accès\n\nGroupes et rôles :\n- Groupes d'équipe (dev, rh, finance)\n- Rôles de sécurité (admin, power user, user)\n- Délégation d'administration\n- Révisions périodiques des droits",
+          "code": ""
+        },
+        {
+          "title": "Permissions et droits d'accès",
+          "content": "Modèles de contrôle d'accès :\n\nDAC (Discretionary Access Control) :\n- Le propriétaire définit les permissions\n- Flexible mais moins sécurisé\n- Exemple : NTFS sur Windows\n\nMAC (Mandatory Access Control) :\n- Les permissions sont définies par une politique système\n- Plus sécurisé, moins flexible\n- Exemple : SELinux\n\nRBAC (Role-Based Access Control) :\n- Les permissions basées sur les rôles\n- Scalable pour les grandes organisations\n- Permet la délégation d'administration\n\nPrincipe du moins privilège :\n- Accorder uniquement les droits nécessaires\n- Réviser régulièrement les permissions\n- Documenter les justifications\n- Utiliser des comptes séparés pour les tâches privilégiées",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Créer une structure de groupes",
+          "difficulty": "Débutant",
+          "duration": "30 min",
+          "statement": "Créez une structure de groupes pour une entreprise avec : Direction (Directeur, Comptable), IT (Admin système, Tech support), Ventes (Commercial 1-3). Définissez les permissions appropriées.",
+          "hint": "Pensez aux principes du moindre privilège et à la hiérarchie organisationnelle.",
+          "solution": "Groupes : Administrateurs, Supports, Commerciaux, Comptabilité. Permissions : Admins = tous, Support = gestion des tickets, Commerciaux = partages ventes, Comptabilité = données financières."
+        }
+      ],
+      "common_errors": [
+        "Accorder des droits admin à tous les utilisateurs",
+        "Oublier de désactiver les anciens comptes",
+        "Ne pas documenter qui a accès à quoi",
+        "Utiliser un seul compte pour tous les admins"
+      ]
+    },
+    {
+      "title": "Administration Linux",
+      "objectives": [
+        "Gérer les utilisateurs et permissions sur Linux",
+        "Administrer les services et daemons",
+        "Configurer le système avec les fichiers de configuration"
+      ],
+      "key_concepts": [
+        "sudo et su",
+        "Permissions POSIX",
+        "Fichiers de configuration",
+        "Gestion des packages",
+        "Systemd et services",
+        "Logs et journalctl"
+      ],
+      "sections": [
+        {
+          "title": "Utilisateurs et permissions POSIX",
+          "content": "Créer un utilisateur :\nuseradd -m -s /bin/bash username\npasswd username\n\nPermissions en notation octale :\n- Lecture (r) = 4\n- Écriture (w) = 2\n- Exécution (x) = 1\n\nExemples :\n- 755 = rwxr-xr-x (propriétaire tout, autres lecture+exécution)\n- 644 = rw-r--r-- (propriétaire lecture+écriture, autres lecture)\n- 700 = rwx------ (propriétaire seul)\n\nCommandes essentielles :\nchown user:group fichier = Changer propriétaire\nchmod 755 fichier = Changer permissions\nsudo command = Exécuter en administrateur\nwho = Voir utilisateurs connectés\nlast = Historique connexions",
+          "code": ""
+        },
+        {
+          "title": "Gestion des services",
+          "content": "Systemd est le gestionnaire de services sur les distributions modernes.\n\nCommandes principales :\nsystemctl start servicename = Démarrer un service\nsystemctl stop servicename = Arrêter\nsystemctl restart servicename = Redémarrer\nsystemctl enable servicename = Démarrage automatique\nsystemctl disable servicename = Désactiver au démarrage\nsystemctl status servicename = Voir l'état\nsystemctl list-units --type=service = Lister tous les services\n\nFichiers unitaires :\nLes services sont définis dans /etc/systemd/system/\n\nExemple de fichier de service :\n[Unit]\nDescription=Ma Application\nAfter=network.target\n\n[Service]\nType=simple\nUser=appuser\nExecStart=/usr/bin/myapp\nRestart=on-failure\n\n[Install]\nWantedBy=multi-user.target\n\nGestion des logs :\njournalctl -u servicename = Logs d'un service\njournalctl -xe = Logs récents avec erreurs\njournalctl --since \"2 hours ago\" = Logs des 2 dernières heures",
+          "code": ""
+        },
+        {
+          "title": "Configuration système",
+          "content": "Fichiers de configuration critiques :\n\n/etc/hostname : Nom de la machine\nsudo hostnamectl set-hostname newname\n\n/etc/hosts : Résolution DNS locale\n127.0.0.1   localhost\n192.168.1.100   server1.local\n\n/etc/fstab : Points de montage des systèmes de fichiers\n- Définit les partitions à monter au démarrage\n- Format : device path fs_type options dump pass\n\n/etc/sudoers : Configuration sudo\n# Editer UNIQUEMENT avec visudo\nsudo visudo\n\n# Exemple : permission complète sans mot de passe\nadmin ALL=(ALL) NOPASSWD:ALL\n\n/etc/apt/sources.list (Debian/Ubuntu) : Dépôts de paquets\n- Défini où apt télécharge les paquets\n- Contient versions stables, testing, unstable\n\n/etc/systemd/system-conf.d/ : Configuration système",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Gérer un utilisateur Linux complet",
+          "difficulty": "Intermédiaire",
+          "duration": "45 min",
+          "statement": "1. Créez un utilisateur 'devuser'. 2. Donnez-lui accès sudo pour les services. 3. Créez un répertoire /home/devuser/projects avec permissions 755. 4. Changez le shell par défaut en /bin/bash. 5. Configurez SSH pour cet utilisateur",
+          "hint": "Utilisez useradd, usermod, sudo visudo, et chown/chmod",
+          "solution": "useradd -m -s /bin/bash devuser; mkdir /home/devuser/projects; chmod 755 /home/devuser/projects; sudo visudo (ajouter devuser); configurez .ssh/authorized_keys"
+        }
+      ],
+      "common_errors": [
+        "Éditer /etc/sudoers sans visudo (peut rendre le système inaccessible)",
+        "Mauvaises permissions sur /root/.ssh",
+        "Laisser les services en écoute sur 0.0.0.0 sans pare-feu",
+        "Ne pas faire de copie de /etc/fstab avant édition"
+      ]
+    },
+    {
+      "title": "Administration Windows Server",
+      "objectives": [
+        "Gérer Active Directory et les utilisateurs",
+        "Configurer les services et rôles serveur",
+        "Maintenir la sécurité et les sauvegardes"
+      ],
+      "key_concepts": [
+        "Active Directory (AD)",
+        "Group Policy (GPO)",
+        "Rôles et services",
+        "DHCP et DNS",
+        "Sauvegardes",
+        "Monitoring"
+      ],
+      "sections": [
+        {
+          "title": "Active Directory et utilisateurs",
+          "content": "Active Directory est l'annuaire centralisé de Windows Server.\n\nUnités d'organisation (OU) :\n- Structure hiérarchique de l'entreprise\n- Exemple : /Company/IT/SystemAdmins\n- Permet l'application de GPO par niveau\n\nCréation d'utilisateur AD :\n1. Ouvrir Active Directory Users and Computers\n2. Naviguer dans l'OU appropriée\n3. Cliquer droit > New > User\n4. Remplir les informations\n5. Assigner à des groupes\n6. Configurer le profil mobile si nécessaire\n\nGroupes AD :\n- Distribution : pour email\n- Security : pour contrôle d'accès\n- Scope : Local, Global, Universal\n\nStratégies de mot de passe :\n- Longueur minimale (12+ caractères)\n- Complexité requise\n- Expiration (90 jours recommandé)\n- Historique (empêcher la réutilisation)",
+          "code": ""
+        },
+        {
+          "title": "Group Policy Objects (GPO)",
+          "content": "Les GPO centralisent la configuration des clients.\n\nCréation d'une GPO :\n1. Ouvrir Group Policy Management\n2. Cliquer droit sur l'OU > Create and Link a GPO\n3. Définir les paramètres\n4. Appliquer aux utilisateurs ou ordinateurs\n\nConfigurations communes :\n- Sécurité : mot de passe, pare-feu\n- Logiciels : applications interdites, mises à jour\n- Réseau : proxy, connexions VPN\n- Utilisateur : restrictions de bureau, lecteurs mappés\n\nApplication :\n- Les GPO s'appliquent automatiquement\n- Forcer avec gpupdate /force sur le client\n- Délai d'application : 90 secondes généralement\n\nDebugging GPO :\ngpresult /h rapport.html = Générer rapport GPO\nEvent Viewer > Applications and Services > Microsoft > Windows > GroupPolicy",
+          "code": ""
+        },
+        {
+          "title": "Services et rôles serveur",
+          "content": "Installation de rôles :\n1. Server Manager > Add Roles and Features\n2. Sélectionner le rôle (DNS, DHCP, File Services, etc.)\n3. Configurer selon le rôle\n4. Reboot si nécessaire\n\nRôles courants :\n- DNS : résolution de noms\n- DHCP : allocation automatique d'adresses IP\n- File Services : partages SMB\n- Remote Desktop Services : accès distant\n- Certificate Services : gestion de certificats SSL/TLS\n- Hyper-V : virtualisation\n\nConfiguration DHCP :\n- Définir les étendues (pools d'adresses)\n- Durée de bail (24-48 heures courant)\n- Options (passerelle par défaut, serveurs DNS)\n- Exclusions pour les serveurs\n\nMonitoring :\n- Event Viewer pour les erreurs\n- Performance Monitor pour CPU/RAM/Disque\n- Task Scheduler pour les tâches automatisées",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Créer une structure AD avec GPO",
+          "difficulty": "Avancé",
+          "duration": "90 min",
+          "statement": "1. Créez une OU 'Sales' dans AD. 2. Créez 3 utilisateurs: Alice, Bob, Carol. 3. Créez un groupe 'SalesManagers' avec Alice et Bob. 4. Créez une GPO obligeant un mot de passe 12+ caractères. 5. Liez cette GPO à l'OU Sales. 6. Vérifiez l'application avec gpresult",
+          "hint": "Utilisez ADUC pour créer l'OU et les utilisateurs, GPME pour les GPO",
+          "solution": "1. ADUC: créer OU 2. Créer users 3. Créer groupe et assigner 4. GPME: Computer Configuration > Policies > Windows Settings > Security Settings > Account Policies > Password Policy 5. Lier à l'OU 6. gpresult /h"
+        }
+      ],
+      "common_errors": [
+        "Oublier de configurer le serveur DNS avant DHCP",
+        "Étendre le schéma d'AD sans backup",
+        "Trop de GPO liées (impact de performance)",
+        "Ne pas tester les GPO avant déploiement en prod",
+        "Ignorer les événements de replication AD"
+      ]
+    }
+  ],
+  "resources": {
+    "youtube": [
+      [
+        "Linux Administration Course",
+        "https://www.youtube.com/results?search_query=linux+administration"
+      ]
+    ],
+    "docs": [
+      [
+        "Linux man pages",
+        "https://man7.org"
+      ],
+      [
+        "Microsoft Docs - Active Directory",
+        "https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/get-started-with-active-directory-domain-services"
+      ]
+    ],
+    "github": [
+      [
+        "Linux Administration Scripts",
+        "https://github.com/topics/linux-administration"
+      ]
+    ],
+    "courses": [
+      [
+        "Linux Academy",
+        "https://linuxacademy.com"
+      ],
+      [
+        "Microsoft Learn",
+        "https://learn.microsoft.com"
+      ]
+    ]
+  },
+  "quiz": [],
+  "schedule": []
+}

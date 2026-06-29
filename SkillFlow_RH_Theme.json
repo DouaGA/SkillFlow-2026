@@ -1,0 +1,75 @@
+{
+  "name": "SkillFlow RH Theme",
+  "dataColors": [
+    "#8661C5",
+    "#6B4FA0",
+    "#05CD99",
+    "#F5A623",
+    "#1B2559",
+    "#4318FF",
+    "#A0AEC0",
+    "#E53E3E"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#1B2559",
+  "tableAccent": "#8661C5",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "fontFamily": [{ "value": "DIN, Segoe UI, sans-serif" }],
+        "fontSize": [{ "value": 12 }],
+        "color": [{ "solid": { "color": "#1B2559" } }],
+        "background": [{ "solid": { "color": "#FFFFFF" } }],
+        "border": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "solid": { "color": "#F8FAFC" } }]
+      }
+    },
+    "card": {
+      "*": {
+        "calloutValue": [{
+          "fontSize": 28,
+          "fontBold": true,
+          "color": { "solid": { "color": "#8661C5" } }
+        }],
+        "label": [{
+          "show": true,
+          "color": { "solid": { "color": "#707EAE" } },
+          "fontSize": 11
+        }]
+      }
+    },
+    "donutChart": {
+      "*": {
+        "dataColors": [
+          { "value": "#8661C5" },
+          { "value": "#6B4FA0" },
+          { "value": "#05CD99" },
+          { "value": "#F5A623" }
+        ]
+      }
+    },
+    "columnChart": {
+      "*": {
+        "dataColors": [
+          { "value": "#8661C5" }
+        ],
+        "gridlines": [{
+          "show": true,
+          "color": { "solid": { "color": "#E2E8F0" } }
+        }]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "dataColors": [
+          { "value": "#8661C5" },
+          { "value": "#05CD99" }
+        ]
+      }
+    }
+  }
+}

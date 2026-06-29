@@ -1,0 +1,393 @@
+// ─── Variables – BeeExpert Navy/Gold Palette ─────────────────────────────────
+$bee-navy:     #1B2559;
+$bee-navy-light: #232D6B;
+$bee-gold:     #F5A623;
+$bee-gold-light: #FFB84D;
+$bee-dark:     #1B2559;
+$bee-surface:  #F4F7FE;
+$bee-border:   #E0E5F2;
+$bee-text:     #1B2559;
+$bee-muted:    #707EAE;
+$bee-ok:       #05CD99;
+
+// ─── Wrapper ─────────────────────────────────────────────────────────────────
+.analyticsWrapper {
+  padding: 28px 32px;
+  background: linear-gradient(160deg, #F5F3FF 0%, #F4F7FE 60%, #EDF2FF 100%);
+  min-height: calc(100vh - 100px);
+  font-family: 'Inter', 'DIN', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  animation: fadeIn 0.4s ease-out;
+}
+
+// ─── Premium Header Banner ────────────────────────────────────────────────────
+.headerBanner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, $bee-navy 0%, $bee-navy-light 50%, #0A192F 100%);
+  border-radius: 20px;
+  padding: 24px 32px;
+  margin-bottom: 28px;
+  box-shadow: 0 12px 40px rgba(27, 37, 89, 0.35);
+  position: relative;
+  overflow: hidden;
+  border-bottom: 3px solid $bee-gold;
+
+  // Decorative sheen
+  &::after {
+    content: '';
+    position: absolute;
+    top: -40%;
+    right: -10%;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+  }
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  z-index: 1;
+}
+
+.headerIcon {
+  width: 56px;
+  height: 56px;
+  background: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  flex-shrink: 0;
+}
+
+.headerTitle {
+  margin: 0 0 4px 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.3px;
+}
+
+.headerSubtitle {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.headerBadge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(5, 205, 153, 0.18);
+  border: 1px solid rgba(5, 205, 153, 0.35);
+  border-radius: 100px;
+  padding: 8px 16px;
+  z-index: 1;
+  backdrop-filter: blur(8px);
+
+  span {
+    font-size: 13px;
+    font-weight: 700;
+    color: #05CD99;
+  }
+}
+
+.liveDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #05CD99;
+  box-shadow: 0 0 0 3px rgba(5, 205, 153, 0.25);
+  animation: pulse 2s ease-in-out infinite;
+  display: inline-block;
+}
+
+// ─── Tab Pills ────────────────────────────────────────────────────────────────
+.tabsContainer {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+
+  &::-webkit-scrollbar { height: 4px; }
+  &::-webkit-scrollbar-track { background: rgba(0,0,0,0.03); border-radius: 4px; }
+  &::-webkit-scrollbar-thumb { background: $bee-border; border-radius: 4px; }
+}
+
+.tabBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 22px;
+  background: #FFFFFF;
+  border: 1.5px solid $bee-border;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: $bee-muted;
+  cursor: pointer;
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(27, 37, 89, 0.05);
+
+  &:hover {
+    background: $bee-surface;
+    color: $bee-dark;
+    border-color: $bee-gold;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(27, 37, 89, 0.15);
+  }
+
+  &.activeTab {
+    background: linear-gradient(135deg, $bee-gold-light 0%, $bee-gold 100%);
+    color: $bee-navy;
+    border-color: $bee-gold;
+    box-shadow: 0 6px 24px rgba(245, 166, 35, 0.45);
+    transform: translateY(-2px);
+
+    svg { color: $bee-navy !important; }
+  }
+
+  svg { transition: color 0.2s ease; }
+}
+
+// ─── Unified Reports Grid (No Horizontal Scroll) ──────────────────────────────
+.reportsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.reportSection {
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 6px rgba(27, 37, 89, 0.04), 0 10px 30px rgba(27, 37, 89, 0.10);
+  border: 1px solid rgba(224, 229, 242, 0.6);
+  padding: 24px;
+}
+
+.reportSectionHeader {
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid $bee-border;
+  display: flex;
+  align-items: center;
+
+  h3 {
+    margin: 0;
+    color: $bee-navy;
+    font-size: 22px;
+    font-weight: 800;
+  }
+}
+
+// ─── Iframe Card ──────────────────────────────────────────────────────────────
+.iframeWrapper {
+  background: #FFFFFF;
+  border-radius: 20px;
+  box-shadow:
+    0 4px 6px rgba(27, 37, 89, 0.04),
+    0 10px 30px rgba(27, 37, 89, 0.10),
+    0 0 0 1.5px rgba(224, 229, 242, 0.6);
+  height: calc(100vh - 300px);
+  min-height: 580px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  // Subtle inner border w/ Navy accent
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, $bee-navy, $bee-gold);
+    z-index: 2;
+    border-radius: 20px 20px 0 0;
+  }
+}
+
+.powerBiFrame {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 18px;
+  animation: slideUp 0.5s ease-out;
+}
+
+// ─── Loader ───────────────────────────────────────────────────────────────────
+.iframeLoader {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.96);
+  z-index: 10;
+  gap: 16px;
+
+  p {
+    color: $bee-dark;
+    font-weight: 700;
+    font-size: 16px;
+    margin: 0;
+  }
+}
+
+.loaderRing {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 4px solid rgba(245, 166, 35, 0.12);
+  border-top-color: $bee-gold;
+  animation: spin 0.9s linear infinite;
+}
+
+.loaderSub {
+  font-size: 13px;
+  color: $bee-muted;
+  font-weight: 500;
+}
+
+// ─── Empty State ──────────────────────────────────────────────────────────────
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 360px;
+  padding: 48px 32px;
+  text-align: center;
+  background: $bee-surface;
+  border-radius: 20px;
+  border: 2px dashed $bee-border;
+
+  h3 {
+    margin: 16px 0 8px;
+    color: $bee-dark;
+    font-size: 20px;
+    font-weight: 700;
+  }
+
+  p {
+    color: $bee-muted;
+    margin-bottom: 24px;
+    font-size: 15px;
+    max-width: 380px;
+  }
+
+  code {
+    background: rgba(245, 166, 35, 0.10);
+    color: $bee-dark;
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+}
+
+// ─── Animations ───────────────────────────────────────────────────────────────
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(5, 205, 153, 0.25); }
+  50%       { box-shadow: 0 0 0 6px rgba(5, 205, 153, 0.10); }
+}
+
+// Legacy spin alias
+.spin { animation: spin 1.2s linear infinite; }
+
+// ─── React KPIs ──────────────────────────────────────────────────────────────
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.kpiCard {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid rgba(224, 229, 242, 0.6);
+  box-shadow: 0 10px 30px rgba(27, 37, 89, 0.04);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(27, 37, 89, 0.08);
+    border-color: rgba(245, 166, 35, 0.3);
+  }
+}
+
+.iconBox {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+
+  .kpiCard:hover & {
+    transform: scale(1.05);
+  }
+}
+
+.kpiContent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kpiLabel {
+  font-size: 13px;
+  color: $bee-muted;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.kpiValue {
+  font-size: 24px;
+  font-weight: 800;
+  color: $bee-navy;
+  line-height: 1.1;
+}
+
+.kpiValuePlaceholder {
+  font-size: 24px;
+  font-weight: 800;
+  color: $bee-muted;
+  opacity: 0.5;
+  animation: pulse 1.5s infinite ease-in-out;
+}
+

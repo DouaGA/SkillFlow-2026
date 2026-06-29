@@ -1,0 +1,15 @@
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    if (window.lucide) {
+        lucide.createIcons();
+    }
+});
+// Observer pour les éléments dynamiques ajoutés par Streamlit
+const observer = new MutationObserver(function(mutations) {
+    if (window.lucide) {
+        lucide.createIcons();
+    }
+});
+observer.observe(document.body, { childList: true, subtree: true });
+</script>

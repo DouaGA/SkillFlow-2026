@@ -1,0 +1,322 @@
+{
+  "titre": "FORMATION openalex_deep learning - Niveau Intermédiaire",
+  "description": "Ressource OpenAlex pour deep learning",
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Deep learning",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Yann LeCun, Yoshua Bengio - None",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Deep learning",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Deep learning",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Deep learning.",
+          "solution": "Explication complète sur Deep learning."
+        },
+        {
+          "titre": "Exercice 2 - Deep learning",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Deep learning.",
+          "solution": "Solution détaillée pour Deep learning."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Deep learning",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "deep_learning"
+      ]
+    },
+    {
+      "titre": "Chapitre 2 - Deep Residual Learning for Image Recognition",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Kaiming He, Xiangyu Zhang - {'Deeper': [0], 'neural': [1], 'networks': [2, 19, 57], 'are': [3, 21, 58, 170], 'more': [4], 'difficult': [5], 'to': [6, 14, 39, 60, 83, 150, 175], 'train.': [7], 'We': [8, 28, 48, 124], 'present': [9, 126], 'a': [10, 79, 157], 'residual': [11, 35, 56, 76, 102, 168], 'learning': [12, 34, 45], 'framework': [13], 'ease': [15], 'the': [16, 31, 40, 71, 108, 115, 119, 162, 185, 189], 'training': [17], 'of': [18, 44, 81, 100, 137, 140, 172, 191], 'that': [20, 54], 'substantially': [22], 'deeper': [23, 88], 'than': [24, 89], 'those': [25], 'used': [26], 'previously.': [27], 'explicitly': [29], 'reformulate': [30], 'layers': [32, 85], 'as': [33], 'functions': [36], 'with': [37, 78, 130], 'reference': [38], 'layer': [41], 'inputs,': [42], 'instead': [43], 'unreferenced': [46], 'functions.': [47], 'provide': [49], 'comprehensive': [50], 'empirical': [51], 'evidence': [52], 'showing': [53], 'these': [55, 101], 'easier': [59], 'optimize,': [61], 'and': [62, 132, 198], 'can': [63], 'gain': [64], 'accuracy': [65], 'from': [66], 'considerably': [67], 'increased': [68], 'depth.': [69], 'On': [70], 'ImageNet': [72, 109, 192, 194], 'dataset': [73], 'we': [74, 155, 182], 'evaluate': [75], 'nets': [77, 91, 103, 169], 'depth': [80, 136], 'up': [82], '152': [84], '-': [86], '8×': [87], 'VGG': [90], '[40]': [92], 'but': [93], 'still': [94], 'having': [95], 'lower': [96], 'complexity.': [97], 'An': [98], 'ensemble': [99], 'achieves': [104], '3.57%': [105], 'error': [106], 'on': [107, 118, 128, 161, 188], 'test': [110], 'set.': [111], 'This': [112], 'result': [113], 'won': [114, 184], '1st': [116, 186], 'place': [117], 'ILSVRC': [120, 176], '2015': [121, 179], 'classification': [122], 'task.': [123], 'also': [125, 183], 'analysis': [127], 'CIFAR-10': [129], '100': [131], '1000': [133], 'layers.': [134], 'The': [135], 'representations': [138], 'is': [139], 'central': [141], 'importance': [142], 'for': [143], 'many': [144], 'visual': [145], 'recognition': [146], 'tasks.': [147], 'Solely': [148], 'due': [149], 'our': [151, 173], 'extremely': [152], 'deep': [153], 'representations,': [154], 'obtain': [156], '28%': [158], 'relative': [159], 'improvement': [160], 'COCO': [163, 178, 196, 199], 'object': [164], 'detection': [165], 'dataset.': [166], 'Deep': [167], 'foundations': [171], 'submissions': [174], '&': [177], 'competitions1,': [180], 'where': [181], 'places': [187], 'tasks': [190], 'detection,': [193, 197], 'localization,': [195], 'segmentation.': [200]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Deep Residual Learning for Image Recognition",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Deep Residual Learning for Image Recognition",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Deep Residual Learning for Image Recognition.",
+          "solution": "Explication complète sur Deep Residual Learning for Image Recognition."
+        },
+        {
+          "titre": "Exercice 2 - Deep Residual Learning for Image Recognition",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Deep Residual Learning for Image Recognition.",
+          "solution": "Solution détaillée pour Deep Residual Learning for Image Recognition."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Deep Residual Learning for Image Recognition",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "deep_residual_learning_for_image_recognition"
+      ]
+    },
+    {
+      "titre": "Chapitre 3 - Deep learning in neural networks: An overview",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Jürgen Schmidhuber - None",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Deep learning in neural networks: An overview",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Deep learning in neural networks: An overview",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Deep learning in neural networks: An overview.",
+          "solution": "Explication complète sur Deep learning in neural networks: An overview."
+        },
+        {
+          "titre": "Exercice 2 - Deep learning in neural networks: An overview",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Deep learning in neural networks: An overview.",
+          "solution": "Solution détaillée pour Deep learning in neural networks: An overview."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Deep learning in neural networks: An overview",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "deep_learning_in_neural_networks:_an_overview"
+      ]
+    },
+    {
+      "titre": "Chapitre 4 - Xception: Deep Learning with Depthwise Separable Convolutions",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: François Chollet - {'We': [0, 80], 'present': [1], 'an': [2, 13, 44], 'interpretation': [3], 'of': [4, 52, 127, 148], 'Inception': [5, 45, 71, 89, 96, 104, 130], 'modules': [6, 72], 'in': [7], 'convolutional': [8, 63], 'neural': [9, 64], 'networks': [10], 'as': [11, 43, 129], 'being': [12], 'intermediate': [14], 'step': [15], 'in-between': [16], 'regular': [17], 'convolution': [18, 23, 27, 39], 'and': [19, 101, 116], 'the': [20, 92, 120, 124, 132], 'depthwise': [21, 26, 37, 77], 'separable': [22, 38, 78], 'operation': [24], '(a': [25], 'followed': [28], 'by': [29, 68], 'a': [30, 36, 48, 60, 107, 144], 'pointwise': [31], 'convolution).': [32], 'In': [33], 'this': [34, 83], 'light,': [35], 'can': [40], 'be': [41], 'understood': [42], 'module': [46], 'with': [47, 76], 'maximally': [49], 'large': [50], 'number': [51, 126], 'towers.': [53], 'This': [54], 'observation': [55], 'leads': [56], 'us': [57], 'to': [58, 138, 143], 'propose': [59], 'novel': [61], 'deep': [62], 'network': [65], 'architecture': [66, 122], 'inspired': [67], 'Inception,': [69], 'where': [70], 'have': [73], 'been': [74], 'replaced': [75], 'convolutions.': [79], 'show': [81], 'that': [82], 'architecture,': [84], 'dubbed': [85], 'Xception,': [86], 'slightly': [87], 'outperforms': [88, 103], 'V3': [90, 97, 105], 'on': [91, 106], 'ImageNet': [93], 'dataset': [94, 111], '(which': [95], 'was': [98], 'designed': [99], 'for),': [100], 'significantly': [102], 'larger': [108], 'image': [109], 'classification': [110], 'comprising': [112], '350': [113], 'million': [114], 'images': [115], '17,000': [117], 'classes.': [118], 'Since': [119], 'Xception': [121], 'has': [123], 'same': [125], 'parameters': [128], 'V3,': [131], 'performance': [133], 'gains': [134], 'are': [135], 'not': [136], 'due': [137], 'increased': [139], 'capacity': [140], 'but': [141], 'rather': [142], 'more': [145], 'efficient': [146], 'use': [147], 'model': [149], 'parameters.': [150]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Xception: Deep Learning with Depthwise Separable Convolutions",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Xception: Deep Learning with Depthwise Separable Convolutions",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Xception: Deep Learning with Depthwise Separable Convolutions.",
+          "solution": "Explication complète sur Xception: Deep Learning with Depthwise Separable Convolutions."
+        },
+        {
+          "titre": "Exercice 2 - Xception: Deep Learning with Depthwise Separable Convolutions",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Xception: Deep Learning with Depthwise Separable Convolutions.",
+          "solution": "Solution détaillée pour Xception: Deep Learning with Depthwise Separable Convolutions."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Xception: Deep Learning with Depthwise Separable Convolutions",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "xception:_deep_learning_with_depthwise_separable_convolutions"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Question 1 ?",
+      "Réponse pour question 1."
+    ],
+    [
+      "Question 2 ?",
+      "Réponse pour question 2."
+    ],
+    [
+      "Question 3 ?",
+      "Réponse pour question 3."
+    ],
+    [
+      "Question 4 ?",
+      "Réponse pour question 4."
+    ],
+    [
+      "Question 5 ?",
+      "Réponse pour question 5."
+    ],
+    [
+      "Question 6 ?",
+      "Réponse pour question 6."
+    ],
+    [
+      "Question 7 ?",
+      "Réponse pour question 7."
+    ],
+    [
+      "Question 8 ?",
+      "Réponse pour question 8."
+    ],
+    [
+      "Question 9 ?",
+      "Réponse pour question 9."
+    ],
+    [
+      "Question 10 ?",
+      "Réponse pour question 10."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Module 1",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 2",
+      "Module 2",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 3",
+      "Module 3",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 4",
+      "Module 4",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 5",
+      "Module 5",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 6",
+      "Module 6",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 7",
+      "Module 7",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ]
+  ],
+  "meta": {
+    "source": "openalex",
+    "date_generation": "2026-03-25T10:52:08.147189Z"
+  }
+}

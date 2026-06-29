@@ -1,0 +1,463 @@
+{
+  "titre": "Vue.js 3 — Framework JavaScript Progressif",
+  "description": "Maîtrisez Vue.js 3 avec la Composition API, Pinia, Vue Router et les meilleures pratiques pour construire des SPAs modernes et performantes.",
+  "objectifs": [
+    "Comprendre l architecture réactive de Vue.js 3",
+    "Utiliser la Composition API avec les Composables",
+    "Gérer l état global avec Pinia",
+    "Construire et déployer une SPA Vue.js complète"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 30,
+  "domaine": "tech",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.io",
+      "titre": "Documentation officielle — Vue.js 3 — Framework JavaScript Progressif"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/results",
+      "titre": "Tutoriels vidéo complets — Vue.js 3 — Framework JavaScript Progressif"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/search",
+      "titre": "Articles techniques et approfondissements — Vue.js 3 — Framework JavaScript Progressif"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com/s",
+      "titre": "Ouvrages de référence — Vue.js 3 — Framework JavaScript Progressif"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/search",
+      "titre": "Projets exemples et code source — Vue.js 3 — Framework JavaScript Progressif"
+    },
+    {
+      "type": "cours-en-ligne",
+      "url": "https://coursera.org",
+      "titre": "Cours interactif certifiant — Vue.js 3 — Framework JavaScript Progressif"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Fondamentaux Vue.js 3",
+      "description": "Découverte de l écosystème Vue.js 3 et de la réactivité",
+      "sections": [
+        {
+          "titre": "Introduction à Vue.js 3 et réactivité",
+          "contenu": "Vue.js 3 est un framework JavaScript progressif conçu pour construire des interfaces utilisateur. Contrairement à Angular (framework complet) ou React (bibliothèque UI), Vue.js se positionne comme un framework progressif : vous pouvez l adopter graduellement. La version 3 introduit de nombreuses améliorations majeures par rapport à Vue 2.\n\nLE SYSTÈME DE RÉACTIVITÉ : Vue.js utilise un système de réactivité basé sur les Proxies JavaScript (ES6). Lorsqu un objet réactif est modifié, Vue détecte automatiquement le changement et met à jour le DOM. Ce mécanisme repose sur trois concepts fondamentaux :\n\n1. ref() : pour les valeurs primitives (string, number, boolean). Retourne un objet avec une propriété .value. Exemple : const count = ref(0) — count.value++ met à jour le DOM automatiquement.\n\n2. reactive() : pour les objets complexes. Retourne un Proxy de l objet original. Exemple : const state = reactive({ name: '', age: 0 }) — toute modification de state.name déclenche une mise à jour.\n\n3. computed() : pour les valeurs dérivées calculées. Met en cache le résultat et ne recalcule que si les dépendances changent. Bien plus performant qu une méthode appelée dans le template.\n\nCOMPOSITION API vs OPTIONS API : Vue 3 maintient la compatibilité avec l Options API (Vue 2), mais introduit la Composition API comme approche recommandée. L Options API organise le code par type (data, methods, computed), tandis que la Composition API organise par fonctionnalité, ce qui facilite la réutilisation de logique avec les Composables.\n\nSETUP() ET <script setup> : Le hook setup() est le point d entrée de la Composition API. La syntaxe <script setup> (sucre syntaxique) simplifie l écriture : tout ce qui est déclaré est automatiquement exposé au template sans return explicite.\n\nCYCLE DE VIE : onMounted, onUpdated, onUnmounted remplacent mounted, updated, destroyed de Vue 2. Ces hooks sont appelés directement dans setup().\n\nPERFORMANCES : Vue 3 est 55% plus rapide que Vue 2 en initialisation, consomme 130% moins de mémoire, et le tree-shaking permet de réduire drastiquement la taille du bundle en n incluant que les fonctionnalités utilisées.",
+          "ressources": []
+        },
+        {
+          "titre": "Composants, Props et Émissions",
+          "contenu": "Un composant Vue.js est une instance réutilisable avec son propre template, logique et style. L architecture par composants favorise la séparation des responsabilités et la réutilisation du code.\n\nSTRUCTURE D UN COMPOSANT SFC (Single File Component) :\nUn fichier .vue contient trois blocs :\n- <template> : le HTML du composant\n- <script setup> : la logique JavaScript\n- <style scoped> : les styles CSS isolés au composant\n\nLe mot-clé scoped est crucial : il ajoute un attribut unique aux éléments HTML pour isoler les styles et éviter les conflits CSS globaux.\n\nPROPS — COMMUNICATION PARENT → ENFANT :\nLes props permettent de passer des données du parent vers l enfant. Avec <script setup>, on utilise defineProps() :\n\nconst props = defineProps({\n  titre: { type: String, required: true },\n  count: { type: Number, default: 0 },\n  items: { type: Array, default: () => [] }\n})\n\nLes props sont en lecture seule dans l enfant (one-way data flow). Pour modifier une valeur parente depuis l enfant, on utilise les émissions.\n\nÉMISSIONS — COMMUNICATION ENFANT → PARENT :\nconst emit = defineEmits(['update:modelValue', 'submit'])\nL enfant déclenche : emit('submit', formData)\nLe parent écoute : @submit=\"handleSubmit\"\n\nv-MODEL PERSONNALISÉ : Vue 3 supporte plusieurs v-model sur un même composant. Par convention, v-model:title écoute l événement update:title.\n\nSLOTS : Les slots permettent de passer du template HTML au lieu de simples données. Les named slots permettent plusieurs zones d insertion. Les scoped slots exposent des données du composant enfant au template parent.\n\nPROVIDE/INJECT : Pour éviter le prop drilling (passer des props sur plusieurs niveaux), provide() dans l ancêtre et inject() dans le descendant permettent de partager des données sans props intermédiaires.",
+          "ressources": []
+        },
+        {
+          "titre": "Directives et rendu conditionnel",
+          "contenu": "Les directives Vue.js sont des attributs HTML spéciaux préfixés par v- qui ajoutent des comportements réactifs au DOM.\n\nDIRECTIVES ESSENTIELLES :\n\nv-if / v-else-if / v-else : rendu conditionnel. L élément est ajouté ou retiré du DOM selon la condition. Préférer v-show si l élément est fréquemment basculé (toggle) car v-show utilise CSS display:none sans recréer le DOM.\n\nv-show : affichage conditionnel CSS. L élément existe toujours dans le DOM.\n\nv-for : rendu de liste. Toujours fournir une :key unique et stable (pas l index si la liste est réordonnée). Exemple : v-for=\"(item, index) in items\" :key=\"item.id\"\n\nv-bind (:) : liaison dynamique d attribut. :class et :style supportent la syntaxe objet et tableau.\n\nv-on (@) : écoute d événements. Modificateurs utiles : @click.prevent (preventDefault), @keyup.enter, @click.stop (stopPropagation), @click.once.\n\nv-model : liaison bidirectionnelle (two-way binding). Fonctionne sur input, textarea, select. Modificateurs : v-model.trim, v-model.number, v-model.lazy.\n\nDIRECTIVES PERSONNALISÉES :\nVue permet de créer des directives custom avec defineDirective() pour des comportements DOM réutilisables (ex: v-focus, v-tooltip, v-intersection).\n\nKEY ET TRANSITION :\nL attribut :key force Vue à recréer un composant. Combiné avec <Transition> et <TransitionGroup>, il permet des animations fluides lors de l ajout/suppression d éléments.\n\nFRAGMENTS ET TELEPORT :\nVue 3 supporte les fragments (plusieurs éléments racine). <Teleport to='body'> permet de rendre un composant dans une autre partie du DOM (utile pour les modales et tooltips).",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Composition API et Composables",
+      "description": "Maîtrise de la Composition API et création de logique réutilisable",
+      "sections": [
+        {
+          "titre": "Composables et logique réutilisable",
+          "contenu": "Les Composables sont la réponse de Vue 3 aux mixins de Vue 2. Un Composable est une fonction JavaScript qui encapsule de la logique réactive et peut être utilisée dans n importe quel composant.\n\nCONVENTION DE NOMMAGE : Par convention, les Composables commencent par use (useFetch, useLocalStorage, useMediaQuery). Le fichier est placé dans src/composables/.\n\nEXEMPLE — useFetch :\nExport function useFetch(url) {\n  const data = ref(null)\n  const loading = ref(true)\n  const error = ref(null)\n  \n  async function fetchData() {\n    try {\n      const res = await fetch(url)\n      data.value = await res.json()\n    } catch(e) { error.value = e }\n    finally { loading.value = false }\n  }\n  \n  onMounted(fetchData)\n  return { data, loading, error, refetch: fetchData }\n}\n\nAvantages vs mixins : pas de conflit de noms, source des données claire, composition explicite.\n\nwatch ET watchEffect :\nwatch(source, callback, options) observe explicitement une source réactive.\nwatchEffect(callback) observe toutes les dépendances utilisées dans le callback, idéal pour les effets de bord.\n\nOptions : immediate (exécution immédiate), deep (observation profonde), flush:'post' (après mise à jour DOM).\n\nTOREFS ET TOREACTIVE :\ntoRef() crée un ref lié à une propriété d objet réactif.\ntoRefs() décompose un objet réactif en refs individuelles (utile pour déstructurer les props en gardant la réactivité).\n\nshallowRef et shallowReactive réduisent les coûts de performance pour les grandes structures de données.",
+          "ressources": []
+        },
+        {
+          "titre": "Vue Router 4 et navigation avancée",
+          "contenu": "Vue Router 4 est le router officiel de Vue.js 3. Il permet de créer des Single Page Applications avec navigation côté client, sans rechargement de page.\n\nCONFIGURATION DE BASE :\nconst router = createRouter({\n  history: createWebHistory(),\n  routes: [\n    { path: '/', component: Home },\n    { path: '/users/:id', component: UserDetail },\n    { path: '/:pathMatch(.*)*', name: 'NotFound', component: NotFound }\n  ]\n})\n\nROUTES DYNAMIQUES : Les paramètres :id sont accessibles via route.params.id. useRoute() et useRouter() remplacent this.$route et this.$router.\n\nROUTES IMBRIQUÉES : Les children permettent de créer des layouts avec <RouterView> imbriqués pour des sections de l application avec navigation secondaire.\n\nLAZY LOADING : component: () => import('./views/UserDetail.vue') divise le bundle et charge les composants à la demande. Essentiel pour les applications avec de nombreuses pages.\n\nGARDES DE NAVIGATION :\n- Globales : router.beforeEach (authentification), router.afterEach (analytics)\n- Par route : beforeEnter\n- Dans le composant : onBeforeRouteLeave (confirmation avant de quitter)\n\nMETA ET PERMISSIONS :\nmeta: { requiresAuth: true } combiné avec router.beforeEach permet de protéger des routes selon l état d authentification.\n\nSCROLL BEHAVIOR : scrollBehavior() contrôle la position de scroll lors de la navigation (retour en haut, position sauvegardée).",
+          "ressources": []
+        },
+        {
+          "titre": "Pinia — State Management",
+          "contenu": "Pinia est le store officiel de Vue.js 3, remplaçant Vuex. Plus simple, plus typé, et compatible Composition API.\n\nPOURQUOI PINIA PLUTÔT QUE VUEX ?\n- Pas de mutations séparées des actions (Vuex avait actions + mutations)\n- Support natif TypeScript\n- Devtools intégrés\n- Stores modulaires par défaut\n- Plus léger (~1kb)\n\nCRÉATION D UN STORE :\nexport const useUserStore = defineStore('user', () => {\n  // state\n  const currentUser = ref(null)\n  const isLoading = ref(false)\n  \n  // getters (computed)\n  const isAuthenticated = computed(() => !!currentUser.value)\n  const fullName = computed(() => \n    `${currentUser.value?.firstName} ${currentUser.value?.lastName}`\n  )\n  \n  // actions\n  async function login(credentials) {\n    isLoading.value = true\n    try {\n      const user = await authService.login(credentials)\n      currentUser.value = user\n    } finally {\n      isLoading.value = false\n    }\n  }\n  \n  function logout() { currentUser.value = null }\n  \n  return { currentUser, isLoading, isAuthenticated, fullName, login, logout }\n})\n\nPERSISTANCE : Le plugin pinia-plugin-persistedstate sauvegarde automatiquement le store dans localStorage ou sessionStorage.\n\nSTRATEGIE DE STORES : Un store par domaine fonctionnel (useAuthStore, useCartStore, useProductStore). Les stores peuvent s appeler entre eux.",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Performance et Testing",
+      "description": "Optimisation et tests d applications Vue.js",
+      "sections": [
+        {
+          "titre": "Optimisation des performances",
+          "contenu": "L optimisation des performances Vue.js commence par la compréhension du mécanisme de rendu. Vue utilise un Virtual DOM : il compare (diff) l ancien et le nouveau VDOM pour minimiser les manipulations du DOM réel.\n\nMÉMOIZATION AVEC COMPUTED :\nLes computed properties sont mises en cache. Elles ne sont recalculées que si leurs dépendances réactives changent. Utiliser computed() plutôt qu une méthode dans les templates.\n\nv-memo : Directive de mémoïsation du template. Skipe le re-render si les valeurs spécifiées n ont pas changé. Utile pour des listes longues avec des conditions complexes.\n\nLAZY COMPONENTS :\nconst HeavyComponent = defineAsyncComponent(() => import('./Heavy.vue'))\nCombiner avec <Suspense> pour afficher un fallback pendant le chargement.\n\nVIRTUALISATION DES LISTES :\nPour des listes de milliers d éléments, utiliser vue-virtual-scroller. Ne rend que les éléments visibles dans la fenêtre.\n\nKEEP-ALIVE :\n<KeepAlive> met en cache les composants non affichés pour éviter leur destruction/recréation. Les hooks onActivated et onDeactivated permettent de gérer les effets de bord.\n\nSHALLOW REFS :\nshallowRef() et shallowReactive() ne rendent pas les propriétés imbriquées réactives. Idéal pour les grandes structures de données qui ne nécessitent pas de réactivité profonde.\n\nBUNDLE ANALYSIS :\nrollup-plugin-visualizer analyse la taille du bundle. Code splitting, tree shaking, et compression gzip/brotli réduisent significativement le temps de chargement initial.",
+          "ressources": []
+        },
+        {
+          "titre": "Testing avec Vitest et Vue Test Utils",
+          "contenu": "Tester des composants Vue.js garantit la fiabilité et facilite les refactorisations. L écosystème Vue propose Vitest (framework de test ultra-rapide) et Vue Test Utils (utilitaires de montage de composants).\n\nVITEST vs JEST :\nVitest est compatible Jest mais utilise Vite pour une exécution 10-20x plus rapide. La configuration est minimale pour les projets Vite.\n\nTESTS UNITAIRES DE COMPOSANTS :\nimport { mount } from '@vue/test-utils'\nimport { describe, it, expect } from 'vitest'\nimport MyComponent from './MyComponent.vue'\n\ndescribe('MyComponent', () => {\n  it('affiche le titre passé en prop', () => {\n    const wrapper = mount(MyComponent, {\n      props: { titre: 'Test' }\n    })\n    expect(wrapper.find('h1').text()).toBe('Test')\n  })\n  \n  it('émet l événement submit au clic', async () => {\n    const wrapper = mount(MyComponent)\n    await wrapper.find('button').trigger('click')\n    expect(wrapper.emitted('submit')).toBeTruthy()\n  })\n})\n\nTEST DES STORES PINIA :\nsetActivePinia(createPinia()) dans beforeEach isole les stores entre les tests. Mocker les appels API avec vi.mock().\n\nTESTS D INTÉGRATION :\nMunter plusieurs composants ensemble pour tester leur interaction. Utiliser RouterLinkStub et flushPromises() pour les composants asynchrones.\n\nTESTS E2E AVEC PLAYWRIGHT :\nPlaywright simule un vrai navigateur. Idéal pour tester les flows utilisateur complets (login, navigation, formulaires).",
+          "ressources": []
+        },
+        {
+          "titre": "Déploiement et CI/CD",
+          "contenu": "Le déploiement d une application Vue.js implique la compilation du code source en fichiers statiques optimisés, puis leur hébergement sur un serveur ou CDN.\n\nBUILD DE PRODUCTION :\nnpm run build génère le dossier dist/ avec :\n- JavaScript minifié et divisé en chunks\n- CSS optimisé\n- Assets versionnés (hash dans le nom de fichier pour le cache-busting)\n\nVARIABLES D ENVIRONNEMENT :\nVite expose les variables préfixées VITE_ au client. Ne jamais exposer des secrets (API keys privées) dans le code front-end.\n\nHÉBERGEMENT :\n- Vercel / Netlify : déploiement continu depuis Git, CDN mondial, HTTPS automatique\n- GitHub Pages : gratuit pour les projets open source\n- AWS S3 + CloudFront : contrôle total, scalabilité maximale\n- Azure Static Web Apps : intégré avec Azure AD et GitHub Actions\n\nPIPELINE CI/CD GITHUB ACTIONS :\non: [push]\njobs:\n  deploy:\n    steps:\n      - uses: actions/checkout@v3\n      - run: npm ci && npm run build && npm run test\n      - uses: peaceiris/actions-gh-pages@v3\n\nSEO ET SSR :\nLes SPAs ont des limitations SEO car le contenu est rendu côté client. Solutions :\n- Nuxt.js : SSR et SSG pour Vue.js\n- Vue SSR : rendu serveur manuel\n- Prerendering : génération statique des pages principales",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Projet Capstone",
+      "description": "Développement d une application complète de gestion de tâches",
+      "sections": [
+        {
+          "titre": "Architecture et conception du projet",
+          "contenu": "Le projet capstone consiste à développer une application complète de gestion de tâches (Task Manager) avec Vue.js 3, Pinia, Vue Router et une API REST.\n\nFONCTIONNALITÉS REQUISES :\n1. Authentification (login/register/logout)\n2. Tableau de bord avec statistiques\n3. CRUD complet des tâches\n4. Filtrage et recherche\n5. Drag & Drop pour réordonner\n6. Mode sombre\n7. Progressive Web App (PWA)\n\nARCHITECTURE DES DOSSIERS :\nsrc/\n├── assets/\n├── components/ (composants réutilisables)\n├── composables/ (logique partagée)\n├── layouts/ (layouts de pages)\n├── pages/ (vues routées)\n├── router/\n├── stores/ (Pinia)\n├── services/ (appels API)\n└── types/ (TypeScript)\n\nCOUCHE SERVICE API :\nAbstraire les appels HTTP dans des services dédiés (authService, taskService). Utiliser axios avec des interceptors pour gérer l authentification (token Bearer) et les erreurs globalement.\n\nGESTION D ÉTAT GLOBAL :\n- useAuthStore : utilisateur courant, tokens, permissions\n- useTaskStore : liste des tâches, filtres actifs, état de chargement\n- useUIStore : thème, notifications toast, modal ouverte\n\nCOMPOSABLES UTILITAIRES :\n- useDebounce : pour la recherche avec délai\n- useIntersectionObserver : pour le chargement infini\n- useLocalStorage : persistance des préférences",
+          "ressources": []
+        },
+        {
+          "titre": "Implémentation et bonnes pratiques",
+          "contenu": "L implémentation du projet capstone met en pratique tous les concepts vus durant la formation. Voici les patterns et bonnes pratiques à respecter.\n\nPATTERN CONTAINER/PRESENTATIONAL :\nSéparer les composants intelligents (containers) qui gèrent la logique et les données, des composants présentationnels (UI pure) qui ne font qu afficher des props.\n\nGESTION DES ERREURS :\nCréer un composant ErrorBoundary avec onErrorCaptured() pour intercepter les erreurs des composants enfants. Afficher des messages d erreur contextuels et logger les erreurs en production.\n\nACCESSIBILITÉ (a11y) :\n- Utiliser des éléments HTML sémantiques\n- Attributs ARIA pour les composants dynamiques\n- Navigation au clavier complète\n- Contraste des couleurs WCAG AA\n\nINTERNATIONALISATION (i18n) :\nVue I18n permet de gérer les traductions. Séparer les chaînes dans des fichiers de locale (fr.json, en.json). Utiliser les pluralisations et les formats de date/nombre selon la locale.\n\nOPTIMISATION FINALE :\n- Lighthouse score > 90 en Performance, Accessibility, SEO\n- Core Web Vitals : LCP < 2.5s, FID < 100ms, CLS < 0.1\n- Bundle size < 200kb gzippé\n- Images optimisées (WebP, lazy loading)\n\nDOCUMENTATION :\nStorybook pour la documentation des composants. JSDoc pour les composables et services. README avec instructions d installation et de contribution.",
+          "ressources": []
+        },
+        {
+          "titre": "Code review et optimisation finale",
+          "contenu": "La révision de code (code review) est une pratique essentielle en développement professionnel. Elle garantit la qualité, la maintenabilité et le partage de connaissances dans l équipe.\n\nCHECKLIST DE CODE REVIEW VUE.JS :\n\n□ Composants :\n  - Taille raisonnable (< 300 lignes)\n  - Responsabilité unique\n  - Props validées avec types et valeurs par défaut\n  - Émissions documentées avec defineEmits\n\n□ Performance :\n  - Computed plutôt que méthodes dans les templates\n  - :key stables dans les v-for\n  - Composants asynchrones pour les routes et composants lourds\n  - Pas de watchers inutiles\n\n□ Sécurité :\n  - Pas de v-html avec données utilisateur non sanitisées\n  - Validation côté client ET serveur\n  - Pas de secrets dans le code front-end\n\n□ Code quality :\n  - ESLint sans erreurs ni warnings\n  - TypeScript strict mode\n  - Tests unitaires pour la logique critique\n  - Noms de variables et fonctions descriptifs\n\nOUTILS D AUTOMATISATION :\n- Husky : git hooks pour lancer lint et tests avant commit\n- lint-staged : ne lint que les fichiers modifiés\n- Commitlint : convention de messages de commit\n- GitHub Actions : CI automatique sur chaque PR\n\nMESURE DE QUALITÉ :\nSonarQube ou CodeClimate analysent la dette technique, la couverture de tests et les code smells. Viser > 80% de couverture sur la logique métier.",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la définition correcte de Vue.js 3 — Framework JavaScript Progressif ? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel est l avantage principal de Vue.js 3 — Framework JavaScript Progressif ? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Dans quel cas utilise-t-on Vue.js 3 — Framework JavaScript Progressif ? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la bonne pratique pour Vue.js 3 — Framework JavaScript Progressif ? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Comment fonctionne Vue.js 3 — Framework JavaScript Progressif ? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la différence entre Vue.js 3 — Framework JavaScript Progressif ? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel outil est recommandé pour Vue.js 3 — Framework JavaScript Progressif ? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la commande correcte pour Vue.js 3 — Framework JavaScript Progressif ? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel pattern architectural correspond à Vue.js 3 — Framework JavaScript Progressif ? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est l erreur à éviter lors de Vue.js 3 — Framework JavaScript Progressif ? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel principe s applique dans Vue.js 3 — Framework JavaScript Progressif ? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle méthode est la plus performante pour Vue.js 3 — Framework JavaScript Progressif ? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel est le rôle de Vue.js 3 — Framework JavaScript Progressif ? (Question 13)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Comment optimiser Vue.js 3 — Framework JavaScript Progressif ? (Question 14)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la caractéristique clé de Vue.js 3 — Framework JavaScript Progressif ? (Question 15)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de Vue.js 3 — Framework JavaScript Progressif",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de Vue.js 3 — Framework JavaScript Progressif dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    }
+  ]
+}

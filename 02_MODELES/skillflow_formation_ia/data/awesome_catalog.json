@@ -1,0 +1,3584 @@
+{
+  "machine learning": [],
+  "web": [
+    {
+      "title": "Website",
+      "url": "https://nodejs.org",
+      "description": "[Documentation](https://nodejs.org/dist/latest/docs/api/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Documentation",
+      "url": "https://nodejs.org/dist/latest/docs/api/",
+      "description": "[Repository](https://github.com/nodejs/node)",
+      "file": "README.md"
+    },
+    {
+      "title": "Repository",
+      "url": "https://github.com/nodejs/node",
+      "description": "## Packages",
+      "file": "README.md"
+    },
+    {
+      "title": "webtorrent",
+      "url": "https://github.com/webtorrent/webtorrent",
+      "description": "Streaming torrent client for Node.js and the browser.",
+      "file": "README.md"
+    },
+    {
+      "title": "peerflix",
+      "url": "https://github.com/mafintosh/peerflix",
+      "description": "Streaming torrent client.",
+      "file": "README.md"
+    },
+    {
+      "title": "ipfs",
+      "url": "https://github.com/ipfs/helia",
+      "description": "Distributed file system that seeks to connect all computing devices with the same system of files.",
+      "file": "README.md"
+    },
+    {
+      "title": "stackgl",
+      "url": "https://github.com/stackgl",
+      "description": "Open software ecosystem for WebGL, built on top of browserify and npm.",
+      "file": "README.md"
+    },
+    {
+      "title": "peerwiki",
+      "url": "https://github.com/mafintosh/peerwiki",
+      "description": "All of Wikipedia on BitTorrent.",
+      "file": "README.md"
+    },
+    {
+      "title": "peercast",
+      "url": "https://github.com/mafintosh/peercast",
+      "description": "Stream a torrent video to Chromecast.",
+      "file": "README.md"
+    },
+    {
+      "title": "BitcoinJS",
+      "url": "https://github.com/bitcoinjs/bitcoinjs-lib",
+      "description": "Clean, readable, proven Bitcoin library.",
+      "file": "README.md"
+    },
+    {
+      "title": "Bitcore",
+      "url": "https://github.com/bitpay/bitcore",
+      "description": "Pure and powerful Bitcoin library.",
+      "file": "README.md"
+    },
+    {
+      "title": "PDFKit",
+      "url": "https://github.com/foliojs/pdfkit",
+      "description": "PDF generation library.",
+      "file": "README.md"
+    },
+    {
+      "title": "turf",
+      "url": "https://github.com/Turfjs/turf",
+      "description": "Modular geospatial processing and analysis engine.",
+      "file": "README.md"
+    },
+    {
+      "title": "webcat",
+      "url": "https://github.com/mafintosh/webcat",
+      "description": "p2p pipe across the web using WebRTC that uses your GitHub private/public key for authentication.",
+      "file": "README.md"
+    },
+    {
+      "title": "NodeOS",
+      "url": "https://github.com/NodeOS/NodeOS",
+      "description": "The first operating system powered by npm.",
+      "file": "README.md"
+    },
+    {
+      "title": "YodaOS",
+      "url": "https://github.com/yodaos-project/yodaos",
+      "description": "AI operating system.",
+      "file": "README.md"
+    },
+    {
+      "title": "Brain.js",
+      "url": "https://github.com/BrainJS/brain.js",
+      "description": "Machine-learning framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "Pipcook",
+      "url": "https://github.com/alibaba/pipcook",
+      "description": "Front-end algorithm framework to create a machine learning pipeline.",
+      "file": "README.md"
+    },
+    {
+      "title": "Cytoscape.js",
+      "url": "https://github.com/cytoscape/cytoscape.js",
+      "description": "Graph theory (a.k.a. network) modeling and analysis.",
+      "file": "README.md"
+    },
+    {
+      "title": "js-git",
+      "url": "https://github.com/creationix/js-git",
+      "description": "JavaScript implementation of Git.",
+      "file": "README.md"
+    },
+    {
+      "title": "xlsx",
+      "url": "https://github.com/SheetJS/sheetjs",
+      "description": "Pure JS Excel spreadsheet reader and writer.",
+      "file": "README.md"
+    },
+    {
+      "title": "isomorphic-git",
+      "url": "https://github.com/isomorphic-git/isomorphic-git",
+      "description": "Pure JavaScript implementation of Git.",
+      "file": "README.md"
+    },
+    {
+      "title": "np",
+      "url": "https://github.com/sindresorhus/np",
+      "description": "Better `npm publish`.",
+      "file": "README.md"
+    },
+    {
+      "title": "npm-name",
+      "url": "https://github.com/sindresorhus/npm-name",
+      "description": "Check a package name's availability on npm.",
+      "file": "README.md"
+    },
+    {
+      "title": "gh-home",
+      "url": "https://github.com/sindresorhus/gh-home",
+      "description": "Open the GitHub page of the repo in the current directory.",
+      "file": "README.md"
+    },
+    {
+      "title": "npm-home",
+      "url": "https://github.com/sindresorhus/npm-home",
+      "description": "Open the npm page of a package.",
+      "file": "README.md"
+    },
+    {
+      "title": "trash",
+      "url": "https://github.com/sindresorhus/trash",
+      "description": "Safer alternative to `rm`.",
+      "file": "README.md"
+    },
+    {
+      "title": "speed-test",
+      "url": "https://github.com/sindresorhus/speed-test",
+      "description": "Test your internet connection speed and ping.",
+      "file": "README.md"
+    },
+    {
+      "title": "pageres",
+      "url": "https://github.com/sindresorhus/pageres",
+      "description": "Capture website screenshots.",
+      "file": "README.md"
+    },
+    {
+      "title": "cpy",
+      "url": "https://github.com/sindresorhus/cpy",
+      "description": "Copy files.",
+      "file": "README.md"
+    },
+    {
+      "title": "vtop",
+      "url": "https://github.com/MrRio/vtop",
+      "description": "More better top, with nice charts.",
+      "file": "README.md"
+    },
+    {
+      "title": "empty-trash",
+      "url": "https://github.com/sindresorhus/empty-trash",
+      "description": "Empty the trash.",
+      "file": "README.md"
+    },
+    {
+      "title": "is-up",
+      "url": "https://github.com/sindresorhus/is-up",
+      "description": "Check whether a website is up or down.",
+      "file": "README.md"
+    },
+    {
+      "title": "is-online",
+      "url": "https://github.com/sindresorhus/is-online",
+      "description": "Check if the internet connection is up.",
+      "file": "README.md"
+    },
+    {
+      "title": "public-ip",
+      "url": "https://github.com/sindresorhus/public-ip",
+      "description": "Get your public IP address.",
+      "file": "README.md"
+    },
+    {
+      "title": "clipboard-cli",
+      "url": "https://github.com/sindresorhus/clipboard-cli",
+      "description": "Copy & paste on the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "XO",
+      "url": "https://github.com/xojs/xo",
+      "description": "Enforce strict code style using the JavaScript happiness style.",
+      "file": "README.md"
+    },
+    {
+      "title": "ESLint",
+      "url": "https://github.com/eslint/eslint",
+      "description": "The pluggable linting utility for JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "David",
+      "url": "https://github.com/alanshaw/david",
+      "description": "Tells you when your package npm dependencies are out of date.",
+      "file": "README.md"
+    },
+    {
+      "title": "http-server",
+      "url": "https://github.com/http-party/http-server",
+      "description": "Simple, zero-config command-line HTTP server.",
+      "file": "README.md"
+    },
+    {
+      "title": "Live Server",
+      "url": "https://github.com/tapio/live-server",
+      "description": "Development HTTP-server with livereload capability.",
+      "file": "README.md"
+    },
+    {
+      "title": "bcat",
+      "url": "https://github.com/kessler/node-bcat",
+      "description": "Pipe command output to web browsers.",
+      "file": "README.md"
+    },
+    {
+      "title": "normit",
+      "url": "https://github.com/pawurb/normit",
+      "description": "Google Translate with speech synthesis in your terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "fkill",
+      "url": "https://github.com/sindresorhus/fkill-cli",
+      "description": "Fabulously kill processes. Cross-platform.",
+      "file": "README.md"
+    },
+    {
+      "title": "pjs",
+      "url": "https://github.com/danielstjules/pjs",
+      "description": "Pipeable JavaScript. Quickly filter, map, and reduce from the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "license-checker",
+      "url": "https://github.com/davglass/license-checker",
+      "description": "Check licenses of your app's dependencies.",
+      "file": "README.md"
+    },
+    {
+      "title": "browser-run",
+      "url": "https://github.com/juliangruber/browser-run",
+      "description": "Easily run code in a browser environment.",
+      "file": "README.md"
+    },
+    {
+      "title": "tmpin",
+      "url": "https://github.com/sindresorhus/tmpin",
+      "description": "Adds stdin support to any CLI app that accepts file input.",
+      "file": "README.md"
+    },
+    {
+      "title": "wallpaper",
+      "url": "https://github.com/sindresorhus/wallpaper",
+      "description": "Change the desktop wallpaper.",
+      "file": "README.md"
+    },
+    {
+      "title": "pen",
+      "url": "https://github.com/hatashiro/pen",
+      "description": "Live Markdown preview in the browser from your favorite editor.",
+      "file": "README.md"
+    },
+    {
+      "title": "dark-mode",
+      "url": "https://github.com/sindresorhus/dark-mode",
+      "description": "Toggle the macOS Dark Mode.",
+      "file": "README.md"
+    },
+    {
+      "title": "Jsome",
+      "url": "https://github.com/Javascipt/Jsome",
+      "description": "Pretty prints JSON with configurable colors and indentation.",
+      "file": "README.md"
+    },
+    {
+      "title": "mobicon",
+      "url": "https://github.com/samverschueren/mobicon-cli",
+      "description": "Mobile app icon generator.",
+      "file": "README.md"
+    },
+    {
+      "title": "mobisplash",
+      "url": "https://github.com/samverschueren/mobisplash-cli",
+      "description": "Mobile app splash screen generator.",
+      "file": "README.md"
+    },
+    {
+      "title": "diff2html-cli",
+      "url": "https://github.com/rtfpessoa/diff2html-cli",
+      "description": "Pretty git diff to HTML generator.",
+      "file": "README.md"
+    },
+    {
+      "title": "trymodule",
+      "url": "https://github.com/victorb/trymodule",
+      "description": "Try out npm packages in the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "jscpd",
+      "url": "https://github.com/kucherenko/jscpd",
+      "description": "Copy/paste detector for source code.",
+      "file": "README.md"
+    },
+    {
+      "title": "atmo",
+      "url": "https://github.com/Raathigesh/Atmo",
+      "description": "Server-side API mocking.",
+      "file": "README.md"
+    },
+    {
+      "title": "auto-install",
+      "url": "https://github.com/siddharthkp/auto-install",
+      "description": "Auto installs dependencies as you code.",
+      "file": "README.md"
+    },
+    {
+      "title": "cost-of-modules",
+      "url": "https://github.com/siddharthkp/cost-of-modules",
+      "description": "Find out which dependencies are slowing you down.",
+      "file": "README.md"
+    },
+    {
+      "title": "localtunnel",
+      "url": "https://github.com/localtunnel/localtunnel",
+      "description": "Expose your localhost to the world.",
+      "file": "README.md"
+    },
+    {
+      "title": "svg-term-cli",
+      "url": "https://github.com/marionebl/svg-term-cli",
+      "description": "Share terminal sessions via SVG.",
+      "file": "README.md"
+    },
+    {
+      "title": "gtop",
+      "url": "https://github.com/aksakalli/gtop",
+      "description": "System monitoring dashboard for the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "themer",
+      "url": "https://github.com/themerdev/themer",
+      "description": "Generate themes for your editor, terminal, wallpaper, Slack, and more.",
+      "file": "README.md"
+    },
+    {
+      "title": "carbon-now-cli",
+      "url": "https://github.com/mixn/carbon-now-cli",
+      "description": "Beautiful images of your code — from right inside your terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "cash-cli",
+      "url": "https://github.com/xxczaki/cash-cli",
+      "description": "Convert between 170 currencies.",
+      "file": "README.md"
+    },
+    {
+      "title": "taskbook",
+      "url": "https://github.com/klaussinani/taskbook",
+      "description": "Tasks, boards & notes for the command-line habitat.",
+      "file": "README.md"
+    },
+    {
+      "title": "discharge",
+      "url": "https://github.com/brandonweiss/discharge",
+      "description": "Easily deploy static websites to Amazon S3.",
+      "file": "README.md"
+    },
+    {
+      "title": "npkill",
+      "url": "https://github.com/voidcosmos/npkill",
+      "description": "Easily find and remove old and heavy node_modules folders.",
+      "file": "README.md"
+    },
+    {
+      "title": "lodash",
+      "url": "https://github.com/lodash/lodash",
+      "description": "Utility library delivering consistency, customization, performance, & extras. A better and faster Underscore.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "immutable",
+      "url": "https://github.com/immutable-js/immutable-js",
+      "description": "Immutable data collections.",
+      "file": "README.md"
+    },
+    {
+      "title": "Ramda",
+      "url": "https://github.com/ramda/ramda",
+      "description": "Utility library with a focus on flexible functional composition enabled by automatic currying and reversed argument order. Avoids mutating data.",
+      "file": "README.md"
+    },
+    {
+      "title": "Mout",
+      "url": "https://github.com/mout/mout",
+      "description": "Utility library with the biggest difference between other existing solutions is that you can choose to load only the modules/functions that you need,",
+      "file": "README.md"
+    },
+    {
+      "title": "RxJS",
+      "url": "https://github.com/reactivex/rxjs",
+      "description": "Functional reactive library for transforming, composing, and querying various kinds of data.",
+      "file": "README.md"
+    },
+    {
+      "title": "Kefir.js",
+      "url": "https://github.com/kefirjs/kefir",
+      "description": "Reactive library with focus on high performance and low memory usage.",
+      "file": "README.md"
+    },
+    {
+      "title": "got",
+      "url": "https://github.com/sindresorhus/got",
+      "description": "Nicer interface to the built-in `http` module.",
+      "file": "README.md"
+    },
+    {
+      "title": "undici",
+      "url": "https://github.com/nodejs/undici",
+      "description": "High performance HTTP client written from scratch with zero dependencies.",
+      "file": "README.md"
+    },
+    {
+      "title": "ky-universal",
+      "url": "https://github.com/sindresorhus/ky-universal",
+      "description": "Universal HTTP client based on Fetch.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-fetch",
+      "url": "https://github.com/node-fetch/node-fetch",
+      "description": "`window.fetch` for Node.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "axios",
+      "url": "https://github.com/axios/axios",
+      "description": "Promise based HTTP client (works in the browser too).",
+      "file": "README.md"
+    },
+    {
+      "title": "superagent",
+      "url": "https://github.com/visionmedia/superagent",
+      "description": "HTTP request library.",
+      "file": "README.md"
+    },
+    {
+      "title": "http-fake-backend",
+      "url": "https://github.com/micromata/http-fake-backend",
+      "description": "Build a fake backend by providing the content of JSON files or JavaScript objects through configurable routes.",
+      "file": "README.md"
+    },
+    {
+      "title": "cacheable-request",
+      "url": "https://github.com/lukechilds/cacheable-request",
+      "description": "Wrap native HTTP requests with RFC compliant cache support.",
+      "file": "README.md"
+    },
+    {
+      "title": "gotql",
+      "url": "https://github.com/khaosdoctor/gotql",
+      "description": "GraphQL request library built on [got](https://github.com/sindresorhus/got).",
+      "file": "README.md"
+    },
+    {
+      "title": "got",
+      "url": "https://github.com/sindresorhus/got",
+      "description": ".",
+      "file": "README.md"
+    },
+    {
+      "title": "global-agent",
+      "url": "https://github.com/gajus/global-agent",
+      "description": "Global HTTP/HTTPS proxy agent that is configurable using environment variables.",
+      "file": "README.md"
+    },
+    {
+      "title": "smoke",
+      "url": "https://github.com/sinedied/smoke",
+      "description": "File-based HTTP mock server with recording abilities.",
+      "file": "README.md"
+    },
+    {
+      "title": "purest",
+      "url": "https://github.com/simov/purest",
+      "description": "REST client.",
+      "file": "README.md"
+    },
+    {
+      "title": "debug",
+      "url": "https://github.com/debug-js/debug",
+      "description": "Tiny debugging utility.",
+      "file": "README.md"
+    },
+    {
+      "title": "why-is-node-running",
+      "url": "https://github.com/mafintosh/why-is-node-running",
+      "description": "Node.js is running but you don't know why?",
+      "file": "README.md"
+    },
+    {
+      "title": "njsTrace",
+      "url": "https://github.com/valyouw/njstrace",
+      "description": "Instrument and trace your code, see all function calls, arguments, return values, as well as the time spent in each function.",
+      "file": "README.md"
+    },
+    {
+      "title": "vstream",
+      "url": "https://github.com/joyent/node-vstream",
+      "description": "Instrumentable streams mix-ins to inspect a pipeline of streams.",
+      "file": "README.md"
+    },
+    {
+      "title": "stackman",
+      "url": "https://github.com/watson/stackman",
+      "description": "Enhance an error stacktrace with code excerpts and other goodies.",
+      "file": "README.md"
+    },
+    {
+      "title": "locus",
+      "url": "https://github.com/alidavut/locus",
+      "description": "Starts a REPL at runtime that has access to all variables.",
+      "file": "README.md"
+    },
+    {
+      "title": "0x",
+      "url": "https://github.com/davidmarkclements/0x",
+      "description": "Flamegraph profiling.",
+      "file": "README.md"
+    },
+    {
+      "title": "ctrace",
+      "url": "https://github.com/automation-stack/ctrace",
+      "description": "Well-formatted and improved trace system calls and signals.",
+      "file": "README.md"
+    },
+    {
+      "title": "leakage",
+      "url": "https://github.com/andywer/leakage",
+      "description": "Write memory leak tests.",
+      "file": "README.md"
+    },
+    {
+      "title": "llnode",
+      "url": "https://github.com/nodejs/llnode",
+      "description": "Post-mortem analysis tool which allows you to inspect objects and get insights from a crashed Node.js process.",
+      "file": "README.md"
+    },
+    {
+      "title": "thetool",
+      "url": "https://github.com/sfninja/thetool",
+      "description": "Capture different CPU, memory, and other profiles for your app in Chrome DevTools friendly format.",
+      "file": "README.md"
+    },
+    {
+      "title": "swagger-stats",
+      "url": "https://github.com/slanatech/swagger-stats",
+      "description": "Trace API calls and monitor API performance, health, and usage metrics.",
+      "file": "README.md"
+    },
+    {
+      "title": "NiM",
+      "url": "https://github.com/june07/nim",
+      "description": "Manages DevTools debugging workflow.",
+      "file": "README.md"
+    },
+    {
+      "title": "dats",
+      "url": "https://github.com/immobiliare/dats",
+      "description": "Minimalistic and zero-dependencies [StatsD](https://github.com/statsd/statsd) client.",
+      "file": "README.md"
+    },
+    {
+      "title": "StatsD",
+      "url": "https://github.com/statsd/statsd",
+      "description": "client.",
+      "file": "README.md"
+    },
+    {
+      "title": "pino",
+      "url": "https://github.com/pinojs/pino",
+      "description": "Extremely fast logger inspired by Bunyan.",
+      "file": "README.md"
+    },
+    {
+      "title": "winston",
+      "url": "https://github.com/winstonjs/winston",
+      "description": "Multi-transport async logging library.",
+      "file": "README.md"
+    },
+    {
+      "title": "console-log-level",
+      "url": "https://github.com/watson/console-log-level",
+      "description": "The most simple logger imaginable with support for log levels and custom prefixes.",
+      "file": "README.md"
+    },
+    {
+      "title": "storyboard",
+      "url": "https://github.com/guigrpa/storyboard",
+      "description": "End-to-end, hierarchical, real-time, colorful logs and stories.",
+      "file": "README.md"
+    },
+    {
+      "title": "consola",
+      "url": "https://github.com/unjs/consola",
+      "description": "Console logger.",
+      "file": "README.md"
+    },
+    {
+      "title": "chalk",
+      "url": "https://github.com/chalk/chalk",
+      "description": "Terminal string styling done right.",
+      "file": "README.md"
+    },
+    {
+      "title": "meow",
+      "url": "https://github.com/sindresorhus/meow",
+      "description": "CLI app helper.",
+      "file": "README.md"
+    },
+    {
+      "title": "yargs",
+      "url": "https://github.com/yargs/yargs",
+      "description": "Command-line parser that automatically generates an elegant user-interface.",
+      "file": "README.md"
+    },
+    {
+      "title": "ora",
+      "url": "https://github.com/sindresorhus/ora",
+      "description": "Elegant terminal spinner.",
+      "file": "README.md"
+    },
+    {
+      "title": "get-stdin",
+      "url": "https://github.com/sindresorhus/get-stdin",
+      "description": "Easier stdin.",
+      "file": "README.md"
+    },
+    {
+      "title": "log-update",
+      "url": "https://github.com/sindresorhus/log-update",
+      "description": "Log by overwriting the previous output in the terminal. Useful for rendering progress bars, animations, etc.",
+      "file": "README.md"
+    },
+    {
+      "title": "Ink",
+      "url": "https://github.com/vadimdemedes/ink",
+      "description": "React for interactive command-line apps.",
+      "file": "README.md"
+    },
+    {
+      "title": "listr2",
+      "url": "https://github.com/listr2/listr2",
+      "description": "Terminal task list.",
+      "file": "README.md"
+    },
+    {
+      "title": "conf",
+      "url": "https://github.com/sindresorhus/conf",
+      "description": "Simple config handling for your app or module.",
+      "file": "README.md"
+    },
+    {
+      "title": "ansi-escapes",
+      "url": "https://github.com/sindresorhus/ansi-escapes",
+      "description": "ANSI escape codes for manipulating the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "log-symbols",
+      "url": "https://github.com/sindresorhus/log-symbols",
+      "description": "Colored symbols for various log levels.",
+      "file": "README.md"
+    },
+    {
+      "title": "figures",
+      "url": "https://github.com/sindresorhus/figures",
+      "description": "Unicode symbols with Windows CMD fallbacks.",
+      "file": "README.md"
+    },
+    {
+      "title": "boxen",
+      "url": "https://github.com/sindresorhus/boxen",
+      "description": "Create boxes in the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "terminal-link",
+      "url": "https://github.com/sindresorhus/terminal-link",
+      "description": "Create clickable links in the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "terminal-image",
+      "url": "https://github.com/sindresorhus/terminal-image",
+      "description": "Display images in the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "string-width",
+      "url": "https://github.com/sindresorhus/string-width",
+      "description": "Get the visual width of a string - the number of columns required to display it.",
+      "file": "README.md"
+    },
+    {
+      "title": "cli-truncate",
+      "url": "https://github.com/sindresorhus/cli-truncate",
+      "description": "Truncate a string to a specific width in the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "blessed",
+      "url": "https://github.com/chjj/blessed",
+      "description": "Curses-like library.",
+      "file": "README.md"
+    },
+    {
+      "title": "Inquirer.js",
+      "url": "https://github.com/SBoudrias/Inquirer.js",
+      "description": "Interactive command-line prompt.",
+      "file": "README.md"
+    },
+    {
+      "title": "yn",
+      "url": "https://github.com/sindresorhus/yn",
+      "description": "Parse yes/no like values.",
+      "file": "README.md"
+    },
+    {
+      "title": "cli-table3",
+      "url": "https://github.com/cli-table/cli-table3",
+      "description": "Pretty unicode tables.",
+      "file": "README.md"
+    },
+    {
+      "title": "drawille",
+      "url": "https://github.com/madbence/node-drawille",
+      "description": "Draw on the terminal with unicode braille characters.",
+      "file": "README.md"
+    },
+    {
+      "title": "ascii-charts",
+      "url": "https://github.com/jstrace/chart",
+      "description": "ASCII bar chart in the terminal.",
+      "file": "README.md"
+    },
+    {
+      "title": "progress",
+      "url": "https://github.com/visionmedia/node-progress",
+      "description": "Flexible ascii progress bar.",
+      "file": "README.md"
+    },
+    {
+      "title": "insight",
+      "url": "https://github.com/yeoman/insight",
+      "description": "Helps you understand how your tool is being used by anonymously reporting usage metrics to Google Analytics.",
+      "file": "README.md"
+    },
+    {
+      "title": "cli-cursor",
+      "url": "https://github.com/sindresorhus/cli-cursor",
+      "description": "Toggle the CLI cursor.",
+      "file": "README.md"
+    },
+    {
+      "title": "cli-columns",
+      "url": "https://github.com/shannonmoeller/cli-columns",
+      "description": "Columnated unicode and ansi-safe text lists.",
+      "file": "README.md"
+    },
+    {
+      "title": "cfonts",
+      "url": "https://github.com/dominikwilkowski/cfonts",
+      "description": "Sexy ASCII fonts for the console.",
+      "file": "README.md"
+    },
+    {
+      "title": "multispinner",
+      "url": "https://github.com/codekirei/node-multispinner",
+      "description": "Multiple, simultaneous, individually controllable CLI spinners.",
+      "file": "README.md"
+    },
+    {
+      "title": "omelette",
+      "url": "https://github.com/f/omelette",
+      "description": "Shell autocompletion helper.",
+      "file": "README.md"
+    },
+    {
+      "title": "cross-env",
+      "url": "https://github.com/kentcdodds/cross-env",
+      "description": "Set environment variables cross-platform.",
+      "file": "README.md"
+    },
+    {
+      "title": "shelljs",
+      "url": "https://github.com/shelljs/shelljs",
+      "description": "Portable Unix shell commands.",
+      "file": "README.md"
+    },
+    {
+      "title": "sudo-block",
+      "url": "https://github.com/sindresorhus/sudo-block",
+      "description": "Block users from running your app with root permissions.",
+      "file": "README.md"
+    },
+    {
+      "title": "sparkly",
+      "url": "https://github.com/sindresorhus/sparkly",
+      "description": "Generate sparklines `▁▂▃▅▂▇`.",
+      "file": "README.md"
+    },
+    {
+      "title": "Bit",
+      "url": "https://github.com/teambit/bit",
+      "description": "Create, maintain, find and use small modules and components across repositories.",
+      "file": "README.md"
+    },
+    {
+      "title": "gradient-string",
+      "url": "https://github.com/bokub/gradient-string",
+      "description": "Beautiful color gradients in terminal output.",
+      "file": "README.md"
+    },
+    {
+      "title": "oclif",
+      "url": "https://github.com/oclif/oclif",
+      "description": "CLI framework complete with parser, automatic documentation, testing, and plugins.",
+      "file": "README.md"
+    },
+    {
+      "title": "terminal-size",
+      "url": "https://github.com/sindresorhus/terminal-size",
+      "description": "Reliably get the terminal window size.",
+      "file": "README.md"
+    },
+    {
+      "title": "Cliffy",
+      "url": "https://github.com/drew-y/cliffy",
+      "description": "Framework for interactive CLIs.",
+      "file": "README.md"
+    },
+    {
+      "title": "zx",
+      "url": "https://github.com/google/zx",
+      "description": "Write shell scripts in JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "parcel",
+      "url": "https://github.com/parcel-bundler/parcel",
+      "description": "Blazing fast, zero config web app bundler.",
+      "file": "README.md"
+    },
+    {
+      "title": "webpack",
+      "url": "https://github.com/webpack/webpack",
+      "description": "Packs modules and assets for the browser.",
+      "file": "README.md"
+    },
+    {
+      "title": "rollup",
+      "url": "https://github.com/rollup/rollup",
+      "description": "Next-generation ES2015 module bundler.",
+      "file": "README.md"
+    },
+    {
+      "title": "gulp",
+      "url": "https://github.com/gulpjs/gulp",
+      "description": "Streaming and fast build system that favors code over config.",
+      "file": "README.md"
+    },
+    {
+      "title": "Broccoli",
+      "url": "https://github.com/broccolijs/broccoli",
+      "description": "Fast, reliable asset pipeline, supporting constant-time rebuilds and compact build definitions.",
+      "file": "README.md"
+    },
+    {
+      "title": "Brunch",
+      "url": "https://github.com/brunch/brunch",
+      "description": "Front-end web app build tool with simple declarative config, fast incremental compilation, and an opinionated workflow.",
+      "file": "README.md"
+    },
+    {
+      "title": "FuseBox",
+      "url": "https://github.com/fuse-box/fuse-box",
+      "description": "Fast build system that combines the power of webpack, JSPM and SystemJS, with first-class TypeScript support.",
+      "file": "README.md"
+    },
+    {
+      "title": "pkg",
+      "url": "https://github.com/vercel/pkg",
+      "description": "Package your Node.js project into an executable.",
+      "file": "README.md"
+    },
+    {
+      "title": "Vite",
+      "url": "https://github.com/vitejs/vite",
+      "description": "Front-end build tool with hot module replacement and static asset bundling.",
+      "file": "README.md"
+    },
+    {
+      "title": "johnny-five",
+      "url": "https://github.com/rwaldron/johnny-five",
+      "description": "Firmata based Arduino Framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "serialport",
+      "url": "https://github.com/serialport/node-serialport",
+      "description": "Access serial ports for reading and writing.",
+      "file": "README.md"
+    },
+    {
+      "title": "usb",
+      "url": "https://github.com/node-usb/node-usb",
+      "description": "USB library.",
+      "file": "README.md"
+    },
+    {
+      "title": "i2c-bus",
+      "url": "https://github.com/fivdi/i2c-bus",
+      "description": "I2C serial bus access.",
+      "file": "README.md"
+    },
+    {
+      "title": "onoff",
+      "url": "https://github.com/fivdi/onoff",
+      "description": "GPIO access and interrupt detection.",
+      "file": "README.md"
+    },
+    {
+      "title": "spi-device",
+      "url": "https://github.com/fivdi/spi-device",
+      "description": "SPI serial bus access.",
+      "file": "README.md"
+    },
+    {
+      "title": "pigpio",
+      "url": "https://github.com/fivdi/pigpio",
+      "description": "Fast GPIO, PWM, servo control, state change notification, and interrupt handling on the Raspberry Pi.",
+      "file": "README.md"
+    },
+    {
+      "title": "gps",
+      "url": "https://github.com/infusion/GPS.js",
+      "description": "NMEA parser for handling GPS receivers.",
+      "file": "README.md"
+    },
+    {
+      "title": "modbus-serial",
+      "url": "https://github.com/yaacov/node-modbus-serial",
+      "description": "A pure JavaScript implementation of MODBUS-RTU (serial and TCP).",
+      "file": "README.md"
+    },
+    {
+      "title": "marko",
+      "url": "https://github.com/marko-js/marko",
+      "description": "HTML-based templating engine that compiles templates to CommonJS modules and supports streaming, async rendering and custom tags.",
+      "file": "README.md"
+    },
+    {
+      "title": "nunjucks",
+      "url": "https://github.com/mozilla/nunjucks",
+      "description": "Templating engine with inheritance, asynchronous control, and more (jinja2 inspired).",
+      "file": "README.md"
+    },
+    {
+      "title": "handlebars.js",
+      "url": "https://github.com/handlebars-lang/handlebars.js",
+      "description": "Superset of Mustache templates which adds powerful features like helpers and more advanced blocks.",
+      "file": "README.md"
+    },
+    {
+      "title": "EJS",
+      "url": "https://github.com/mde/ejs",
+      "description": "Simple unopinionated templating language.",
+      "file": "README.md"
+    },
+    {
+      "title": "Pug",
+      "url": "https://github.com/pugjs/pug",
+      "description": "High-performance template engine heavily influenced by Haml.",
+      "file": "README.md"
+    },
+    {
+      "title": "Fastify",
+      "url": "https://github.com/fastify/fastify",
+      "description": "Fast and low overhead web framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "Next.js",
+      "url": "https://github.com/vercel/next.js",
+      "description": "Minimalistic framework for server-rendered universal JavaScript web apps.",
+      "file": "README.md"
+    },
+    {
+      "title": "Nuxt.js",
+      "url": "https://github.com/nuxt/nuxt.js",
+      "description": "Minimalistic framework for server-rendered Vue.js apps.",
+      "file": "README.md"
+    },
+    {
+      "title": "Hapi",
+      "url": "https://github.com/hapijs/hapi",
+      "description": "Framework for building applications and services.",
+      "file": "README.md"
+    },
+    {
+      "title": "Micro",
+      "url": "https://github.com/vercel/micro",
+      "description": "Minimalistic microservice framework with an async approach.",
+      "file": "README.md"
+    },
+    {
+      "title": "Koa",
+      "url": "https://github.com/koajs/koa",
+      "description": "Framework designed by the team behind Express, which aims to be a smaller, more expressive, and more robust foundation for web applications and APIs.",
+      "file": "README.md"
+    },
+    {
+      "title": "Express",
+      "url": "https://github.com/expressjs/express",
+      "description": "Web application framework, providing a robust set of features for building single and multi-page, and hybrid web applications.",
+      "file": "README.md"
+    },
+    {
+      "title": "Feathers",
+      "url": "https://github.com/feathersjs/feathers",
+      "description": "Microservice framework built in the spirit of Express.",
+      "file": "README.md"
+    },
+    {
+      "title": "LoopBack",
+      "url": "https://github.com/loopbackio/loopback-next",
+      "description": "Powerful framework for creating REST APIs and easily connecting to backend data sources.",
+      "file": "README.md"
+    },
+    {
+      "title": "Meteor",
+      "url": "https://github.com/meteor/meteor",
+      "description": "An ultra-simple, database-everywhere, data-on-the-wire, pure-JavaScript web framework. *(You might like [awesome-meteor](https://github.com/Urigo/awes",
+      "file": "README.md"
+    },
+    {
+      "title": "awesome-meteor",
+      "url": "https://github.com/Urigo/awesome-meteor",
+      "description": ")*",
+      "file": "README.md"
+    },
+    {
+      "title": "Restify",
+      "url": "https://github.com/restify/node-restify",
+      "description": "Enables you to build correct REST web services.",
+      "file": "README.md"
+    },
+    {
+      "title": "ThinkJS",
+      "url": "https://github.com/thinkjs/thinkjs",
+      "description": "Framework with ES2015+ support, WebSockets, REST API.",
+      "file": "README.md"
+    },
+    {
+      "title": "ActionHero",
+      "url": "https://github.com/actionhero/actionhero",
+      "description": "Framework for making reusable & scalable APIs for TCP sockets, WebSockets, and HTTP clients.",
+      "file": "README.md"
+    },
+    {
+      "title": "seneca",
+      "url": "https://github.com/senecajs/seneca",
+      "description": "Toolkit for writing microservices.",
+      "file": "README.md"
+    },
+    {
+      "title": "AdonisJs",
+      "url": "https://github.com/adonisjs/core",
+      "description": "A true MVC framework for Node.js built on solid foundations of Dependency Injection and IoC container.",
+      "file": "README.md"
+    },
+    {
+      "title": "Moleculer",
+      "url": "https://github.com/moleculerjs/moleculer",
+      "description": "Fast & powerful microservices framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "Nest",
+      "url": "https://github.com/nestjs/nest",
+      "description": "Angular-inspired framework for building efficient and scalable server-side apps.",
+      "file": "README.md"
+    },
+    {
+      "title": "TypeGraphQL",
+      "url": "https://github.com/MichalLytek/type-graphql",
+      "description": "Modern framework for creating GraphQL APIs with TypeScript, using classes and decorators.",
+      "file": "README.md"
+    },
+    {
+      "title": "Tinyhttp",
+      "url": "https://github.com/tinyhttp/tinyhttp",
+      "description": "Modern and fast Express-like web framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "Marble.js",
+      "url": "https://github.com/marblejs/marble",
+      "description": "Functional reactive framework for building server-side apps, based on TypeScript and RxJS.",
+      "file": "README.md"
+    },
+    {
+      "title": "Lad",
+      "url": "https://github.com/ladjs/lad",
+      "description": "Framework made by a former Express TC and Koa member that bundles web, API, job, and proxy servers.",
+      "file": "README.md"
+    },
+    {
+      "title": "Ts.ED",
+      "url": "https://github.com/tsedio/tsed",
+      "description": "Intuitive  TypeScript framework for building server-side apps on top of Express.js or Koa.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "Hono",
+      "url": "https://github.com/honojs/hono",
+      "description": "Small and fast web framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "documentation.js",
+      "url": "https://github.com/documentationjs/documentation",
+      "description": "API documentation generator with support for ES2015+ and flow annotation.",
+      "file": "README.md"
+    },
+    {
+      "title": "Docco",
+      "url": "https://github.com/jashkenas/docco",
+      "description": "Documentation generator which produces an HTML document that displays your comments intermingled with your code.",
+      "file": "README.md"
+    },
+    {
+      "title": "JSDoc",
+      "url": "https://github.com/jsdoc/jsdoc",
+      "description": "API documentation generator similar to JavaDoc or PHPDoc.",
+      "file": "README.md"
+    },
+    {
+      "title": "Docusaurus",
+      "url": "https://github.com/facebook/docusaurus",
+      "description": "Documentation website generator that leverages React and Markdown, and comes with translation and versioning features.",
+      "file": "README.md"
+    },
+    {
+      "title": "del",
+      "url": "https://github.com/sindresorhus/del",
+      "description": "Delete files/folders using globs.",
+      "file": "README.md"
+    },
+    {
+      "title": "globby",
+      "url": "https://github.com/sindresorhus/globby",
+      "description": "Glob files with support for multiple patterns.",
+      "file": "README.md"
+    },
+    {
+      "title": "chokidar",
+      "url": "https://github.com/paulmillr/chokidar",
+      "description": "Filesystem watcher which stabilizes events from `fs.watch` and `fs.watchFile` as well as using native `fsevents` on macOS.",
+      "file": "README.md"
+    },
+    {
+      "title": "find-up",
+      "url": "https://github.com/sindresorhus/find-up",
+      "description": "Find a file by walking up parent directories.",
+      "file": "README.md"
+    },
+    {
+      "title": "proper-lockfile",
+      "url": "https://github.com/moxystudio/node-proper-lockfile",
+      "description": "Inter-process and inter-machine lockfile utility.",
+      "file": "README.md"
+    },
+    {
+      "title": "load-json-file",
+      "url": "https://github.com/sindresorhus/load-json-file",
+      "description": "Read and parse a JSON file.",
+      "file": "README.md"
+    },
+    {
+      "title": "write-json-file",
+      "url": "https://github.com/sindresorhus/write-json-file",
+      "description": "Stringify and write JSON to a file atomically.",
+      "file": "README.md"
+    },
+    {
+      "title": "fs-write-stream-atomic",
+      "url": "https://github.com/npm/fs-write-stream-atomic",
+      "description": "Like `fs.createWriteStream()`, but atomic.",
+      "file": "README.md"
+    },
+    {
+      "title": "filenamify",
+      "url": "https://github.com/sindresorhus/filenamify",
+      "description": "Convert a string to a valid filename.",
+      "file": "README.md"
+    },
+    {
+      "title": "istextorbinary",
+      "url": "https://github.com/bevry/istextorbinary",
+      "description": "Check if a file is text or binary.",
+      "file": "README.md"
+    },
+    {
+      "title": "fs-jetpack",
+      "url": "https://github.com/szwacz/fs-jetpack",
+      "description": "Completely redesigned file system API for convenience in everyday use.",
+      "file": "README.md"
+    },
+    {
+      "title": "fs-extra",
+      "url": "https://github.com/jprichardson/node-fs-extra",
+      "description": "Extra methods for the `fs` module.",
+      "file": "README.md"
+    },
+    {
+      "title": "package-directory",
+      "url": "https://github.com/sindresorhus/package-directory",
+      "description": "Find the root directory of an npm package.",
+      "file": "README.md"
+    },
+    {
+      "title": "filehound",
+      "url": "https://github.com/nspragg/filehound",
+      "description": "Flexible and fluent interface for searching the file system.",
+      "file": "README.md"
+    },
+    {
+      "title": "move-file",
+      "url": "https://github.com/sindresorhus/move-file",
+      "description": "Move a file, even works across devices.",
+      "file": "README.md"
+    },
+    {
+      "title": "tempy",
+      "url": "https://github.com/sindresorhus/tempy",
+      "description": "Get a random temporary file or directory path.",
+      "file": "README.md"
+    },
+    {
+      "title": "pify",
+      "url": "https://github.com/sindresorhus/pify",
+      "description": "Promisify a callback-style function.",
+      "file": "README.md"
+    },
+    {
+      "title": "delay",
+      "url": "https://github.com/sindresorhus/delay",
+      "description": "Delay a promise a specified amount of time.",
+      "file": "README.md"
+    },
+    {
+      "title": "promise-memoize",
+      "url": "https://github.com/nodeca/promise-memoize",
+      "description": "Memoize promise-returning functions, with expire and prefetch.",
+      "file": "README.md"
+    },
+    {
+      "title": "valvelet",
+      "url": "https://github.com/lpinca/valvelet",
+      "description": "Limit the execution rate of a promise-returning function.",
+      "file": "README.md"
+    },
+    {
+      "title": "p-map",
+      "url": "https://github.com/sindresorhus/p-map",
+      "description": "Map over promises concurrently.",
+      "file": "README.md"
+    },
+    {
+      "title": "More…",
+      "url": "https://github.com/sindresorhus/promise-fun",
+      "description": "Observables",
+      "file": "README.md"
+    },
+    {
+      "title": "RxJS",
+      "url": "https://github.com/ReactiveX/RxJS",
+      "description": "Reactive programming.",
+      "file": "README.md"
+    },
+    {
+      "title": "observable-to-promise",
+      "url": "https://github.com/sindresorhus/observable-to-promise",
+      "description": "Convert an Observable to a Promise.",
+      "file": "README.md"
+    },
+    {
+      "title": "More…",
+      "url": "https://github.com/sindresorhus/awesome-observables",
+      "description": "Streams",
+      "file": "README.md"
+    },
+    {
+      "title": "Highland.js",
+      "url": "https://github.com/caolan/highland",
+      "description": "Manages synchronous and asynchronous code easily, using nothing more than standard JavaScript and Node-like Streams.",
+      "file": "README.md"
+    },
+    {
+      "title": "get-stream",
+      "url": "https://github.com/sindresorhus/get-stream",
+      "description": "Get a stream as a string or buffer.",
+      "file": "README.md"
+    },
+    {
+      "title": "from2",
+      "url": "https://github.com/hughsk/from2",
+      "description": "Convenience wrapper for ReadableStream, inspired by `through2`.",
+      "file": "README.md"
+    },
+    {
+      "title": "into-stream",
+      "url": "https://github.com/sindresorhus/into-stream",
+      "description": "Convert a buffer/string/array/object into a stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "duplexify",
+      "url": "https://github.com/mafintosh/duplexify",
+      "description": "Turn a writeable and readable stream into a single streams2 duplex stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "pumpify",
+      "url": "https://github.com/mafintosh/pumpify",
+      "description": "Combine an array of streams into a single duplex stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "peek-stream",
+      "url": "https://github.com/mafintosh/peek-stream",
+      "description": "Transform stream that lets you peek the first line before deciding how to parse it.",
+      "file": "README.md"
+    },
+    {
+      "title": "binary-split",
+      "url": "https://github.com/maxogden/binary-split",
+      "description": "Newline (or any delimiter) splitter stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "byline",
+      "url": "https://github.com/jahewson/node-byline",
+      "description": "Super-simple line-by-line Stream reader.",
+      "file": "README.md"
+    },
+    {
+      "title": "first-chunk-stream",
+      "url": "https://github.com/sindresorhus/first-chunk-stream",
+      "description": "Transform the first chunk in a stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "pad-stream",
+      "url": "https://github.com/sindresorhus/pad-stream",
+      "description": "Pad each line in a stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "multistream",
+      "url": "https://github.com/feross/multistream",
+      "description": "Combine multiple streams into a single stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "readable-stream",
+      "url": "https://github.com/nodejs/readable-stream",
+      "description": "Mirror of Streams2 and Streams3 implementations in core.",
+      "file": "README.md"
+    },
+    {
+      "title": "through2-concurrent",
+      "url": "https://github.com/almost/through2-concurrent",
+      "description": "Transform object streams concurrently.",
+      "file": "README.md"
+    },
+    {
+      "title": "µWebSockets",
+      "url": "https://github.com/uNetworking/uWebSockets",
+      "description": "Highly scalable WebSocket server & client library.",
+      "file": "README.md"
+    },
+    {
+      "title": "Socket.io",
+      "url": "https://github.com/socketio/socket.io",
+      "description": "Enables real-time bidirectional event-based communication.",
+      "file": "README.md"
+    },
+    {
+      "title": "Faye",
+      "url": "https://github.com/faye/faye",
+      "description": "Real-time client-server message bus, based on Bayeux protocol.",
+      "file": "README.md"
+    },
+    {
+      "title": "SocketCluster",
+      "url": "https://github.com/SocketCluster/socketcluster",
+      "description": "Scalable HTTP + WebSocket engine which can run on multiple CPU cores.",
+      "file": "README.md"
+    },
+    {
+      "title": "Primus",
+      "url": "https://github.com/primus/primus",
+      "description": "An abstraction layer for real-time frameworks to prevent module lock-in.",
+      "file": "README.md"
+    },
+    {
+      "title": "deepstream.io",
+      "url": "https://github.com/deepstreamIO/deepstream.io-client-js",
+      "description": "Scalable real-time microservice framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "Kalm",
+      "url": "https://github.com/kalm/kalm.js",
+      "description": "Low-level socket router and middleware framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "MQTT.js",
+      "url": "https://github.com/mqttjs/MQTT.js",
+      "description": "Client for MQTT - Pub-sub based messaging protocol for use on top of TCP/IP.",
+      "file": "README.md"
+    },
+    {
+      "title": "rpc-websockets",
+      "url": "https://github.com/elpheria/rpc-websockets",
+      "description": "JSON-RPC 2.0 implementation over WebSockets.",
+      "file": "README.md"
+    },
+    {
+      "title": "Aedes",
+      "url": "https://github.com/moscajs/aedes",
+      "description": "Barebone MQTT server that can run on any stream server.",
+      "file": "README.md"
+    },
+    {
+      "title": "sharp",
+      "url": "https://github.com/lovell/sharp",
+      "description": "The fastest module for resizing JPEG, PNG, WebP and TIFF images.",
+      "file": "README.md"
+    },
+    {
+      "title": "image-type",
+      "url": "https://github.com/sindresorhus/image-type",
+      "description": "Detect the type of an image.",
+      "file": "README.md"
+    },
+    {
+      "title": "image-dimensions",
+      "url": "https://github.com/sindresorhus/image-dimensions",
+      "description": "Get the dimensions of an image.",
+      "file": "README.md"
+    },
+    {
+      "title": "lwip",
+      "url": "https://github.com/EyalAr/lwip",
+      "description": "Lightweight image processor which does not require ImageMagick.",
+      "file": "README.md"
+    },
+    {
+      "title": "pica",
+      "url": "https://github.com/nodeca/pica",
+      "description": "High quality & fast resize (lanczos3) in pure JS. Alternative to canvas drawImage(), when no pixelation allowed.",
+      "file": "README.md"
+    },
+    {
+      "title": "jimp",
+      "url": "https://github.com/oliver-moran/jimp",
+      "description": "Image processing in pure JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "qrcode",
+      "url": "https://github.com/soldair/node-qrcode",
+      "description": "QR code and bar code generator.",
+      "file": "README.md"
+    },
+    {
+      "title": "ImageScript",
+      "url": "https://github.com/matmen/ImageScript",
+      "description": "Image processing in JavaScript, utilizing WebAssembly for performance.",
+      "file": "README.md"
+    },
+    {
+      "title": "iconv-lite",
+      "url": "https://github.com/ashtuchkin/iconv-lite",
+      "description": "Convert character encodings.",
+      "file": "README.md"
+    },
+    {
+      "title": "string-length",
+      "url": "https://github.com/sindresorhus/string-length",
+      "description": "Get the real length of a string - by correctly counting astral symbols and ignoring ansi escape codes.",
+      "file": "README.md"
+    },
+    {
+      "title": "camelcase",
+      "url": "https://github.com/sindresorhus/camelcase",
+      "description": "Convert a dash/dot/underscore/space separated string to camelCase: foo-bar → fooBar.",
+      "file": "README.md"
+    },
+    {
+      "title": "escape-string-regexp",
+      "url": "https://github.com/sindresorhus/escape-string-regexp",
+      "description": "Escape RegExp special characters.",
+      "file": "README.md"
+    },
+    {
+      "title": "splice-string",
+      "url": "https://github.com/sindresorhus/splice-string",
+      "description": "Remove or replace part of a string like `Array#splice`.",
+      "file": "README.md"
+    },
+    {
+      "title": "indent-string",
+      "url": "https://github.com/sindresorhus/indent-string",
+      "description": "Indent each line in a string.",
+      "file": "README.md"
+    },
+    {
+      "title": "strip-indent",
+      "url": "https://github.com/sindresorhus/strip-indent",
+      "description": "Strip leading whitespace from every line in a string.",
+      "file": "README.md"
+    },
+    {
+      "title": "detect-indent",
+      "url": "https://github.com/sindresorhus/detect-indent",
+      "description": "Detect the indentation of code.",
+      "file": "README.md"
+    },
+    {
+      "title": "he",
+      "url": "https://github.com/mathiasbynens/he",
+      "description": "HTML entity encoder/decoder.",
+      "file": "README.md"
+    },
+    {
+      "title": "i18n-node",
+      "url": "https://github.com/mashpie/i18n-node",
+      "description": "Simple translation module with dynamic JSON storage.",
+      "file": "README.md"
+    },
+    {
+      "title": "babelfish",
+      "url": "https://github.com/nodeca/babelfish",
+      "description": "i18n with very easy syntax for plurals.",
+      "file": "README.md"
+    },
+    {
+      "title": "matcher",
+      "url": "https://github.com/sindresorhus/matcher",
+      "description": "Simple wildcard matching.",
+      "file": "README.md"
+    },
+    {
+      "title": "unhomoglyph",
+      "url": "https://github.com/nodeca/unhomoglyph",
+      "description": "Normalize visually similar unicode characters.",
+      "file": "README.md"
+    },
+    {
+      "title": "i18next",
+      "url": "https://github.com/i18next/i18next",
+      "description": "Internationalization framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "nanoid",
+      "url": "https://github.com/ai/nanoid",
+      "description": "Tiny, secure, URL-friendly, unique string ID generator.",
+      "file": "README.md"
+    },
+    {
+      "title": "StegCloak",
+      "url": "https://github.com/kurolabs/stegcloak",
+      "description": "Conceal secrets within strings, in plain sight.",
+      "file": "README.md"
+    },
+    {
+      "title": "random-int",
+      "url": "https://github.com/sindresorhus/random-int",
+      "description": "Generate a random integer.",
+      "file": "README.md"
+    },
+    {
+      "title": "random-float",
+      "url": "https://github.com/sindresorhus/random-float",
+      "description": "Generate a random float.",
+      "file": "README.md"
+    },
+    {
+      "title": "unique-random",
+      "url": "https://github.com/sindresorhus/unique-random",
+      "description": "Generate random numbers that are consecutively unique.",
+      "file": "README.md"
+    },
+    {
+      "title": "round-to",
+      "url": "https://github.com/sindresorhus/round-to",
+      "description": "Round a number to a specific number of decimal places: `1.234` → `1.2`.",
+      "file": "README.md"
+    },
+    {
+      "title": "ndarray",
+      "url": "https://github.com/scijs/ndarray",
+      "description": "Multidimensional arrays.",
+      "file": "README.md"
+    },
+    {
+      "title": "mathjs",
+      "url": "https://github.com/josdejong/mathjs",
+      "description": "An extensive math library.",
+      "file": "README.md"
+    },
+    {
+      "title": "math-clamp",
+      "url": "https://github.com/sindresorhus/math-clamp",
+      "description": "Clamp a number.",
+      "file": "README.md"
+    },
+    {
+      "title": "algebra",
+      "url": "https://github.com/fibo/algebra",
+      "description": "Algebraic structures.",
+      "file": "README.md"
+    },
+    {
+      "title": "multimath",
+      "url": "https://github.com/nodeca/multimath",
+      "description": "Core to create fast image math in WebAssembly and JS.",
+      "file": "README.md"
+    },
+    {
+      "title": "Luxon",
+      "url": "https://github.com/moment/luxon",
+      "description": "Library for working with dates and times.",
+      "file": "README.md"
+    },
+    {
+      "title": "date-fns",
+      "url": "https://github.com/date-fns/date-fns",
+      "description": "Modern date utility.",
+      "file": "README.md"
+    },
+    {
+      "title": "Day.js",
+      "url": "https://github.com/iamkun/dayjs",
+      "description": "Immutable date library alternative to Moment.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "dateformat",
+      "url": "https://github.com/felixge/node-dateformat",
+      "description": "Date formatting.",
+      "file": "README.md"
+    },
+    {
+      "title": "tz-format",
+      "url": "https://github.com/samverschueren/tz-format",
+      "description": "Format a date with timezone: `2015-11-30T10:40:35+01:00`.",
+      "file": "README.md"
+    },
+    {
+      "title": "cctz",
+      "url": "https://github.com/floatdrop/node-cctz",
+      "description": "Fast parsing, formatting, and timezone conversion for dates.",
+      "file": "README.md"
+    },
+    {
+      "title": "normalize-url",
+      "url": "https://github.com/sindresorhus/normalize-url",
+      "description": "Normalize a URL.",
+      "file": "README.md"
+    },
+    {
+      "title": "humanize-url",
+      "url": "https://github.com/sindresorhus/humanize-url",
+      "description": "Humanize a URL: https://sindresorhus.com → sindresorhus.com.",
+      "file": "README.md"
+    },
+    {
+      "title": "url-unshort",
+      "url": "https://github.com/nodeca/url-unshort",
+      "description": "Expand shortened URLs.",
+      "file": "README.md"
+    },
+    {
+      "title": "speakingurl",
+      "url": "https://github.com/pid/speakingurl",
+      "description": "Generate a slug from a string with transliteration.",
+      "file": "README.md"
+    },
+    {
+      "title": "linkify-it",
+      "url": "https://github.com/markdown-it/linkify-it",
+      "description": "Link patterns detector with full unicode support.",
+      "file": "README.md"
+    },
+    {
+      "title": "url-pattern",
+      "url": "https://github.com/snd/url-pattern",
+      "description": "Easier than regex string matching patterns for URLs and other strings.",
+      "file": "README.md"
+    },
+    {
+      "title": "embedza",
+      "url": "https://github.com/nodeca/embedza",
+      "description": "Create HTML snippets/embeds from URLs using info from oEmbed, Open Graph, meta tags.",
+      "file": "README.md"
+    },
+    {
+      "title": "joi",
+      "url": "https://github.com/sideway/joi",
+      "description": "Object schema description language and validator for JavaScript objects.",
+      "file": "README.md"
+    },
+    {
+      "title": "is-my-json-valid",
+      "url": "https://github.com/mafintosh/is-my-json-valid",
+      "description": "JSON Schema validator that uses code generation to be extremely fast.",
+      "file": "README.md"
+    },
+    {
+      "title": "property-validator",
+      "url": "https://github.com/nettofarah/property-validator",
+      "description": "Easy property validation for Express.",
+      "file": "README.md"
+    },
+    {
+      "title": "schema-inspector",
+      "url": "https://github.com/schema-inspector/schema-inspector",
+      "description": "JSON API sanitization and validation.",
+      "file": "README.md"
+    },
+    {
+      "title": "ajv",
+      "url": "https://github.com/ajv-validator/ajv",
+      "description": "The fastest JSON Schema validator. Supports v5, v6 and v7 proposals.",
+      "file": "README.md"
+    },
+    {
+      "title": "Superstruct",
+      "url": "https://github.com/ianstormtaylor/superstruct",
+      "description": "Simple and composable way to validate data in JavaScript (and TypeScript).",
+      "file": "README.md"
+    },
+    {
+      "title": "yup",
+      "url": "https://github.com/jquense/yup",
+      "description": "Object schema validation.",
+      "file": "README.md"
+    },
+    {
+      "title": "zod",
+      "url": "https://github.com/colinhacks/zod",
+      "description": "TypeScript-first schema validation with static type inference.",
+      "file": "README.md"
+    },
+    {
+      "title": "remark",
+      "url": "https://github.com/remarkjs/remark",
+      "description": "Markdown processor powered by plugins.",
+      "file": "README.md"
+    },
+    {
+      "title": "markdown-it",
+      "url": "https://github.com/markdown-it/markdown-it",
+      "description": "Markdown parser with 100% CommonMark support, extensions and syntax plugins.",
+      "file": "README.md"
+    },
+    {
+      "title": "parse5",
+      "url": "https://github.com/inikulin/parse5",
+      "description": "Fast full-featured spec compliant HTML parser.",
+      "file": "README.md"
+    },
+    {
+      "title": "@parcel/css",
+      "url": "https://github.com/parcel-bundler/parcel-css",
+      "description": "A CSS parser, transformer, and minifier written in Rust.",
+      "file": "README.md"
+    },
+    {
+      "title": "strip-json-comments",
+      "url": "https://github.com/sindresorhus/strip-json-comments",
+      "description": "Strip comments from JSON.",
+      "file": "README.md"
+    },
+    {
+      "title": "strip-css-comments",
+      "url": "https://github.com/sindresorhus/strip-css-comments",
+      "description": "Strip comments from CSS.",
+      "file": "README.md"
+    },
+    {
+      "title": "parse-json",
+      "url": "https://github.com/sindresorhus/parse-json",
+      "description": "Parse JSON with more helpful errors.",
+      "file": "README.md"
+    },
+    {
+      "title": "URI.js",
+      "url": "https://github.com/medialize/URI.js",
+      "description": "URL mutation.",
+      "file": "README.md"
+    },
+    {
+      "title": "JSONStream",
+      "url": "https://github.com/dominictarr/JSONStream",
+      "description": "Streaming JSON.parse and stringify.",
+      "file": "README.md"
+    },
+    {
+      "title": "neat-csv",
+      "url": "https://github.com/sindresorhus/neat-csv",
+      "description": "Fast CSV parser. Callback interface for the above.",
+      "file": "README.md"
+    },
+    {
+      "title": "csv-parser",
+      "url": "https://github.com/mafintosh/csv-parser",
+      "description": "Streaming CSV parser that aims to be faster than everyone else.",
+      "file": "README.md"
+    },
+    {
+      "title": "PEG.js",
+      "url": "https://github.com/pegjs/pegjs",
+      "description": "Simple parser generator that produces fast parsers with excellent error reporting.",
+      "file": "README.md"
+    },
+    {
+      "title": "x-ray",
+      "url": "https://github.com/matthewmueller/x-ray",
+      "description": "Web scraping utility.",
+      "file": "README.md"
+    },
+    {
+      "title": "nearley",
+      "url": "https://github.com/kach/nearley",
+      "description": "Simple, fast, powerful parsing for JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "binary-extract",
+      "url": "https://github.com/juliangruber/binary-extract",
+      "description": "Extract a value from a buffer of JSON without parsing the whole thing.",
+      "file": "README.md"
+    },
+    {
+      "title": "Stylecow",
+      "url": "https://github.com/stylecow/stylecow",
+      "description": "Parse, manipulate and convert modern CSS to make it compatible with all browsers. Extensible with plugins.",
+      "file": "README.md"
+    },
+    {
+      "title": "js-yaml",
+      "url": "https://github.com/nodeca/js-yaml",
+      "description": "Very fast YAML parser.",
+      "file": "README.md"
+    },
+    {
+      "title": "xml2js",
+      "url": "https://github.com/Leonidas-from-XIV/node-xml2js",
+      "description": "XML to JavaScript object converter.",
+      "file": "README.md"
+    },
+    {
+      "title": "Jison",
+      "url": "https://github.com/zaach/jison",
+      "description": "Friendly JavaScript parser generator. It shares genes with Bison, Yacc and family.",
+      "file": "README.md"
+    },
+    {
+      "title": "google-libphonenumber",
+      "url": "https://github.com/ruimarinho/google-libphonenumber",
+      "description": "Parse, format, store and validate phone numbers.",
+      "file": "README.md"
+    },
+    {
+      "title": "ref",
+      "url": "https://github.com/TooTallNate/ref",
+      "description": "Read/write structured binary data in Buffers.",
+      "file": "README.md"
+    },
+    {
+      "title": "xlsx-populate",
+      "url": "https://github.com/dtjohnson/xlsx-populate",
+      "description": "Read/write Excel XLSX.",
+      "file": "README.md"
+    },
+    {
+      "title": "Chevrotain",
+      "url": "https://github.com/Chevrotain/chevrotain",
+      "description": "Very fast and feature rich parser building toolkit for JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "fast-xml-parser",
+      "url": "https://github.com/NaturalIntelligence/fast-xml-parser",
+      "description": "Validate and parse XML.",
+      "file": "README.md"
+    },
+    {
+      "title": "pretty-bytes",
+      "url": "https://github.com/sindresorhus/pretty-bytes",
+      "description": "Convert bytes to a human readable string: `1337` → `1.34 kB`.",
+      "file": "README.md"
+    },
+    {
+      "title": "pretty-ms",
+      "url": "https://github.com/sindresorhus/pretty-ms",
+      "description": "Convert milliseconds to a human readable string: `1337000000` → `15d 11h 23m 20s`.",
+      "file": "README.md"
+    },
+    {
+      "title": "ms",
+      "url": "https://github.com/vercel/ms",
+      "description": "Tiny millisecond conversion utility.",
+      "file": "README.md"
+    },
+    {
+      "title": "pretty-error",
+      "url": "https://github.com/AriaMinaei/pretty-error",
+      "description": "Errors with less clutter.",
+      "file": "README.md"
+    },
+    {
+      "title": "read-art",
+      "url": "https://github.com/Tjatse/node-readability",
+      "description": "Extract readable content from any page.",
+      "file": "README.md"
+    },
+    {
+      "title": "yazl",
+      "url": "https://github.com/thejoshwolfe/yazl",
+      "description": "Zip.",
+      "file": "README.md"
+    },
+    {
+      "title": "yauzl",
+      "url": "https://github.com/thejoshwolfe/yauzl",
+      "description": "Unzip.",
+      "file": "README.md"
+    },
+    {
+      "title": "Archiver",
+      "url": "https://github.com/archiverjs/node-archiver",
+      "description": "Streaming interface for archive generation, supporting ZIP and TAR.",
+      "file": "README.md"
+    },
+    {
+      "title": "pako",
+      "url": "https://github.com/nodeca/pako",
+      "description": "High speed zlib port to pure js (deflate, inflate, gzip).",
+      "file": "README.md"
+    },
+    {
+      "title": "tar-stream",
+      "url": "https://github.com/mafintosh/tar-stream",
+      "description": "Streaming tar parser and generator. Also see [tar-fs](https://github.com/mafintosh/tar-fs).",
+      "file": "README.md"
+    },
+    {
+      "title": "tar-fs",
+      "url": "https://github.com/mafintosh/tar-fs",
+      "description": ".",
+      "file": "README.md"
+    },
+    {
+      "title": "get-port",
+      "url": "https://github.com/sindresorhus/get-port",
+      "description": "Get an available port.",
+      "file": "README.md"
+    },
+    {
+      "title": "ipify",
+      "url": "https://github.com/sindresorhus/ipify",
+      "description": "Get your public IP address.",
+      "file": "README.md"
+    },
+    {
+      "title": "getmac",
+      "url": "https://github.com/bevry/getmac",
+      "description": "Get the computer MAC address.",
+      "file": "README.md"
+    },
+    {
+      "title": "DHCP",
+      "url": "https://github.com/infusion/node-dhcp",
+      "description": "DHCP client and server.",
+      "file": "README.md"
+    },
+    {
+      "title": "netcat",
+      "url": "https://github.com/roccomuso/netcat",
+      "description": "Netcat port in pure JS.",
+      "file": "README.md"
+    },
+    {
+      "title": "PostgreSQL",
+      "url": "https://github.com/brianc/node-postgres",
+      "description": "PostgreSQL client. Pure JavaScript and native libpq bindings.",
+      "file": "README.md"
+    },
+    {
+      "title": "Redis",
+      "url": "https://github.com/luin/ioredis",
+      "description": "Redis client.",
+      "file": "README.md"
+    },
+    {
+      "title": "LevelUP",
+      "url": "https://github.com/Level/levelup",
+      "description": "LevelDB.",
+      "file": "README.md"
+    },
+    {
+      "title": "MySQL",
+      "url": "https://github.com/mysqljs/mysql",
+      "description": "MySQL client.",
+      "file": "README.md"
+    },
+    {
+      "title": "couchdb-nano",
+      "url": "https://github.com/apache/couchdb-nano",
+      "description": "CouchDB client.",
+      "file": "README.md"
+    },
+    {
+      "title": "Aerospike",
+      "url": "https://github.com/aerospike/aerospike-client-nodejs",
+      "description": "Aerospike client.",
+      "file": "README.md"
+    },
+    {
+      "title": "Couchbase",
+      "url": "https://github.com/couchbase/couchnode",
+      "description": "Couchbase client.",
+      "file": "README.md"
+    },
+    {
+      "title": "MongoDB",
+      "url": "https://github.com/mongodb/node-mongodb-native",
+      "description": "MongoDB driver.",
+      "file": "README.md"
+    },
+    {
+      "title": "Sequelize",
+      "url": "https://github.com/sequelize/sequelize",
+      "description": "Multi-dialect ORM. Supports PostgreSQL, SQLite, MySQL, and more.",
+      "file": "README.md"
+    },
+    {
+      "title": "Bookshelf",
+      "url": "https://github.com/bookshelf/bookshelf",
+      "description": "ORM for PostgreSQL, MySQL and SQLite3 in the style of Backbone.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "Mongoose",
+      "url": "https://github.com/Automattic/mongoose",
+      "description": "Elegant MongoDB object modeling.",
+      "file": "README.md"
+    },
+    {
+      "title": "Waterline",
+      "url": "https://github.com/balderdashy/waterline",
+      "description": "Datastore-agnostic tool that dramatically simplifies interaction with one or more databases.",
+      "file": "README.md"
+    },
+    {
+      "title": "OpenRecord",
+      "url": "https://github.com/PhilWaldmann/openrecord",
+      "description": "ORM for PostgreSQL, MySQL, SQLite3 and RESTful datastores. Similar to ActiveRecord.",
+      "file": "README.md"
+    },
+    {
+      "title": "pg-promise",
+      "url": "https://github.com/vitaly-t/pg-promise",
+      "description": "PostgreSQL framework for native SQL using promises.",
+      "file": "README.md"
+    },
+    {
+      "title": "slonik",
+      "url": "https://github.com/gajus/slonik",
+      "description": "PostgreSQL client with strict types, detailed logging and assertions.",
+      "file": "README.md"
+    },
+    {
+      "title": "Objection.js",
+      "url": "https://github.com/Vincit/objection.js",
+      "description": "Lightweight ORM built on the SQL query builder Knex.",
+      "file": "README.md"
+    },
+    {
+      "title": "TypeORM",
+      "url": "https://github.com/typeorm/typeorm",
+      "description": "ORM for PostgreSQL, MariaDB, MySQL, SQLite, and more.",
+      "file": "README.md"
+    },
+    {
+      "title": "MikroORM",
+      "url": "https://github.com/mikro-orm/mikro-orm",
+      "description": "TypeScript ORM based on Data Mapper, Unit of Work and Identity Map patterns. Supports MongoDB, PostgreSQL, MySQL and SQLite.",
+      "file": "README.md"
+    },
+    {
+      "title": "Prisma",
+      "url": "https://github.com/prisma/prisma",
+      "description": "Modern database access (ORM alternative). Auto-generated and type-safe query builder in TypeScript. Supports PostgreSQL, MySQL & SQLite.",
+      "file": "README.md"
+    },
+    {
+      "title": "Drizzle ORM",
+      "url": "https://github.com/drizzle-team/drizzle-orm",
+      "description": "TypeScript ORM that supports various databases such as PostgreSQL.",
+      "file": "README.md"
+    },
+    {
+      "title": "Knex",
+      "url": "https://github.com/knex/knex",
+      "description": "Query builder for PostgreSQL, MySQL and SQLite3, designed to be flexible, portable, and fun to use.",
+      "file": "README.md"
+    },
+    {
+      "title": "NeDB",
+      "url": "https://github.com/louischatriot/nedb",
+      "description": "Embedded persistent database written in JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "Lowdb",
+      "url": "https://github.com/typicode/lowdb",
+      "description": "Small JavaScript database powered by Lodash.",
+      "file": "README.md"
+    },
+    {
+      "title": "Keyv",
+      "url": "https://github.com/jaredwray/keyv",
+      "description": "Simple key-value storage with support for multiple backends.",
+      "file": "README.md"
+    },
+    {
+      "title": "Finale",
+      "url": "https://github.com/tommybananas/finale",
+      "description": "RESTful endpoint generator for your Sequelize models.",
+      "file": "README.md"
+    },
+    {
+      "title": "database-js",
+      "url": "https://github.com/mlaanderson/database-js",
+      "description": "Wrapper for multiple databases with a JDBC-like connection.",
+      "file": "README.md"
+    },
+    {
+      "title": "Mongo Seeding",
+      "url": "https://github.com/pkosiec/mongo-seeding",
+      "description": "Populate MongoDB databases with JavaScript and JSON files.",
+      "file": "README.md"
+    },
+    {
+      "title": "@databases",
+      "url": "https://github.com/ForbesLindesay/atdatabases",
+      "description": "Query PostgreSQL, MySQL and SQLite3 with plain SQL without risking SQL injection.",
+      "file": "README.md"
+    },
+    {
+      "title": "pg-mem",
+      "url": "https://github.com/oguimbal/pg-mem",
+      "description": "In-memory PostgreSQL instance for your tests.",
+      "file": "README.md"
+    },
+    {
+      "title": "AVA",
+      "url": "https://github.com/avajs/ava",
+      "description": "Futuristic test runner.",
+      "file": "README.md"
+    },
+    {
+      "title": "Mocha",
+      "url": "https://github.com/mochajs/mocha",
+      "description": "Feature-rich test framework making asynchronous testing simple and fun.",
+      "file": "README.md"
+    },
+    {
+      "title": "nyc",
+      "url": "https://github.com/istanbuljs/nyc",
+      "description": "Code coverage tool built on istanbul that works with subprocesses.",
+      "file": "README.md"
+    },
+    {
+      "title": "tap",
+      "url": "https://github.com/tapjs/node-tap",
+      "description": "TAP test framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "tape",
+      "url": "https://github.com/substack/tape",
+      "description": "TAP-producing test harness.",
+      "file": "README.md"
+    },
+    {
+      "title": "power-assert",
+      "url": "https://github.com/power-assert-js/power-assert",
+      "description": "Provides descriptive assertion messages through the standard assert interface.",
+      "file": "README.md"
+    },
+    {
+      "title": "Mochify",
+      "url": "https://github.com/mantoni/mochify.js",
+      "description": "TDD with Browserify, Mocha, PhantomJS and WebDriver.",
+      "file": "README.md"
+    },
+    {
+      "title": "trevor",
+      "url": "https://github.com/vadimdemedes/trevor",
+      "description": "Run tests against multiple versions of Node.js without switching versions manually or pushing to Travis CI.",
+      "file": "README.md"
+    },
+    {
+      "title": "loadtest",
+      "url": "https://github.com/alexfernandez/loadtest",
+      "description": "Run load tests for your web application, with an API for automation.",
+      "file": "README.md"
+    },
+    {
+      "title": "Sinon.JS",
+      "url": "https://github.com/sinonjs/sinon",
+      "description": "Test spies, stubs and mocks.",
+      "file": "README.md"
+    },
+    {
+      "title": "navit",
+      "url": "https://github.com/nodeca/navit",
+      "description": "PhantomJS / SlimerJS wrapper to simplify browser test scripting.",
+      "file": "README.md"
+    },
+    {
+      "title": "Nock",
+      "url": "https://github.com/nock/nock",
+      "description": "HTTP mocking and expectations.",
+      "file": "README.md"
+    },
+    {
+      "title": "intern",
+      "url": "https://github.com/theintern/intern",
+      "description": "Code testing stack.",
+      "file": "README.md"
+    },
+    {
+      "title": "toxy",
+      "url": "https://github.com/h2non/toxy",
+      "description": "Hackable HTTP proxy to simulate failure scenarios and network conditions.",
+      "file": "README.md"
+    },
+    {
+      "title": "hook-std",
+      "url": "https://github.com/sindresorhus/hook-std",
+      "description": "Hook and modify stdout/stderr.",
+      "file": "README.md"
+    },
+    {
+      "title": "testen",
+      "url": "https://github.com/egoist/testen",
+      "description": "Run tests for multiple versions of Node.js locally with NVM.",
+      "file": "README.md"
+    },
+    {
+      "title": "Nightwatch",
+      "url": "https://github.com/nightwatchjs/nightwatch",
+      "description": "Automated UI testing framework based on Selenium WebDriver.",
+      "file": "README.md"
+    },
+    {
+      "title": "WebdriverIO",
+      "url": "https://github.com/webdriverio/webdriverio",
+      "description": "Automated testing based on the WebDriver protocol.",
+      "file": "README.md"
+    },
+    {
+      "title": "Jest",
+      "url": "https://github.com/facebook/jest",
+      "description": "Painless JavaScript testing.",
+      "file": "README.md"
+    },
+    {
+      "title": "Vitest",
+      "url": "https://github.com/vitest-dev/vitest",
+      "description": "Fast unit test framework powered by Vite.",
+      "file": "README.md"
+    },
+    {
+      "title": "TestCafe",
+      "url": "https://github.com/DevExpress/testcafe",
+      "description": "Automated browser testing.",
+      "file": "README.md"
+    },
+    {
+      "title": "abstruse",
+      "url": "https://github.com/bleenco/abstruse",
+      "description": "Continuous Integration server.",
+      "file": "README.md"
+    },
+    {
+      "title": "CodeceptJS",
+      "url": "https://github.com/codeceptjs/CodeceptJS",
+      "description": "End-to-end testing.",
+      "file": "README.md"
+    },
+    {
+      "title": "Puppeteer",
+      "url": "https://github.com/puppeteer/puppeteer",
+      "description": "Headless Chrome.",
+      "file": "README.md"
+    },
+    {
+      "title": "Playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "description": "Headless Chromium, WebKit, and Firefox with a single API.",
+      "file": "README.md"
+    },
+    {
+      "title": "nve",
+      "url": "https://github.com/ehmicky/nve",
+      "description": "Run any command on multiple versions of Node.js locally.",
+      "file": "README.md"
+    },
+    {
+      "title": "axe-core",
+      "url": "https://github.com/dequelabs/axe-core",
+      "description": "Accessibility engine for automated Web UI testing.",
+      "file": "README.md"
+    },
+    {
+      "title": "testcontainers-node",
+      "url": "https://github.com/testcontainers/testcontainers-node",
+      "description": "Provides lightweight, throwaway instances of common databases, Selenium web browsers, or anything else that can run in a Docker container.",
+      "file": "README.md"
+    },
+    {
+      "title": "upash",
+      "url": "https://github.com/simonepri/upash",
+      "description": "Unified API for all password hashing algorithms.",
+      "file": "README.md"
+    },
+    {
+      "title": "themis",
+      "url": "https://github.com/cossacklabs/themis",
+      "description": "Multilanguage framework for making typical encryption schemes easy to use: data at rest, authenticated data exchange, transport protection, authentica",
+      "file": "README.md"
+    },
+    {
+      "title": "GuardRails",
+      "url": "https://github.com/apps/guardrails",
+      "description": "GitHub app that provides security feedback in pull requests.",
+      "file": "README.md"
+    },
+    {
+      "title": "rate-limiter-flexible",
+      "url": "https://github.com/animir/node-rate-limiter-flexible",
+      "description": "Brute-force and DDoS attack protection.",
+      "file": "README.md"
+    },
+    {
+      "title": "crypto-hash",
+      "url": "https://github.com/sindresorhus/crypto-hash",
+      "description": "Async non-blocking hashing.",
+      "file": "README.md"
+    },
+    {
+      "title": "jose-simple",
+      "url": "https://github.com/davesag/jose-simple",
+      "description": "Encryption and decryption of data using the JOSE (JSON Object Signing and Encryption) standard.",
+      "file": "README.md"
+    },
+    {
+      "title": "Benchmark.js",
+      "url": "https://github.com/bestiejs/benchmark.js",
+      "description": "Benchmarking library that supports high-resolution timers and returns statistically significant results.",
+      "file": "README.md"
+    },
+    {
+      "title": "babel-minify",
+      "url": "https://github.com/babel/minify",
+      "description": "ES2015+ aware minifier based on the Babel toolchain.",
+      "file": "README.md"
+    },
+    {
+      "title": "UglifyJS2",
+      "url": "https://github.com/mishoo/UglifyJS",
+      "description": "JavaScript minifier.",
+      "file": "README.md"
+    },
+    {
+      "title": "clean-css",
+      "url": "https://github.com/clean-css/clean-css",
+      "description": "CSS minifier.",
+      "file": "README.md"
+    },
+    {
+      "title": "minimize",
+      "url": "https://github.com/Swaagie/minimize",
+      "description": "HTML minifier.",
+      "file": "README.md"
+    },
+    {
+      "title": "imagemin",
+      "url": "https://github.com/imagemin/imagemin",
+      "description": "Image minifier.",
+      "file": "README.md"
+    },
+    {
+      "title": "Passport",
+      "url": "https://github.com/jaredhanson/passport",
+      "description": "Simple, unobtrusive authentication.",
+      "file": "README.md"
+    },
+    {
+      "title": "Grant",
+      "url": "https://github.com/simov/grant",
+      "description": "OAuth providers for Express, Koa, Hapi, Fastify, AWS Lambda, Azure, Google Cloud, Vercel, and many more.",
+      "file": "README.md"
+    },
+    {
+      "title": "CASL",
+      "url": "https://github.com/stalniy/casl",
+      "description": "Isomorphic authorization for UI and API.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-casbin",
+      "url": "https://github.com/casbin/node-casbin",
+      "description": "Authorization library that supports access control models like ACL, RBAC and ABAC.",
+      "file": "README.md"
+    },
+    {
+      "title": "Nodemailer",
+      "url": "https://github.com/nodemailer/nodemailer",
+      "description": "The fastest way to handle email.",
+      "file": "README.md"
+    },
+    {
+      "title": "emailjs",
+      "url": "https://github.com/eleith/emailjs",
+      "description": "Send text/HTML emails with attachments to any SMTP server.",
+      "file": "README.md"
+    },
+    {
+      "title": "email-templates",
+      "url": "https://github.com/forwardemail/email-templates",
+      "description": "Create, preview, and send custom email templates.",
+      "file": "README.md"
+    },
+    {
+      "title": "MJML",
+      "url": "https://github.com/mjmlio/mjml",
+      "description": "Markup language designed to reduce the pain of creating responsive emails.",
+      "file": "README.md"
+    },
+    {
+      "title": "Forward Email",
+      "url": "https://github.com/forwardemail/forwardemail.net",
+      "description": "Open-source and self-hostable email service.",
+      "file": "README.md"
+    },
+    {
+      "title": "bull",
+      "url": "https://github.com/OptimalBits/bull",
+      "description": "Persistent job and message queue.",
+      "file": "README.md"
+    },
+    {
+      "title": "agenda",
+      "url": "https://github.com/agenda/agenda",
+      "description": "MongoDB-backed job scheduling.",
+      "file": "README.md"
+    },
+    {
+      "title": "idoit",
+      "url": "https://github.com/nodeca/idoit",
+      "description": "Redis-backed job queue engine with advanced job control.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-resque",
+      "url": "https://github.com/actionhero/node-resque",
+      "description": "Redis-backed job queue.",
+      "file": "README.md"
+    },
+    {
+      "title": "rsmq",
+      "url": "https://github.com/smrchy/rsmq",
+      "description": "Redis-backed message queue.",
+      "file": "README.md"
+    },
+    {
+      "title": "bee-queue",
+      "url": "https://github.com/bee-queue/bee-queue",
+      "description": "High-performance Redis-backed job queue.",
+      "file": "README.md"
+    },
+    {
+      "title": "RedisSMQ",
+      "url": "https://github.com/weyoss/redis-smq",
+      "description": "Simple high-performance Redis message queue with real-time monitoring.",
+      "file": "README.md"
+    },
+    {
+      "title": "sqs-consumer",
+      "url": "https://github.com/bbc/sqs-consumer",
+      "description": "Build Amazon Simple Queue Service (SQS) based apps without the boilerplate.",
+      "file": "README.md"
+    },
+    {
+      "title": "better-queue",
+      "url": "https://github.com/diamondio/better-queue",
+      "description": "Simple and efficient job queue when you cannot use Redis.",
+      "file": "README.md"
+    },
+    {
+      "title": "bullmq",
+      "url": "https://github.com/taskforcesh/bullmq",
+      "description": "Persistent job and message queue.",
+      "file": "README.md"
+    },
+    {
+      "title": "bree",
+      "url": "https://github.com/breejs/bree",
+      "description": "Job task scheduler with worker threads, cron, date, and human syntax support.",
+      "file": "README.md"
+    },
+    {
+      "title": "graphile-worker",
+      "url": "https://github.com/graphile/worker",
+      "description": "High performance PostgreSQL job queue.",
+      "file": "README.md"
+    },
+    {
+      "title": "n",
+      "url": "https://github.com/tj/n",
+      "description": "Node.js version management.",
+      "file": "README.md"
+    },
+    {
+      "title": "nave",
+      "url": "https://github.com/isaacs/nave",
+      "description": "Virtual Environments for Node.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "nodeenv",
+      "url": "https://github.com/ekalinin/nodeenv",
+      "description": "Node.js virtual environment compatible to Python's virtualenv.",
+      "file": "README.md"
+    },
+    {
+      "title": "nvm for Windows",
+      "url": "https://github.com/coreybutler/nvm-windows",
+      "description": "Version management for Windows.",
+      "file": "README.md"
+    },
+    {
+      "title": "nodenv",
+      "url": "https://github.com/nodenv/nodenv",
+      "description": "Version manager that is similar to Ruby's rbenv. It supports auto version switching.",
+      "file": "README.md"
+    },
+    {
+      "title": "fnm",
+      "url": "https://github.com/Schniz/fnm",
+      "description": "Cross-platform Node.js version manager built in Rust.",
+      "file": "README.md"
+    },
+    {
+      "title": "napi-rs",
+      "url": "https://github.com/napi-rs/napi-rs",
+      "description": "Framework for building compiled Node.js add-ons in Rust via Node-API.",
+      "file": "README.md"
+    },
+    {
+      "title": "Neon",
+      "url": "https://github.com/neon-bindings/neon",
+      "description": "Rust bindings for writing safe and fast native Node.js modules.",
+      "file": "README.md"
+    },
+    {
+      "title": "Edge.js",
+      "url": "https://github.com/agracio/edge-js",
+      "description": "Run .NET and Node.js code in the same process on Windows, macOS, and Linux.",
+      "file": "README.md"
+    },
+    {
+      "title": "DotNetJS",
+      "url": "https://github.com/Elringus/DotNetJS",
+      "description": "Consume .NET libraries in Node.js using this .NET interoperability layer.",
+      "file": "README.md"
+    },
+    {
+      "title": "retext",
+      "url": "https://github.com/retextjs/retext",
+      "description": "An extensible natural language system.",
+      "file": "README.md"
+    },
+    {
+      "title": "franc",
+      "url": "https://github.com/wooorm/franc",
+      "description": "Detect the language of text.",
+      "file": "README.md"
+    },
+    {
+      "title": "leven",
+      "url": "https://github.com/sindresorhus/leven",
+      "description": "Measure the difference between two strings using the Levenshtein distance algorithm.",
+      "file": "README.md"
+    },
+    {
+      "title": "natural",
+      "url": "https://github.com/NaturalNode/natural",
+      "description": "Natural language facility.",
+      "file": "README.md"
+    },
+    {
+      "title": "nlp.js",
+      "url": "https://github.com/axa-group/nlp.js",
+      "description": "Building bots, with entity extraction, sentiment analysis, automatic language identification, and more.",
+      "file": "README.md"
+    },
+    {
+      "title": "PM2",
+      "url": "https://github.com/Unitech/pm2",
+      "description": "Advanced Process Manager.",
+      "file": "README.md"
+    },
+    {
+      "title": "nodemon",
+      "url": "https://github.com/remy/nodemon",
+      "description": "Monitor for changes in your app and automatically restart the server.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-mac",
+      "url": "https://github.com/coreybutler/node-mac",
+      "description": "Run scripts as a native Mac daemon and log to the console app.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-linux",
+      "url": "https://github.com/coreybutler/node-linux",
+      "description": "Run scripts as native system service and log to syslog.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-windows",
+      "url": "https://github.com/coreybutler/node-windows",
+      "description": "Run scripts as a native Windows service and log to the Event viewer.",
+      "file": "README.md"
+    },
+    {
+      "title": "supervisor",
+      "url": "https://github.com/petruisfan/node-supervisor",
+      "description": "Restart scripts when they crash or restart when a `*.js` file changes.",
+      "file": "README.md"
+    },
+    {
+      "title": "Phusion Passenger",
+      "url": "https://github.com/phusion/passenger",
+      "description": "Friendly process manager that integrates directly into Nginx.",
+      "file": "README.md"
+    },
+    {
+      "title": "robotjs",
+      "url": "https://github.com/octalmage/robotjs",
+      "description": "Desktop Automation: control the mouse, keyboard and read the screen.",
+      "file": "README.md"
+    },
+    {
+      "title": "nut.js",
+      "url": "https://github.com/nut-tree/nut.js",
+      "description": "Cross-platform native GUI automation / testing framework with image matching capabilities which integrates with Jest.",
+      "file": "README.md"
+    },
+    {
+      "title": "Acorn",
+      "url": "https://github.com/acornjs/acorn",
+      "description": "Tiny, fast JavaScript parser.",
+      "file": "README.md"
+    },
+    {
+      "title": "babel-parser",
+      "url": "https://github.com/babel/babel/tree/master/packages/babel-parser",
+      "description": "JavaScript parser used in Babel.",
+      "file": "README.md"
+    },
+    {
+      "title": "DocPad",
+      "url": "https://github.com/docpad/docpad",
+      "description": "Static site generator with dynamic abilities and huge plugin ecosystem.",
+      "file": "README.md"
+    },
+    {
+      "title": "docsify",
+      "url": "https://github.com/docsifyjs/docsify",
+      "description": "Markdown documentation site generator with no statically built HTML files.",
+      "file": "README.md"
+    },
+    {
+      "title": "Charge",
+      "url": "https://github.com/brandonweiss/charge",
+      "description": "Opinionated, zero-config static site generator using JSX and MDX.",
+      "file": "README.md"
+    },
+    {
+      "title": "KeystoneJS",
+      "url": "https://github.com/keystonejs/keystone",
+      "description": "CMS and web application platform built on Express and MongoDB.",
+      "file": "README.md"
+    },
+    {
+      "title": "ApostropheCMS",
+      "url": "https://github.com/apostrophecms/apostrophe",
+      "description": "Content management system with an emphasis on intuitive front end content editing and administration built on Express and MongoDB.",
+      "file": "README.md"
+    },
+    {
+      "title": "Strapi",
+      "url": "https://github.com/strapi/strapi",
+      "description": "Content Management Framework (headless-CMS) to build powerful APIs.",
+      "file": "README.md"
+    },
+    {
+      "title": "Factor",
+      "url": "https://github.com/FactorJS/factor",
+      "description": "Vue.js dashboard framework and headless CMS.",
+      "file": "README.md"
+    },
+    {
+      "title": "AdminBro",
+      "url": "https://github.com/SoftwareBrothers/adminjs",
+      "description": "Auto-generated admin panel with CRUD for all your resources.",
+      "file": "README.md"
+    },
+    {
+      "title": "Graphweaver",
+      "url": "https://github.com/exogee-technology/graphweaver",
+      "description": "CMS and headless GraphQL API.",
+      "file": "README.md"
+    },
+    {
+      "title": "nodeBB",
+      "url": "https://github.com/NodeBB/NodeBB",
+      "description": "Forum platform for the modern web.",
+      "file": "README.md"
+    },
+    {
+      "title": "Ghost",
+      "url": "https://github.com/TryGhost/Ghost",
+      "description": "Simple, powerful publishing platform.",
+      "file": "README.md"
+    },
+    {
+      "title": "Hexo",
+      "url": "https://github.com/hexojs/hexo",
+      "description": "Fast, simple and powerful blogging framework.",
+      "file": "README.md"
+    },
+    {
+      "title": "cows",
+      "url": "https://github.com/sindresorhus/cows",
+      "description": "ASCII cows.",
+      "file": "README.md"
+    },
+    {
+      "title": "superb",
+      "url": "https://github.com/sindresorhus/superb",
+      "description": "Get superb like words.",
+      "file": "README.md"
+    },
+    {
+      "title": "cat-names",
+      "url": "https://github.com/sindresorhus/cat-names",
+      "description": "Get popular cat names.",
+      "file": "README.md"
+    },
+    {
+      "title": "dog-names",
+      "url": "https://github.com/sindresorhus/dog-names",
+      "description": "Get popular dog names.",
+      "file": "README.md"
+    },
+    {
+      "title": "superheroes",
+      "url": "https://github.com/sindresorhus/superheroes",
+      "description": "Get superhero names.",
+      "file": "README.md"
+    },
+    {
+      "title": "supervillains",
+      "url": "https://github.com/sindresorhus/supervillains",
+      "description": "Get supervillain names.",
+      "file": "README.md"
+    },
+    {
+      "title": "cool-ascii-faces",
+      "url": "https://github.com/maxogden/cool-ascii-faces",
+      "description": "Get some cool ascii faces.",
+      "file": "README.md"
+    },
+    {
+      "title": "cat-ascii-faces",
+      "url": "https://github.com/melaniecebula/cat-ascii-faces",
+      "description": "`₍˄·͈༝·͈˄₎◞ ̑̑ෆ⃛ (=ↀωↀ=)✧ (^･o･^)ﾉ”`.",
+      "file": "README.md"
+    },
+    {
+      "title": "nerds",
+      "url": "https://github.com/SkyHacks/nerds",
+      "description": "Get data from nerdy topics like Harry Potter, Star Wars, and Pokémon.",
+      "file": "README.md"
+    },
+    {
+      "title": "snappy",
+      "url": "https://github.com/kesla/node-snappy",
+      "description": "Native bindings for Google's Snappy compression library.",
+      "file": "README.md"
+    },
+    {
+      "title": "protobuf",
+      "url": "https://github.com/protobufjs/protobuf.js",
+      "description": "Implementation of Protocol Buffers.",
+      "file": "README.md"
+    },
+    {
+      "title": "compactr",
+      "url": "https://github.com/compactr/compactr.js",
+      "description": "Implementation of the Compactr protocol.",
+      "file": "README.md"
+    },
+    {
+      "title": "execa",
+      "url": "https://github.com/sindresorhus/execa",
+      "description": "Better `child_process`.",
+      "file": "README.md"
+    },
+    {
+      "title": "cheerio",
+      "url": "https://github.com/cheeriojs/cheerio",
+      "description": "Fast, flexible, and lean implementation of core jQuery designed specifically for the server.",
+      "file": "README.md"
+    },
+    {
+      "title": "open",
+      "url": "https://github.com/sindresorhus/open",
+      "description": "Opens stuff like websites, files, executables.",
+      "file": "README.md"
+    },
+    {
+      "title": "hasha",
+      "url": "https://github.com/sindresorhus/hasha",
+      "description": "Hashing made simple. Get the hash of a buffer/string/stream/file.",
+      "file": "README.md"
+    },
+    {
+      "title": "dot-prop",
+      "url": "https://github.com/sindresorhus/dot-prop",
+      "description": "Get a property from a nested object using a dot path.",
+      "file": "README.md"
+    },
+    {
+      "title": "onetime",
+      "url": "https://github.com/sindresorhus/onetime",
+      "description": "Only run a function once.",
+      "file": "README.md"
+    },
+    {
+      "title": "mem",
+      "url": "https://github.com/sindresorhus/mem",
+      "description": "Memoize functions - an optimization technique used to speed up consecutive function calls by caching the result of calls with identical input.",
+      "file": "README.md"
+    },
+    {
+      "title": "strip-bom",
+      "url": "https://github.com/sindresorhus/strip-bom",
+      "description": "Strip UTF-8 byte order mark (BOM) from a string/buffer/stream.",
+      "file": "README.md"
+    },
+    {
+      "title": "os-locale",
+      "url": "https://github.com/sindresorhus/os-locale",
+      "description": "Get the system locale.",
+      "file": "README.md"
+    },
+    {
+      "title": "ssh2",
+      "url": "https://github.com/mscdex/ssh2",
+      "description": "SSH2 client and server module.",
+      "file": "README.md"
+    },
+    {
+      "title": "adit",
+      "url": "https://github.com/markelog/adit",
+      "description": "SSH tunneling made simple.",
+      "file": "README.md"
+    },
+    {
+      "title": "file-type",
+      "url": "https://github.com/sindresorhus/file-type",
+      "description": "Detect the file type of a Buffer.",
+      "file": "README.md"
+    },
+    {
+      "title": "Bottleneck",
+      "url": "https://github.com/SGrondin/bottleneck",
+      "description": "Rate limiter that makes throttling easy.",
+      "file": "README.md"
+    },
+    {
+      "title": "webworker-threads",
+      "url": "https://github.com/audreyt/node-webworker-threads",
+      "description": "Lightweight Web Worker API implementation with native threads.",
+      "file": "README.md"
+    },
+    {
+      "title": "clipboardy",
+      "url": "https://github.com/sindresorhus/clipboardy",
+      "description": "Access the system clipboard (copy/paste).",
+      "file": "README.md"
+    },
+    {
+      "title": "node-pre-gyp",
+      "url": "https://github.com/mapbox/node-pre-gyp",
+      "description": "Makes it easy to publish and install Node.js C++ addons from binaries.",
+      "file": "README.md"
+    },
+    {
+      "title": "opencv",
+      "url": "https://github.com/peterbraden/node-opencv",
+      "description": "Bindings for OpenCV. The defacto computer vision library.",
+      "file": "README.md"
+    },
+    {
+      "title": "dotenv",
+      "url": "https://github.com/motdotla/dotenv",
+      "description": "Load environment variables from .env file.",
+      "file": "README.md"
+    },
+    {
+      "title": "semver",
+      "url": "https://github.com/npm/node-semver",
+      "description": "Semantic version parser.",
+      "file": "README.md"
+    },
+    {
+      "title": "nodegit",
+      "url": "https://github.com/nodegit/nodegit",
+      "description": "Native bindings to Git.",
+      "file": "README.md"
+    },
+    {
+      "title": "json-strictify",
+      "url": "https://github.com/pigulla/json-strictify",
+      "description": "Safely serialize a value to JSON without data loss or going into an infinite loop.",
+      "file": "README.md"
+    },
+    {
+      "title": "jsdom",
+      "url": "https://github.com/jsdom/jsdom",
+      "description": "JavaScript implementation of HTML and the DOM.",
+      "file": "README.md"
+    },
+    {
+      "title": "@sindresorhus/is",
+      "url": "https://github.com/sindresorhus/is",
+      "description": "Type check values.",
+      "file": "README.md"
+    },
+    {
+      "title": "env-dot-prop",
+      "url": "https://github.com/simonepri/env-dot-prop",
+      "description": "Get, set, or delete nested properties of process.env using a dot path.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-video-lib",
+      "url": "https://github.com/gkozlenko/node-video-lib",
+      "description": "Pure JavaScript library for working with MP4 and FLV video files and creating MPEG-TS chunks for HLS streaming.",
+      "file": "README.md"
+    },
+    {
+      "title": "basic-ftp",
+      "url": "https://github.com/patrickjuchli/basic-ftp",
+      "description": "FTP/FTPS client.",
+      "file": "README.md"
+    },
+    {
+      "title": "cashify",
+      "url": "https://github.com/xxczaki/cashify",
+      "description": "Currency conversion.",
+      "file": "README.md"
+    },
+    {
+      "title": "genepi",
+      "url": "https://github.com/Geode-solutions/genepi",
+      "description": "Automatically generate a native Node.js addon from C++ code.",
+      "file": "README.md"
+    },
+    {
+      "title": "husky",
+      "url": "https://github.com/typicode/husky",
+      "description": "Create Git hook scripts.",
+      "file": "README.md"
+    },
+    {
+      "title": "patch-package",
+      "url": "https://github.com/ds300/patch-package",
+      "description": "Make and preserve fixes to npm dependencies.",
+      "file": "README.md"
+    },
+    {
+      "title": "editly",
+      "url": "https://github.com/mifi/editly",
+      "description": "Declarative video editing API.",
+      "file": "README.md"
+    },
+    {
+      "title": "wild-wild-path",
+      "url": "https://github.com/ehmicky/wild-wild-path",
+      "description": "Object property paths with wildcards and regexes.",
+      "file": "README.md"
+    },
+    {
+      "title": "uint8array-extras",
+      "url": "https://github.com/sindresorhus/uint8array-extras",
+      "description": "Useful utilities for working with Uint8Array and Buffer.",
+      "file": "README.md"
+    },
+    {
+      "title": "npm",
+      "url": "https://docs.npmjs.com/about-npm",
+      "description": "The default package manager.",
+      "file": "README.md"
+    },
+    {
+      "title": "pnpm",
+      "url": "https://pnpm.io",
+      "description": "Disk space efficient package manager.",
+      "file": "README.md"
+    },
+    {
+      "title": "yarn",
+      "url": "https://yarnpkg.com",
+      "description": "Alternative package manager.",
+      "file": "README.md"
+    },
+    {
+      "title": "bun",
+      "url": "https://bun.sh",
+      "description": "All-in-one toolkit for JavaScript and TypeScript apps.",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js Best Practices",
+      "url": "https://github.com/goldbergyoni/nodebestpractices",
+      "description": "Summary and curation of the top-ranked content on Node.js best practices, available in multiple languages.",
+      "file": "README.md"
+    },
+    {
+      "title": "Nodeschool",
+      "url": "https://github.com/nodeschool",
+      "description": "Learn Node.js with interactive lessons.",
+      "file": "README.md"
+    },
+    {
+      "title": "The Art of Node",
+      "url": "https://github.com/maxogden/art-of-node/#the-art-of-node",
+      "description": "An introduction to Node.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "module-best-practices",
+      "url": "https://github.com/mattdesl/module-best-practices",
+      "description": "Some good practices when writing new npm modules.",
+      "file": "README.md"
+    },
+    {
+      "title": "The Node Way",
+      "url": "https://github.com/FredKSchott/the-node-way",
+      "description": "An entire philosophy of Node.js best practices and guiding principles exists for writing maintainable modules, scalable applications, and code that is",
+      "file": "README.md"
+    },
+    {
+      "title": "You Don't Know Node.js",
+      "url": "https://github.com/azat-co/you-dont-know-node",
+      "description": "Introduction to Node.js core features and asynchronous JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "Portable Node.js guide",
+      "url": "https://github.com/ehmicky/cross-platform-node-guide",
+      "description": "Practical guide on how to write portable/cross-platform Node.js code.",
+      "file": "README.md"
+    },
+    {
+      "title": "Build a real web app with no frameworks",
+      "url": "https://frameworkless.js.org/course",
+      "description": "A set of video tutorials/livestreams to help you build and deploy a real, live web app using a handful of simple libraries and the core Node.js module",
+      "file": "README.md"
+    },
+    {
+      "title": "npms",
+      "url": "https://npms.io",
+      "description": "Superb package search with deep analysis of package quality using a [myriad of metrics](https://npms.io/about).",
+      "file": "README.md"
+    },
+    {
+      "title": "myriad of metrics",
+      "url": "https://npms.io/about",
+      "description": ".",
+      "file": "README.md"
+    },
+    {
+      "title": "npm addict",
+      "url": "https://npmaddict.com",
+      "description": "Your daily injection of npm packages.",
+      "file": "README.md"
+    },
+    {
+      "title": "Error Handling in Node.js",
+      "url": "https://sematext.com/blog/node-js-error-handling/",
+      "description": "[Teach Yourself Node.js in 10 Steps](https://ponyfoo.com/articles/teach-yourself-nodejs-in-10-steps)",
+      "file": "README.md"
+    },
+    {
+      "title": "Teach Yourself Node.js in 10 Steps",
+      "url": "https://ponyfoo.com/articles/teach-yourself-nodejs-in-10-steps",
+      "description": "[Mastering the filesystem in Node.js](https://medium.com/@yoshuawuyts/mastering-the-filesystem-in-node-js-4706b7cb0801)",
+      "file": "README.md"
+    },
+    {
+      "title": "Mastering the filesystem in Node.js",
+      "url": "https://medium.com/@yoshuawuyts/mastering-the-filesystem-in-node-js-4706b7cb0801",
+      "description": "[Semver: A Primer](https://nodesource.com/blog/semver-a-primer/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Semver: A Primer",
+      "url": "https://nodesource.com/blog/semver-a-primer/",
+      "description": "[Semver: Tilde and Caret](https://nodesource.com/blog/semver-tilde-and-caret/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Semver: Tilde and Caret",
+      "url": "https://nodesource.com/blog/semver-tilde-and-caret/",
+      "description": "[Why Asynchronous?](https://nodesource.com/blog/why-asynchronous/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Why Asynchronous?",
+      "url": "https://nodesource.com/blog/why-asynchronous/",
+      "description": "[Understanding the Node.js Event Loop](https://nodesource.com/blog/understanding-the-nodejs-event-loop/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Understanding the Node.js Event Loop",
+      "url": "https://nodesource.com/blog/understanding-the-nodejs-event-loop/",
+      "description": "[Understanding Object Streams](https://nodesource.com/blog/understanding-object-streams/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Understanding Object Streams",
+      "url": "https://nodesource.com/blog/understanding-object-streams/",
+      "description": "[Using Express to Quickly Build a GraphQL Server](https://snipcart.com/blog/graphql-nodejs-express-tutorial)",
+      "file": "README.md"
+    },
+    {
+      "title": "Using Express to Quickly Build a GraphQL Server",
+      "url": "https://snipcart.com/blog/graphql-nodejs-express-tutorial",
+      "description": "### Newsletters",
+      "file": "README.md"
+    },
+    {
+      "title": "Node Weekly",
+      "url": "https://nodeweekly.com",
+      "description": "Weekly e-mail round-up of Node.js news and articles.",
+      "file": "README.md"
+    },
+    {
+      "title": "Introduction to Node.js with Ryan Dahl",
+      "url": "https://www.youtube.com/watch?v=jo_B4LTHi3I",
+      "description": "[Hands on with Node.js](https://learn.bevry.me/hands-on-with-node.js/preface)",
+      "file": "README.md"
+    },
+    {
+      "title": "Hands on with Node.js",
+      "url": "https://learn.bevry.me/hands-on-with-node.js/preface",
+      "description": "[V8 Garbage Collector](https://v8.dev/blog/trash-talk) - Trash talk about the V8 garbage collector.",
+      "file": "README.md"
+    },
+    {
+      "title": "V8 Garbage Collector",
+      "url": "https://v8.dev/blog/trash-talk",
+      "description": "Trash talk about the V8 garbage collector.",
+      "file": "README.md"
+    },
+    {
+      "title": "10 Things I Regret About Node.js by Ryan Dahl",
+      "url": "https://www.youtube.com/watch?v=M3BM9TB-8yA",
+      "description": "Insightful talk by the creator of Node.js about some of its limitations.",
+      "file": "README.md"
+    },
+    {
+      "title": "Mastering REST APIs in Node.js: Zero-To-Hero",
+      "url": "https://www.manning.com/livevideo/mastering-rest-apis-in-nodejs",
+      "description": "Video course on how to make REST APIs using Node.js.",
+      "file": "README.md"
+    },
+    {
+      "title": "Make a vanilla Node.js REST API",
+      "url": "https://www.youtube.com/watch?v=_1xa8Bsho6A",
+      "description": "Building a REST API without using a framework like Express.",
+      "file": "README.md"
+    },
+    {
+      "title": "Google I/O 2009 - V8: High Performance JavaScript Engine",
+      "url": "https://www.youtube.com/watch?v=FrufJFBSoQY",
+      "description": "The basics of V8 architecture and how it optimizes JavaScript execution.",
+      "file": "README.md"
+    },
+    {
+      "title": "Google I/O 2012 - Breaking the JavaScript Speed Limit with V8",
+      "url": "https://www.youtube.com/watch?v=UJPdhx5zTaw",
+      "description": "How V8 optimizes JavaScript execution.",
+      "file": "README.md"
+    },
+    {
+      "title": "Google I/O 2013 - Accelerating Oz with V8: Follow the Yellow Brick Road to JavaScript Performance",
+      "url": "https://www.youtube.com/watch?v=VhpdsjBUS3g",
+      "description": "How to detect app bottlenecks and optimize performance with V8 knowledge.",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js Internal Architecture | Ignition, Turbofan, Libuv",
+      "url": "https://www.youtube.com/watch?v=OCjvhCFFPTw",
+      "description": "How Node.js works internally, with a focus on V8 and libuv.",
+      "file": "README.md"
+    },
+    {
+      "title": "Introduction to libuv: What's a Unicorn Velociraptor?",
+      "url": "https://www.youtube.com/watch?v=_c51fcXRLGw",
+      "description": "`libuv` architecture, thread pool, and event loop, with its source code.",
+      "file": "README.md"
+    },
+    {
+      "title": "libuv Cross platform asynchronous i/o",
+      "url": "https://www.youtube.com/watch?v=kCJ3PFU8Ke8",
+      "description": "`libuv` architecture in detail, such as where it's actually using threads.",
+      "file": "README.md"
+    },
+    {
+      "title": "You Don't Know Node - ForwardJS San Francisco",
+      "url": "https://www.youtube.com/watch?v=oPo4EQmkjvY",
+      "description": "Explaining Node.js internals with quizzes about V8, libuv, event loop, module, stream, and cluster.",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js in Action",
+      "url": "https://www.manning.com/books/node-js-in-action-second-edition",
+      "description": "[Node.js in Practice](https://www.amazon.com/Node-js-Practice-Alex-R-Young/dp/1617290939)",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js in Practice",
+      "url": "https://www.amazon.com/Node-js-Practice-Alex-R-Young/dp/1617290939",
+      "description": "[Mastering Node](https://visionmedia.github.io/masteringnode/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Mastering Node",
+      "url": "https://visionmedia.github.io/masteringnode/",
+      "description": "[Node.js 8 the Right Way](https://pragprog.com/book/jwnode2/node-js-8-the-right-way/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js 8 the Right Way",
+      "url": "https://pragprog.com/book/jwnode2/node-js-8-the-right-way/",
+      "description": "[Professional Node.js: Building JavaScript Based Scalable Software](https://www.amazon.com/Professional-Node-js-Building-JavaScript-Scalable-ebook/dp/",
+      "file": "README.md"
+    },
+    {
+      "title": "Professional Node.js: Building JavaScript Based Scalable Software",
+      "url": "https://www.amazon.com/Professional-Node-js-Building-JavaScript-Scalable-ebook/dp/B009L7QETY/",
+      "description": "[Secure Your Node.js Web Application](https://www.amazon.com/Secure-Your-Node-js-Web-Application/dp/1680500856)",
+      "file": "README.md"
+    },
+    {
+      "title": "Secure Your Node.js Web Application",
+      "url": "https://www.amazon.com/Secure-Your-Node-js-Web-Application/dp/1680500856",
+      "description": "[Express in Action](https://www.manning.com/books/express-in-action)",
+      "file": "README.md"
+    },
+    {
+      "title": "Express in Action",
+      "url": "https://www.manning.com/books/express-in-action",
+      "description": "[Practical Modern JavaScript](https://www.amazon.com/Practical-Modern-JavaScript-Dive-Future/dp/149194353X)",
+      "file": "README.md"
+    },
+    {
+      "title": "Practical Modern JavaScript",
+      "url": "https://www.amazon.com/Practical-Modern-JavaScript-Dive-Future/dp/149194353X",
+      "description": "[Mastering Modular JavaScript](https://www.amazon.com/Mastering-Modular-JavaScript-Nicolas-Bevacqua/dp/1491955686/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Mastering Modular JavaScript",
+      "url": "https://www.amazon.com/Mastering-Modular-JavaScript-Nicolas-Bevacqua/dp/1491955686/",
+      "description": "[Get Programming with Node.js](https://www.manning.com/books/get-programming-with-node-js)",
+      "file": "README.md"
+    },
+    {
+      "title": "Get Programming with Node.js",
+      "url": "https://www.manning.com/books/get-programming-with-node-js",
+      "description": "[Node.js Cookbook](https://www.amazon.com/dp/1838558756)",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js Cookbook",
+      "url": "https://www.amazon.com/dp/1838558756",
+      "description": "[Node.js Design Patterns](https://www.nodejsdesignpatterns.com)",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js Design Patterns",
+      "url": "https://www.nodejsdesignpatterns.com",
+      "description": "### Blogs",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js blog",
+      "url": "https://nodejs.org/en/blog/",
+      "description": "[webapplog.com](https://webapplog.com/tag/node-js/) - Blog posts on Node.js and JavaScript from the author of Practical Node.js and Pro Express.js Aza",
+      "file": "README.md"
+    },
+    {
+      "title": "webapplog.com",
+      "url": "https://webapplog.com/tag/node-js/",
+      "description": "Blog posts on Node.js and JavaScript from the author of Practical Node.js and Pro Express.js Azat Mardan.",
+      "file": "README.md"
+    },
+    {
+      "title": "Learn to build apps and APIs with Node.js",
+      "url": "https://learnnode.com/friend/AWESOME",
+      "description": "Video course by Wes Bos.",
+      "file": "README.md"
+    },
+    {
+      "title": "Real Time Web with Node.js",
+      "url": "https://www.pluralsight.com/courses/code-school-real-time-web-with-nodejs",
+      "description": "[Learn and Understand Node.js](https://www.udemy.com/course/understand-nodejs/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Learn and Understand Node.js",
+      "url": "https://www.udemy.com/course/understand-nodejs/",
+      "description": "[Node.js Full Stack Developer Course](https://kinsta.com/academy/course/node-js-full-stack-developer/)",
+      "file": "README.md"
+    },
+    {
+      "title": "Node.js Full Stack Developer Course",
+      "url": "https://kinsta.com/academy/course/node-js-full-stack-developer/",
+      "description": "### Cheatsheets",
+      "file": "README.md"
+    },
+    {
+      "title": "Express.js",
+      "url": "https://github.com/azat-co/cheatsheets/tree/master/express4",
+      "description": "[Stream FAQs](https://github.com/stephenplusplus/stream-faqs) - Answering common questions about streams, covering pagination, events, and more.",
+      "file": "README.md"
+    },
+    {
+      "title": "Stream FAQs",
+      "url": "https://github.com/stephenplusplus/stream-faqs",
+      "description": "Answering common questions about streams, covering pagination, events, and more.",
+      "file": "README.md"
+    },
+    {
+      "title": "Strong Node.js",
+      "url": "https://github.com/jesusprubio/strong-node",
+      "description": "Checklist for source code security analysis of a Node.js web service.",
+      "file": "README.md"
+    },
+    {
+      "title": "OctoLinker",
+      "url": "https://chrome.google.com/webstore/detail/octolinker/jlmafbaeoofdegohdhinkhilhclaklkp",
+      "description": "Chrome extension that linkifies dependencies in package.json, .js, .jsx, .coffee and .md files on GitHub.",
+      "file": "README.md"
+    },
+    {
+      "title": "npm-hub",
+      "url": "https://chrome.google.com/webstore/detail/npmhub/kbbbjimdjbjclaebffknlabpogocablj",
+      "description": "Chrome extension to display npm dependencies at the bottom of a repo's readme.",
+      "file": "README.md"
+    },
+    {
+      "title": "RunKit",
+      "url": "https://runkit.com",
+      "description": "Embed a Node.js environment on any website.",
+      "file": "README.md"
+    },
+    {
+      "title": "github-npm-stats",
+      "url": "https://chrome.google.com/webstore/detail/github-npm-stats/oomfflokggoffaiagenekchfnpighcef",
+      "description": "Chrome extension that displays npm download stats on GitHub.",
+      "file": "README.md"
+    },
+    {
+      "title": "npm semver calculator",
+      "url": "https://semver.npmjs.com",
+      "description": "Visually explore what versions of a package a semver range matches.",
+      "file": "README.md"
+    },
+    {
+      "title": "CodeSandbox",
+      "url": "https://codesandbox.io/templates/node-http-server",
+      "description": "Online IDE and prototyping.",
+      "file": "README.md"
+    },
+    {
+      "title": "Amplication",
+      "url": "https://github.com/amplication/amplication",
+      "description": "Auto-generates fully functional apps.",
+      "file": "README.md"
+    },
+    {
+      "title": "RunJS",
+      "url": "https://runjs.app",
+      "description": "Desktop JavaScript playground.",
+      "file": "README.md"
+    },
+    {
+      "title": "Stack Overflow",
+      "url": "https://stackoverflow.com/questions/tagged/node.js",
+      "description": "[Reddit](https://www.reddit.com/r/node)",
+      "file": "README.md"
+    },
+    {
+      "title": "Reddit",
+      "url": "https://www.reddit.com/r/node",
+      "description": "[Twitter](https://twitter.com/nodejs)",
+      "file": "README.md"
+    },
+    {
+      "title": "Twitter",
+      "url": "https://twitter.com/nodejs",
+      "description": "[Hashnode](https://hashnode.com/n/nodejs)",
+      "file": "README.md"
+    },
+    {
+      "title": "Hashnode",
+      "url": "https://hashnode.com/n/nodejs",
+      "description": "[Discord](https://discord.com/invite/96WGtJt)",
+      "file": "README.md"
+    },
+    {
+      "title": "Discord",
+      "url": "https://discord.com/invite/96WGtJt",
+      "description": "### Miscellaneous",
+      "file": "README.md"
+    },
+    {
+      "title": "nodebots",
+      "url": "https://nodebots.io",
+      "description": "Robots powered by JavaScript.",
+      "file": "README.md"
+    },
+    {
+      "title": "node-module-boilerplate",
+      "url": "https://github.com/sindresorhus/node-module-boilerplate",
+      "description": "Boilerplate to kickstart creating a node module.",
+      "file": "README.md"
+    },
+    {
+      "title": "modern-node",
+      "url": "https://github.com/sheerun/modern-node",
+      "description": "Toolkit for creating node modules with Jest, Prettier, ESLint, and Standard.",
+      "file": "README.md"
+    },
+    {
+      "title": "generator-nm",
+      "url": "https://github.com/sindresorhus/generator-nm",
+      "description": "Scaffold out a node module.",
+      "file": "README.md"
+    },
+    {
+      "title": "Microsoft Node.js Guidelines",
+      "url": "https://github.com/Microsoft/nodejs-guidelines",
+      "description": "Tips, tricks, and resources for working with Node.js on Microsoft platforms.",
+      "file": "README.md"
+    },
+    {
+      "title": "Module Requests & Ideas",
+      "url": "https://github.com/sindresorhus/project-ideas",
+      "description": "Request a JavaScript module you wish existed or get ideas for modules.",
+      "file": "README.md"
+    },
+    {
+      "title": "v8-perf",
+      "url": "https://github.com/thlorenz/v8-perf",
+      "description": "Notes and resources related to V8 and thus Node.js performance.",
+      "file": "README.md"
+    },
+    {
+      "title": "awesome-npm",
+      "url": "https://github.com/sindresorhus/awesome-npm",
+      "description": "Resources and tips for using npm.",
+      "file": "README.md"
+    },
+    {
+      "title": "awesome-cross-platform-nodejs",
+      "url": "https://github.com/bcoe/awesome-cross-platform-nodejs",
+      "description": "Resources for writing and testing cross-platform code.",
+      "file": "README.md"
+    }
+  ],
+  "devops": [],
+  "python": [],
+  "interview": []
+}

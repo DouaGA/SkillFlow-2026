@@ -1,0 +1,433 @@
+{
+  "titre": "Statistiques pour la Data Science",
+  "description": "Maîtrisez les statistiques descriptives et inférentielles indispensables à tout data scientist pour analyser et interpréter les données.",
+  "objectifs": [
+    "Maîtriser les statistiques descriptives et inférentielles",
+    "Appliquer les tests statistiques adaptés",
+    "Construire et interpréter des modèles de régression",
+    "Utiliser Python pour l analyse statistique"
+  ],
+  "niveau": "Débutant",
+  "duree_estimee_heures": 30,
+  "domaine": "ia_data",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.io",
+      "titre": "Documentation officielle - Statistiques pour la Data Science"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/results",
+      "titre": "Tutoriels video - Statistiques pour la Data Science"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/search",
+      "titre": "Articles techniques - Statistiques pour la Data Science"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com/s",
+      "titre": "Livres de reference - Statistiques pour la Data Science"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/search",
+      "titre": "Projets exemples - Statistiques pour la Data Science"
+    },
+    {
+      "type": "cours-en-ligne",
+      "url": "https://coursera.org",
+      "titre": "Cours interactif - Statistiques pour la Data Science"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Statistiques descriptives",
+      "description": "Introduction aux concepts fondamentaux de Statistiques descriptives",
+      "sections": [
+        {
+          "titre": "Mesures de tendance centrale",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Dispersion et variabilité",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Visualisation exploratoire",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Probabilités",
+      "description": "Introduction aux concepts fondamentaux de Probabilités",
+      "sections": [
+        {
+          "titre": "Lois de probabilité",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Loi normale et théorème central",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Variables aléatoires",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Tests statistiques",
+      "description": "Introduction aux concepts fondamentaux de Tests statistiques",
+      "sections": [
+        {
+          "titre": "Tests d hypothèse",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Test t et ANOVA",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Chi-carré et corrélation",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Régression et modélisation",
+      "description": "Introduction aux concepts fondamentaux de Régression et modélisation",
+      "sections": [
+        {
+          "titre": "Régression linéaire et logistique",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Interprétation des coefficients",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Validation croisée",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Statistiques avec Python",
+      "description": "Introduction aux concepts fondamentaux de Statistiques avec Python",
+      "sections": [
+        {
+          "titre": "NumPy et SciPy",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Pandas pour l analyse",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Seaborn et Matplotlib",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Statistiques pour la Data Science ? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Statistiques pour la Data Science traite dans cette question."
+    }
+  ]
+}

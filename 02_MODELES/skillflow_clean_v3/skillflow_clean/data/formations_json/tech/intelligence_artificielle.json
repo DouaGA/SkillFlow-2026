@@ -1,0 +1,109 @@
+{
+  "titre": "Intelligence Artificielle — Fondements et Applications",
+  "description": "Maîtrisez les fondements de l IA : apprentissage supervisé et non supervisé, réseaux de neurones, NLP, vision par ordinateur et déploiement de modèles.",
+  "objectifs": [
+    "Comprendre les paradigmes d apprentissage (supervisé, non supervisé, renforcement)",
+    "Implémenter des algorithmes ML classiques avec scikit-learn",
+    "Construire des pipelines de données et de modèles",
+    "Déployer un modèle IA en production"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 30,
+  "domaine": "ia_data",
+  "ressources": [
+    {"type": "documentation", "url": "https://scikit-learn.org/stable/", "titre": "Documentation scikit-learn"},
+    {"type": "cours-en-ligne", "url": "https://www.coursera.org/learn/machine-learning", "titre": "Machine Learning — Andrew Ng"},
+    {"type": "livre", "url": "https://www.deeplearningbook.org/", "titre": "Deep Learning Book — Goodfellow et al."}
+  ],
+  "chapitres": [
+    {
+      "titre": "Fondements de l Intelligence Artificielle",
+      "description": "Histoire, paradigmes et mathématiques essentielles",
+      "sections": [
+        {
+          "titre": "Histoire et paradigmes de l IA",
+          "contenu": "L Intelligence Artificielle (IA) vise à créer des systèmes capables de réaliser des tâches nécessitant normalement l intelligence humaine.\n\nCHRONOLOGIE :\n- 1956 : Conférence de Dartmouth, naissance officielle de l IA\n- 1960-70 : Systèmes experts (règles if-then), premier hiver de l IA\n- 1997 : Deep Blue bat Kasparov aux échecs\n- 2012 : AlexNet révolutionne la vision par ordinateur (ImageNet)\n- 2017 : Transformers (Attention Is All You Need)\n- 2022-2026 : LLMs (GPT-4, Claude, Gemini), IA générative\n\nPARADIGMES D APPRENTISSAGE :\n1. Supervisé : données étiquetées (X, y), prédire y à partir de X\n   - Classification : spam/non-spam, diagnostic médical\n   - Régression : prix immobilier, prévisions météo\n2. Non supervisé : pas d étiquettes, trouver des structures cachées\n   - Clustering : K-Means, DBSCAN, segmentation clients\n   - Réduction dimensionnelle : PCA, t-SNE, UMAP\n3. Renforcement : agent + environnement + récompense\n   - Q-Learning, Policy Gradient, PPO\n   - Applications : jeux (AlphaGo), robotique, trading\n\nMATHÉMATIQUES ESSENTIELLES :\n- Algèbre linéaire : vecteurs, matrices, décomposition SVD\n- Probabilités : Bayes, distributions, maximum de vraisemblance\n- Optimisation : descente de gradient, convexité, points-selles\n- Statistiques : biais-variance, tests d hypothèses, intervalles de confiance",
+          "ressources": []
+        },
+        {
+          "titre": "Algorithmes de Machine Learning classiques",
+          "contenu": "Les algorithmes ML classiques restent essentiels et souvent suffisants pour de nombreux problèmes industriels.\n\nRÉGRESSION LINÉAIRE ET LOGISTIQUE :\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.metrics import classification_report\n\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2)\nmodel = LogisticRegression(C=1.0, max_iter=1000)\nmodel.fit(X_train, y_train)\nprint(classification_report(y_test, model.predict(X_test)))\n\nARBRES DE DÉCISION ET RANDOM FOREST :\n- Decision Tree : interprétable mais overfitting facile\n- Random Forest : ensemble de N arbres, bagging + features aléatoires\n- Gradient Boosting : XGBoost, LightGBM, CatBoost — souvent les meilleurs en tabulaire\n\nfrom xgboost import XGBClassifier\nmodel = XGBClassifier(n_estimators=100, max_depth=6, learning_rate=0.1)\nmodel.fit(X_train, y_train, eval_set=[(X_test, y_test)], early_stopping_rounds=10)\n\nSVM (Support Vector Machines) :\n- Kernel trick : projeter dans un espace de dimension supérieure\n- Kernels : linéaire, RBF (gaussien), polynomial\n- Bon pour les petits datasets avec features bien définies\n\nK-MEANS CLUSTERING :\nfrom sklearn.cluster import KMeans\nkmeans = KMeans(n_clusters=5, random_state=42, n_init=10)\nclusters = kmeans.fit_predict(X_scaled)\n# Méthode du coude pour choisir k : inertia vs n_clusters\n\nÉVALUATION :\n- Classification : accuracy, precision, recall, F1-score, AUC-ROC\n- Régression : MSE, RMSE, MAE, R-squared\n- Cross-validation : K-Fold (k=5 ou 10) pour estimation robuste",
+          "ressources": []
+        },
+        {
+          "titre": "Pipeline de données et feature engineering",
+          "contenu": "La qualité des données détermine la qualité du modèle. Le feature engineering et le preprocessing sont souvent plus importants que le choix de l algorithme.\n\nPIPELINE SCIKIT-LEARN :\nfrom sklearn.pipeline import Pipeline\nfrom sklearn.compose import ColumnTransformer\nfrom sklearn.preprocessing import StandardScaler, OneHotEncoder\nfrom sklearn.impute import SimpleImputer\n\nnumeric_transformer = Pipeline([\n    ('imputer', SimpleImputer(strategy='median')),\n    ('scaler', StandardScaler())\n])\ncategorical_transformer = Pipeline([\n    ('imputer', SimpleImputer(strategy='most_frequent')),\n    ('onehot', OneHotEncoder(handle_unknown='ignore'))\n])\npreprocessor = ColumnTransformer([\n    ('num', numeric_transformer, numeric_cols),\n    ('cat', categorical_transformer, categorical_cols)\n])\nfull_pipeline = Pipeline([\n    ('preprocessor', preprocessor),\n    ('classifier', XGBClassifier())\n])\n\nFEATURE ENGINEERING :\n- Encodage : Label, One-Hot, Target encoding, Ordinal\n- Transformation : log, sqrt, Box-Cox pour normaliser les distributions\n- Création de features : ratios, interactions, agrégations temporelles\n- Sélection : importance des features (Random Forest), LASSO, RFE\n\nGESTION DU DÉSÉQUILIBRE DE CLASSES :\n- Oversampling : SMOTE (Synthetic Minority Oversampling Technique)\n- Undersampling : random ou Tomek links\n- Class weights : class_weight='balanced' dans les classifieurs\n- Métriques adaptées : F1-score, AUC-PR au lieu de accuracy\n\nOPTIMISATION DES HYPERPARAMÈTRES :\nfrom sklearn.model_selection import RandomizedSearchCV\nsearch = RandomizedSearchCV(pipeline, param_distributions, n_iter=50, cv=5, scoring='f1')\nsearch.fit(X_train, y_train)\nprint(search.best_params_)",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "IA Appliquée et Déploiement",
+      "description": "NLP, Vision et mise en production",
+      "sections": [
+        {
+          "titre": "NLP et traitement du texte",
+          "contenu": "Le NLP (Natural Language Processing) permet aux machines de comprendre et générer du langage humain.\n\nPRÉTRAITEMENT DU TEXTE :\n- Tokenization : découper en mots ou sous-mots (BPE, WordPiece)\n- Lemmatization : ramener les mots à leur forme de base\n- Stop words : supprimer les mots courants sans sens (le, de, et)\n- TF-IDF : pondérer l importance des mots dans un corpus\n\nWORD EMBEDDINGS :\n- Word2Vec : Skip-gram ou CBOW, vecteurs de 100-300 dimensions\n- GloVe : matrice de co-occurrence globale\n- FastText : sous-mots, gère les mots inconnus\n- Propriété : roi - homme + femme = reine (analogies vectorielles)\n\nMODÈLES PRÉ-ENTRAÎNÉS (HUGGINGFACE) :\nfrom transformers import pipeline\n\n# Analyse de sentiment\nsentiment = pipeline('sentiment-analysis', model='nlptown/bert-base-multilingual-uncased-sentiment')\nresult = sentiment('Ce produit est excellent !')\n\n# Question-Answering\nqa = pipeline('question-answering')\nanswer = qa(question='Qu est-ce que le NLP ?', context='Le NLP est le traitement automatique du langage naturel...')\n\n# Résumé automatique\nsummarizer = pipeline('summarization', model='facebook/bart-large-cnn')\nsummary = summarizer(long_text, max_length=130, min_length=30)\n\nAPPLICATIONS INDUSTRIELLES :\n- Chatbots et assistants virtuels (RAG + LLM)\n- Extraction d information (NER, relations)\n- Classification automatique de tickets support\n- Traduction automatique (MarianMT, NLLB)",
+          "ressources": []
+        },
+        {
+          "titre": "Déploiement et MLOps",
+          "contenu": "Le déploiement d un modèle IA en production nécessite une infrastructure robuste et des pratiques MLOps.\n\nAPI DE PRÉDICTION AVEC FASTAPI :\nfrom fastapi import FastAPI\nimport joblib\n\napp = FastAPI()\nmodel = joblib.load('model.pkl')\n\n@app.post('/predict')\nasync def predict(features: dict):\n    X = preprocess(features)\n    prediction = model.predict(X)\n    probability = model.predict_proba(X).max()\n    return {'prediction': int(prediction[0]), 'confidence': float(probability)}\n\nCONTENEURISATION DOCKER :\nFROM python:3.12-slim\nWORKDIR /app\nCOPY requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY . .\nCMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n\nMLOPS — CYCLE DE VIE :\n1. Data versioning : DVC pour tracker les datasets\n2. Experiment tracking : MLflow pour logger métriques et modèles\n3. Model registry : stocker et versionner les modèles validés\n4. CI/CD ML : tests automatiques (data drift, performance)\n5. Monitoring : Prometheus + Grafana pour surveiller les prédictions\n\nDÉTECTION DU DATA DRIFT :\n- Feature drift : distribution des entrées change\n- Concept drift : relation X->y change\n- Outils : Evidently AI, WhyLabs, custom avec KS-test\n\nA/B TESTING :\n- Canary deployment : 5% du trafic vers le nouveau modèle\n- Shadow mode : le nouveau modèle prédit mais ne sert pas\n- Métriques business : conversion, engagement, pas seulement accuracy",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la différence entre apprentissage supervisé et non supervisé ?",
+      "reponses": [
+        {"texte": "Le supervisé utilise des données étiquetées, le non supervisé cherche des structures sans étiquettes", "correct": true},
+        {"texte": "Le supervisé est plus rapide que le non supervisé", "correct": false},
+        {"texte": "Le non supervisé nécessite plus de données", "correct": false},
+        {"texte": "Il n y a pas de différence significative", "correct": false}
+      ],
+      "explication": "En apprentissage supervisé, on dispose de paires (X, y) et on apprend à prédire y. En non supervisé, on n a que X et on cherche des patterns cachés (clusters, dimensions)."
+    },
+    {
+      "question": "Quel algorithme est généralement le plus performant sur des données tabulaires ?",
+      "reponses": [
+        {"texte": "Gradient Boosting (XGBoost, LightGBM)", "correct": true},
+        {"texte": "Réseaux de neurones profonds", "correct": false},
+        {"texte": "Régression linéaire", "correct": false},
+        {"texte": "K-Nearest Neighbors", "correct": false}
+      ],
+      "explication": "Les méthodes de gradient boosting dominent les compétitions Kaggle sur données tabulaires. Les deep learning est meilleur pour images, texte et séquences."
+    },
+    {
+      "question": "Pourquoi utiliser SMOTE dans un pipeline ML ?",
+      "reponses": [
+        {"texte": "Pour rééquilibrer un dataset avec des classes déséquilibrées", "correct": true},
+        {"texte": "Pour accélérer l entraînement", "correct": false},
+        {"texte": "Pour réduire le nombre de features", "correct": false},
+        {"texte": "Pour normaliser les données", "correct": false}
+      ],
+      "explication": "SMOTE génère des exemples synthétiques de la classe minoritaire par interpolation entre voisins proches, corrigeant le déséquilibre de classes."
+    },
+    {
+      "question": "Quel est le rôle de MLflow dans un pipeline MLOps ?",
+      "reponses": [
+        {"texte": "Tracker les expériences, métriques et versionner les modèles", "correct": true},
+        {"texte": "Entraîner les modèles plus rapidement", "correct": false},
+        {"texte": "Collecter les données d entraînement", "correct": false},
+        {"texte": "Déployer automatiquement en production", "correct": false}
+      ],
+      "explication": "MLflow permet de logger les hyperparamètres, métriques et artefacts de chaque expérience, facilitant la reproductibilité et la comparaison des modèles."
+    },
+    {
+      "question": "Qu est-ce que le data drift en production ML ?",
+      "reponses": [
+        {"texte": "Un changement dans la distribution des données d entrée par rapport à l entraînement", "correct": true},
+        {"texte": "Une fuite de données entre train et test", "correct": false},
+        {"texte": "Une erreur dans le preprocessing", "correct": false},
+        {"texte": "Un problème de mémoire serveur", "correct": false}
+      ],
+      "explication": "Le data drift survient quand les données de production diffèrent de celles d entraînement. Il dégrade les performances du modèle et nécessite un ré-entraînement."
+    }
+  ]
+}

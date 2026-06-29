@@ -1,0 +1,512 @@
+{
+  "titre": "Arabe Moderne Standard - Communication Professionnelle",
+  "description": "Apprentissage de l'arabe moderne standard (Fusha) pour la communication professionnelle, avec accent sur le vocabulaire métier et les protocoles sociaux.",
+  "domaine": "langues",
+  "format": "linguistique",
+  "date_generation": "2026-03-25T13:35:33.374607",
+  "sources": {
+    "kaggle": {
+      "dataset_id": "abhishek14398/arabic-course",
+      "url": "https://www.kaggle.com/datasets/abhishek14398/arabic-course"
+    },
+    "wikipedia": {
+      "url": "https://fr.wikipedia.org/wiki/Arabe"
+    },
+    "livres": [
+      {
+        "titre": "Al-Kitaab",
+        "auteur": "Kristen Brustad",
+        "url": "https://www.alchetaab.com/"
+      },
+      {
+        "titre": "Arabic for Dummies",
+        "auteur": "Amine Bouchentouf",
+        "url": ""
+      },
+      {
+        "titre": "Le Petit Robert & Collins Français-Arabe",
+        "auteur": "Éditions Larousse",
+        "url": ""
+      }
+    ],
+    "documentation_officielle": [
+      {
+        "titre": "Académie Française",
+        "url": "https://www.academie-francaise.fr/"
+      },
+      {
+        "titre": "Forvo - Prononciation",
+        "url": "https://forvo.com/languages/ar/"
+      },
+      {
+        "titre": "Arabic Language Institute",
+        "url": "https://www.carnegiemideast.org/"
+      }
+    ],
+    "tutoriels_video": [
+      {
+        "titre": "Arabic Khatawaat",
+        "url": "https://www.youtube.com/@ArabicKhatawaat"
+      },
+      {
+        "titre": "Easy Arabic",
+        "url": "https://www.youtube.com/@EasyArabic"
+      },
+      {
+        "titre": "Asmaa Hamdan",
+        "url": "https://www.youtube.com/@AsmaaCourseArabic"
+      }
+    ],
+    "communautes": [
+      {
+        "titre": "r/learnArabic (Reddit)",
+        "url": "https://www.reddit.com/r/learnArabic/"
+      },
+      {
+        "titre": "Arabic Learning Community",
+        "url": "https://www.languageclass.com/"
+      },
+      {
+        "titre": "Arab Institute",
+        "url": "https://www.imarabe.org/"
+      }
+    ]
+  },
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Alphabet et Prononciation",
+      "sections": [
+        [
+          "Alphabet et Prononciation",
+          "Présentation des concepts clés de Alphabet et Prononciation.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Alphabet et Prononciation",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Alphabet et Prononciation.",
+          "solution": "Solution détaillée pour Alphabet et Prononciation."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Alphabet et Prononciation",
+        "Pièges courants en Alphabet et Prononciation"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Alphabet et Prononciation",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_1",
+        "concept_application_1",
+        "concept_avance_1"
+      ]
+    },
+    {
+      "titre": "Chapitre 2 - Vocabulaire de Base",
+      "sections": [
+        [
+          "Vocabulaire de Base",
+          "Présentation des concepts clés de Vocabulaire de Base.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 2 - Vocabulaire de Base",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Vocabulaire de Base.",
+          "solution": "Solution détaillée pour Vocabulaire de Base."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Vocabulaire de Base",
+        "Pièges courants en Vocabulaire de Base"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Vocabulaire de Base",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_2",
+        "concept_application_2",
+        "concept_avance_2"
+      ]
+    },
+    {
+      "titre": "Chapitre 3 - Grammaire Essentielle",
+      "sections": [
+        [
+          "Grammaire Essentielle",
+          "Présentation des concepts clés de Grammaire Essentielle.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 3 - Grammaire Essentielle",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Grammaire Essentielle.",
+          "solution": "Solution détaillée pour Grammaire Essentielle."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Grammaire Essentielle",
+        "Pièges courants en Grammaire Essentielle"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Grammaire Essentielle",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_3",
+        "concept_application_3",
+        "concept_avance_3"
+      ]
+    },
+    {
+      "titre": "Chapitre 4 - Expressions Courantes",
+      "sections": [
+        [
+          "Expressions Courantes",
+          "Présentation des concepts clés de Expressions Courantes.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 4 - Expressions Courantes",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Expressions Courantes.",
+          "solution": "Solution détaillée pour Expressions Courantes."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Expressions Courantes",
+        "Pièges courants en Expressions Courantes"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Expressions Courantes",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_4",
+        "concept_application_4",
+        "concept_avance_4"
+      ]
+    },
+    {
+      "titre": "Chapitre 5 - Compréhension Orale",
+      "sections": [
+        [
+          "Compréhension Orale",
+          "Présentation des concepts clés de Compréhension Orale.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 5 - Compréhension Orale",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Compréhension Orale.",
+          "solution": "Solution détaillée pour Compréhension Orale."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Compréhension Orale",
+        "Pièges courants en Compréhension Orale"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Compréhension Orale",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_5",
+        "concept_application_5",
+        "concept_avance_5"
+      ]
+    },
+    {
+      "titre": "Chapitre 6 - Expression Écrite",
+      "sections": [
+        [
+          "Expression Écrite",
+          "Présentation des concepts clés de Expression Écrite.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 6 - Expression Écrite",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Expression Écrite.",
+          "solution": "Solution détaillée pour Expression Écrite."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Expression Écrite",
+        "Pièges courants en Expression Écrite"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Expression Écrite",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_6",
+        "concept_application_6",
+        "concept_avance_6"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Question fondamentale du domaine 1 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 2 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 3 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 4 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 5 ?",
+      "Réponse détaillée et précise."
+    ]
+  ],
+  "ressources": {
+    "livres": [
+      {
+        "titre": "Al-Kitaab",
+        "auteur": "Kristen Brustad",
+        "url": "https://www.alchetaab.com/"
+      },
+      {
+        "titre": "Arabic for Dummies",
+        "auteur": "Amine Bouchentouf",
+        "url": ""
+      },
+      {
+        "titre": "Le Petit Robert & Collins Français-Arabe",
+        "auteur": "Éditions Larousse",
+        "url": ""
+      }
+    ],
+    "tutoriels_video": [
+      {
+        "titre": "Arabic Khatawaat",
+        "url": "https://www.youtube.com/@ArabicKhatawaat"
+      },
+      {
+        "titre": "Easy Arabic",
+        "url": "https://www.youtube.com/@EasyArabic"
+      },
+      {
+        "titre": "Asmaa Hamdan",
+        "url": "https://www.youtube.com/@AsmaaCourseArabic"
+      }
+    ],
+    "communautes": [
+      {
+        "titre": "r/learnArabic (Reddit)",
+        "url": "https://www.reddit.com/r/learnArabic/"
+      },
+      {
+        "titre": "Arabic Learning Community",
+        "url": "https://www.languageclass.com/"
+      },
+      {
+        "titre": "Arab Institute",
+        "url": "https://www.imarabe.org/"
+      }
+    ],
+    "outils": []
+  },
+  "lexique": {
+    "terme_1": "Définition du terme 1 dans le contexte du domaine.",
+    "terme_2": "Définition du terme 2 dans le contexte du domaine.",
+    "terme_3": "Définition du terme 3 dans le contexte du domaine.",
+    "terme_4": "Définition du terme 4 dans le contexte du domaine.",
+    "terme_5": "Définition du terme 5 dans le contexte du domaine.",
+    "terme_6": "Définition du terme 6 dans le contexte du domaine.",
+    "terme_7": "Définition du terme 7 dans le contexte du domaine.",
+    "terme_8": "Définition du terme 8 dans le contexte du domaine.",
+    "terme_9": "Définition du terme 9 dans le contexte du domaine.",
+    "terme_10": "Définition du terme 10 dans le contexte du domaine."
+  },
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Alphabet et Prononciation",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 2",
+      "Vocabulaire de Base",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 3",
+      "Grammaire Essentielle",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 4",
+      "Expressions Courantes",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 5",
+      "Compréhension Orale",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 6",
+      "Expression Écrite",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 7",
+      "Culture et Contexte",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ]
+  ]
+}

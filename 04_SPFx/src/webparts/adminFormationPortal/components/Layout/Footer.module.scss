@@ -1,0 +1,37 @@
+@import '../_designTokens.scss';
+
+.footer {
+  background: $sf-bg-subtle;
+  color: $sf-text-muted;
+  padding: $sf-space-5 $sf-space-10;
+  margin-top: auto;
+  border-top: 1px solid $sf-border;
+}
+
+.content {
+  width: 100%;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: $sf-font-size-sm;
+}
+
+.copyright {
+  color: $sf-text-muted;
+}
+
+.links {
+  display: flex;
+  gap: $sf-space-6;
+}
+
+.link {
+  color: $sf-text-muted;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    color: $sf-brand;
+  }
+}

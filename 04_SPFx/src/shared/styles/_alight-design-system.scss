@@ -1,0 +1,638 @@
+/**
+ * VRAIE PALETTE ALIGHT MEA - Design System complet
+ * Basée sur le prototype HTML officiel
+ */
+
+/* ===== COULEURS ===== */
+$alight-orange:          #E8610A;   /* orange principal Alight */
+$alight-orange-light:    #F97316;   /* orange hover */
+$alight-orange-pale:     #FFF4EC;   /* fond orange très clair */
+$alight-navy:            #1B2A47;   /* bleu marine foncé */
+$alight-navy-mid:        #243352;   /* sidebar active */
+$alight-navy-dark:       #0F1B2F;   /* sidebar bg */
+$alight-slate:           #2D3A4F;   /* texte foncé */
+$alight-white:           #FFFFFF;
+$alight-gray-50:         #F8F9FA;
+$alight-gray-100:        #EEF0F3;
+$alight-gray-200:        #DDE1E8;
+$alight-gray-400:        #8F99A8;
+$alight-gray-600:        #5A6478;
+$alight-success:         #22C55E;
+$alight-success-bg:      #DCFCE7;
+$alight-warning:         #F59E0B;
+$alight-warning-bg:      #FEF3C7;
+$alight-danger:          #EF4444;
+$alight-danger-bg:       #FEE2E2;
+$alight-info:            #3B82F6;
+$alight-info-bg:         #DBEAFE;
+$alight-teal:            #14B8A6;
+
+/* ===== TYPO ===== */
+$alight-font: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+$font-size-xs: 9px;
+$font-size-sm: 10px;
+$font-size-base: 11px;
+$font-size-md: 12px;
+$font-size-lg: 14px;
+$font-size-xl: 16px;
+$font-size-2xl: 18px;
+$font-size-3xl: 20px;
+
+/* ===== SPACING ===== */
+$space-xs: 3px;
+$space-sm: 6px;
+$space-md: 8px;
+$space-lg: 12px;
+$space-xl: 14px;
+$space-2xl: 16px;
+$space-3xl: 20px;
+$space-4xl: 24px;
+
+/* ===== RADIUS ===== */
+$radius-sm: 5px;
+$radius-md: 7px;
+$radius-lg: 10px;
+$radius-xl: 12px;
+$radius-2xl: 14px;
+$radius-full: 20px;
+
+/* ===== SHADOWS ===== */
+$shadow-xs: 0 1px 2px rgba(27, 42, 71, 0.05);
+$shadow-sm: 0 1px 8px rgba(27, 42, 71, 0.09);
+$shadow-md: 0 4px 16px rgba(27, 42, 71, 0.13);
+$shadow-lg: 0 8px 32px rgba(27, 42, 71, 0.16);
+$shadow-xl: 0 12px 48px rgba(27, 42, 71, 0.2);
+
+/* ===== TRANSITIONS ===== */
+$transition-fast: 0.15s ease-in-out;
+$transition-normal: 0.25s ease-in-out;
+
+/* ===== BASE STYLES ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $alight-font;
+  background: $alight-gray-100;
+  color: $alight-slate;
+  font-size: $font-size-base;
+  line-height: 1.6;
+}
+
+/* ===== LAYOUT ===== */
+.alight-app {
+  display: flex;
+  min-height: 100vh;
+  background: $alight-gray-100;
+}
+
+/* SIDEBAR */
+.alight-sidebar {
+  width: 200px;
+  background: $alight-navy-dark;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  box-shadow: 2px 0 8px rgba(0, 0, 0, 0.1);
+
+  .sidebar-logo {
+    padding: $space-lg $space-md $space-sm;
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+
+    .logo-icon {
+      width: 30px;
+      height: 30px;
+      background: $alight-orange;
+      border-radius: $radius-md;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      color: $alight-white;
+      font-size: $font-size-sm;
+      flex-shrink: 0;
+    }
+
+    .logo-text {
+      font-size: $font-size-lg;
+      font-weight: 800;
+      color: $alight-white;
+      letter-spacing: -0.3px;
+
+      em {
+        color: $alight-orange;
+        font-style: normal;
+      }
+    }
+  }
+
+  .sidebar-nav {
+    flex: 1;
+    padding: $space-lg $space-md;
+    overflow-y: auto;
+
+    .nav-section {
+      font-size: $font-size-xs;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.25);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: $space-lg $space-md $space-sm;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: center;
+      gap: $space-md;
+      padding: $space-md $space-sm;
+      border-radius: $radius-md;
+      cursor: pointer;
+      color: rgba(255, 255, 255, 0.52);
+      font-size: $font-size-base;
+      margin-bottom: 1px;
+      transition: all $transition-fast;
+      position: relative;
+
+      &:hover {
+        background: rgba(255, 255, 255, 0.06);
+        color: rgba(255, 255, 255, 0.85);
+      }
+
+      &.active {
+        background: $alight-orange;
+        color: $alight-white;
+        font-weight: 700;
+
+        &::before {
+          content: '';
+          position: absolute;
+          left: -8px;
+          top: 50%;
+          transform: translateY(-50%);
+          width: 3px;
+          height: 55%;
+          background: $alight-white;
+          border-radius: 0 2px 2px 0;
+          opacity: 0.6;
+        }
+      }
+
+      .badge {
+        margin-left: auto;
+        background: $alight-danger;
+        color: $alight-white;
+        font-size: $font-size-xs;
+        font-weight: 700;
+        padding: 1px 5px;
+        border-radius: $radius-full;
+      }
+    }
+  }
+
+  .sidebar-user {
+    padding: $space-lg $space-xl;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    align-items: center;
+    gap: $space-md;
+    flex-shrink: 0;
+
+    .user-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, $alight-orange, $alight-orange-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: $alight-white;
+      font-weight: 700;
+      font-size: $font-size-sm;
+      flex-shrink: 0;
+    }
+
+    .user-name {
+      font-size: $font-size-sm;
+      font-weight: 700;
+      color: $alight-white;
+    }
+
+    .user-role {
+      font-size: $font-size-xs;
+      color: rgba(255, 255, 255, 0.35);
+    }
+  }
+}
+
+/* MAIN CONTENT */
+.alight-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  min-width: 0;
+
+  .topbar {
+    background: $alight-white;
+    border-bottom: 1px solid $alight-gray-200;
+    padding: 0 $space-2xl;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    gap: $space-lg;
+    border-left: 3px solid $alight-orange;
+    box-shadow: $shadow-xs;
+
+    .topbar-title {
+      font-size: $font-size-xl;
+      font-weight: 800;
+      color: $alight-navy;
+      flex: 1;
+    }
+
+    .topbar-search {
+      display: flex;
+      align-items: center;
+      gap: $space-sm;
+      background: $alight-gray-50;
+      border: 1px solid $alight-gray-200;
+      border-radius: $radius-md;
+      padding: $space-md $space-lg;
+      width: 190px;
+
+      input {
+        border: none;
+        background: transparent;
+        font-size: $font-size-sm;
+        color: $alight-slate;
+        outline: none;
+        font-family: $alight-font;
+        width: 100%;
+
+        &::placeholder {
+          color: $alight-gray-400;
+        }
+      }
+    }
+
+    .topbar-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: $radius-md;
+      background: $alight-gray-50;
+      border: 1px solid $alight-gray-200;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: $font-size-lg;
+      cursor: pointer;
+      position: relative;
+      flex-shrink: 0;
+      transition: all $transition-fast;
+
+      &:hover {
+        background: $alight-gray-200;
+        border-color: $alight-gray-400;
+      }
+
+      .notification-dot {
+        position: absolute;
+        top: 5px;
+        right: 5px;
+        width: 6px;
+        height: 6px;
+        background: $alight-danger;
+        border-radius: 50%;
+        border: 2px solid $alight-white;
+      }
+    }
+  }
+
+  .content {
+    flex: 1;
+    overflow-y: auto;
+    padding: $space-2xl $space-2xl;
+  }
+}
+
+/* ===== CARDS ===== */
+.alight-card {
+  background: $alight-white;
+  border-radius: $radius-xl;
+  padding: $space-lg;
+  border: 1px solid $alight-gray-200;
+  box-shadow: $shadow-sm;
+  transition: all $transition-fast;
+
+  &:hover {
+    border-color: $alight-orange;
+    box-shadow: $shadow-md;
+  }
+
+  .card-title {
+    font-size: $font-size-base;
+    font-weight: 800;
+    color: $alight-navy;
+    margin-bottom: $space-lg;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* ===== BUTTONS ===== */
+.alight-btn {
+  padding: $space-md $space-lg;
+  border-radius: $radius-md;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  font-family: $alight-font;
+  transition: all $transition-fast;
+
+  &.btn-primary {
+    background: $alight-orange;
+    color: $alight-white;
+
+    &:hover {
+      background: $alight-orange-light;
+      transform: translateY(-1px);
+      box-shadow: $shadow-md;
+    }
+
+    &:active {
+      transform: translateY(0);
+    }
+  }
+
+  &.btn-secondary {
+    background: $alight-gray-50;
+    color: $alight-slate;
+    border: 1px solid $alight-gray-200;
+
+    &:hover {
+      background: $alight-gray-100;
+    }
+  }
+
+  &.btn-ghost {
+    background: rgba(255, 255, 255, 0.09);
+    color: $alight-white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+  }
+
+  &.btn-danger {
+    background: $alight-danger;
+    color: $alight-white;
+
+    &:hover {
+      background: darken($alight-danger, 10%);
+    }
+  }
+
+  &.btn-success {
+    background: $alight-success;
+    color: $alight-white;
+
+    &:hover {
+      background: darken($alight-success, 10%);
+    }
+  }
+}
+
+/* ===== BADGES ===== */
+.alight-badge {
+  font-size: $font-size-xs;
+  font-weight: 700;
+  padding: $space-xs $space-sm;
+  border-radius: $radius-sm;
+  display: inline-block;
+
+  &.badge-primary {
+    background: $alight-orange-pale;
+    color: $alight-orange;
+  }
+
+  &.badge-success {
+    background: $alight-success-bg;
+    color: #15803D;
+  }
+
+  &.badge-warning {
+    background: $alight-warning-bg;
+    color: #B45309;
+  }
+
+  &.badge-danger {
+    background: $alight-danger-bg;
+    color: #B91C1C;
+  }
+
+  &.badge-info {
+    background: $alight-info-bg;
+    color: #1D4ED8;
+  }
+}
+
+/* ===== GRIDS ===== */
+.alight-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-lg;
+}
+
+.alight-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $space-lg;
+}
+
+.alight-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $space-lg;
+}
+
+/* ===== FORMS ===== */
+.alight-input-group {
+  margin-bottom: $space-lg;
+
+  label {
+    display: block;
+    font-size: $font-size-sm;
+    font-weight: 700;
+    color: $alight-slate;
+    margin-bottom: $space-md;
+
+    .required {
+      color: $alight-danger;
+    }
+  }
+
+  input,
+  textarea,
+  select {
+    width: 100%;
+    padding: $space-md $space-lg;
+    border: 1px solid $alight-gray-200;
+    border-radius: $radius-md;
+    font-family: $alight-font;
+    font-size: $font-size-base;
+    color: $alight-slate;
+    transition: all $transition-fast;
+
+    &:focus {
+      outline: none;
+      border-color: $alight-orange;
+      box-shadow: 0 0 0 3px rgb(232, 97, 10, 0.1);
+    }
+
+    &:disabled {
+      background: $alight-gray-50;
+      cursor: not-allowed;
+    }
+  }
+}
+
+/* ===== TABLES ===== */
+.alight-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: $font-size-sm;
+
+  th {
+    text-align: left;
+    font-size: $font-size-xs;
+    font-weight: 700;
+    color: $alight-gray-400;
+    text-transform: uppercase;
+    padding: $space-md $space-lg;
+    border-bottom: 2px solid $alight-gray-200;
+    background: $alight-gray-50;
+  }
+
+  td {
+    padding: $space-lg;
+    border-bottom: 1px solid $alight-gray-100;
+    vertical-align: middle;
+  }
+
+  tbody tr:hover {
+    background: $alight-orange-pale;
+  }
+}
+
+/* ===== PROGRESS ===== */
+.alight-progress {
+  height: 5px;
+  background: $alight-gray-100;
+  border-radius: $radius-sm;
+  overflow: hidden;
+
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, $alight-orange, $alight-orange-light);
+    border-radius: $radius-sm;
+    transition: width $transition-normal;
+  }
+}
+
+/* ===== ALERTS ===== */
+.alight-alert {
+  padding: $space-lg;
+  border-radius: $radius-md;
+  display: flex;
+  align-items: flex-start;
+  gap: $space-lg;
+  margin-bottom: $space-lg;
+
+  &.alert-success {
+    background: $alight-success-bg;
+    border-left: 4px solid $alight-success;
+    color: #065f46;
+  }
+
+  &.alert-warning {
+    background: $alight-warning-bg;
+    border-left: 4px solid $alight-warning;
+    color: #78350f;
+  }
+
+  &.alert-danger {
+    background: $alight-danger-bg;
+    border-left: 4px solid $alight-danger;
+    color: #7F1D1D;
+  }
+
+  &.alert-info {
+    background: $alight-info-bg;
+    border-left: 4px solid $alight-info;
+    color: #082F49;
+  }
+}
+
+/* ===== SPINNERS ===== */
+.alight-spinner {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid $alight-gray-200;
+  border-top-color: $alight-orange;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .alight-sidebar {
+    width: 160px;
+  }
+
+  .alight-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .alight-app {
+    flex-direction: column;
+  }
+
+  .alight-sidebar {
+    width: 100%;
+    flex-direction: row;
+    height: auto;
+    padding: $space-lg;
+
+    .sidebar-logo {
+      margin-right: auto;
+    }
+  }
+
+  .alight-grid-2,
+  .alight-grid-3,
+  .alight-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .alight-main .content {
+    padding: $space-lg;
+  }
+}

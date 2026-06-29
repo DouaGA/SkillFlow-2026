@@ -1,0 +1,278 @@
+{
+  "titre": "Marketing Digital - Stratégies et Outils 2026",
+  "description": "Guide complet du marketing digital couvrant la stratégie, les outils (SEO, SEA, social media), l'email marketing, l'analyse de données et les études de cas de réussite. Format professionnel avec cas pratiques et KPIs.",
+  "domaine": "business",
+  "sous_domaine": "marketing_digital",
+  "format": "business",
+  "date_generation": "2026-03-25T11:40:00",
+  
+  "sources": {
+    "kaggle": {
+      "dataset_id": "abhishek14398/marketing-course",
+      "url": "https://www.kaggle.com/datasets/abhishek14398/marketing-course",
+      "description": "Datasets marketing réels, campagnes, métriques, analyses de comportement"
+    },
+    "wikipedia": {
+      "url": "https://fr.wikipedia.org/wiki/Marketing_digital",
+      "extrait": "Le marketing digital désigne l'ensemble des techniques de marketing utilisant les canaux digitaux. Il inclut SEO, SEA, social media, email, content marketing et marketing automation."
+    },
+    "livres": [
+      {"titre": "Marketing Management", "auteur": "Philip Kotler, Kevin Lane Keller", "url": "https://www.pearson.com/", "description": "Bible du marketing moderne"},
+      {"titre": "Traction", "auteur": "Gabriel Weinberg, Justin Mares", "url": "https://www.tractionbook.com/", "description": "19 stratégies de croissance éprouvées"},
+      {"titre": "Growth Hacking: Experiment Playbook", "auteur": "Sean Ellis", "description": "Méthodes de croissance rapide"}
+    ],
+    "documentation_officielle": [
+      {"titre": "Google Analytics Academy", "url": "https://analytics.google.com/analytics/academy/", "description": "Certification Google Analytics gratuite"},
+      {"titre": "HubSpot Academy", "url": "https://academy.hubspot.com/", "description": "Cours marketing gratuits avec certificats"},
+      {"titre": "Facebook Blueprint", "url": "https://www.facebookblueprint.com/", "description": "Certifications Facebook Ads"},
+      {"titre": "Semrush Blog", "url": "https://www.semrush.com/blog/", "description": "Stratégies SEO et SEM"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Neil Patel YouTube", "url": "https://www.youtube.com/@NeilPatel", "description": "Conseils marketing quotidiens"},
+      {"titre": "Brian Dean - Backlinko", "url": "https://www.youtube.com/@Backlinko", "description": "Stratégies SEO avancées"},
+      {"titre": "Growth Tribes", "url": "https://www.youtube.com/@growthtribes", "description": "Growth hacking et startup"}
+    ],
+    "communautes": [
+      {"titre": "Marketing Stack", "url": "https://www.producthunt.com/", "description": "Découverte d'outils marketing"},
+      {"titre": "Growth Hackers", "url": "https://growthhackers.com/", "description": "Communauté growth hacking"},
+      {"titre": "Digital Marketing Institute", "url": "https://digitalmarketinginstitute.com/", "description": "Certifications professionnelles"}
+    ]
+  },
+  
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Fondamentaux du Marketing Digital",
+      "sections": [
+        ["Définition et Périmètre du Marketing Digital", "Le marketing digital regroupe toutes les techniques marketing utilisant des canaux digitaux: web, mobile, social media, email, etc.\n\nMarché global: $616 milliards USD en 2024 (Statista)\nTaux de croissance: 8-12% par an\nTechniciens requis: Data analyst, content creator, SEO specialist, copywriter", ""],
+        ["Les 4 Piliers du Digital", "1. SEO (Search Engine Optimization) - Référencement naturel\n2. SEA (Search Engine Advertising) - Publicités payantes (Google Ads)\n3. Social Media Marketing - Stratégies réseaux (Instagram, LinkedIn, TikTok)\n4. Email Marketing - Campagnes email et newsletters", ""],
+        ["Stratégie Omnicanale", "Intégrer tous les canaux pour une expérience client cohérente:\n- Site web (hub central)\n- Réseaux sociaux (engagement)\n- Email (nurturing)\n- Mobile app (fidélité)\n- Offline (intégration)", ""],
+        ["Mesure et Analytics", "KPIs clés: CTR (Click-Through Rate), CPA (Cost Per Acquisition), ROAS (Return On Ad Spend), Lifetime Value, Conversion Rate.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Diagnostic Marketing Actuel",
+          "difficulte": "Débutant",
+          "duree": "1h",
+          "enonce": "Pour une petite entreprise française de votre choix:\n1. Analysez leur présence digitale actuelle\n2. Identifiez 3 points forts et 3 axes d'amélioration\n3. Proposez 1 stratégie quick win (rapide à implémenter)\n4. Estimez le budget nécessaire",
+          "solution": "Exemple: Boulangerie \"Au Pain Frais\"\nForces:\n- Google My Business optimisé\n- Instagram actif (200 followers)\n- Pas de website (FAIBLESSE CLÉE)\n\nStratégie quick win: Créer landing page simple avec formulaire contact + Google Ads locaux (budget 300€/mois)"
+        }
+      ],
+      "erreurs": [
+        "Ignorer la stratégie globale pour des actions isolées",
+        "Ne pas mesurer les résultats",
+        "Investir trop dans la vanity (likes) sans conversion"
+      ],
+      "objectifs": [
+        "Comprendre l'écosystème digital actuel",
+        "Savoir construire une stratégie omnicanale",
+        "Connaître les KPIs essentiels"
+      ],
+      "concepts_cles": ["Omnicanal", "KPI", "ROAS", "Funnel de conversion", "Customer Journey", "Attribution"]
+    },
+    {
+      "titre": "Chapitre 2 - SEO (Search Engine Optimization)",
+      "sections": [
+        ["SEO Technique", "Base de toute stratégie SEO:\n- Site speed (Core Web Vitals: <3s)\n- Mobile-first indexing\n- HTTPS/SSL obligatoire\n- XML Sitemaps et robots.txt\n- Structured data (Schema.org)", ""],
+        ["SEO On-Page", "Optimization du contenu:\n- Title tags (50-60 caractères, mots-clés)\n- Meta descriptions (150-160 caractères)\n- H1-H6 hiérarchie logique\n- Alt text pour images\n- Internal linking stratégique\n- Densité mots-clés: 1-2%", ""],
+        ["SEO Off-Page", "Autorité du domaine:\n- Backlinks de qualité (pertinence + DA haut)\n- Guest posting sur sites autoritaires\n- Mentions de marque non liées\n- Citation profile (NAP consistency)\n- Brand building et PR", ""],
+        ["Recherche de Mots-Clés", "Trouver les bons mots-clés:\n- Volume de recherche vs. compétition\n- Intention de recherche (informative vs. commerciale)\n- Longue traîne (moins concurrentielle)\n- Analysis concurrentielle\n- Tools: Google Keyword Planner, SEMrush, Ahrefs"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 2 - Stratégie SEO Complète",
+          "difficulte": "Intermédiaire",
+          "duree": "3h",
+          "enonce": "Analyser un site e-commerce:\n1. Audit technique (Page Speed, mobile, indexation)\n2. Recherche 20 mots-clés avec volume et intent\n3. Analyse des top 5 concurrents classés\n4. Plan on-page: structure, contenu, backlinks\n5. Roadmap 6 mois avec objectifs",
+          "solution": "Audit exemple: e-commerce vêtements 'ModeFresh'\n\nPoints techniques:\n- Speed: 4.2s → Cible 2.5s (image optimization)\n- Mobile: OK (97/100)\n\nMots-clés top:\n- 'robe casual femme' (5400 vol, 45 CPC, 30 KD)\n- 'vetements bio france' (890 vol, 20 CPC, 15 KD) ← OPPORTUNITY\n\nPlan: 12 articles ciblant longue traîne + 50 backlinks en 6 mois → +150% trafic organique estimé"
+        }
+      ],
+      "erreurs": [
+        "Keyword stuffing (sur-optimisation)",
+        "Ignorer l'intention de recherche",
+        "Acheter des backlinks (black hat SEO)",
+        "Négliger le mobile (60% du trafic)"
+      ],
+      "objectifs": [
+        "Maîtriser les 3 piliers du SEO (technique, on-page, off-page)",
+        "Savoir faire recherche de mots-clés",
+        "Créer une stratégie SEO à 6-12 mois"
+      ],
+      "concepts_cles": ["Core Web Vitals", "Longue traîne", "Autorité de domaine", "Backlinks", "Crawlability"]
+    },
+    {
+      "titre": "Chapitre 3 - SEA et Publicité Pay-Per-Click",
+      "sections": [
+        ["Google Ads Fundamentals", "Plateforme Google pour publicités payantes:\n- Search Network (mots-clés)\n- Display Network (bannières)\n- YouTube Ads (vidéos)\n- Shopping Ads (e-commerce)\n- Audience targeting (Remarqueting, lookaliké)", ""],
+        ["Structure des Campagnes", "Hiérarchie Google Ads:\n- Campagne (objectif global)\n  - Groupe d'annonces (thème)\n    - Annonces (textes)\n    - Mots-clés (triggers)\n    - Enchères\n    - Landing pages", ""],
+        ["Optimisation Budget et Enchères", "Stratégies d'enchères:\n- CPC (Cost Per Click) - Control manuel\n- CPA (Cost Per Acquisition) - Automated\n- ROAS - Return On Ad Spend (e-commerce)\n- Retargeting (Remarqueting) - Visiteurs précédents", ""],
+        ["Copywriting d'Annonces", "Formule AIDA pour les annonces:\nAttention (headline percutant)\nIntérêt (bénéfices clairs)\nDésir (proof social, offer)\nAction (CTA fort)\n\nExemple:\nHeadline: 'Réduisez facture électrique 40%'\nBody: 'Installation gratuite en 48h'\nCTA: 'Devis gratuit maintenant'"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 3 - Campagne Google Ads",
+          "difficulte": "Intermédiaire",
+          "duree": "2h",
+          "enonce": "Créer une campagne Google Ads fictive:\n1. Définir objectif et budget mensuel\n2. Structurer 3 groupes d'annonces thématiques\n3. Écrire 3 variantes de headlines et descriptions\n4. Sélectionner mots-clés (25 minimum)\n5. Estimer CPC et ROI attendu",
+          "solution": "Campagne: Agence nettoyage 'ProClean'\n\nBudget: 800€/mois, CPC moyen 0.8€\n\nGroupes thématiques:\n1. 'Nettoyage résidentiel' - 'nettoyage maison paris', 'femme de ménage', etc.\n2. 'Nettoyage commercial' - 'nettoyage bureau', 'societe nettoyage', etc.\n3. 'Remarketing' - Visiteurs passés du site\n\nHeadline test:\nV1: 'Nettoyage Professionnel Paris | ProClean'\nV2: 'Maison Impeccable Garantie | Service Express 48h'\n\nEstimé: 1000 clicks/mois, 5-8% conversion = 50-80 contrats, budget acquis: 10-16€/contrat"
+        }
+      ],
+      "erreurs": [
+        "Landing page non optimisée (90% bounce)",
+        "Mots-clés trop génériques (coûteux, peu relevant)",
+        "Pas de A/B testing sur les annonces",
+        "Budget gaspillé sans tracking converti"
+      ],
+      "objectifs": [
+        "Maîtriser la structure Google Ads",
+        "Savoir écrire des annonces performantes",
+        "Optimiser le ROI des campagnes PPC"
+      ],
+      "concepts_cles": ["Google Ads", "PPC", "Quality Score", "CPA", "ROAS", "Attribution", "Remarketing"]
+    },
+    {
+      "titre": "Chapitre 4 - Social Media Marketing et Community Management",
+      "sections": [
+        ["Stratégie par Plateforme", "Chaque plateforme a son audience et contenu:\n\nInstagram: Visuels, lifestyle, B2C (18-34 ans)\nLinkedIn: Professionnel, B2B, thought leadership\nTikTok: Tendances, humor, Gen Z (16-24 ans)\nFacebook: Communauté, groupes, publicités ciblées\nTwitter/X: Actualité, conversations, brand voice", ""],
+        ["Content Calendar et Posting", "Planifier 1-3 mois à l'avance:\n- 70% educational/entertaining\n- 20% promotionnel\n- 10% interactif (questions, polls)\n\nFréquence recommandée:\nInstagram: 1-2 posts/jour\nLinkedIn: 1-2 posts/jour\nTikTok: 3-5 videos/semaine\nTwitter: 10-15 tweets/jour", ""],
+        ["Engagement et Community Management", "Répondre aux commentaires en <2h\nEncourager User-Generated Content (UGC)\nOrganiser giveaways et contests\nIdentifier et amplifier les brand advocates\nGérer les crises avec empathie et rapidité", ""],
+        ["Social Media Advertising", "Facebook Ads / Instagram Ads:\n- Targeting fine (démographie, intérêts, comportement, lookalike)\n- Budgets flexibles (1€/jour possible)\n- A/B testing du creative (image vs. video)\n- Pixel de tracking pour retargeting\n- Average ROAS: 2-5X"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 4 - Social Media Strategy",
+          "difficulte": "Intermédiaire",
+          "duree": "2h",
+          "enonce": "Créer stratégie social media pour marque:\n1. Analyser audience et concurrents (3 comptes au minimum)\n2. Définir content pillars (3-5 thèmes)\n3. Content calendar 4 semaines (plateforme au choix)\n4. 10 captions avec hashtags optimisés\n5. Plan community management (réponse, engagement, modération)",
+          "solution": "Marque: Café spécialisé 'CafeBoutique'\n\nPillars:\n1. 'Secrets de barista' (éducation)\n2. 'Moments client' (UGC, stories)\n3. 'Nouvelles origines' (produit)\n4. 'Derrière le comptoir' (brand story)\n5. 'Promo du jour' (vente)\n\nPosting: Instagram 1x/jour, Stories 3-5x/jour, Reels 2x/semaine\n\nEngagement targets:\nComments: Répondre en max 1h\nMessages DM: Répondre en max 2h\nMention: Reposter (feed + story)\n\nEstimé 1ère: 20% engagement rate, 50 followers/mois organique"
+        }
+      ],
+      "erreurs": [
+        "Poster sans stratégie (random content)",
+        "Ignorer les commentaires (mort de l'engagement)",
+        "Over-promotion (80% vente, 20% contenu utile)",
+        "Ne pas adapter format/message par plateforme"
+      ],
+      "objectifs": [
+        "Créer une stratégie social complète",
+        "Maîtriser community management",
+        "Savoir utiliser the social ads efficacement"
+      ],
+      "concepts_cles": ["Community Management", "UGC", "Content Pillars", "Engagement Rate", "Lookalike Audiences"]
+    },
+    {
+      "titre": "Chapitre 5 - Email Marketing et Marketing Automation",
+      "sections": [
+        ["Construction de Listes Email", "Gold du marketing digital (propriété, 40€+ lifetime value par contact):\n- Landing pages avec opt-in\n- Popup sur website\n- Checkout upsell (newsletter)\n- Événements et webinaires\n- Imports B2B ciblés\n\nCompliance: RGPD, CNIL (consentement explicite)", ""],
+        ["Segmentation et Personas", "Diviser liste par:\n- Séniorité (prospect, client, VIP)\n- Intérêts (comportement, products viewed)\n- Données démographiques (localisation, secteur pour B2B)\n- Engagement (hot, warm, cold)\n\nGoal: Messages ultra-personnalisés", ""],
+        ["Automatization Workflows", "Séquences email trigger:\n- Welcome series (5-7 emails post-inscription)\n- Abandoned cart (3 emails, 24h-3j-7j)\n- Post-purchase (5 emails for satisfaction)\n- Re-engagement (pour inactifs 6+ mois)\n- Win-back campaigns (anciens clients)", ""],
+        ["Email Performance & Analytics", "KPIs: Deliverability (95%+), Open Rate (15-30%), Click Rate (2-5%), Conversion (0.5-2%), Unsubscribe (<0.5%)\n\nTesting: Subject lines, send time, CTA color, personalization level"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 5 - Email Campaign Complète",
+          "difficulte": "Avancé",
+          "duree": "3h",
+          "enonce": "Construire campagne email marketing:\n1. Définir audience et segmentation\n2. Créer 3 personas avec messaging customisé\n3. Écrire 5 subject lines A/B testées\n4. Designer template responsive (copy + CTA)\n5. Build workflow automatisé (3 emails cascade)\n6. Prévoir métriques tracking et optimization",
+          "solution": "E-commerce 'StyleShop' - Abandoned Cart Campaign\n\nSegmentation:\n- Seg1: Panier 20-50€ → Email immédiat\n- Seg2: Panier 50-150€ → Email + coupon 10% 24h après\n- Seg3: Panier 150€+ → Appel personal de customer success\n\nEmail 1 (24h après abandon):\nSubject: \"😱 Vous étiez à 2 clics! Retour?\"\nP1: \"Votre panier est sauvegardé\"\nCTA: \"Complètez achat\" (urgent)\n\nEmail 2 (3j, si non-ouvert):\nSubject: \"Dernier appel ✈️ Livraison gratuite J-2\"\nBenef: \"Livraison gratuite si achat avant demain\"\nCTA: \"Récupérer panier + code FREESHIPING\"\n\nEstimé: 20-25% redemption rate, 4-5€ moyenne revenue par email (conversion cost: 0.30€)"
+        }
+      ],
+      "erreurs": [
+        "Spam (RGPD, complains → délivérabilité ruined)",
+        "Frequency trop haute (unsubscribe rate explodit)",
+        "Subject lines clickbait (breach of trust)",
+        "No personalization (generic templates)"
+      ],
+      "objectifs": [
+        "Maîtriser construction de listes emails",
+        "Créer workflows automatisés performants",
+        "Optimiser metrics email (open, click, conversion)"
+      ],
+      "concepts_cles": ["Segmentation", "Personalization", "Automation", "Drip Campaigns", "Deliverability", "RGPD"]
+    },
+    {
+      "titre": "Chapitre 6 - Analyse et Optimisation Continues",
+      "sections": [
+        ["Google Analytics 4 Setup", "New standard (UA deprecated 2024):\n- Installez GA4 sur tous pages\n- Track custom events (achat, inscription, etc.\n- Connect Google Ads para attribution\n- Setup conversion goals\n- Vérifiez data collection", ""],
+        ["Dashboard et KPIs", "KPIs critiques à surveiller:\n- Trafic source (organic, paid, social, direct, email)\n- Conversion rate par source\n- Cost per acquisition (CPA)\n- Return on ad spend (ROAS)\n- Customer lifetime value (CLV)\n- Churn rate", ""],
+        ["A/B Testing Methodology", "Test 1 élément à la fois:\n- Landing pages (headline, color, copy, form length)\n- Ad creatives (image, video, text)\n- Email subject lines\n- Call to action buttons\n\nSample size: 1000-2000 per variant, duration min 1 week", ""],
+        ["Optimization Cycle", "Continuous improvement pattern:\nMeasure → Analyze → Hypothesize → Test → Learn → Repeat\n\nTypical improvement: 5-10% per month with consistent testing"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 6 - Analytics Dashboard et Optimization Plan",
+          "difficulte": "Avancé",
+          "duree": "2h",
+          "enonce": "Pour une campagne existante:\n1. Créez un dashboard avec 10 KPIs clés\n2. Analysez performance actuelle (6 derniers mois)\n3. Identifiez top 3 bottlenecks\n4. Proposez 3 hypothèses A/B tests\n5. Créez plan 3 mois d'optimisations",
+          "solution": "Campagne E-commerce: Taux conversion 1.2% → Target 1.8%\n\nKPIs Dashboard:\n- Session/day, Source mix (pay vs organic %)\n- Conv rate by source\n- CPA (total vs by channel)\n- AOV (average order value)\n- Email open/click rate\n- Social engagement\n- Bounce rate by page\n\nBottlenecks identifiés:\n1. Landing page bounce 45% (vs. 35% benchmark)\n2. Cart abandonment 65% (vs. 60%)\n3. Email click rate 1.2% (vs. 2-3%)\n\nHypothèses tests:\nA) Landing page headlines: Current vs \"Your [benefit] in 48h\"\nB) Checkout form: 5 fields vs 3-step wizard\nC) Email catégorisation: Par produit category vs. time-based\n\n3-month roadmap:\nMonth 1: Test landing page + email\nMonth 2: Test checkout + retargeting\nMonth 3: Scale winners + new tests\n\nEstimé impact: +0.3% conv rate = +25% revenue increase"
+        }
+      ],
+      "erreurs": [
+        "Test sans statistical significance (conclusions fausses)",
+        "Not tracking offline conversions",
+        "Analyzing too frequently (noise)",
+        "No hypothesis before testing (random changes)"
+      ],
+      "objectifs": [
+        "Maîtriser Google Analytics 4 et dashboards",
+        "Savoir conduire A/B tests scientifiquement",
+        "Mettre en place cycle optimisation continu"
+      ],
+      "concepts_cles": ["GA4", "Attribution modeling", "Statistical significance", "Cohort analysis", "Funnel analysis"]
+    }
+  ],
+  
+  "quiz": [
+    ["Quelle est la différence entre SEO et SEA?", "SEO (gratuit, naturel, long terme) vs. SEA (payant, immédiat, Google Ads)"],
+    ["Quel est le ROI moyen d'une campagne email?", "Entre 4:1 et 8:1 (chaque euro investi = 4-8€ revenue)"],
+    ["Combien de canaux faut-il pour une stratégie omnicanale?", "Minimum 3 (web + 1 social + email) pour cohérence. Idéal 5+ pour présence complète."],
+    ["Quel KPI est le plus important pour e-commerce?", "ROAS (Return On Ad Spend) ou CAC (Customer Acquisition Cost) vs. LTV (Lifetime Value)"],
+    ["Quelle fréquence posting social media est recommandée?", "Instagram/LinkedIn: 1-2/jour. TikTok: 3-5/semaine. Facebook: Variable selon audience (test requis)."]
+  ],
+  
+  "ressources": {
+    "livres": [
+      {"titre": "Marketing Management", "auteur": "Philip Kotler, Keller", "url": "https://www.pearson.com/", "type": "Référence"},
+      {"titre": "Traction", "auteur": "Gabriel Weinberg", "url": "https://www.tractionbook.com/", "type": "Growth strategies"},
+      {"titre": "Contagious", "auteur": "Jonah Berger", "description": "Why things go viral"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Neil Patel YouTube", "url": "https://www.youtube.com/@NeilPatel", "focus": "SEO, PPC"},
+      {"titre": "Backlinko", "url": "https://www.youtube.com/@Backlinko", "focus": "SEO avancé"},
+      {"titre": "HubSpot Academy", "url": "https://academy.hubspot.com/", "focus": "Marketing complet"}
+    ],
+    "communautes": [
+      {"titre": "Growth Hackers", "url": "https://growthhackers.com/", "type": "Communauté active"},
+      {"titre": "Marketing Stack", "url": "https://www.producthunt.com/", "type": "Outils discovery"}
+    ],
+    "outils": [
+      {"titre": "Google Analytics", "url": "https://analytics.google.com/", "type": "Analytics gratuit"},
+      {"titre": "SEMrush", "url": "https://www.semrush.com/", "type": "SEO/SEM/Social"},
+      {"titre": "HubSpot", "url": "https://www.hubspot.com/", "type": "CRM/Automation"},
+      {"titre": "Mailchimp", "url": "https://mailchimp.com/", "type": "Email marketing"},
+      {"titre": "Figma", "url": "https://www.figma.com/", "type": "Design social ads"}
+    ]
+  },
+  
+  "lexique": {
+    "ROAS": "Return On Advertising Spend - Revenu généré par euro dépensé (ex: 4:1 = 4€ revenue per 1€ spent)",
+    "CPA": "Cost Per Acquisition - Coût moyen pour obtenir 1 client payant",
+    "CTR": "Click Through Rate - % de clics vs. impressions",
+    "Conversion Rate": "% visiteurs qui complètent action cible (achat, inscription, etc.)",
+    "Remarketing": "Cibler précédemment visiteurs de votre site avec des annonces",
+    "Funnel": "Parcours client: Awareness → Consideration → Decision → Advocacy",
+    "CAC": "Customer Acquisition Cost - Coût total pour gagner 1 client",
+    "LTV": "Lifetime Value - Valeur totale d'un client pendant sa relation",
+    "Engagement Rate": "% audience qui like, comment, share votre contenu",
+    "Abandon Cart": "Panier non complète → Opportunity retargeting"
+  },
+  
+  "plan_jours": [
+    ["Jour 1", "Fondamentaux Marketing Digital", ["Pilliers", "KPIs", "Stratégie omnicanale"]],
+    ["Jour 2", "SEO et Référencement Naturel", ["Technique", "On-page", "Off-page"]],
+    ["Jour 3", "SEA et Google Ads", ["Structure campaigns", "Quality Score", "Optimization"]],
+    ["Jour 4", "Social Media Marketing", ["Stratégie par plateforme", "Community management", "Ads"]],
+    ["Jour 5", "Email Marketing et Automation", ["List building", "Segmentation", "Workflows"]],
+    ["Jour 6", "Analytics et Mesure", ["GA4", "Dashboards", "A/B Testing"]],
+    ["Jour 7", "Stratégie Complète et ROI", ["Intégration omnicanale", "Budget allocation", "Scaling"]]
+  ]
+}

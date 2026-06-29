@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19T00:00:00.000Z" agent="5.0" etag="sprint_1_1" version="20.0.0" type="device">
+  <diagram id="sprint_1_1_uc" name="Sprint 1.1 - Configuration & Fixes">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="SPRINT 1.1: Configuration &amp; Stabilization" style="text;html=1;fontSize=18;fontStyle=1;align=center;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="400" y="10" width="600" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- System boundary -->
+        <mxCell id="system" value="SkillFlow Setup System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecf0f1;strokeColor=#2c3e50;strokeWidth=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="60" width="1200" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- Actors -->
+        <mxCell id="developer_actor" value="Developer" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="20" y="350" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="system_admin" value="System" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="1320" y="350" width="70" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ============ USE CASES ============ -->
+
+        <!-- UC1: Fix TypeScript Deprecation -->
+        <mxCell id="uc1" value="Fix TypeScript&#10;Deprecation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor=#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="120" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc1" edge="1" parent="1" source="developer_actor" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC2: Add SCSS Design Tokens -->
+        <mxCell id="uc2" value="Add SCSS Design&#10;Tokens" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor=#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="240" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc2" edge="1" parent="1" source="developer_actor" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC3: Document Power Automate -->
+        <mxCell id="uc3" value="Document Power&#10;Automate Setup" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="360" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc3" edge="1" parent="1" source="developer_actor" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC4: Prepare Data Population Scripts -->
+        <mxCell id="uc4" value="Prepare Data&#10;Population Scripts" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="480" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="dev_uc4" edge="1" parent="1" source="developer_actor" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC5: Validate TypeScript Compilation -->
+        <mxCell id="uc5" value="Validate TypeScript&#10;Compilation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="400" y="120" width="110" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- UC1 includes UC5 -->
+        <mxCell id="inc1_5" edge="1" parent="1" source="uc1" target="uc5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc1_5_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc1_5">
+          <mxGeometry x="-30" y="-10" as="geometry" />
+        </mxCell>
+
+        <!-- UC6: Check SCSS Consistency -->
+        <mxCell id="uc6" value="Check SCSS&#10;Consistency" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="400" y="240" width="110" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- UC2 includes UC6 -->
+        <mxCell id="inc2_6" edge="1" parent="1" source="uc2" target="uc6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc2_6_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc2_6">
+          <mxGeometry x="-30" y="-10" as="geometry" />
+        </mxCell>
+
+        <!-- UC7: Run Builds -->
+        <mxCell id="uc7" value="Run Build&#10;Process" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="400" y="360" width="110" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- UC3 includes UC7 -->
+        <mxCell id="inc3_7" edge="1" parent="1" source="uc3" target="uc7">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc3_7_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc3_7">
+          <mxGeometry x="-30" y="-10" as="geometry" />
+        </mxCell>
+
+        <!-- UC8: Update Configuration -->
+        <mxCell id="uc8" value="Update Config&#10;Files" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="400" y="480" width="110" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- UC4 includes UC8 -->
+        <mxCell id="inc4_8" edge="1" parent="1" source="uc4" target="uc8">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="inc4_8_label" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="inc4_8">
+          <mxGeometry x="-30" y="-10" as="geometry" />
+        </mxCell>
+
+        <!-- UC9: Build Clean -->
+        <mxCell id="uc9" value="Build Successfully&#10;(Clean)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="600" y="120" width="110" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- UC5 extends UC9 -->
+        <mxCell id="ext5_9" edge="1" parent="1" source="uc5" target="uc9" style="edgeStyle=orthogonalEdgeStyle;dashed=1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext5_9_label" value="&lt;&lt;extend&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="ext5_9">
+          <mxGeometry x="-30" y="-15" as="geometry" />
+        </mxCell>
+
+        <!-- UC10: System Reports Success -->
+        <mxCell id="uc10" value="System Reports&#10;Success" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=10" vertex="1" parent="1">
+          <mxGeometry x="800" y="120" width="110" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- UC9 extends UC10 -->
+        <mxCell id="ext9_10" edge="1" parent="1" source="uc9" target="uc10" style="edgeStyle=orthogonalEdgeStyle;dashed=1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ext9_10_label" value="&lt;&lt;extend&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontStyle=1;labelBackgroundColor=white" vertex="1" connectable="0" parent="ext9_10">
+          <mxGeometry x="-30" y="-15" as="geometry" />
+        </mxCell>
+
+        <!-- System notification -->
+        <mxCell id="notify1" edge="1" parent="1" source="uc10" target="system_admin">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend_title" value="Legend" style="text;html=1;fontSize=12;fontStyle=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="150" y="620" width="100" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend1" value="Main Use Cases (Primary Actor)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor=#27ae60;strokeWidth=2;fontSize=9" vertex="1" parent="1">
+          <mxGeometry x="150" y="650" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend2" value="Support Use Cases (Include/Extend)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor=#e74c3c;strokeWidth=2;fontSize=9" vertex="1" parent="1">
+          <mxGeometry x="320" y="650" width="140" height="50" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend3" value="&lt;&lt;include&gt;&gt;: Required activity" style="text;html=1;fontSize=9;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="490" y="650" width="150" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="legend4" value="&lt;&lt;extend&gt;&gt;: Optional activity" style="text;html=1;fontSize=9;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="490" y="675" width="150" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Sprint Info -->
+        <mxCell id="info" value="Sprint 1.1 | Duration: 3 Days | Story Points: 10 | Status: ✅ COMPLETE" style="text;html=1;fontSize=11;align=center;verticalAlign=top;fillColor=#ecf0f1;strokeColor=#2c3e50;strokeWidth=1;rounded=1;padding=10" vertex="1" parent="1">
+          <mxGeometry x="200" y="740" width="1000" height="30" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

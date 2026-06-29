@@ -1,0 +1,433 @@
+{
+  "titre": "NLP — Traitement du Langage Naturel",
+  "description": "Explorez le traitement du langage naturel avec Python, NLTK, spaCy et les transformers modernes pour analyser et générer du texte.",
+  "objectifs": [
+    "Comprendre les techniques fondamentales du NLP",
+    "Implémenter des modèles de classification de texte",
+    "Utiliser les transformers BERT et GPT",
+    "Construire des applications NLP complètes"
+  ],
+  "niveau": "Avancé",
+  "duree_estimee_heures": 40,
+  "domaine": "ia_data",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.io",
+      "titre": "Documentation officielle - NLP — Traitement du Langage Naturel"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/results",
+      "titre": "Tutoriels video - NLP — Traitement du Langage Naturel"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/search",
+      "titre": "Articles techniques - NLP — Traitement du Langage Naturel"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com/s",
+      "titre": "Livres de reference - NLP — Traitement du Langage Naturel"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/search",
+      "titre": "Projets exemples - NLP — Traitement du Langage Naturel"
+    },
+    {
+      "type": "cours-en-ligne",
+      "url": "https://coursera.org",
+      "titre": "Cours interactif - NLP — Traitement du Langage Naturel"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Fondamentaux du NLP",
+      "description": "Introduction aux concepts fondamentaux de Fondamentaux du NLP",
+      "sections": [
+        {
+          "titre": "Tokenisation et lemmatisation",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "POS tagging et NER",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Bag of Words et TF-IDF",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Word Embeddings",
+      "description": "Introduction aux concepts fondamentaux de Word Embeddings",
+      "sections": [
+        {
+          "titre": "Word2Vec et GloVe",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "FastText et embeddings contextuels",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Visualisation avec t-SNE",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Modèles de classification de texte",
+      "description": "Introduction aux concepts fondamentaux de Modèles de classification de texte",
+      "sections": [
+        {
+          "titre": "Analyse de sentiment",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Classification multi-classes",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Détection de spam",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Transformers et BERT",
+      "description": "Introduction aux concepts fondamentaux de Transformers et BERT",
+      "sections": [
+        {
+          "titre": "Architecture Transformer",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Fine-tuning BERT",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Hugging Face pipelines",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Applications NLP avancées",
+      "description": "Introduction aux concepts fondamentaux de Applications NLP avancées",
+      "sections": [
+        {
+          "titre": "Question Answering",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Text summarization",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Génération de texte avec GPT",
+          "contenu": "## Top categories in Kitchen appliances ## New home arrivals under $50 ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de NLP — Traitement du Langage Naturel ? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de NLP — Traitement du Langage Naturel traite dans cette question."
+    }
+  ]
+}

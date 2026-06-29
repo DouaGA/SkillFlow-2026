@@ -1,0 +1,133 @@
+{
+    "version": "1.0",
+    "date": "2026-04-01T12:45:47.263515",
+    "sources": {
+        "wikipedia_fr": {
+            "name": "Wikipedia FR",
+            "type": "encyclopedia",
+            "url": "https://fr.wikipedia.org/wiki/",
+            "api": "https://fr.wikipedia.org/api/rest_v1/",
+            "priority": 1,
+            "topics": [
+                "python",
+                "javascript",
+                "html",
+                "css",
+                "sql",
+                "git",
+                "docker",
+                "machine_learning",
+                "data_science",
+                "cybersecurite",
+                "cloud_computing",
+                "blockchain",
+                "intelligence_artificielle",
+                "react",
+                "angular",
+                "vue"
+            ]
+        },
+        "mdn": {
+            "name": "MDN Web Docs",
+            "type": "technical_doc",
+            "url": "https://developer.mozilla.org/fr/",
+            "priority": 2,
+            "topics": [
+                "javascript",
+                "html",
+                "css",
+                "react",
+                "vue",
+                "angular"
+            ]
+        },
+        "coursera": {
+            "name": "Coursera",
+            "type": "mooc",
+            "url": "https://www.coursera.org/",
+            "priority": 3,
+            "topics": [
+                "python",
+                "machine_learning",
+                "data_science",
+                "ai",
+                "cloud"
+            ]
+        },
+        "edx": {
+            "name": "edX",
+            "type": "mooc",
+            "url": "https://www.edx.org/",
+            "priority": 3,
+            "topics": [
+                "python",
+                "data_science",
+                "computer_science"
+            ]
+        },
+        "mit_ocw": {
+            "name": "MIT OpenCourseWare",
+            "type": "university",
+            "url": "https://ocw.mit.edu/",
+            "priority": 1,
+            "topics": [
+                "mathematics",
+                "physics",
+                "computer_science",
+                "ai"
+            ]
+        },
+        "khan_academy": {
+            "name": "Khan Academy",
+            "type": "education",
+            "url": "https://fr.khanacademy.org/",
+            "priority": 2,
+            "topics": [
+                "mathematics",
+                "physics",
+                "chemistry",
+                "biology"
+            ]
+        },
+        "openclassrooms": {
+            "name": "OpenClassrooms",
+            "type": "mooc",
+            "url": "https://openclassrooms.com/fr/",
+            "priority": 2,
+            "topics": [
+                "python",
+                "javascript",
+                "git",
+                "sql",
+                "devops"
+            ]
+        },
+        "freecodecamp": {
+            "name": "freeCodeCamp",
+            "type": "open_source",
+            "url": "https://www.freecodecamp.org/",
+            "priority": 2,
+            "topics": [
+                "python",
+                "javascript",
+                "html",
+                "css",
+                "react"
+            ]
+        },
+        "arxiv": {
+            "name": "arXiv",
+            "type": "research",
+            "url": "https://arxiv.org/",
+            "priority": 4,
+            "topics": [
+                "machine_learning",
+                "deep_learning",
+                "nlp",
+                "computer_vision"
+            ]
+        }
+    },
+    "total_sources": 9,
+    "total_topics_uniques": 27
+}

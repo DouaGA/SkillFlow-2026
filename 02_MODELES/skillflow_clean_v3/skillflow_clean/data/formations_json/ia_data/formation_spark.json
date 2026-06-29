@@ -1,0 +1,433 @@
+{
+  "titre": "Apache Spark — Big Data",
+  "description": "Traitez des volumes massifs de données avec Apache Spark, PySpark et l écosystème Big Data pour des analyses à grande échelle.",
+  "objectifs": [
+    "Comprendre l architecture distribuée de Spark",
+    "Écrire des jobs PySpark efficaces",
+    "Traiter des données en streaming avec Kafka",
+    "Déployer des pipelines ML avec Spark MLlib"
+  ],
+  "niveau": "Avancé",
+  "duree_estimee_heures": 42,
+  "domaine": "ia_data",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.io",
+      "titre": "Documentation officielle - Apache Spark — Big Data"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/results",
+      "titre": "Tutoriels video - Apache Spark — Big Data"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/search",
+      "titre": "Articles techniques - Apache Spark — Big Data"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com/s",
+      "titre": "Livres de reference - Apache Spark — Big Data"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/search",
+      "titre": "Projets exemples - Apache Spark — Big Data"
+    },
+    {
+      "type": "cours-en-ligne",
+      "url": "https://coursera.org",
+      "titre": "Cours interactif - Apache Spark — Big Data"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Architecture Spark",
+      "description": "Introduction aux concepts fondamentaux de Architecture Spark",
+      "sections": [
+        {
+          "titre": "RDD, DataFrame et Dataset",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Spark driver et executors",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Mode local et cluster",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "PySpark fondamentaux",
+      "description": "Introduction aux concepts fondamentaux de PySpark fondamentaux",
+      "sections": [
+        {
+          "titre": "SparkSession et SparkContext",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Transformations et actions",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Lazy evaluation",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Spark SQL et DataFrames",
+      "description": "Introduction aux concepts fondamentaux de Spark SQL et DataFrames",
+      "sections": [
+        {
+          "titre": "Requêtes SQL avec Spark",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Fonctions et UDF",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Optimisation avec Catalyst",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Spark Streaming",
+      "description": "Introduction aux concepts fondamentaux de Spark Streaming",
+      "sections": [
+        {
+          "titre": "Structured Streaming",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Intégration Kafka",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Fenêtres temporelles",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Spark ML et déploiement",
+      "description": "Introduction aux concepts fondamentaux de Spark ML et déploiement",
+      "sections": [
+        {
+          "titre": "MLlib pipelines",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Hyperparameter tuning",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Déploiement sur Databricks",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Apache Spark — Big Data ? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Apache Spark — Big Data traite dans cette question."
+    }
+  ]
+}

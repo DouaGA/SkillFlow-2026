@@ -1,0 +1,36 @@
+sequenceDiagram
+    autonumber
+    actor A as Admin
+    actor F as Formateur
+    participant I as IHM SPFx
+    participant S as SessionService
+    participant SP as SharePoint
+    participant PA as Power Automate
+
+    %% Planification
+    A->>+I: Saisir détails session (cours, formateur, date)
+    I->>+S: Créer nouvelle session
+    S->>+SP: Enregistrer session (Statut = Proposée)
+    SP-->>-S: Confirmation
+    S-->>-I: Succès
+    I-->>-A: Afficher succès
+    SP->>+PA: Déclencher alerte mail Outlook
+    PA->>-F: Notification de demande d'animation
+
+    %% Validation Formateur
+    F->>I: Consulter demande d'animation
+    activate I
+    alt Le Formateur accepte
+        I->>+S: Confirmer disponibilité (Accepter)
+        S->>+SP: Valider session (Statut = Programmée)
+        SP-->>-S: Session programmée avec succès
+        S-->>-I: Succès
+        I-->>A: Notification mail Outlook (session acceptée)
+    else Le Formateur refuse
+        I->>+S: Refuser la demande d'animation
+        S->>+SP: Annuler session (Statut = Annulée)
+        SP-->>-S: Confirmation d'annulation
+        S-->>-I: Succès
+        I-->>A: Notification mail Outlook (session refusée)
+    end
+    deactivate I

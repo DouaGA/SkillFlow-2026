@@ -1,0 +1,433 @@
+{
+  "titre": "Computer Vision avec PyTorch",
+  "description": "Développez des applications de vision par ordinateur : classification d images, détection d objets et segmentation avec PyTorch et OpenCV.",
+  "objectifs": [
+    "Traiter et analyser des images avec OpenCV",
+    "Construire des modèles CNN avec PyTorch",
+    "Implémenter la détection d objets YOLO",
+    "Développer des applications de vision en temps réel"
+  ],
+  "niveau": "Avancé",
+  "duree_estimee_heures": 45,
+  "domaine": "ia_data",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.io",
+      "titre": "Documentation officielle - Computer Vision avec PyTorch"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/results",
+      "titre": "Tutoriels video - Computer Vision avec PyTorch"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/search",
+      "titre": "Articles techniques - Computer Vision avec PyTorch"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com/s",
+      "titre": "Livres de reference - Computer Vision avec PyTorch"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/search",
+      "titre": "Projets exemples - Computer Vision avec PyTorch"
+    },
+    {
+      "type": "cours-en-ligne",
+      "url": "https://coursera.org",
+      "titre": "Cours interactif - Computer Vision avec PyTorch"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Fondamentaux de la vision",
+      "description": "Introduction aux concepts fondamentaux de Fondamentaux de la vision",
+      "sections": [
+        {
+          "titre": "Traitement d images avec OpenCV",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Histogrammes et filtres",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Morphologie mathématique",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "CNN et classification",
+      "description": "Introduction aux concepts fondamentaux de CNN et classification",
+      "sections": [
+        {
+          "titre": "Architecture CNN",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Transfer Learning ResNet/VGG",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Data augmentation",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n• Box Office Mojo Find Movie Box Office Data • Consumer Health Data Privacy Disclosure ## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Détection d objets",
+      "description": "Introduction aux concepts fondamentaux de Détection d objets",
+      "sections": [
+        {
+          "titre": "YOLO v5 et v8",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Faster R-CNN",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Évaluation mAP et IoU",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Segmentation d images",
+      "description": "Introduction aux concepts fondamentaux de Segmentation d images",
+      "sections": [
+        {
+          "titre": "Segmentation sémantique",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "U-Net architecture",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Instance segmentation",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Projets avancés",
+      "description": "Introduction aux concepts fondamentaux de Projets avancés",
+      "sections": [
+        {
+          "titre": "Détection en temps réel",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "OCR avec deep learning",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "GAN pour génération d images",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## Best Sellers in Sports & Outdoors ## Popular products in Wireless internationally ## Most-loved travel essentials ## Best Sellers in Clothing, Shoes & Jewelry",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de Computer Vision avec PyTorch ? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de Computer Vision avec PyTorch traite dans cette question."
+    }
+  ]
+}

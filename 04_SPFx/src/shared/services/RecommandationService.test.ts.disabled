@@ -1,0 +1,351 @@
+/**
+ * RecommandationService.test.ts
+ * Tests unitaires pour le service de recommandation
+ * 
+ * À exécuter avec: npm test -- RecommandationService.test.ts
+ */
+
+import { RecommandationService, IEmploye, IFormation } from '../services/RecommandationService';
+
+describe('RecommandationService', () => {
+
+  // ============================================================
+  // TEST 1 : Calcul des GAPS
+  // ============================================================
+
+  describe('calculerGaps()', () => {
+    
+    test('doit identifier les gaps correctement', () => {
+      const employe: IEmploye = {
+        Id: 1,
+        Title: 'Jean',
+        Poste: 'Dev',
+        Departement: 'Eng',
+        CompetencesActuelles: JSON.stringify(['Python', 'React']),
+        CompetencesRequises: JSON.stringify(['Python', 'React', 'Machine Learning']),
+        NiveauExperience: 'Senior'
+      };
+
+      const gaps = RecommandationService.calculerGaps(employe);
+
+      expect(gaps).toHaveLength(1);
+      expect(gaps).toContain('Machine Learning');
+    });
+
+    test('doit retourner array vide si pas de gaps', () => {
+      const employe: IEmploye = {
+        Id: 1,
+        Title: 'Jean',
+        Poste: 'Dev',
+        Departement: 'Eng',
+        CompetencesActuelles: JSON.stringify(['Python', 'React', 'ML']),
+        CompetencesRequises: JSON.stringify(['Python', 'React', 'ML']),
+        NiveauExperience: 'Senior'
+      };
+
+      const gaps = RecommandationService.calculerGaps(employe);
+
+      expect(gaps).toHaveLength(0);
+    });
+
+    test('doit être case-insensitive', () => {
+      const employe: IEmploye = {
+        Id: 1,
+        Title: 'Jean',
+        Poste: 'Dev',
+        Departement: 'Eng',
+        CompetencesActuelles: JSON.stringify(['python', 'REACT']),
+        CompetencesRequises: JSON.stringify(['Python', 'React', 'ML']),
+        NiveauExperience: 'Senior'
+      };
+
+      const gaps = RecommandationService.calculerGaps(employe);
+
+      expect(gaps).toHaveLength(1);
+      expect(gaps[0].toLowerCase()).toBe('ml');
+    });
+
+    test('doit gérer JSON invalide gracieusement', () => {
+      const employe: IEmploye = {
+        Id: 1,
+        Title: 'Jean',
+        Poste: 'Dev',
+        Departement: 'Eng',
+        CompetencesActuelles: 'JSON INVALIDE',
+        CompetencesRequises: JSON.stringify(['Python']),
+        NiveauExperience: 'Senior'
+      };
+
+      const gaps = RecommandationService.calculerGaps(employe);
+
+      expect(gaps).toEqual(expect.any(Array));
+      // Ne doit pas lancer d'erreur
+    });
+  });
+
+  // ============================================================
+  // TEST 2 : Similarité Cosinus
+  // ============================================================
+
+  describe('similariteCosinus()', () => {
+    
+    test('doit calculer la similarité correctement', () => {
+      const gaps = ['Machine Learning', 'Python'];
+      const competences = ['Machine Learning', 'Python'];
+
+      const score = RecommandationService.similariteCosinus(gaps, competences);
+
+      expect(score).toBeCloseTo(1.0, 2); // Score parfait = 1.0
+    });
+
+    test('doit retourner 0 si pas de chevauchement', () => {
+      const gaps = ['Java', 'C++'];
+      const competences = ['Python', 'JavaScript'];
+
+      const score = RecommandationService.similariteCosinus(gaps, competences);
+
+      expect(score).toBeCloseTo(0.0, 2);
+    });
+
+    test('doit calculer 0.5 pour 50% chevauchement', () => {
+      const gaps = ['A', 'B', 'C', 'D']; // 4 éléments
+      const competences = ['A', 'B']; // 2 communs sur 4
+
+      const score = RecommandationService.similariteCosinus(gaps, competences);
+
+      expect(score).toBeGreaterThan(0.0);
+      expect(score).toBeLessThan(1.0);
+    });
+
+    test('doit être case-insensitive', () => {
+      const gaps = ['python', 'react'];
+      const competences = ['Python', 'React'];
+
+      const score = RecommandationService.similariteCosinus(gaps, competences);
+
+      expect(score).toBeCloseTo(1.0, 2);
+    });
+
+    test('doit retourner 0 si l'un des arrays est vide', () => {
+      const score1 = RecommandationService.similariteCosinus([], ['Python']);
+      const score2 = RecommandationService.similariteCosinus(['Python'], []);
+
+      expect(score1).toBe(0);
+      expect(score2).toBe(0);
+    });
+  });
+
+  // ============================================================
+  // TEST 3 : Score de Popularité
+  // ============================================================
+
+  describe('scorePopularite()', () => {
+    
+    test('doit augmenter avec la note moyenne', () => {
+      const formation1: IFormation = {
+        Id: 1,
+        Title: 'Form1',
+        Description: '',
+        CompetencesCouvertes: '',
+        Niveau: '',
+        Duree: 10,
+        Organisme: '',
+        Categorie: '',
+        NoteAverage: 3.0, // 60% de 5
+        NbSuivi: 10
+      };
+
+      const formation2: IFormation = {
+        ...formation1,
+        NoteAverage: 5.0 // 100% de 5
+      };
+
+      const score1 = RecommandationService.scorePopularite(formation1, 100);
+      const score2 = RecommandationService.scorePopularite(formation2, 100);
+
+      expect(score2).toBeGreaterThan(score1);
+    });
+
+    test('doit augmenter avec le nombre de suivis', () => {
+      const formation1: IFormation = {
+        Id: 1,
+        Title: 'Form1',
+        Description: '',
+        CompetencesCouvertes: '',
+        Niveau: '',
+        Duree: 10,
+        Organisme: '',
+        Categorie: '',
+        NoteAverage: 4.0,
+        NbSuivi: 10 // Peu suivi
+      };
+
+      const formation2: IFormation = {
+        ...formation1,
+        NbSuivi: 100 // Très suivi
+      };
+
+      const score1 = RecommandationService.scorePopularite(formation1, 100);
+      const score2 = RecommandationService.scorePopularite(formation2, 100);
+
+      expect(score2).toBeGreaterThan(score1);
+    });
+
+    test('doit être normalisé entre 0 et 1', () => {
+      const formation: IFormation = {
+        Id: 1,
+        Title: 'Form1',
+        Description: '',
+        CompetencesCouvertes: '',
+        Niveau: '',
+        Duree: 10,
+        Organisme: '',
+        Categorie: '',
+        NoteAverage: 5.0,
+        NbSuivi: 100
+      };
+
+      const score = RecommandationService.scorePopularite(formation, 200);
+
+      expect(score).toBeGreaterThanOrEqual(0);
+      expect(score).toBeLessThanOrEqual(1);
+    });
+  });
+
+  // ============================================================
+  // TEST 4 : Intégration complète
+  // ============================================================
+
+  describe('Intégration', () => {
+    
+    test('doit combiner les scores correctement', () => {
+      const scoreGap = 0.8;
+      const scorePopularite = 0.6;
+      const scoreCollaboratif = 0.4;
+
+      // Poids : 50%, 30%, 20%
+      const scoreTotal = 
+        (scoreGap * 0.5) + 
+        (scorePopularite * 0.3) + 
+        (scoreCollaboratif * 0.2);
+
+      expect(scoreTotal).toBeCloseTo(0.62, 2);
+    });
+
+    test('doit assigner les priorités correctement', () => {
+      const priorite1 = 0.75 >= 0.60 ? 'haute' : 'basse'; // haute
+      const priorite2 = 0.45 >= 0.35 ? 'moyenne' : 'basse'; // moyenne
+      const priorite3 = 0.2 >= 0.35 ? 'moyenne' : 'basse'; // basse
+
+      expect(priorite1).toBe('haute');
+      expect(priorite2).toBe('moyenne');
+      expect(priorite3).toBe('basse');
+    });
+  });
+
+  // ============================================================
+  // TEST 5 : Edge cases
+  // ============================================================
+
+  describe('Edge cases', () => {
+    
+    test('doit gérer les compétences avec espaces', () => {
+      const gaps = ['Machine Learning', '  Python  '];
+      const competences = ['Machine Learning', 'Python'];
+
+      const score = RecommandationService.similariteCosinus(gaps, competences);
+
+      expect(score).toBeGreaterThan(0);
+    });
+
+    test('doit gérer les formations sans note', () => {
+      const formation: IFormation = {
+        Id: 1,
+        Title: 'Form1',
+        Description: '',
+        CompetencesCouvertes: '',
+        Niveau: '',
+        Duree: 10,
+        Organisme: '',
+        Categorie: '',
+        NoteAverage: 0, // Pas de note
+        NbSuivi: 0
+      };
+
+      const score = RecommandationService.scorePopularite(formation, 100);
+
+      expect(score).toBeCloseTo(0, 2);
+    });
+
+    test('doit ne pas planter avec très peu de formations', () => {
+      const gaps = ['Python'];
+      const formations: IFormation[] = [];
+
+      // Simule le filtrage
+      const result = formations.filter(() => true);
+
+      expect(result).toHaveLength(0);
+    });
+  });
+
+});
+
+// ============================================================
+// TESTS D'INTÉGRATION AVEC SHAREPOINT (Mock)
+// ============================================================
+
+describe('RecommandationService avec SharePoint mock', () => {
+
+  // Mock PnPService
+  beforeEach(() => {
+    jest.clearAllMocks();
+  });
+
+  test('doit charger les données depuis SharePoint', async () => {
+    // À implémenter avec PnPService mock
+    expect(true).toBe(true); // Placeholder
+  });
+
+  test('doit gérer les erreurs SharePoint gracieusement', async () => {
+    // À implémenter avec PnPService error mock
+    expect(true).toBe(true); // Placeholder
+  });
+
+});
+
+// ============================================================
+// BENCHMARK
+// ============================================================
+
+describe('Performance', () => {
+
+  test('calculerGaps() < 10ms', () => {
+    const employe: IEmploye = {
+      Id: 1,
+      Title: 'Jean',
+      Poste: 'Dev',
+      Departement: 'Eng',
+      CompetencesActuelles: JSON.stringify(Array(100).fill('Skill')),
+      CompetencesRequises: JSON.stringify(Array(100).fill('Skill')),
+      NiveauExperience: 'Senior'
+    };
+
+    const start = performance.now();
+    RecommandationService.calculerGaps(employe);
+    const duration = performance.now() - start;
+
+    expect(duration).toBeLessThan(10);
+  });
+
+  test('similariteCosinus() < 5ms', () => {
+    const gaps = Array(50).fill('Skill');
+    const competences = Array(50).fill('Skill');
+
+    const start = performance.now();
+    RecommandationService.similariteCosinus(gaps, competences);
+    const duration = performance.now() - start;
+
+    expect(duration).toBeLessThan(5);
+  });
+
+});

@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925678",
+    "cle": "nodejs",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Node.js — Backend JavaScript Performant",
+  "domaine": "tech",
+  "niveau": "intermédiaire",
+  "description": "Node.js est un runtime JavaScript construit sur le moteur V8 de Chrome, permettant d'exécuter JavaScript côté serveur. Son modèle événementiel non-bloquant le rend idéal pour les applications temps réel (chat, streaming) et les APIs à haute concurrence. Avec Express, Fastify et NestJS, Node.js est devenu un standard du backend.",
+  "urls_sources": [
+    "https://nodejs.org/docs/",
+    "https://expressjs.com/",
+    "https://nestjs.com/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux Node.js",
+      "introduction": "Event loop, modules, npm et système de fichiers.",
+      "sections": [
+        {
+          "titre": "Event Loop et Modules",
+          "contenu": "```javascript\n// Modules ES6 (package.json: \"type\": \"module\")\nimport fs from 'fs/promises';\nimport path from 'path';\nimport { fileURLToPath } from 'url';\n\nconst __filename = fileURLToPath(import.meta.url);\nconst __dirname = path.dirname(__filename);\n\n// Lecture de fichier asynchrone\nconst data = await fs.readFile('./config.json', 'utf-8');\nconst config = JSON.parse(data);\n\n// Event Emitter\nimport { EventEmitter } from 'events';\nclass Logger extends EventEmitter {\n  log(message) {\n    console.log(`[LOG] ${message}`);\n    this.emit('logged', { message, timestamp: new Date() });\n  }\n}\n\nconst logger = new Logger();\nlogger.on('logged', data => console.log('Event:', data));\nlogger.log('Application démarrée');\n```",
+          "points_cles": [
+            "Node.js est single-threaded mais gère la concurrence via l'event loop",
+            "fs/promises fournit des versions async des opérations fichier",
+            "EventEmitter est le pattern fondamental de Node.js",
+            "Worker Threads pour le calcul CPU-intensif"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Fondamentaux Node.js' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Fondamentaux Node.js', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Fondamentaux Node.js",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Fondamentaux Node.js' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Fondamentaux Node.js.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Express.js — API REST",
+      "introduction": "Construire des APIs REST robustes avec Express.",
+      "sections": [
+        {
+          "titre": "API REST avec Express",
+          "contenu": "```javascript\nimport express from 'express';\nimport cors from 'cors';\n\nconst app = express();\napp.use(cors());\napp.use(express.json());\n\n// Middleware de logging\napp.use((req, res, next) => {\n  console.log(`${req.method} ${req.url}`);\n  next();\n});\n\n// Routes\nlet todos = [];\nlet nextId = 1;\n\napp.get('/api/todos', (req, res) => {\n  res.json(todos);\n});\n\napp.post('/api/todos', (req, res) => {\n  const todo = { id: nextId++, ...req.body, done: false };\n  todos.push(todo);\n  res.status(201).json(todo);\n});\n\napp.put('/api/todos/:id', (req, res) => {\n  const todo = todos.find(t => t.id === parseInt(req.params.id));\n  if (!todo) return res.status(404).json({ error: 'Not found' });\n  Object.assign(todo, req.body);\n  res.json(todo);\n});\n\napp.delete('/api/todos/:id', (req, res) => {\n  todos = todos.filter(t => t.id !== parseInt(req.params.id));\n  res.status(204).end();\n});\n\n// Error handler\napp.use((err, req, res, next) => {\n  console.error(err.stack);\n  res.status(500).json({ error: 'Erreur serveur' });\n});\n\napp.listen(3000, () => console.log('Server on :3000'));\n```",
+          "points_cles": [
+            "Les middlewares s'exécutent dans l'ordre avec next()",
+            "express.json() parse le body JSON automatiquement",
+            "Codes HTTP : 200 OK, 201 Created, 204 No Content, 404 Not Found, 500 Error",
+            "Le error handler middleware a 4 paramètres (err, req, res, next)"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Express.js — API REST' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Express.js — API REST', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Express.js — API REST",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Express.js — API REST' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Express.js — API REST.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "PostgreSQL et Prisma ORM",
+      "introduction": "Connexion base de données avec Prisma, l'ORM TypeScript moderne.",
+      "sections": [
+        {
+          "titre": "Prisma ORM",
+          "contenu": "```javascript\n// schema.prisma\n// model User {\n//   id    Int     @id @default(autoincrement())\n//   email String  @unique\n//   name  String\n//   posts Post[]\n// }\n\nimport { PrismaClient } from '@prisma/client';\nconst prisma = new PrismaClient();\n\n// CRUD avec Prisma\nconst user = await prisma.user.create({\n  data: { name: 'Alice', email: 'alice@mail.com' }\n});\n\nconst users = await prisma.user.findMany({\n  where: { email: { contains: 'mail.com' } },\n  include: { posts: true },\n  orderBy: { name: 'asc' }\n});\n\nawait prisma.user.update({\n  where: { id: 1 },\n  data: { name: 'Alice Updated' }\n});\n```",
+          "points_cles": [
+            "Prisma génère un client typé à partir du schéma",
+            "Les migrations Prisma versionnent le schéma de la base",
+            "include fait des JOINs automatiques (eager loading)",
+            "Prisma supporte PostgreSQL, MySQL, SQLite, MongoDB"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'PostgreSQL et Prisma ORM' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'PostgreSQL et Prisma ORM', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — PostgreSQL et Prisma ORM",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'PostgreSQL et Prisma ORM' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur PostgreSQL et Prisma ORM.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Node.js",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Node.js."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://nodejs.org/docs/",
+      "type": "documentation"
+    }
+  ]
+}

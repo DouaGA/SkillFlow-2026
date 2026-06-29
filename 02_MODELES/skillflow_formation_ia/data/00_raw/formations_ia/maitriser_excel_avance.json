@@ -1,0 +1,130 @@
+{
+  "titre": "Maîtriser Excel avancé : formules, tableaux croisés dynamiques et automatisation",
+  "description": "Excel est un outil puissant pour l'analyse de données et la productivité. Maîtriser les formules avancées, les tableaux croisés dynamiques et l'automatisation VBA permet de gagner du temps et de prendre de meilleures décisions basées sur les données.",
+  "chapitres": [
+    {
+      "titre": "Les formules avancées : aller au-delà des bases",
+      "sections": [
+        ["Fonctions de recherche", "RECHERCHEV et RECHERCHEH permettent de rechercher des valeurs dans un tableau. INDEX-EQUIV est plus flexible et puissant. Utilisez RECHERCHEX dans Excel 365 pour des recherches bidirectionnelles.", ""],
+        ["Fonctions conditionnelles", "SI imbriqués, SOMME.SI.ENS, NB.SI.ENS permettent de calculer selon des conditions multiples. La fonction SI.CONDITIONS simplifie les formules complexes.", ""],
+        ["Fonctions de texte", "CONCATENER, JOINDRE.TEXTE, GAUCHE, DROITE, STXT pour manipuler les chaînes de caractères. NETTOYER et SUPPRESPACE pour nettoyer les données.", ""],
+        ["Fonctions de date et heure", "AUJOURDHUI, MAINTENANT, JOUR, MOIS, ANNEE. DATEDIF pour calculer des différences. JOURS.ENT pour compter les jours ouvrés.", ""],
+        ["Fonctions mathématiques", "ARRONDI, ARRONDI.SUP, ARRONDI.INF. SOMMEPROD pour des calculs matriciels. AGREGAT pour ignorer les erreurs dans les calculs.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Recherche avancée",
+          "difficulte": "Intermédiaire",
+          "duree": "30 min",
+          "enonce": "Créez une formule qui recherche le prix d'un produit dans un tableau en utilisant INDEX-EQUIV au lieu de RECHERCHEV.",
+          "solution": "=INDEX(Prix; EQUIV(Produit_recherché; Liste_produits; 0))"
+        }
+      ],
+      "erreurs": ["Utiliser RECHERCHEV pour des recherches à gauche", "Oublier les références absolues ($)", "Ne pas gérer les erreurs avec SIERREUR"],
+      "objectifs": ["Maîtriser les fonctions de recherche et conditionnelles", "Savoir manipuler texte et dates"],
+      "concepts_cles": ["RECHERCHEV", "INDEX-EQUIV", "SI.CONDITIONS", "SOMMEPROD", "AGREGAT"]
+    },
+    {
+      "titre": "Tableaux croisés dynamiques : analyser vos données",
+      "sections": [
+        ["Créer un TCD", "Sélectionnez vos données, allez dans Insertion > Tableau croisé dynamique. Choisissez les champs pour lignes, colonnes, valeurs et filtres.", ""],
+        ["Champs calculés", "Ajoutez des calculs personnalisés dans votre TCD avec 'Champs calculés'. Par exemple, calculer des marges ou des pourcentages.", ""],
+        ["Groupement", "Regroupez les dates par mois/trimestre, les nombres par tranches. Utilisez 'Grouper' pour organiser vos données.", ""],
+        ["Filtres et segments", "Utilisez les segments pour filtrer visuellement. Les chronologies permettent de filtrer par périodes.", ""],
+        ["Mise en forme conditionnelle", "Appliquez des couleurs selon des règles : supérieur à, inférieur à, entre valeurs. Utilisez des barres de données ou des échelles de couleur.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Analyse des ventes",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "À partir d'un tableau de ventes, créez un TCD montrant les ventes par produit et par région, avec un total général.",
+          "solution": "Lignes : Produit, Colonnes : Région, Valeurs : Somme des ventes."
+        }
+      ],
+      "erreurs": ["Oublier de rafraîchir le TCD après modification des données", "Mélanger champs numériques et textuels", "Ne pas nommer les TCD"],
+      "objectifs": ["Savoir créer et personnaliser des tableaux croisés dynamiques", "Maîtriser l'analyse de données"],
+      "concepts_cles": ["Tableau croisé dynamique", "Champs calculés", "Segments", "Mise en forme conditionnelle"]
+    },
+    {
+      "titre": "Automatisation avec VBA : créer des macros",
+      "sections": [
+        ["Introduction à VBA", "VBA (Visual Basic for Applications) permet d'automatiser les tâches répétitives. Accédez à l'éditeur avec Alt+F11.", ""],
+        ["Enregistrer une macro", "Utilisez l'enregistreur de macros pour des tâches simples. Allez dans Affichage > Macros > Enregistrer une macro.", ""],
+        ["Éditer le code VBA", "Modifiez le code généré pour l'optimiser. Utilisez des variables, boucles et conditions pour plus de puissance.", ""],
+        ["Fonctions personnalisées", "Créez vos propres fonctions avec Function. Elles peuvent être utilisées comme les fonctions Excel natives.", ""],
+        ["Gestion des erreurs", "Utilisez On Error pour gérer les erreurs potentielles. Testez vos macros sur des copies de fichiers.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Macro d'automatisation",
+          "difficulte": "Avancé",
+          "duree": "1h",
+          "enonce": "Créez une macro qui importe des données CSV, applique un formatage et crée un graphique automatiquement.",
+          "solution": "Enregistrez la macro puis éditez le code pour ajouter des variables et une gestion d'erreurs."
+        }
+      ],
+      "erreurs": ["Ne pas sauvegarder avant d'exécuter une macro", "Utiliser des références absolues inappropriées", "Oublier de déclarer les variables"],
+      "objectifs": ["Comprendre les bases de la programmation VBA", "Savoir créer des macros simples"],
+      "concepts_cles": ["VBA", "Macro", "Enregistreur", "Fonction personnalisée", "Gestion d'erreurs"]
+    },
+    {
+      "titre": "Analyse de données avancée : Power Query et Power Pivot",
+      "sections": [
+        ["Power Query", "Importez et transformez des données de multiples sources. Utilisez 'Obtenir et transformer' pour nettoyer et structurer vos données.", ""],
+        ["Nettoyage des données", "Supprimez les doublons, divisez les colonnes, fusionnez les requêtes. Créez des étapes de transformation réutilisables.", ""],
+        ["Power Pivot", "Créez des modèles de données relationnels. Utilisez DAX pour des calculs avancés comme CALCULATE, SUMX.", ""],
+        ["Mesures et colonnes calculées", "Ajoutez des mesures pour des calculs dynamiques. Les colonnes calculées s'ajoutent aux tables existantes.", ""],
+        ["Tableaux de bord", "Créez des rapports interactifs avec des slicers et des chronologies. Publiez sur Power BI pour le partage.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Transformation de données",
+          "difficulte": "Avancé",
+          "duree": "1h",
+          "enonce": "Importez un fichier CSV, nettoyez les données (supprimez vides, corrigez formats) et créez une requête réutilisable.",
+          "solution": "Utilisez Power Query : Supprimer les lignes vides, changer les types, fusionner les colonnes."
+        }
+      ],
+      "erreurs": ["Ne pas rafraîchir les requêtes après modification source", "Créer trop de colonnes calculées", "Ignorer les relations entre tables"],
+      "objectifs": ["Maîtriser Power Query pour l'import de données", "Utiliser Power Pivot pour l'analyse avancée"],
+      "concepts_cles": ["Power Query", "Power Pivot", "DAX", "Modèle de données", "Mesures"]
+    },
+    {
+      "titre": "Outils et bonnes pratiques pour l'excellence",
+      "sections": [
+        ["Raccourcis clavier", "Ctrl+Flèche pour naviguer, F2 pour éditer, Ctrl+Entrée pour valider. Apprenez les raccourcis pour gagner du temps.", ""],
+        ["Validation des données", "Utilisez la validation pour contrôler les saisies : listes déroulantes, nombres entre valeurs, dates.", ""],
+        ["Graphiques dynamiques", "Créez des graphiques qui se mettent à jour automatiquement avec les TCD. Utilisez des sparklines pour des mini-graphiques.", ""],
+        ["Partage et collaboration", "Utilisez OneDrive/SharePoint pour la collaboration. Protégez vos feuilles avec des mots de passe.", ""],
+        ["Maintenance et optimisation", "Utilisez le Gestionnaire de noms pour organiser les plages nommées. Optimisez les formules lourdes avec des tableaux structurés.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Tableau de bord automatisé",
+          "difficulte": "Avancé",
+          "duree": "2h",
+          "enonce": "Créez un tableau de bord Excel avec des graphiques dynamiques, des segments et des formules automatisées.",
+          "solution": "Utilisez un TCD comme source, ajoutez des segments, créez des graphiques liés au TCD."
+        }
+      ],
+      "erreurs": ["Saisir manuellement ce qui peut être automatisé", "Ne pas protéger les formules importantes", "Utiliser des fichiers trop volumineux"],
+      "objectifs": ["Connaître les outils de productivité Excel", "Mettre en place des bonnes pratiques"],
+      "concepts_cles": ["Raccourcis clavier", "Validation données", "Sparklines", "Plages nommées"]
+    }
+  ],
+  "quiz": [
+    ["Quelle fonction remplacer RECHERCHEV pour plus de flexibilité ?", "INDEX-EQUIV"],
+    ["Comment créer un tableau croisé dynamique ?", "Insertion > Tableau croisé dynamique"],
+    ["Quel langage permet d'automatiser Excel ?", "VBA (Visual Basic for Applications)"],
+    ["Quel outil pour importer et transformer des données ?", "Power Query"],
+    ["Quelle fonction pour des calculs avancés dans Power Pivot ?", "DAX"]
+  ],
+  "plan_jours": [
+    ["Jour 1", "Formules avancées", ["RECHERCHEV/INDEX", "Fonctions conditionnelles", "Texte et dates"]],
+    ["Jour 2", "Tableaux croisés dynamiques", ["Création TCD", "Champs calculés", "Filtres et segments"]],
+    ["Jour 3", "Automatisation VBA", ["Enregistreur macros", "Édition code", "Fonctions personnalisées"]],
+    ["Jour 4", "Power Query et Power Pivot", ["Import données", "Transformation", "Modèles DAX"]],
+    ["Jour 5", "Outils et optimisation", ["Raccourcis", "Tableaux de bord", "Bonnes pratiques"]]
+  ]
+}

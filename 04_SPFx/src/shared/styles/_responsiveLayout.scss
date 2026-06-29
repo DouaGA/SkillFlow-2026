@@ -1,0 +1,831 @@
+// ═══════════════════════════════════════════════════════════════════════════════
+// SKILLFLOW RESPONSIVE LAYOUT SYSTEM
+// ═══════════════════════════════════════════════════════════════════════════════
+// Global responsive layout framework for all webparts
+// Ensures consistent spacing, container sizing, and responsive behavior
+
+@import './_designTokens.scss';
+@import './_animations.scss';
+
+// ─── RESPONSIVE BREAKPOINTS ─────────────────────────────────────────────────────
+$breakpoint-xs: 320px;
+$breakpoint-sm: 576px;
+$breakpoint-md: 768px;
+$breakpoint-lg: 1024px;
+$breakpoint-xl: 1280px;
+$breakpoint-2xl: 1536px;
+
+// ─── MEDIA QUERY MIXINS ──────────────────────────────────────────────────────────
+@mixin respond-to($breakpoint) {
+  @media (min-width: $breakpoint) {
+    @content;
+  }
+}
+
+@mixin respond-down($breakpoint) {
+  @media (max-width: $breakpoint - 1) {
+    @content;
+  }
+}
+
+// ─── GLOBAL BOX SIZING ──────────────────────────────────────────────────────────
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden; // Prevent horizontal scroll
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// LAYOUT CONTAINERS - Two-Column (Sidebar + Content)
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-layout-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: $sf-gray-100;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: $sf-font-family;
+  color: $sf-slate;
+  overflow: hidden;
+
+  @include respond-down($breakpoint-lg) {
+    overflow-y: auto;
+  }
+}
+
+.sf-layout-body {
+  display: flex;
+  flex: 1;
+  width: 100%;
+  overflow: hidden;
+  gap: 0;
+
+  @include respond-down($breakpoint-md) {
+    flex-direction: column;
+    overflow-y: auto;
+  }
+}
+
+// ─── SIDEBAR ────────────────────────────────────────────────────────────────────
+.sf-sidebar {
+  width: 260px;
+  background: $sf-navy-dark;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  height: 100%;
+  max-height: 100vh;
+  overflow-y: auto;
+  z-index: 1000;
+  border-right: 1px solid rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  padding: 0;
+  margin: 0;
+
+  @include respond-down($breakpoint-md) {
+    width: 100%;
+    height: auto;
+    max-height: none;
+    border-right: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+    position: relative;
+  }
+
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+  }
+}
+
+// ─── MAIN CONTENT AREA ──────────────────────────────────────────────────────────
+.sf-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 100%;
+  min-width: 0; // Important: allows flex to shrink below content size
+
+  @include respond-down($breakpoint-md) {
+    width: 100%;
+    min-height: auto;
+  }
+}
+
+// ─── TOP BAR (Header in main area) ──────────────────────────────────────────────
+.sf-topbar {
+  background: #fff;
+  border-bottom: 1px solid $sf-gray-200;
+  padding: 0 20px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-left: 4px solid $sf-orange;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  flex-shrink: 0;
+
+  @include respond-down($breakpoint-sm) {
+    height: 48px;
+    padding: 0 12px;
+    gap: 8px;
+  }
+}
+
+.sf-topbar-title {
+  font-size: 18px;
+  font-weight: 800;
+  color: $sf-navy;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  @include respond-down($breakpoint-sm) {
+    font-size: 14px;
+    gap: 6px;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+
+.sf-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+
+  @include respond-down($breakpoint-sm) {
+    gap: 4px;
+  }
+}
+
+// ─── MAIN CONTENT SCROLL AREA ──────────────────────────────────────────────────
+.sf-content {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  width: 100%;
+  background: $sf-gray-100;
+  padding: 0;
+  margin: 0;
+
+  &::-webkit-scrollbar {
+    width: 8px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $sf-gray-300;
+    border-radius: 4px;
+
+    &:hover {
+      background: $sf-gray-400;
+    }
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// PAGE & SECTION CONTAINERS
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-page {
+  padding: 24px;
+  width: 100%;
+  margin: 0;
+
+  @include respond-down($breakpoint-sm) {
+    padding: 16px 12px;
+  }
+}
+
+.sf-page-padded {
+  padding: 32px;
+
+  @include respond-down($breakpoint-md) {
+    padding: 24px;
+  }
+
+  @include respond-down($breakpoint-sm) {
+    padding: 16px 12px;
+  }
+}
+
+.sf-section {
+  background: #fff;
+  border-radius: 12px;
+  border: 1px solid $sf-gray-200;
+  box-shadow: $sf-shadow;
+  padding: 24px;
+  margin-bottom: 20px;
+  width: 100%;
+
+  @include respond-down($breakpoint-sm) {
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 8px;
+  }
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sf-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+
+  @include respond-down($breakpoint-sm) {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+}
+
+.sf-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: $sf-navy;
+  margin: 0;
+  flex: 1;
+
+  @include respond-down($breakpoint-sm) {
+    font-size: 16px;
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// RESPONSIVE GRID SYSTEM
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-grid {
+  display: grid;
+  gap: 20px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  @include respond-down($breakpoint-sm) {
+    gap: 16px;
+  }
+
+  &.sf-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+
+    @include respond-down($breakpoint-lg) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &.sf-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+
+    @include respond-down($breakpoint-lg) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond-down($breakpoint-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &.sf-grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+
+    @include respond-down($breakpoint-lg) {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @include respond-down($breakpoint-md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond-down($breakpoint-sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &.sf-grid-auto {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// TABLE RESPONSIVE WRAPPER
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid $sf-gray-200;
+  box-shadow: $sf-shadow;
+  margin-bottom: 20px;
+
+  @include respond-down($breakpoint-sm) {
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  &::-webkit-scrollbar {
+    height: 6px;
+  }
+
+  &::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: $sf-gray-300;
+    border-radius: 3px;
+  }
+}
+
+.sf-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 13px;
+
+  @include respond-down($breakpoint-sm) {
+    font-size: 12px;
+  }
+
+  thead {
+    background: $sf-gray-50;
+    border-bottom: 1px solid $sf-gray-200;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+
+  th {
+    padding: 14px 16px;
+    text-align: left;
+    font-weight: 700;
+    color: $sf-slate;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 11px;
+    white-space: nowrap;
+    border-bottom: 1px solid $sf-gray-200;
+
+    @include respond-down($breakpoint-sm) {
+      padding: 10px 12px;
+      font-size: 10px;
+    }
+
+    &:first-child {
+      border-radius: 12px 0 0 0;
+    }
+
+    &:last-child {
+      border-radius: 0 12px 0 0;
+    }
+  }
+
+  tbody tr {
+    border-bottom: 1px solid $sf-gray-200;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background: $sf-gray-50;
+    }
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  td {
+    padding: 14px 16px;
+    color: $sf-slate;
+    vertical-align: middle;
+    word-break: break-word;
+
+    @include respond-down($breakpoint-sm) {
+      padding: 10px 12px;
+    }
+
+    &:first-child {
+      font-weight: 600;
+    }
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// UTILITY SPACING CLASSES
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-mt-sm { margin-top: 8px; }
+.sf-mt-md { margin-top: 16px; }
+.sf-mt-lg { margin-top: 24px; }
+.sf-mt-xl { margin-top: 32px; }
+
+.sf-mb-sm { margin-bottom: 8px; }
+.sf-mb-md { margin-bottom: 16px; }
+.sf-mb-lg { margin-bottom: 24px; }
+.sf-mb-xl { margin-bottom: 32px; }
+
+.sf-mx-auto { margin-left: auto; margin-right: auto; }
+
+.sf-p-sm { padding: 8px; }
+.sf-p-md { padding: 16px; }
+.sf-p-lg { padding: 24px; }
+.sf-p-xl { padding: 32px; }
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// FLEX UTILITIES
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-flex {
+  display: flex;
+
+  &.sf-flex-center {
+    align-items: center;
+    justify-content: center;
+  }
+
+  &.sf-flex-between {
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  &.sf-flex-start {
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  &.sf-flex-end {
+    justify-content: flex-end;
+    align-items: center;
+  }
+
+  &.sf-flex-col {
+    flex-direction: column;
+  }
+
+  &.sf-flex-wrap {
+    flex-wrap: wrap;
+  }
+
+  &.sf-gap-sm {
+    gap: 8px;
+  }
+
+  &.sf-gap-md {
+    gap: 16px;
+  }
+
+  &.sf-gap-lg {
+    gap: 24px;
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// RESPONSIVE TEXT UTILITIES
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-hide-mobile {
+  @include respond-down($breakpoint-md) {
+    display: none;
+  }
+}
+
+.sf-hide-desktop {
+  @include respond-down($breakpoint-lg) {
+    display: none;
+  }
+}
+
+.sf-text-truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// WIDGET & CARD STYLES
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-card {
+  background: #fff;
+  border: 1px solid $sf-gray-200;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: $sf-shadow;
+  transition: box-shadow 0.2s, border-color 0.2s;
+
+  &:hover {
+    border-color: $sf-orange;
+    box-shadow: $sf-shadow-md;
+  }
+
+  @include respond-down($breakpoint-sm) {
+    padding: 16px;
+    border-radius: 8px;
+  }
+}
+
+.sf-card-header {
+  font-size: 16px;
+  font-weight: 700;
+  color: $sf-navy;
+  margin: 0 0 16px 0;
+
+  @include respond-down($breakpoint-sm) {
+    font-size: 14px;
+    margin-bottom: 12px;
+  }
+}
+
+.sf-card-body {
+  font-size: 13px;
+  color: $sf-slate;
+  line-height: 1.6;
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// BUTTON STYLES (Override inline styles)
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: $sf-font-family;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  @include respond-down($breakpoint-sm) {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+}
+
+.sf-btn-primary {
+  background: linear-gradient(135deg, $sf-orange 0%, $sf-orange-hover 100%);
+  color: #fff;
+  box-shadow: 0 2px 4px rgba($sf-orange, 0.3);
+
+  &:hover {
+    box-shadow: 0 4px 8px rgba($sf-orange, 0.4);
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+.sf-btn-secondary {
+  background: $sf-gray-100;
+  color: $sf-slate;
+  border: 1px solid $sf-gray-300;
+
+  &:hover {
+    background: $sf-gray-200;
+    border-color: $sf-gray-400;
+  }
+}
+
+.sf-btn-danger {
+  background: rgba($sf-danger, 0.1);
+  color: $sf-danger;
+
+  &:hover {
+    background: rgba($sf-danger, 0.2);
+  }
+}
+
+.sf-btn-sm {
+  padding: 6px 12px;
+  font-size: 12px;
+}
+
+.sf-btn-icon {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: $sf-gray-100;
+  border: 1px solid $sf-gray-200;
+  color: $sf-slate;
+
+  &:hover {
+    background: $sf-gray-200;
+  }
+
+  @include respond-down($breakpoint-sm) {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// BADGE & STATUS STYLES
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+
+  &.sf-badge-success {
+    background: $sf-success-bg;
+    color: $sf-success;
+  }
+
+  &.sf-badge-danger {
+    background: $sf-danger-bg;
+    color: $sf-danger;
+  }
+
+  &.sf-badge-warning {
+    background: $sf-warning-bg;
+    color: $sf-warning;
+  }
+
+  &.sf-badge-info {
+    background: $sf-info-bg;
+    color: $sf-info;
+  }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// FORM ELEMENTS
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-input,
+.sf-select,
+.sf-textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid $sf-gray-200;
+  border-radius: 8px;
+  font-size: 13px;
+  font-family: $sf-font-family;
+  color: $sf-slate;
+  transition: border-color 0.2s;
+
+  &:focus {
+    outline: none;
+    border-color: $sf-orange;
+    box-shadow: 0 0 0 3px rgba($sf-orange, 0.1);
+  }
+
+  &::placeholder {
+    color: $sf-gray-400;
+  }
+
+  @include respond-down($breakpoint-sm) {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+}
+
+.sf-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// LOADER & EMPTY STATE
+// ═══════════════════════════════════════════════════════════════════════════════
+
+.sf-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+  color: $sf-gray-400;
+
+  @include respond-down($breakpoint-sm) {
+    padding: 32px 16px;
+  }
+
+  svg {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 16px;
+    opacity: 0.5;
+
+    @include respond-down($breakpoint-sm) {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 12px;
+    }
+  }
+
+  p {
+    margin: 0;
+    font-size: 14px;
+
+    @include respond-down($breakpoint-sm) {
+      font-size: 12px;
+    }
+  }
+}
+
+.sf-loader {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border: 3px solid $sf-gray-200;
+  border-top-color: $sf-orange;
+  border-radius: 50%;
+  animation: sf-spin 0.8s linear infinite;
+}
+
+@keyframes sf-spin {
+  to { transform: rotate(360deg); }
+}
+
+// ═══════════════════════════════════════════════════════════════════════════════
+// PRINT STYLES
+// ═══════════════════════════════════════════════════════════════════════════════
+
+@media print {
+  .sf-sidebar,
+  .sf-topbar,
+  .sf-btn {
+    display: none;
+  }
+
+  .sf-layout-body {
+    flex-direction: column;
+  }
+
+  .sf-main {
+    width: 100%;
+  }
+
+  .sf-content {
+    overflow: visible;
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Formation Storytelling",
+  "icon": "🤖",
+  "domain": "Formation IA sur-mesure",
+  "prereqs": "Débutant",
+  "description": "Formation complète sur storytelling générée dynamiquement par l'IA SkillFlow.",
+  "careers": [
+    "Expert en Storytelling"
+  ],
+  "chapters": [
+    {
+      "title": "1 - Intro à Storytelling (min 2h)",
+      "objectives": [
+        "Comprendre les fondamentaux"
+      ],
+      "key_concepts": [],
+      "sections": [
+        {
+          "title": "Leçon",
+          "content": "2 - Les 4-5 Notions Fondamentales (min 3h)\n3 - Exemples pratiques (min 3h)\n4 - Éléments de la structure et d'un cours (min 3h)\n5 - Erreur fréquente (min 1h)\n6 - Pour aller plus loin (min 1h)\n\nFINALISATION :\nEssai final (min 1h)\n\nCONSEILS DE PERFORMANCE :\n1 - Tous les éléments sont disponibles pour tous les niveaux de compétence (min 8h)\n2 - Le cours est accessible en ligne via notre plateforme.\n3 - Un guide de tâches précis et explicite est disponible avant le début du cours.\n4 - Une évaluation finale est effectuée par un spécialiste de l’enseignement.\n\nAvis: \nCet outil offrant des ressources de base pour apprendre storytelling est disponible dans notre plateforme. Nous vous conseillons donc de suivre les instructions ci-dessus afin de profiter pleinement du contenu. Si vous avez des questions, nous vous invitons à contacter votre administrateur.",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    }
+  ],
+  "quiz": [],
+  "schedule": []
+}

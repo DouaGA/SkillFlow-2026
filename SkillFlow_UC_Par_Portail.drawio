@@ -1,0 +1,237 @@
+<mxfile host="app.diagrams.net" agent="SkillFlow AI" version="21.1.2">
+  <diagram id="diag_portals" name="Architecture Orientée Portails">
+    <mxGraphModel dx="1600" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="2000" background="#ffffff" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="sys" value="Système global SkillFlow IA (Vue par Portails et Workflows isolés)" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f5f5f5;fontColor=#333333;strokeColor=#666666;startSize=40;fontSize=18;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="250" y="40" width="900" height="1350" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Employe" value="Employe" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="80" y="180" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_emp" value="Portail Employé" style="swimlane;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;startSize=30;fontSize=14;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="30" y="60" width="400" height="380" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_e_cat" value="Consulter le catalogue
+de formations" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_emp" vertex="1">
+          <mxGeometry x="100" y="60" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_0" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Employe" target="uc_e_cat" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_e_dem" value="Demander une inscription
+en formation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_emp" vertex="1">
+          <mxGeometry x="100" y="150" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_1" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Employe" target="uc_e_dem" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_e_suiv" value="Suivre ses parcours
+d'apprentissage" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_emp" vertex="1">
+          <mxGeometry x="100" y="240" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_2" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Employe" target="uc_e_suiv" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_e_cert" value="Gérer son portefeuille
+de certificats" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_emp" vertex="1">
+          <mxGeometry x="100" y="320" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_3" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Employe" target="uc_e_cert" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_4" value="&amp;lt;&amp;lt; extend &amp;gt;&amp;gt;" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#111111;strokeColor=#111111;strokeWidth=1.5;rounded=1;" parent="p_emp" source="uc_e_dem" target="uc_e_cat" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Manager" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="80" y="600" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_man" value="Portail Manager" style="swimlane;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;startSize=30;fontSize=14;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="30" y="480" width="400" height="380" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_m_prop" value="Proposer de nouvelles
+formations" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_man" vertex="1">
+          <mxGeometry x="100" y="60" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_5" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Manager" target="uc_m_prop" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_m_app" value="Approuver les requêtes
+des collaborateurs" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_man" vertex="1">
+          <mxGeometry x="100" y="150" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_6" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Manager" target="uc_m_app" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_m_bud" value="Contrôler le budget
+d'équipe" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_man" vertex="1">
+          <mxGeometry x="100" y="240" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_7" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Manager" target="uc_m_bud" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_m_tal" value="Visualiser les talents
+(Matrice 9-Box)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_man" vertex="1">
+          <mxGeometry x="100" y="320" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_8" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Manager" target="uc_m_tal" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_9" value="&amp;lt;&amp;lt; include &amp;gt;&amp;gt;" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#111111;strokeColor=#111111;strokeWidth=1.5;rounded=1;" parent="p_man" source="uc_m_app" target="uc_m_bud" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Formateur" value="Formateur" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="80" y="1000" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_form" value="Portail Formateur" style="swimlane;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;startSize=30;fontSize=14;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="30" y="900" width="400" height="320" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_f_sess" value="Consulter ses sessions
+planifiées" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_form" vertex="1">
+          <mxGeometry x="100" y="60" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_10" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Formateur" target="uc_f_sess" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_f_pres" value="Valider les présences
+des apprenants" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_form" vertex="1">
+          <mxGeometry x="100" y="150" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_11" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Formateur" target="uc_f_pres" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_f_clot" value="Clôturer et certifier
+une session" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_form" vertex="1">
+          <mxGeometry x="100" y="240" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_12" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Formateur" target="uc_f_clot" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_13" value="&amp;lt;&amp;lt; include &amp;gt;&amp;gt;" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#111111;strokeColor=#111111;strokeWidth=1.5;rounded=1;" parent="p_form" source="uc_f_clot" target="uc_f_pres" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Responsable_RH" value="Responsable
+RH" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1250" y="180" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_rh" value="Portail RH" style="swimlane;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;startSize=30;fontSize=14;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="470" y="60" width="400" height="380" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_r_cat" value="Administrer le catalogue
+global" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_rh" vertex="1">
+          <mxGeometry x="100" y="60" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_14" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Responsable_RH" target="uc_r_cat" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_r_org" value="Organiser la logistique
+des sessions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_rh" vertex="1">
+          <mxGeometry x="100" y="150" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_15" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Responsable_RH" target="uc_r_org" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_r_work" value="Valider les flux
+d'approbations" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_rh" vertex="1">
+          <mxGeometry x="100" y="240" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_16" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Responsable_RH" target="uc_r_work" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_r_kpi" value="Superviser les métriques
+et KPIs" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_rh" vertex="1">
+          <mxGeometry x="100" y="320" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_17" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Responsable_RH" target="uc_r_kpi" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_18" value="&amp;lt;&amp;lt; include &amp;gt;&amp;gt;" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#111111;strokeColor=#111111;strokeWidth=1.5;rounded=1;" parent="p_rh" source="uc_r_org" target="uc_r_cat" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="act_Administrateur" value="Administrateur" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="1250" y="600" width="50" height="100" as="geometry" />
+        </mxCell>
+
+        <mxCell id="p_adm" value="Portail Administrateur" style="swimlane;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;startSize=30;fontSize=14;fontStyle=1" parent="sys" vertex="1">
+          <mxGeometry x="470" y="480" width="400" height="350" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_a_usr" value="Gérer les utilisateurs
+et la base SharePoint" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_adm" vertex="1">
+          <mxGeometry x="100" y="60" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_19" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Administrateur" target="uc_a_usr" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_a_perm" value="Assigner les rôles et
+permissions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_adm" vertex="1">
+          <mxGeometry x="100" y="150" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_20" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Administrateur" target="uc_a_perm" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="uc_a_param" value="Configurer les processus
+automatisés" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffcc;strokeColor=#d6b656;fontStyle=1;" parent="p_adm" vertex="1">
+          <mxGeometry x="100" y="240" width="220" height="60" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_21" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeWidth=1.5;strokeColor=#333333;" parent="1" source="act_Administrateur" target="uc_a_param" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <mxCell id="edge_22" value="&amp;lt;&amp;lt; extend &amp;gt;&amp;gt;" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;dashed=1;fontColor=#111111;strokeColor=#111111;strokeWidth=1.5;rounded=1;" parent="p_adm" source="uc_a_perm" target="uc_a_usr" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

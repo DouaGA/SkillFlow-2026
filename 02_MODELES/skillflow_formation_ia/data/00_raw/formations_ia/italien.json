@@ -1,0 +1,131 @@
+{
+  "titre": "ITALIEN — Formation Linguistique",
+  "description": "Formation complète en italien. Développez vos compétences à l'oral et à l'écrit.",
+  "chapitres": [
+    {
+      "titre": "Bases linguistiques",
+      "sections": [
+        [
+          "Alphabet et prononciation",
+          "Maîtrisez la prononciation et l'écriture en italien.",
+          "# Alphabet\n# Sons et phonèmes\n# Accentuation"
+        ],
+        [
+          "Grammaire essentielle",
+          "Les bases grammaticales pour communiquer en italien.",
+          "# Verbes et conjugaisons\n# Articles et déterminants\n# Structure de phrases"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercices de prononciation",
+          "difficulte": "Débutant",
+          "duree": "30 min",
+          "enonce": "Pratiquez les sons difficiles en italien.",
+          "solution": "Répétez les mots, enregistrez-vous, comparez."
+        }
+      ],
+      "erreurs": [
+        "Mauvaise prononciation",
+        "Confusion grammaticale",
+        "Faux amis"
+      ],
+      "objectifs": [
+        "Maîtriser la prononciation",
+        "Comprendre la grammaire de base"
+      ],
+      "concepts_cles": [
+        "prononciation",
+        "grammaire",
+        "vocabulaire",
+        "phrases"
+      ]
+    },
+    {
+      "titre": "Communication",
+      "sections": [
+        [
+          "Conversation courante",
+          "Dialoguer dans les situations quotidiennes en italien.",
+          "# Salutations et présentations\n# Situations courantes\n# Expressions utiles"
+        ],
+        [
+          "Expression écrite",
+          "Écrire des messages et des textes en italien.",
+          "# Structure d'un message\n# Formules de politesse\n# Mise en page"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Dialogue simulé",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Simulez une conversation professionnelle en italien.",
+          "solution": "Préparez vos phrases, pratiquez, corrigez."
+        }
+      ],
+      "erreurs": [
+        "Traduction littérale",
+        "Registre de langue inapproprié",
+        "Formules incorrectes"
+      ],
+      "objectifs": [
+        "Communiquer en situation courante",
+        "Écrire des messages simples"
+      ],
+      "concepts_cles": [
+        "conversation",
+        "expression écrite",
+        "formules",
+        "registre"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Comment améliorer sa prononciation en italien ?",
+      "En écoutant des locuteurs natifs, en répétant et en s'enregistrant."
+    ],
+    [
+      "Quelles sont les erreurs courantes en italien ?",
+      "Les faux amis, la traduction littérale et les confusions grammaticales."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Alphabet, prononciation, salutations",
+      []
+    ],
+    [
+      "Jour 2",
+      "Grammaire essentielle",
+      []
+    ],
+    [
+      "Jour 3",
+      "Vocabulaire de base",
+      []
+    ],
+    [
+      "Jour 4",
+      "Situations courantes",
+      []
+    ],
+    [
+      "Jour 5",
+      "Expression écrite",
+      []
+    ],
+    [
+      "Jour 6",
+      "Expression orale",
+      []
+    ],
+    [
+      "Jour 7",
+      "Simulation et évaluation",
+      []
+    ]
+  ]
+}

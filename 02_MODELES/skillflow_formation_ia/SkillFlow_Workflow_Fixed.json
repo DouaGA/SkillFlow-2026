@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "84cead0676f21a8a1d44f741b14ec850925c5e5be0b9dc27fd4f2fb5f1628cdb"
+  },
+  "nodes": [
+    {
+      "parameters": {
+        "jsCode": "// 1. On récupère la sortie de l'API app.py\nconst agentOutput = $input.first().json.contenu || \"Erreur : L'API n'a pas renvoyé de texte.\";\n\n// 2. On formate pour Streamlit\nreturn {\n  json: {\n    success: true,\n    affichage: {\n      cours_markdown: agentOutput,\n      quiz_markdown: \"--- \\n *Les exercices sont inclus dans le texte ci-dessus.*\"\n    }\n  }\n};\n"
+      },
+      "id": "1e24fe3f-42d4-4cf5-8d8a-2ff8feec77d0",
+      "name": "Code - Formater Reponse Finale",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1200,
+        160
+      ]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={\n  \"myField\": \"value\"\n}",
+        "options": {
+          "responseCode": 200,
+          "responseHeaders": {
+            "entries": [
+              {
+                "name": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "name": "Access-Control-Allow-Origin",
+                "value": "*"
+              }
+            ]
+          }
+        }
+      },
+      "id": "903ba5c5-a100-4f4b-aaa0-c4179f7cf6e7",
+      "name": "Reponse vers Site Web",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [
+        -640,
+        180
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/v1/agent/formation",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ sujet: $json.sujet, niveau: $json.niveau, duree: $json.duree }) }}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "1f273529-0b09-441f-ba55-9a680653e882",
+      "name": "Appeler app.py API (port 8001)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        -1940,
+        340
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "// 1. On récupère les données du body\nconst inputData = $input.first().json;\nconst body = inputData.body || {};\n\n// 2. On récupère le sujet et on s'assure que c'est du TEXTE\nconst userQuery = String(body.sujet || body.query || 'python');\n\nconst sujetsConnus = [\n  'python', 'javascript', 'react', 'vue', 'angular', 'docker',\n  'kubernetes', 'aws', 'azure', 'machine learning', 'data science',\n  'git', 'sql', 'html', 'css', 'java', 'php', 'nodejs', 'ai', 'artificial intelligence'\n];\n\nlet sujetDetecte = 'python';\nfor (const s of sujetsConnus) {\n  if (userQuery.toLowerCase().includes(s.toLowerCase())) {\n    sujetDetecte = s;\n    break;\n  }\n}\n\nlet niveau = body.niveau || 'intermediaire';\n\nreturn [{ json: {\n  requete_originale: userQuery,\n  sujet: sujetDetecte,\n  niveau: niveau,\n  duree: 7,\n  timestamp: new Date().toISOString()\n}}];\n"
+      },
+      "id": "5830516b-a345-4b41-a09b-7470f49b53e4",
+      "name": "Code - Preparer Requete",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -2160,
+        340
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://127.0.0.1:8001/api/v1/save-dataset",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.save_payload || $json) }}",
+        "options": {
+          "timeout": 10000
+        }
+      },
+      "id": "66e02dac-8639-4347-8d89-19d11fdb0adc",
+      "name": "Sauvegarder dans Dataset app.py",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        -920,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "skillflow-gen",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "940171fd-1f98-4541-9ecf-017249f2b0b8",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        -2380,
+        340
+      ]
+    }
+  ],
+  "connections": {
+    "Code - Formater Reponse Finale": {
+      "main": [
+        [
+          {
+            "node": "Sauvegarder dans Dataset app.py",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Appeler app.py API (port 8001)": {
+      "main": [
+        [
+          {
+            "node": "Code - Formater Reponse Finale",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Code - Preparer Requete": {
+      "main": [
+        [
+          {
+            "node": "Appeler app.py API (port 8001)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sauvegarder dans Dataset app.py": {
+      "main": [
+        [
+          {
+            "node": "Reponse vers Site Web",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Code - Preparer Requete",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {}
+}

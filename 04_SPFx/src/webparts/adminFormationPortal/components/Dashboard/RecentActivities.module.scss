@@ -1,0 +1,117 @@
+@import '../_beeExpertTokens.scss';
+@import '../../../../shared/styles/animations';
+
+.container {
+  background: $bee-white;
+  border-radius: $bee-radius-xl;
+  border: 1px solid $bee-border;
+  box-shadow: $bee-shadow-sm;
+  overflow: hidden;
+}
+
+.header {
+  padding: 24px 32px;
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: $bee-navy;
+  }
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: $sf-font-family;
+}
+
+.th {
+  padding: 16px 24px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  color: $bee-ink-muted;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  background: $bee-bg;
+  border-bottom: 1px solid $bee-border;
+}
+
+.tr {
+  border-bottom: 1px solid $bee-border-light;
+  transition: all $sf-transition-base;
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  &:hover {
+    background: rgba($bee-gold, 0.02);
+  }
+}
+
+.td {
+  padding: 16px 24px;
+  font-size: 14px;
+  color: $bee-navy;
+  vertical-align: middle;
+  border-bottom: 1px solid $bee-border-light;
+}
+
+.actionBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: $sf-space-2;
+  font-weight: $sf-font-weight-semibold;
+  color: $sf-slate;
+}
+
+.dateBadge {
+  display: inline-block;
+  background: $sf-gray-100;
+  padding: 4px 10px;
+  border-radius: $sf-radius-full;
+  font-size: $sf-font-size-xs;
+  color: $sf-text-muted;
+  border: 1px solid $sf-gray-200;
+}
+
+.userBadge {
+  font-weight: 600;
+  color: $bee-navy;
+  display: flex;
+  align-items: center;
+}
+
+.tableWrapper {
+  overflow-x: auto;
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.iconBtn {
+  background: none;
+  border: none;
+  color: $bee-gray-400;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  @include transition-premium;
+
+  &:hover {
+    background: $bee-gray-100;
+    color: $bee-navy;
+  }
+}

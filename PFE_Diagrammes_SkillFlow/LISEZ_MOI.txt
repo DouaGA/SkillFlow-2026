@@ -1,0 +1,30 @@
+=========================================
+  DIAGRAMMES UML - SKILLFLOW AI (PFE 2026)
+=========================================
+
+Ce dossier contient tous les diagrammes UML du projet SkillFlow
+au format Mermaid (.mmd).
+
+COMMENT LES OUVRIR DANS DRAW.IO :
+1. Allez sur https://app.diagrams.net/
+2. Menu : Extras > Edit Diagram
+3. Collez le contenu du fichier .mmd
+4. Draw.io génère automatiquement le diagramme éditable
+
+LISTE DES FICHIERS :
+- Fig_2.1_UC_Global.mmd                    → Cas d'utilisation général
+- Fig_3.4_Classe_Catalogue.mmd             → Classes du Catalogue
+- Fig_3.5_Sequence_Creation_Formation.mmd  → Proposition et validation de cours
+- Fig_3.6_Sequence_Recommandation_IA.mmd   → Algorithme de recommandation
+- Fig_3.9_Classe_Budget.mmd                → Classes Gestion budgétaire
+- Fig_3.10_Sequence_Workflow_Budget.mmd    → Workflow budget
+- Fig_4.4_Classe_Sessions_Presence.mmd     → Classes Sessions et présence
+- Fig_4.4_Sequence_Sessions.mmd            → Planification de session et inscription
+- Fig_4.5_Sequence_Scan_QRCode.mmd         → Scan QR code
+- Fig_4.6_Sequence_SkillBot.mmd            → Chatbot SkillBot
+- Fig_4.9_Sequence_Validation_Demandes.mmd → Validation des demandes (N1/N2)
+- Fig_4.10_Classe_RBAC.mmd                 → Classes RBAC, chatbot et OCR
+- Fig_4.11_Sequence_Assignation_Role.mmd   → Assignation de rôle
+- Fig_4.12_Sequence_OCR_Tesseract.mmd      → Extraction OCR
+- Fig_4.13_Sequence_Generation_Supports.mmd→ Génération de supports de cours IA
+- Fig_Global_Sequence_Workflow.mmd         → Flux complet (3 workflows)

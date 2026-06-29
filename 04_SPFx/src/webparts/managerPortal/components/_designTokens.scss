@@ -1,0 +1,130 @@
+// ============================================
+// SkillFlow — Palette officielle Alight MEA
+// ============================================
+
+// ─── Couleurs principales ───────────────────
+$sf-orange:       #E8610A;   // orange principal Alight
+$sf-orange-hover: #F97316;   // orange hover
+$sf-orange-pale:  #FFF4EC;   // fond orange très clair
+$sf-navy:         #1B2A47;   // bleu marine foncé
+$sf-navy-mid:     #243352;   // sidebar active
+$sf-navy-dark:    #0F1B2F;   // sidebar bg
+$sf-slate:        #2D3A4F;   // texte foncé
+$sf-white:        #FFFFFF;
+
+// ─── Gris ──────────────────────────────────
+$sf-gray-50:        #F8F9FA;
+$sf-gray-100:       #EEF0F3;   // fond général de l'appli
+$sf-gray-200:       #DDE1E8;   // bordures
+$sf-gray-300:       #C8CDD6;
+$sf-gray-400:       #8F99A8;   // texte muted
+$sf-gray-500:       #6B7280;
+$sf-gray-600:       #5A6478;   // texte secondaire
+$sf-gray-700:       #374151;
+$sf-gray-800:       #1F2937;
+$sf-gray-900:       #111827; // bleu-noir très profond
+
+// ─── Alias sémantiques ─────────────────────
+$sf-brand:          $sf-orange;
+$sf-brand-dark:     #C4500A;
+$sf-brand-light:    $sf-orange-hover;
+$sf-light-pale:     rgba(232, 97, 10, 0.1);
+$sf-light-pale-solid: $sf-orange-pale;
+
+$sf-bg:             $sf-gray-100;
+$sf-bg-subtle:      $sf-gray-50;
+$sf-bg-hover:       $sf-gray-200;
+$sf-surface:        $sf-white;
+$sf-bg-dark:        $sf-navy-dark;
+
+$sf-text:           $sf-slate;
+$sf-text-muted:     $sf-gray-400;
+$sf-text-light:     $sf-gray-600;
+
+$sf-border:         $sf-gray-200;
+$sf-border-strong:  $sf-gray-300;
+
+// Legacy aliases
+$sf-black:          $sf-navy-dark;
+$sf-muted:          $sf-text-muted;
+$sf-light:          $sf-border;
+$sf-primary:        $sf-brand;
+$sf-employee:       $sf-brand;
+$sf-admin:          $sf-brand;
+$sf-rh:             $sf-brand;
+$sf-manager:        $sf-brand;
+$sf-formateur:      $sf-brand;
+$sf-brand-pale:     $sf-light-pale-solid;
+
+// ─── États ─────────────────────────────────
+$sf-success:        #22C55E;
+$sf-success-bg:     #DCFCE7;
+$sf-warning:        #F59E0B;
+$sf-warning-bg:     #FEF3C7;
+$sf-danger:         #EF4444;
+$sf-danger-bg:      #FEE2E2;
+$sf-info:           #3B82F6;
+$sf-info-bg:        #DBEAFE;
+$sf-teal:           #14B8A6;
+$sf-teal-bg:        #CCFBF1;
+
+// Accent
+$sf-accent:         $sf-teal;
+$sf-accent-light:   rgba(20, 184, 166, 0.1);
+
+// ─── Typographie ───────────────────────────
+$sf-font-family:    'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+$sf-font-size-xs:   0.6875rem;  // 11px
+$sf-font-size-sm:   0.8125rem;  // 13px
+$sf-font-size-base: 0.875rem;   // 14px
+$sf-font-size-lg:   1rem;       // 16px
+$sf-font-size-xl:   1.125rem;   // 18px
+$sf-font-size-2xl:  1.25rem;    // 20px
+$sf-font-size-3xl:  1.5rem;
+$sf-font-size-4xl:  2rem;
+$sf-font-weight-normal:   400;
+$sf-font-weight-medium:   500;
+$sf-font-weight-semibold: 600;
+$sf-font-weight-bold:     700;
+$sf-font-weight-extrabold:800;
+
+// ─── Espacement ───────────────────────────
+$sf-space-1:  0.25rem;
+$sf-space-2:  0.5rem;
+$sf-space-3:  0.75rem;
+$sf-space-4:  1rem;
+$sf-space-5:  1.25rem;
+$sf-space-6:  1.5rem;
+$sf-space-8:  2rem;
+$sf-space-10: 2.5rem;
+$sf-space-12: 3rem;
+
+// ─── Rayons ────────────────────────────────
+$sf-radius-sm:  0.375rem;   // 6px
+$sf-radius-md:  0.5rem;     // 8px
+$sf-radius-lg:  0.625rem;   // 10px
+$sf-radius-xl:  0.875rem;   // 14px
+$sf-radius-2xl: 1rem;
+$sf-radius-3xl: 1.25rem;
+$sf-radius-full:9999px;
+
+// ─── Ombres ────────────────────────────────
+$sf-shadow-sm:          0 1px 8px rgba(27, 42, 71, 0.09);
+$sf-shadow-card:        0 1px 8px rgba(27, 42, 71, 0.09);
+$sf-shadow-card-hover:  0 4px 16px rgba(27, 42, 71, 0.13);
+$sf-shadow-elevated:    0 8px 40px rgba(0, 0, 0, 0.22);
+$sf-shadow:             $sf-shadow-card;
+$sf-shadow-md:          $sf-shadow-card-hover;
+$sf-shadow-lg:          $sf-shadow-elevated;
+$sf-shadow-xl:          0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+$sf-shadow-header:      0 1px 3px rgba(0, 0, 0, 0.08);
+$sf-shadow-button:      0 4px 14px rgba(232, 97, 10, 0.35);
+
+// ─── Transitions ──────────────────────────
+$sf-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+$sf-transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+$sf-transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+
+// ─── Sidebar dimensions ───────────────────
+$sf-sidebar-width: 200px;
+$sf-topbar-height: 48px;

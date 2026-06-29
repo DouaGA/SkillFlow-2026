@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+scripts/
+data/formations/
+data/data/
+models/vosk-model-small-fr-0.22/
+setup_models.py
+generate_70_formations.py
+.cache/
+*.log

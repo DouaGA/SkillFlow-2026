@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925687",
+    "cle": "devops",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "DevOps — CI/CD et Infrastructure as Code",
+  "domaine": "tech",
+  "niveau": "avancé",
+  "description": "DevOps est une culture et un ensemble de pratiques qui unifient le développement (Dev) et les opérations (Ops) pour livrer du logiciel plus rapidement et plus fiablement. Le pipeline CI/CD automatise les tests, le build et le déploiement. L'Infrastructure as Code (IaC) permet de gérer les serveurs avec du code versionné.",
+  "urls_sources": [
+    "https://docs.github.com/en/actions",
+    "https://www.terraform.io/docs/",
+    "https://kubernetes.io/docs/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "CI/CD avec GitHub Actions",
+      "introduction": "Automatiser les tests, le build et le déploiement.",
+      "sections": [
+        {
+          "titre": "Pipeline CI/CD",
+          "contenu": "```yaml\n# .github/workflows/ci.yml\nname: CI/CD Pipeline\n\non:\n  push:\n    branches: [main]\n  pull_request:\n    branches: [main]\n\njobs:\n  test:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-python@v5\n        with:\n          python-version: '3.11'\n      - run: pip install -r requirements.txt\n      - run: pytest tests/ --cov=src --cov-report=html\n      \n  deploy:\n    needs: test\n    if: github.ref == 'refs/heads/main'\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: docker build -t app:latest .\n      - run: docker push registry/app:latest\n```",
+          "points_cles": [
+            "CI exécute les tests automatiquement à chaque push/PR",
+            "CD déploie automatiquement après les tests réussis",
+            "needs: test garantit que deploy s'exécute après test",
+            "Les secrets GitHub chiffrent les tokens et mots de passe"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'CI/CD avec GitHub Actions' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'CI/CD avec GitHub Actions', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — CI/CD avec GitHub Actions",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'CI/CD avec GitHub Actions' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur CI/CD avec GitHub Actions.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Terraform — Infrastructure as Code",
+      "introduction": "Gérer l'infrastructure cloud avec du code déclaratif.",
+      "sections": [
+        {
+          "titre": "IaC avec Terraform",
+          "contenu": "```hcl\n# main.tf\nprovider \"aws\" {\n  region = \"eu-west-1\"\n}\n\nresource \"aws_instance\" \"web\" {\n  ami           = \"ami-0c55b159cbfafe1f0\"\n  instance_type = \"t2.micro\"\n  \n  tags = {\n    Name = \"SkillFlow-API\"\n  }\n}\n\nresource \"aws_security_group\" \"web_sg\" {\n  ingress {\n    from_port   = 443\n    to_port     = 443\n    protocol    = \"tcp\"\n    cidr_blocks = [\"0.0.0.0/0\"]\n  }\n}\n\n# Commandes Terraform\n# terraform init    — initialiser\n# terraform plan    — prévisualiser\n# terraform apply   — appliquer\n# terraform destroy — supprimer\n```",
+          "points_cles": [
+            "Terraform est déclaratif : vous décrivez l'état désiré, il calcule les changements",
+            "terraform plan montre les changements AVANT application (sécurité)",
+            "Le state file (.tfstate) track l'état actuel de l'infrastructure",
+            "Modules Terraform permettent la réutilisation de configurations"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Terraform — Infrastructure as Code' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Terraform — Infrastructure as Code', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Terraform — Infrastructure as Code",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Terraform — Infrastructure as Code' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Terraform — Infrastructure as Code.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Monitoring et Observabilité",
+      "introduction": "Les 3 piliers : logs, métriques, traces.",
+      "sections": [
+        {
+          "titre": "Prometheus, Grafana et Logging",
+          "contenu": "```yaml\n# docker-compose monitoring\nservices:\n  prometheus:\n    image: prom/prometheus\n    volumes:\n      - ./prometheus.yml:/etc/prometheus/prometheus.yml\n    ports: ['9090:9090']\n  \n  grafana:\n    image: grafana/grafana\n    ports: ['3000:3000']\n    environment:\n      GF_SECURITY_ADMIN_PASSWORD: admin\n```\n\n```python\n# Metrics dans FastAPI\nfrom prometheus_client import Counter, Histogram\n\nREQUESTS = Counter('http_requests_total', 'Total HTTP requests', ['method', 'endpoint'])\nLATENCY = Histogram('http_request_duration_seconds', 'Request latency')\n\n@app.middleware('http')\nasync def metrics_middleware(request, call_next):\n    start = time.time()\n    response = await call_next(request)\n    LATENCY.observe(time.time() - start)\n    REQUESTS.labels(request.method, request.url.path).inc()\n    return response\n```",
+          "points_cles": [
+            "Les 3 piliers de l'observabilité : Logs, Métriques, Traces",
+            "Prometheus collecte les métriques, Grafana les visualise",
+            "Les alertes préviennent des problèmes AVANT qu'ils n'impactent les utilisateurs",
+            "Structured logging (JSON) est préféré au texte libre"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Monitoring et Observabilité' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Monitoring et Observabilité', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Monitoring et Observabilité",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Monitoring et Observabilité' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Monitoring et Observabilité.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de DevOps",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser DevOps."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://docs.github.com/en/actions",
+      "type": "documentation"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+@import '../_beeExpertTokens.scss';
+@import '../../../../shared/styles/animations';
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: $sf-space-6;
+
+  @media (max-width: 1200px) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card {
+  background: $bee-white;
+  border-radius: $bee-radius-xl;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: $bee-shadow-sm;
+  @include transition-premium;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid $bee-border;
+  text-align: center;
+
+  &:nth-child(1) { animation-delay: 0.05s; }
+  &:nth-child(2) { animation-delay: 0.1s; }
+  &:nth-child(3) { animation-delay: 0.15s; }
+  &:nth-child(4) { animation-delay: 0.2s; }
+  &:nth-child(5) { animation-delay: 0.25s; }
+  &:nth-child(6) { animation-delay: 0.3s; }
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: $sf-shadow-md;
+    border-top-color: $sf-orange-hover;
+    
+    &::before {
+      opacity: 1;
+    }
+  }
+  
+  // Top-left radius highlight on hover
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    background: radial-gradient(circle, rgba($sf-orange, 0.15) 0%, transparent 70%);
+    border-radius: $sf-radius-2xl 0 0 0;
+    opacity: 0;
+    transition: opacity $sf-transition-base;
+    pointer-events: none;
+  }
+}
+
+.iconWrapper {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--stat-bg, #f1f5f9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--stat-color, $bee-navy);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+  @include transition-premium;
+}
+
+.info {
+  flex: 1;
+}
+
+.value {
+  font-size: 24px;
+  font-weight: 800;
+  color: $bee-navy;
+  margin: 0;
+}
+
+.label {
+  font-size: 13px;
+  color: $bee-ink-muted;
+  font-weight: 600;
+}

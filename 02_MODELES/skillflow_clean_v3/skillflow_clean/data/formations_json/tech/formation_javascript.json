@@ -1,0 +1,329 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925523",
+    "cle": "javascript",
+    "nb_chapitres": 5,
+    "nb_sections": 15,
+    "nb_quiz": 12,
+    "sources_noms": [
+      "MDN Web Docs",
+      "JavaScript.info",
+      "W3Schools",
+      "freeCodeCamp",
+      "ES6+ Spec"
+    ]
+  },
+  "sujet": "JavaScript — Développement Web Moderne",
+  "domaine": "tech",
+  "niveau": "débutant à avancé",
+  "description": "JavaScript est le langage de programmation du Web. Créé en 1995 par Brendan Eich chez Netscape, il est devenu incontournable pour le développement frontend (React, Vue, Angular), backend (Node.js), mobile (React Native) et desktop (Electron). ES6+ a modernisé le langage avec les arrow functions, les classes, les modules, async/await et les destructuring.",
+  "urls_sources": [
+    "https://developer.mozilla.org/fr/docs/Web/JavaScript",
+    "https://javascript.info/",
+    "https://www.w3schools.com/js/",
+    "https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux JavaScript et ES6+",
+      "introduction": "JavaScript est un langage à typage dynamique et orienté événements. ES6 (2015) a révolutionné le langage avec let/const, les arrow functions, les template literals et la déstructuration.",
+      "sections": [
+        {
+          "titre": "Variables, Types et Portée (let, const, var)",
+          "contenu": "ES6 a introduit `let` et `const` pour remplacer `var`, résolvant les problèmes de portée (hoisting) :\n\n```javascript\n// const — valeur constante (recommandé par défaut)\nconst API_URL = 'https://api.example.com';\nconst utilisateur = { nom: 'Alice', age: 25 };\nutilisateur.age = 26; // OK — l'objet est mutable, la référence non\n\n// let — variable réassignable\nlet compteur = 0;\ncompteur++; // OK\n\n// Types primitifs\ntypeof 42;          // 'number'\ntypeof 'hello';     // 'string'\ntypeof true;        // 'boolean'\ntypeof undefined;   // 'undefined'\ntypeof null;        // 'object' (bug historique !)\ntypeof Symbol();    // 'symbol'\ntypeof 42n;         // 'bigint'\n\n// Template literals\nconst nom = 'Alice';\nconst message = `Bonjour ${nom}, 2+2 = ${2+2}`;\n\n// Déstructuration\nconst { nom: n, age } = utilisateur;\nconst [premier, ...reste] = [1, 2, 3, 4];\nconsole.log(premier); // 1\nconsole.log(reste);   // [2, 3, 4]\n```",
+          "points_cles": [
+            "Toujours préférer const par défaut, let si réassignation nécessaire, jamais var",
+            "const empêche la réassignation, pas la mutation (objets/arrays restent modifiables)",
+            "typeof null retourne 'object' — c'est un bug historique jamais corrigé",
+            "Les template literals (`...`) supportent les expressions et le multi-ligne"
+          ],
+          "source": "MDN Web Docs — JavaScript Guide",
+          "exemple": "// Déstructuration avec valeurs par défaut\nconst { nom = 'Anonyme', role = 'user' } = { nom: 'Alice' };\nconsole.log(role); // 'user' (valeur par défaut)"
+        },
+        {
+          "titre": "Arrow Functions et Méthodes de Tableaux",
+          "contenu": "Les arrow functions simplifient la syntaxe et résolvent les problèmes de `this` :\n\n```javascript\n// Arrow functions\nconst carre = x => x ** 2;\nconst somme = (a, b) => a + b;\nconst creerUser = (nom, age) => ({ nom, age }); // Retourner un objet\n\n// Méthodes de tableaux fonctionnelles\nconst nombres = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10];\n\n// map — transformer chaque élément\nconst doubles = nombres.map(n => n * 2); // [2, 4, 6, ..., 20]\n\n// filter — filtrer\nconst pairs = nombres.filter(n => n % 2 === 0); // [2, 4, 6, 8, 10]\n\n// reduce — accumuler\nconst total = nombres.reduce((acc, n) => acc + n, 0); // 55\n\n// find / findIndex\nconst premier_pair = nombres.find(n => n % 2 === 0); // 2\n\n// Chaînage\nconst resultat = nombres\n  .filter(n => n > 3)\n  .map(n => n * 10)\n  .reduce((acc, n) => acc + n, 0); // 40+50+60+70+80+90+100 = 490\n\n// some / every\nconst tousPairs = nombres.every(n => n % 2 === 0); // false\nconst auMoinsUnPair = nombres.some(n => n % 2 === 0); // true\n```",
+          "points_cles": [
+            "Les arrow functions n'ont pas leur propre 'this' — elles capturent le this du scope parent",
+            "map/filter/reduce ne modifient pas le tableau original (immuabilité)",
+            "Le chaînage de méthodes est un pattern puissant et lisible",
+            "Préférer les méthodes fonctionnelles aux boucles for classiques"
+          ],
+          "source": "JavaScript.info — Array methods",
+          "exemple": "// Pipeline de transformation\nconst etudiants = [\n  { nom: 'Alice', note: 18 },\n  { nom: 'Bob', note: 12 },\n  { nom: 'Charlie', note: 15 }\n];\nconst classement = etudiants\n  .sort((a, b) => b.note - a.note)\n  .map((e, i) => `${i+1}. ${e.nom}: ${e.note}/20`);\nconsole.log(classement);"
+        }
+      ],
+      "exercice": {
+        "titre": "Gestionnaire de Todo List",
+        "difficulte": "Débutant",
+        "duree": "35 min",
+        "enonce": "Créez un module de gestion de tâches avec : addTodo(text), toggleTodo(id), removeTodo(id), filterTodos(status), getStats().",
+        "solution": "let todos = [];\nlet nextId = 1;\n\nconst addTodo = text => {\n  const todo = { id: nextId++, text, completed: false, createdAt: new Date() };\n  todos = [...todos, todo];\n  return todo;\n};\n\nconst toggleTodo = id => {\n  todos = todos.map(t => t.id === id ? { ...t, completed: !t.completed } : t);\n};\n\nconst removeTodo = id => {\n  todos = todos.filter(t => t.id !== id);\n};\n\nconst filterTodos = status => {\n  if (status === 'completed') return todos.filter(t => t.completed);\n  if (status === 'active') return todos.filter(t => !t.completed);\n  return [...todos];\n};\n\nconst getStats = () => ({\n  total: todos.length,\n  completed: todos.filter(t => t.completed).length,\n  active: todos.filter(t => !t.completed).length,\n  completionRate: todos.length ? Math.round(todos.filter(t => t.completed).length / todos.length * 100) + '%' : '0%'\n});",
+        "criteres": [
+          "✓ Immutabilité avec spread operator",
+          "✓ Méthodes fonctionnelles (map, filter)",
+          "✓ Statistiques correctes",
+          "✓ ID auto-incrémenté"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quelle est la différence entre let et const en JavaScript ?",
+          "options": [
+            "let est global, const est local",
+            "const ne peut pas être réassigné",
+            "let est plus rapide",
+            "Aucune différence"
+          ],
+          "reponse": "const ne peut pas être réassigné",
+          "explication": "const empêche la réassignation de la variable. Cependant, si la valeur est un objet ou tableau, ses propriétés/éléments restent modifiables."
+        },
+        {
+          "question": "Que retourne [1,2,3].map(x => x*2) ?",
+          "options": [
+            "6",
+            "[2,4,6]",
+            "[1,2,3,1,2,3]",
+            "undefined"
+          ],
+          "reponse": "[2,4,6]",
+          "explication": "map() crée un nouveau tableau en appliquant la fonction à chaque élément. 1*2=2, 2*2=4, 3*2=6."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Asynchrone : Promesses, Async/Await et Fetch",
+      "introduction": "JavaScript est fondamentalement asynchrone et non-bloquant, basé sur une boucle d'événements (event loop). Les Promesses et async/await ont révolutionné la gestion de l'asynchrone.",
+      "sections": [
+        {
+          "titre": "Promesses et Chaînage",
+          "contenu": "Les Promesses représentent une valeur qui sera disponible dans le futur :\n\n```javascript\n// Création d'une promesse\nconst fetchUser = id => new Promise((resolve, reject) => {\n  setTimeout(() => {\n    if (id > 0) resolve({ id, nom: 'Alice' });\n    else reject(new Error('ID invalide'));\n  }, 1000);\n});\n\n// Chaînage\nfetchUser(1)\n  .then(user => fetch(`/api/posts/${user.id}`))\n  .then(res => res.json())\n  .then(posts => console.log(posts))\n  .catch(err => console.error(err))\n  .finally(() => console.log('Terminé'));\n\n// Promise.all — exécution parallèle\nconst [users, posts, comments] = await Promise.all([\n  fetch('/api/users').then(r => r.json()),\n  fetch('/api/posts').then(r => r.json()),\n  fetch('/api/comments').then(r => r.json())\n]);\n\n// Promise.race — le premier résolu gagne\nconst result = await Promise.race([\n  fetch('/api/data'),\n  new Promise((_, reject) => setTimeout(() => reject('Timeout'), 5000))\n]);\n```",
+          "points_cles": [
+            "Les Promesses ont 3 états : pending, fulfilled, rejected",
+            "Promise.all() attend toutes les promesses, échoue si une échoue",
+            "Promise.allSettled() attend toutes sans échouer",
+            "Promise.race() retourne le résultat du premier résolu/rejeté"
+          ],
+          "source": "MDN — Promise",
+          "exemple": "// Retry pattern avec promesses\nconst fetchWithRetry = async (url, retries = 3) => {\n  for (let i = 0; i < retries; i++) {\n    try { return await fetch(url); }\n    catch (e) { if (i === retries - 1) throw e; }\n  }\n};"
+        },
+        {
+          "titre": "Async/Await et Fetch API",
+          "contenu": "Async/await est du sucre syntaxique sur les Promesses, rendant le code asynchrone lisible comme du synchrone :\n\n```javascript\n// Syntaxe async/await\nasync function getUser(id) {\n  try {\n    const response = await fetch(`https://api.example.com/users/${id}`);\n    if (!response.ok) throw new Error(`HTTP ${response.status}`);\n    const user = await response.json();\n    return user;\n  } catch (error) {\n    console.error('Erreur:', error.message);\n    throw error;\n  }\n}\n\n// POST avec fetch\nasync function createPost(title, body) {\n  const response = await fetch('https://api.example.com/posts', {\n    method: 'POST',\n    headers: { 'Content-Type': 'application/json' },\n    body: JSON.stringify({ title, body })\n  });\n  return response.json();\n}\n\n// Exécution parallèle avec async/await\nasync function loadDashboard() {\n  const [users, stats, notifications] = await Promise.all([\n    getUsers(),\n    getStats(),\n    getNotifications()\n  ]);\n  return { users, stats, notifications };\n}\n```",
+          "points_cles": [
+            "async transforme une fonction pour retourner une Promesse",
+            "await pause l'exécution jusqu'à résolution de la Promesse",
+            "Toujours utiliser try/catch avec await pour gérer les erreurs",
+            "Pour l'exécution parallèle, utiliser Promise.all() avec await"
+          ],
+          "source": "MDN — Async functions",
+          "exemple": "// Chargement séquentiel vs parallèle\n// Séquentiel (lent) :\nconst a = await fetchA(); // 2s\nconst b = await fetchB(); // 2s → Total: 4s\n\n// Parallèle (rapide) :\nconst [a, b] = await Promise.all([fetchA(), fetchB()]); // Total: 2s"
+        }
+      ],
+      "exercice": {
+        "titre": "Client API REST",
+        "difficulte": "Intermédiaire",
+        "duree": "40 min",
+        "enonce": "Créez un client API REST avec les fonctions : getAll(resource), getById(resource, id), create(resource, data), update(resource, id, data), remove(resource, id). Utilisez async/await et gérez les erreurs.",
+        "solution": "const BASE_URL = 'https://jsonplaceholder.typicode.com';\n\nclass ApiClient {\n  async request(endpoint, options = {}) {\n    const response = await fetch(`${BASE_URL}${endpoint}`, {\n      headers: { 'Content-Type': 'application/json' },\n      ...options\n    });\n    if (!response.ok) throw new Error(`HTTP ${response.status}`);\n    return response.json();\n  }\n\n  getAll = (resource) => this.request(`/${resource}`);\n  getById = (resource, id) => this.request(`/${resource}/${id}`);\n  create = (resource, data) => this.request(`/${resource}`, { method: 'POST', body: JSON.stringify(data) });\n  update = (resource, id, data) => this.request(`/${resource}/${id}`, { method: 'PUT', body: JSON.stringify(data) });\n  remove = (resource, id) => this.request(`/${resource}/${id}`, { method: 'DELETE' });\n}\n\nconst api = new ApiClient();\nconst posts = await api.getAll('posts');\nconst newPost = await api.create('posts', { title: 'Test', body: 'Content' });",
+        "criteres": [
+          "✓ Abstraction DRY de la logique fetch",
+          "✓ Gestion d'erreur HTTP centralisée",
+          "✓ Support CRUD complet",
+          "✓ Méthodes chaînables"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Que retourne une fonction async en JavaScript ?",
+          "options": [
+            "Un callback",
+            "Une Promesse",
+            "Un Observable",
+            "Un itérateur"
+          ],
+          "reponse": "Une Promesse",
+          "explication": "Toute fonction déclarée avec async retourne automatiquement une Promesse. La valeur retournée est wrappée dans Promise.resolve()."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titre": "DOM, Événements et Manipulation de Page",
+      "introduction": "Le DOM (Document Object Model) est l'interface JavaScript pour interagir avec le contenu HTML. Maîtriser le DOM est essentiel pour créer des interfaces web dynamiques et réactives.",
+      "sections": [
+        {
+          "titre": "Sélection et Manipulation du DOM",
+          "contenu": "```javascript\n// Sélection d'éléments\nconst titre = document.getElementById('titre');\nconst boutons = document.querySelectorAll('.btn');\nconst premier = document.querySelector('.card:first-child');\n\n// Modification du contenu\ntitre.textContent = 'Nouveau titre';\ntitre.innerHTML = '<strong>Titre en gras</strong>';\n\n// Classes CSS\ntitre.classList.add('actif');\ntitre.classList.remove('cache');\ntitre.classList.toggle('ouvert');\n\n// Attributs\ntitre.setAttribute('data-id', '42');\nconst id = titre.getAttribute('data-id');\n\n// Création et ajout d'éléments\nconst carte = document.createElement('div');\ncarte.className = 'card';\ncarte.innerHTML = `<h3>Titre</h3><p>Contenu</p>`;\ndocument.querySelector('.container').appendChild(carte);\n\n// Suppression\ntitre.remove();\n```",
+          "points_cles": [
+            "querySelector/All utilisent les sélecteurs CSS (puissant et flexible)",
+            "textContent est plus sûr qu'innerHTML (prévient XSS)",
+            "classList offre add, remove, toggle, contains pour les classes CSS",
+            "createElement + appendChild est plus performant qu'innerHTML pour les ajouts"
+          ],
+          "source": "MDN — Document Object Model",
+          "exemple": "// Création dynamique d'une liste\nconst fruits = ['Pomme', 'Banane', 'Cerise'];\nconst ul = document.createElement('ul');\nfruits.forEach(f => {\n  const li = document.createElement('li');\n  li.textContent = f;\n  ul.appendChild(li);\n});\ndocument.body.appendChild(ul);"
+        }
+      ],
+      "exercice": {
+        "titre": "Composant de Galerie Dynamique",
+        "difficulte": "Intermédiaire",
+        "duree": "45 min",
+        "enonce": "Créez une galerie d'images dynamique qui charge des images, affiche une grille, et permet le filtrage par catégorie avec animation CSS.",
+        "solution": "// Voir le code complet dans l'exercice",
+        "criteres": [
+          "✓ Génération dynamique du DOM",
+          "✓ Filtrage sans rechargement",
+          "✓ Animations CSS transitions",
+          "✓ Responsive design"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quelle méthode est la plus sûre pour insérer du texte dans le DOM ?",
+          "options": [
+            "innerHTML",
+            "textContent",
+            "outerHTML",
+            "document.write"
+          ],
+          "reponse": "textContent",
+          "explication": "textContent n'interprète pas le HTML donc il prévient les attaques XSS. innerHTML parse le HTML ce qui peut être dangereux avec du contenu utilisateur."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titre": "Modules ES6, Classes et Design Patterns",
+      "introduction": "Les modules ES6 et les classes modernes permettent d'écrire du JavaScript organisé, maintenable et scalable.",
+      "sections": [
+        {
+          "titre": "Modules import/export et Classes",
+          "contenu": "```javascript\n// math.js — exports nommés\nexport const PI = 3.14159;\nexport function carre(x) { return x * x; }\nexport default class Calculator {\n  add(a, b) { return a + b; }\n  subtract(a, b) { return a - b; }\n}\n\n// app.js — imports\nimport Calculator, { PI, carre } from './math.js';\nconst calc = new Calculator();\n\n// Classes ES6+ avec champs privés\nclass User {\n  #password; // Champ privé (ES2022)\n  \n  constructor(name, email, password) {\n    this.name = name;\n    this.email = email;\n    this.#password = password;\n  }\n  \n  static fromJSON(json) {\n    return new User(json.name, json.email, json.password);\n  }\n  \n  get info() {\n    return `${this.name} <${this.email}>`;\n  }\n  \n  checkPassword(input) {\n    return input === this.#password;\n  }\n}\n```",
+          "points_cles": [
+            "Chaque fichier est un module avec sa propre portée",
+            "export default pour l'export principal, export nommé pour les utilitaires",
+            "Les champs privés (#) sont un vrai encapsulage (pas une convention)",
+            "static définit des méthodes sur la classe, pas sur les instances"
+          ],
+          "source": "MDN — JavaScript Modules",
+          "exemple": "// Re-export pattern\n// index.js\nexport { default as User } from './User.js';\nexport { default as Post } from './Post.js';\nexport { API_URL } from './config.js';"
+        }
+      ],
+      "exercice": {
+        "titre": "Store CRUD avec Modules",
+        "difficulte": "Intermédiaire",
+        "duree": "50 min",
+        "enonce": "Créez un module de stockage (Store) avec : add, update, remove, find, findAll, save(localStorage), load.",
+        "solution": "// store.js\nexport default class Store {\n  #data = new Map();\n  #key;\n  \n  constructor(storageKey) {\n    this.#key = storageKey;\n    this.load();\n  }\n  \n  add(item) {\n    const id = Date.now().toString(36);\n    this.#data.set(id, { ...item, id });\n    this.save();\n    return id;\n  }\n  \n  update(id, updates) {\n    const item = this.#data.get(id);\n    if (!item) throw new Error('Not found');\n    this.#data.set(id, { ...item, ...updates });\n    this.save();\n  }\n  \n  remove(id) { this.#data.delete(id); this.save(); }\n  find(id) { return this.#data.get(id); }\n  findAll() { return [...this.#data.values()]; }\n  \n  save() { localStorage.setItem(this.#key, JSON.stringify(this.findAll())); }\n  load() {\n    const data = JSON.parse(localStorage.getItem(this.#key) || '[]');\n    data.forEach(item => this.#data.set(item.id, item));\n  }\n}",
+        "criteres": [
+          "✓ Encapsulation avec champs privés #",
+          "✓ Persistance localStorage",
+          "✓ Méthodes CRUD complètes",
+          "✓ Export ES6 module"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Comment déclarer un champ privé dans une classe JavaScript ES2022+ ?",
+          "options": [
+            "private nom",
+            "_nom",
+            "#nom",
+            "@private nom"
+          ],
+          "reponse": "#nom",
+          "explication": "Les champs privés en JavaScript utilisent le préfixe # (hash). Contrairement à _convention, c'est un vrai encapsulage : l'accès depuis l'extérieur de la classe lève une SyntaxError."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titre": "Outils Modernes : npm, Bundlers et Testing",
+      "introduction": "L'écosystème JavaScript moderne repose sur npm pour les dépendances, les bundlers (Vite, Webpack) pour l'optimisation et les frameworks de test (Jest, Vitest) pour la qualité.",
+      "sections": [
+        {
+          "titre": "npm et Gestion de Projets",
+          "contenu": "```bash\n# Initialiser un projet\nnpm init -y\n\n# Installer des dépendances\nnpm install express cors dotenv      # Production\nnpm install -D jest eslint prettier  # Développement\n\n# Scripts package.json\n{\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"vite build\",\n    \"test\": \"jest\",\n    \"lint\": \"eslint src/\"\n  }\n}\n\n# Exécution\nnpm run dev\nnpm test\nnpx eslint --fix src/\n```",
+          "points_cles": [
+            "npm install sans -D ajoute en dependencies (production)",
+            "npm install -D ajoute en devDependencies (développement seulement)",
+            "npx exécute des packages sans les installer globalement",
+            "package-lock.json garantit des installations reproductibles"
+          ],
+          "source": "npm Documentation",
+          "exemple": "// .eslintrc.json minimal\n{\n  \"env\": { \"browser\": true, \"es2022\": true },\n  \"extends\": \"eslint:recommended\",\n  \"parserOptions\": { \"sourceType\": \"module\" }\n}"
+        }
+      ],
+      "exercice": {
+        "titre": "Projet complet avec npm et Jest",
+        "difficulte": "Avancé",
+        "duree": "60 min",
+        "enonce": "Créez un module npm complet avec : structure de projet standard, configuration ESLint, tests unitaires Jest, scripts npm, et README.",
+        "solution": "// Voir structure de projet complète",
+        "criteres": [
+          "✓ Structure projet propre",
+          "✓ Tests unitaires passing",
+          "✓ Configuration ESLint",
+          "✓ README avec usage"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quelle est la différence entre dependencies et devDependencies dans package.json ?",
+          "options": [
+            "Aucune",
+            "dependencies pour prod, devDependencies pour dev",
+            "devDependencies est plus rapide",
+            "dependencies est optionnel"
+          ],
+          "reponse": "dependencies pour prod, devDependencies pour dev",
+          "explication": "dependencies sont installées en production (npm install --production). devDependencies ne sont installées qu'en développement (test, build, lint)."
+        }
+      ]
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Quelle est la différence entre == et === en JS ?",
+      "reponse": "== compare avec coercion de type (1 == '1' → true), === compare sans coercion (1 === '1' → false). Toujours préférer ===."
+    },
+    {
+      "question": "Qu'est-ce que le hoisting ?",
+      "reponse": "Le hoisting est le mécanisme par lequel les déclarations var et function sont déplacées en haut de leur scope avant l'exécution. let/const ne sont pas hoistés (temporal dead zone)."
+    },
+    {
+      "question": "Expliquez la closure en JavaScript",
+      "reponse": "Une closure est une fonction qui a accès aux variables de sa fonction englobante même après que celle-ci ait terminé son exécution. C'est le fondement des modules et des patterns de données privées."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "MDN Web Docs",
+      "url": "https://developer.mozilla.org/fr/docs/Web/JavaScript",
+      "type": "documentation"
+    },
+    {
+      "nom": "JavaScript.info",
+      "url": "https://javascript.info/",
+      "type": "tutoriels"
+    },
+    {
+      "nom": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/",
+      "type": "exercices"
+    },
+    {
+      "nom": "You Don't Know JS (YDKJS)",
+      "url": "https://github.com/getify/You-Dont-Know-JS",
+      "type": "livre"
+    }
+  ]
+}

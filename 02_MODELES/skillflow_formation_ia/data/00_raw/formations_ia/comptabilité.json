@@ -1,0 +1,131 @@
+{
+  "titre": "COMPTABILITÉ — Formation Professionnelle",
+  "description": "Formation complète en comptabilité. Développez vos compétences stratégiques et opérationnelles.",
+  "chapitres": [
+    {
+      "titre": "Fondamentaux",
+      "sections": [
+        [
+          "Introduction à comptabilité",
+          "comptabilité est un domaine stratégique qui nécessite une bonne compréhension des concepts clés.",
+          "# Définition et périmètre\n# Enjeux et objectifs\n# Acteurs et parties prenantes"
+        ],
+        [
+          "Concepts clés",
+          "Les notions fondamentales à maîtriser en comptabilité.",
+          "# Concept 1 : Définition\n# Concept 2 : Applications\n# Concept 3 : Bonnes pratiques"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Analyse de cas en comptabilité",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Analysez un cas concret et proposez des recommandations stratégiques.",
+          "solution": "Diagnostic → Analyse → Recommandations → Plan d'action"
+        }
+      ],
+      "erreurs": [
+        "Manque de données / informations",
+        "Approche trop théorique",
+        "Absence de plan d'action"
+      ],
+      "objectifs": [
+        "Comprendre les fondamentaux de comptabilité",
+        "Savoir analyser une situation"
+      ],
+      "concepts_cles": [
+        "stratégie",
+        "analyse",
+        "planification",
+        "performance"
+      ]
+    },
+    {
+      "titre": "Mise en pratique",
+      "sections": [
+        [
+          "Outils et méthodes",
+          "Les outils essentiels pour mettre en œuvre une stratégie en comptabilité.",
+          "# Outil 1 : Description\n# Outil 2 : Utilisation\n# Outil 3 : Analyse"
+        ],
+        [
+          "Évaluation et optimisation",
+          "Mesurer la performance et optimiser ses actions.",
+          "# KPIs et indicateurs\n# Tableaux de bord\n# Amélioration continue"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Élaboration d'un plan d'action",
+          "difficulte": "Avancé",
+          "duree": "2h",
+          "enonce": "Créez un plan d'action complet pour un projet en comptabilité.",
+          "solution": "Objectifs → Actions → Ressources → Calendrier → Indicateurs"
+        }
+      ],
+      "erreurs": [
+        "Objectifs trop flous",
+        "Ressources sous-estimées",
+        "Absence de suivi"
+      ],
+      "objectifs": [
+        "Savoir utiliser les outils",
+        "Maîtriser l'évaluation de la performance"
+      ],
+      "concepts_cles": [
+        "outils",
+        "indicateurs",
+        "performance",
+        "optimisation"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Quels sont les indicateurs clés en comptabilité ?",
+      "Les indicateurs varient selon le domaine, mais incluent généralement la performance, la qualité et l'efficacité."
+    ],
+    [
+      "Comment assurer le succès d'un projet en comptabilité ?",
+      "Par une bonne planification, des objectifs clairs et un suivi rigoureux."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Introduction et concepts clés de comptabilité",
+      []
+    ],
+    [
+      "Jour 2",
+      "Analyse et diagnostic",
+      []
+    ],
+    [
+      "Jour 3",
+      "Stratégie et planification",
+      []
+    ],
+    [
+      "Jour 4",
+      "Outils et méthodes",
+      []
+    ],
+    [
+      "Jour 5",
+      "Mise en œuvre",
+      []
+    ],
+    [
+      "Jour 6",
+      "Évaluation et optimisation",
+      []
+    ],
+    [
+      "Jour 7",
+      "Projet final et présentation",
+      []
+    ]
+  ]
+}

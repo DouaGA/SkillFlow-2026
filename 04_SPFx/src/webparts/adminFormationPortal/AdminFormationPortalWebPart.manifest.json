@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "1f47fae0-8afb-4bd0-9d60-2f576d0d5172",
+  "alias": "AdminFormationPortalWebPart",
+  "componentType": "WebPart",
+
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "f6708e7d-439a-4b55-a890-9befec1755e1",
+    "group": { "default": "SkillFlow" },
+    "title": { "default": "SkillFlow - Admin Training" },
+    "description": { "default": " admin-formation-portal description" },
+    "officeFabricIconFontName": "Page",
+    "properties": {
+      "description": " admin-formation-portal"
+    }
+  }]
+}

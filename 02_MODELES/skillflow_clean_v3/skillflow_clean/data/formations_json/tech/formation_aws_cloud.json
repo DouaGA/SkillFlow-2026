@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925698",
+    "cle": "aws_cloud",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Cloud Computing AWS — Architecture et Services",
+  "domaine": "tech",
+  "niveau": "intermédiaire à avancé",
+  "description": "Amazon Web Services (AWS) est le leader mondial du cloud computing avec plus de 200 services. Ce cours couvre les services fondamentaux : EC2 (compute), S3 (storage), RDS (databases), Lambda (serverless), IAM (sécurité) et les architectures cloud modernes.",
+  "urls_sources": [
+    "https://docs.aws.amazon.com/",
+    "https://aws.amazon.com/training/",
+    "https://www.aws.amazon.com/architecture/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Services Fondamentaux AWS",
+      "introduction": "EC2, S3, RDS et les bases de l'architecture cloud.",
+      "sections": [
+        {
+          "titre": "EC2, S3 et RDS",
+          "contenu": "**EC2 (Elastic Compute Cloud)** — Serveurs virtuels\n- Instances à la demande, réservées ou spot\n- Types : t3.micro (dev), m5.large (prod), c5 (compute), r5 (mémoire)\n- Auto Scaling Group pour adapter la capacité\n\n**S3 (Simple Storage Service)** — Stockage objet\n```python\nimport boto3\n\ns3 = boto3.client('s3')\n\n# Upload\ns3.upload_file('rapport.pdf', 'mon-bucket', 'rapports/2024/rapport.pdf')\n\n# Download\ns3.download_file('mon-bucket', 'rapports/2024/rapport.pdf', 'local.pdf')\n\n# Presigned URL (accès temporaire)\nurl = s3.generate_presigned_url(\n    'get_object',\n    Params={'Bucket': 'mon-bucket', 'Key': 'fichier.pdf'},\n    ExpiresIn=3600  # 1 heure\n)\n```\n\n**RDS (Relational Database Service)**\n- PostgreSQL, MySQL, MariaDB, Oracle, SQL Server\n- Backups automatiques, Multi-AZ pour la haute disponibilité\n- Read replicas pour la scalabilité en lecture",
+          "points_cles": [
+            "EC2 : choisir le type d'instance selon le workload (compute, mémoire, GPU)",
+            "S3 : stockage illimité, durable (99.999999999%), classes de coût",
+            "RDS : base managée avec backups auto et failover Multi-AZ",
+            "IAM : Identity and Access Management — principe du moindre privilège"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Services Fondamentaux AWS' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Services Fondamentaux AWS', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Services Fondamentaux AWS",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Services Fondamentaux AWS' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Services Fondamentaux AWS.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Serverless avec Lambda et API Gateway",
+      "introduction": "Exécuter du code sans gérer de serveurs.",
+      "sections": [
+        {
+          "titre": "AWS Lambda",
+          "contenu": "```python\n# Lambda function\nimport json\nimport boto3\n\ndef lambda_handler(event, context):\n    # event contient les données d'entrée\n    body = json.loads(event.get('body', '{}'))\n    nom = body.get('nom', 'World')\n    \n    return {\n        'statusCode': 200,\n        'headers': {'Content-Type': 'application/json'},\n        'body': json.dumps({\n            'message': f'Bonjour {nom}!',\n            'requestId': context.aws_request_id\n        })\n    }\n```\n\n**Cas d'usage Lambda :**\n- APIs REST via API Gateway\n- Traitement de fichiers S3 (resize images)\n- Réaction aux événements DynamoDB\n- Tâches planifiées (EventBridge)\n- Max 15 minutes d'exécution, 10 Go de RAM",
+          "points_cles": [
+            "Lambda facture uniquement le temps d'exécution (pay-per-use)",
+            "Cold start : la première invocation est plus lente (provisioning)",
+            "API Gateway transforme les requêtes HTTP en événements Lambda",
+            "SAM (Serverless Application Model) simplifie le déploiement"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Serverless avec Lambda et API Gateway' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Serverless avec Lambda et API Gateway', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Serverless avec Lambda et API Gateway",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Serverless avec Lambda et API Gateway' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Serverless avec Lambda et API Gateway.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Architecture Cloud et Well-Architected",
+      "introduction": "Les 6 piliers de l'AWS Well-Architected Framework.",
+      "sections": [
+        {
+          "titre": "Bonnes Pratiques Architecture",
+          "contenu": "**Les 6 piliers Well-Architected :**\n\n1. **Excellence opérationnelle** : IaC, monitoring, runbooks\n2. **Sécurité** : IAM, chiffrement, VPC, WAF\n3. **Fiabilité** : Multi-AZ, auto-scaling, backups\n4. **Performance** : cache (ElastiCache), CDN (CloudFront)\n5. **Optimisation des coûts** : Reserved Instances, Spot, rightsizing\n6. **Durabilité** : réduire l'empreinte carbone\n\n**Architecture type micro-services :**\n```\nCloudFront (CDN)\n  → API Gateway\n    → Lambda functions\n      → DynamoDB / RDS\n      → S3 (fichiers)\n  → S3 (frontend React)\n```",
+          "points_cles": [
+            "Multi-AZ assure la haute disponibilité en cas de panne d'un datacenter",
+            "CloudFront (CDN) réduit la latence en cachant le contenu au plus près des utilisateurs",
+            "ElastiCache (Redis/Memcached) accélère les requêtes fréquentes",
+            "Les tags AWS organisent et trackent les coûts par projet/équipe"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Architecture Cloud et Well-Architected' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Architecture Cloud et Well-Architected', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Architecture Cloud et Well-Architected",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Architecture Cloud et Well-Architected' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Architecture Cloud et Well-Architected.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Cloud Computing AWS",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Cloud Computing AWS."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://docs.aws.amazon.com/",
+      "type": "documentation"
+    }
+  ]
+}

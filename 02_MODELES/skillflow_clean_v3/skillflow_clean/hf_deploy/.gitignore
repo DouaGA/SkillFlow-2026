@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+data/uploads_to_sharepoint/*
+!data/uploads_to_sharepoint/.gitkeep
+models/vosk-model-small-fr-0.22/
+models/vosk-model-fr-0.22/

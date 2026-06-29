@@ -1,0 +1,204 @@
+@import '../_beeExpertTokens.scss';
+
+.premiumCard {
+  background: $bee-white;
+  border-radius: $bee-radius-lg;
+  overflow: hidden;
+  box-shadow: $bee-shadow-sm;
+  border: 1px solid $bee-border;
+  display: flex;
+  flex-direction: column;
+  @include transition-premium;
+  cursor: pointer;
+  position: relative;
+  height: 100%;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $bee-shadow-lg;
+    border-color: rgba($bee-gold, 0.4);
+
+    .iconBlob {
+      transform: scale(1.1) rotate(5deg);
+    }
+  }
+}
+
+.cardHero {
+  height: 160px;
+  background: var(--card-accent-bg, #EDF2FF);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  &::after {
+    content: '';
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    width: 150px;
+    height: 150px;
+    background: white;
+    opacity: 0.1;
+    border-radius: 50%;
+  }
+}
+
+.iconBlob {
+  width: 80px;
+  height: 80px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+  color: var(--card-accent-color, $bee-navy);
+  z-index: 2;
+  @include transition-premium;
+}
+
+.categoryBadge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  z-index: 1;
+}
+
+.formationCode {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 10px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.4);
+  font-family: inherit;
+  z-index: 1;
+}
+
+.ratingBadge {
+  position: absolute;
+  bottom: 0;
+  right: 16px;
+  background: $bee-white;
+  padding: 6px 12px;
+  border-radius: 12px 12px 0 0;
+  font-size: 13px;
+  font-weight: 800;
+  color: $bee-navy;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 -4px 10px rgba(0,0,0,0.05);
+  z-index: 1;
+}
+
+.cardBody {
+  padding: 24px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: 800;
+  color: $bee-navy;
+  margin: 0 0 12px 0;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.cardDesc {
+  font-size: 14px;
+  color: $bee-gray-500;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+  flex: 1;
+}
+
+.metaGrid {
+  display: flex;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid $bee-gray-100;
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: $bee-gray-400;
+
+  svg { color: $bee-gray-300; }
+  
+  .success { color: $bee-teal; }
+  .danger { color: $bee-danger; }
+}
+
+.cardFooter {
+  padding: 16px 24px;
+  background: $bee-white;
+  border-top: 1px solid $bee-gray-100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.priceTag {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.currency {
+  font-size: 12px;
+  font-weight: 700;
+  color: $bee-gray-400;
+  margin-top: 2px;
+}
+
+.amount {
+  font-size: 24px;
+  font-weight: 800;
+  color: $bee-navy;
+}
+
+.actionBtn {
+  background: $bee-gold;
+  color: white;
+  padding: 10px 24px;
+  border-radius: $bee-radius-full;
+  border: none;
+  font-weight: 700;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba($bee-gold, 0.2);
+  @include transition-premium;
+
+  &:hover {
+    transform: scale(1.05);
+    background: $bee-gold-dark;
+    box-shadow: 0 6px 14px rgba($bee-gold, 0.3);
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925655",
+    "cle": "cybersecurite",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Cybersécurité — Protection des Systèmes et Données",
+  "domaine": "tech",
+  "niveau": "intermédiaire à avancé",
+  "description": "La cybersécurité protège les systèmes informatiques, réseaux et données contre les attaques malveillantes. Avec la croissance des cybermenaces (ransomware, phishing, DDoS), la sécurité est devenue une priorité pour toute organisation. Ce cours couvre les fondamentaux : OWASP Top 10, cryptographie, sécurité réseau et bonnes pratiques.",
+  "urls_sources": [
+    "https://owasp.org/www-project-top-ten/",
+    "https://www.nist.gov/cyberframework",
+    "https://portswigger.net/web-security"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "OWASP Top 10 et Sécurité Web",
+      "introduction": "Les 10 risques de sécurité les plus critiques pour les applications web.",
+      "sections": [
+        {
+          "titre": "Injection SQL et XSS",
+          "contenu": "**Injection SQL** — la vulnérabilité la plus classique :\n```python\n# ❌ VULNÉRABLE — ne jamais faire ça\nquery = f\"SELECT * FROM users WHERE email = '{email}'\"\n# Si email = \"' OR '1'='1' --\", tous les users sont retournés !\n\n# ✅ SÉCURISÉ — requêtes paramétrées\ncursor.execute(\"SELECT * FROM users WHERE email = %s\", (email,))\n\n# ✅ Avec SQLAlchemy ORM\nuser = session.query(User).filter(User.email == email).first()\n```\n\n**Cross-Site Scripting (XSS)** :\n```html\n<!-- ❌ VULNÉRABLE -->\n<p>Bonjour {{ user_input }}</p>\n<!-- Si input = <script>document.cookie</script> → vol de cookies -->\n\n<!-- ✅ SÉCURISÉ — échapper le HTML -->\n<p>Bonjour {{ user_input | escape }}</p>\n```\n\n**Headers de sécurité** :\n```python\n# FastAPI middleware\nfrom starlette.middleware import Middleware\napp.add_middleware(\n    TrustedHostMiddleware,\n    allowed_hosts=[\"example.com\"]\n)\n# Headers essentiels\n# Content-Security-Policy, X-Frame-Options, X-Content-Type-Options\n```",
+          "points_cles": [
+            "Toujours utiliser des requêtes paramétrées (jamais de concaténation)",
+            "Échapper TOUT le contenu utilisateur affiché en HTML",
+            "Content-Security-Policy limite les sources de scripts exécutables",
+            "HTTPS est obligatoire — Let's Encrypt offre des certificats gratuits"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'OWASP Top 10 et Sécurité Web' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'OWASP Top 10 et Sécurité Web', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — OWASP Top 10 et Sécurité Web",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'OWASP Top 10 et Sécurité Web' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur OWASP Top 10 et Sécurité Web.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Cryptographie et Authentification",
+      "introduction": "Hachage de mots de passe, JWT, OAuth2 et HTTPS.",
+      "sections": [
+        {
+          "titre": "Authentification Sécurisée",
+          "contenu": "```python\n# Hachage de mot de passe avec bcrypt\nfrom passlib.context import CryptContext\n\npwd_context = CryptContext(schemes=['bcrypt'], deprecated='auto')\n\nhashed = pwd_context.hash('mon_mot_de_passe')  # $2b$12$...\nis_valid = pwd_context.verify('mon_mot_de_passe', hashed)  # True\n\n# JWT (JSON Web Token)\nimport jwt\nfrom datetime import datetime, timedelta\n\ndef create_token(user_id: int) -> str:\n    payload = {\n        'sub': user_id,\n        'exp': datetime.utcnow() + timedelta(hours=1),\n        'iat': datetime.utcnow()\n    }\n    return jwt.encode(payload, SECRET_KEY, algorithm='HS256')\n\ndef verify_token(token: str) -> dict:\n    try:\n        return jwt.decode(token, SECRET_KEY, algorithms=['HS256'])\n    except jwt.ExpiredSignatureError:\n        raise HTTPException(401, 'Token expiré')\n```",
+          "points_cles": [
+            "JAMAIS stocker les mots de passe en clair — toujours hasher avec bcrypt/argon2",
+            "JWT : stateless, expiration courte (1h), refresh tokens pour renouveler",
+            "HTTPS protège les données en transit (TLS 1.3 recommandé)",
+            "Principe du moindre privilège : accorder le minimum de droits nécessaire"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Cryptographie et Authentification' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Cryptographie et Authentification', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Cryptographie et Authentification",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Cryptographie et Authentification' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Cryptographie et Authentification.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Sécurité Réseau et Infrastructure",
+      "introduction": "Pare-feux, VPN, IDS/IPS et durcissement des serveurs.",
+      "sections": [
+        {
+          "titre": "Hardening et Monitoring",
+          "contenu": "```bash\n# Durcissement Linux\nsudo ufw enable\nsudo ufw allow 22/tcp    # SSH\nsudo ufw allow 443/tcp   # HTTPS\nsudo ufw deny 80/tcp     # Bloquer HTTP non chiffré\n\n# Fail2ban — bloquer les brute-force\nsudo apt install fail2ban\n# /etc/fail2ban/jail.local\n# [sshd]\n# maxretry = 3\n# bantime = 3600\n\n# Monitoring des logs\nsudo tail -f /var/log/auth.log | grep 'Failed password'\n```",
+          "points_cles": [
+            "Principe de défense en profondeur : plusieurs couches de sécurité",
+            "Pare-feu : bloquer tout par défaut, ouvrir seulement le nécessaire",
+            "Fail2ban bloque les IPs après X tentatives échouées",
+            "Mettre à jour régulièrement : patches de sécurité critiques"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Sécurité Réseau et Infrastructure' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Sécurité Réseau et Infrastructure', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Sécurité Réseau et Infrastructure",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Sécurité Réseau et Infrastructure' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Sécurité Réseau et Infrastructure.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Cybersécurité",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Cybersécurité."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://owasp.org/www-project-top-ten/",
+      "type": "documentation"
+    }
+  ]
+}

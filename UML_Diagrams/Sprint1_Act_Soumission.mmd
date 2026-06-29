@@ -1,0 +1,28 @@
+stateDiagram-v2
+    [*] --> Redaction
+    
+    state Redaction {
+        [*] --> SaisieMotif
+        SaisieMotif --> Soumission
+    }
+    
+    Redaction --> EnAttenteManager : Demande Soumise
+    
+    state EnAttenteManager {
+        [*] --> EvaluationManager
+    }
+    
+    EvaluationManager --> RejeteeManager : Manager Rejette
+    EvaluationManager --> EnAttenteRH : Manager Approuve
+    
+    RejeteeManager --> [*] : Processus Terminé (Échec)
+    
+    state EnAttenteRH {
+        [*] --> EvaluationBudget
+    }
+    
+    EvaluationBudget --> RejeteeRH : RH Rejette (budget insuffisant)
+    EvaluationBudget --> Approuvee : RH Valide
+    
+    RejeteeRH --> [*] : Processus Terminé (Échec)
+    Approuvee --> [*] : Inscription Validée (Succès)

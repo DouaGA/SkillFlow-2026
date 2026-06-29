@@ -1,0 +1,322 @@
+{
+  "titre": "FORMATION openalex_machine learning - Niveau Intermédiaire",
+  "description": "Ressource OpenAlex pour machine learning",
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Scikit-learn: Machine Learning in Python",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Fabián Pedregosa, Gaël Varoquaux - {'Scikit-learn': [0], 'is': [1, 35, 51], 'a': [2, 6, 30], 'Python': [3], 'module': [4], 'integrating': [5], 'wide': [7], 'range': [8], 'of': [9, 39], 'state-of-the-art': [10], 'machine': [11, 25], 'learning': [12, 26], 'algorithms': [13], 'for': [14], 'medium-scale': [15], 'supervised': [16], 'and': [17, 43, 50, 64, 70], 'unsupervised': [18], 'problems.': [19], 'This': [20], 'package': [21], 'focuses': [22], 'on': [23, 37], 'bringing': [24], 'to': [27], 'non-specialists': [28], 'using': [29], 'general-purpose': [31], 'high-level': [32], 'language.': [33], 'Emphasis': [34], 'put': [36], 'ease': [38], 'use,': [40], 'performance,': [41], 'documentation,': [42], 'API': [44], 'consistency.': [45], 'It': [46], 'has': [47], 'minimal': [48], 'dependencies': [49], 'distributed': [52], 'under': [53], 'the': [54], 'simplified': [55], 'BSD': [56], 'license,': [57], 'encouraging': [58], 'its': [59], 'use': [60], 'in': [61], 'both': [62], 'academic': [63], 'commercial': [65], 'settings.': [66], 'Source': [67], 'code,': [68], 'binaries,': [69], 'documentation': [71], 'can': [72], 'be': [73], 'downloaded': [74], 'from': [75], 'http://scikit-learn.org.': [76]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Scikit-learn: Machine Learning in Python",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Scikit-learn: Machine Learning in Python",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Scikit-learn: Machine Learning in Python.",
+          "solution": "Explication complète sur Scikit-learn: Machine Learning in Python."
+        },
+        {
+          "titre": "Exercice 2 - Scikit-learn: Machine Learning in Python",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Scikit-learn: Machine Learning in Python.",
+          "solution": "Solution détaillée pour Scikit-learn: Machine Learning in Python."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Scikit-learn: Machine Learning in Python",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "scikit-learn:_machine_learning_in_python"
+      ]
+    },
+    {
+      "titre": "Chapitre 2 - Genetic algorithms in search, optimization, and machine learning",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs:  - {'From': [0], 'the': [1, 14], 'Publisher:\\r\\nThis': [2], 'book': [3], 'brings': [4], 'together': [5], '-': [6, 13], 'in': [7, 35], 'an': [8], 'informal': [9], 'and': [10, 19, 27, 45, 63, 70], 'tutorial': [11], 'fashion': [12], 'computer': [15, 52, 68], 'techniques,': [16], 'mathematical': [17], 'tools,': [18], 'research': [20], 'results': [21], 'that': [22], 'will': [23], 'enable': [24], 'both': [25], 'students': [26], 'practitioners': [28], 'to': [29, 33], 'apply': [30], 'genetic': [31], 'algorithms': [32, 47], 'problems': [34], 'many': [36], 'fields.': [37], '\\r\\n\\r\\nMajor': [38], 'concepts': [39], 'are': [40, 48], 'illustrated': [41, 49], 'with': [42], 'running': [43], 'examples,': [44], 'major': [46], 'by': [50], 'Pascal': [51], 'programs.': [53], 'No': [54], 'prior': [55], 'knowledge': [56], 'of': [57, 67], 'GAs': [58], 'or': [59], 'genetics': [60], 'is': [61, 73], 'assumed,': [62], 'only': [64], 'a': [65], 'minimum': [66], 'programming': [69], 'mathematics': [71], 'background': [72], 'required.': [74]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Genetic algorithms in search, optimization, and machine learning",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Genetic algorithms in search, optimization, and machine learning",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Genetic algorithms in search, optimization, and machine learning.",
+          "solution": "Explication complète sur Genetic algorithms in search, optimization, and machine learning."
+        },
+        {
+          "titre": "Exercice 2 - Genetic algorithms in search, optimization, and machine learning",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Genetic algorithms in search, optimization, and machine learning.",
+          "solution": "Solution détaillée pour Genetic algorithms in search, optimization, and machine learning."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Genetic algorithms in search, optimization, and machine learning",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "genetic_algorithms_in_search,_optimization,_and_machine_learning"
+      ]
+    },
+    {
+      "titre": "Chapitre 3 - UCI Machine Learning Repository",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Arthur Asuncion - None",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : UCI Machine Learning Repository",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - UCI Machine Learning Repository",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur UCI Machine Learning Repository.",
+          "solution": "Explication complète sur UCI Machine Learning Repository."
+        },
+        {
+          "titre": "Exercice 2 - UCI Machine Learning Repository",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept UCI Machine Learning Repository.",
+          "solution": "Solution détaillée pour UCI Machine Learning Repository."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser UCI Machine Learning Repository",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "uci_machine_learning_repository"
+      ]
+    },
+    {
+      "titre": "Chapitre 4 - C4.5: Programs for Machine Learning",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: J. R. Quinlan - {'Classifier': [0], 'systems': [1], 'play': [2], 'a': [3, 38, 55], 'major': [4], 'role': [5], 'in': [6, 47], 'machine': [7], 'learning': [8], 'and': [9, 12, 18, 69, 75], 'knowledge-based': [10], 'systems,': [11], 'Ross': [13], \"Quinlan's\": [14], 'work': [15], 'on': [16], 'ID3': [17], 'C4.5': [19, 43, 85], 'is': [20, 37], 'widely': [21], 'acknowledged': [22], 'to': [23, 32, 41, 58, 93], 'have': [24], 'made': [25], 'some': [26], 'of': [27, 90], 'the': [28, 42, 50, 59, 63], 'most': [29], 'significant': [30], 'contributions': [31], 'their': [33], 'development.': [34], 'This': [35], 'book': [36], 'complete': [39], 'guide': [40, 57], 'system': [44], 'as': [45], 'implemented': [46], 'C': [48], 'for': [49, 81], 'UNIX': [51], 'environment.': [52], 'It': [53], 'contains': [54], 'comprehensive': [56], \"system's\": [60], 'use': [61], ',': [62], 'source': [64, 73], 'code': [65, 74], '(about': [66], '8,800': [67], 'lines),': [68], 'implementation': [70], 'notes.': [71], 'The': [72, 96], 'sample': [76], 'datasets': [77], 'are': [78], 'also': [79], 'available': [80], 'download': [82], '(see': [83], 'below).': [84], 'starts': [86], 'with': [87], 'large': [88], 'sets': [89], 'cases': [91], 'belonging': [92], 'known': [94], 'classes.': [95], 'cases,': [97]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : C4.5: Programs for Machine Learning",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - C4.5: Programs for Machine Learning",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur C4.5: Programs for Machine Learning.",
+          "solution": "Explication complète sur C4.5: Programs for Machine Learning."
+        },
+        {
+          "titre": "Exercice 2 - C4.5: Programs for Machine Learning",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept C4.5: Programs for Machine Learning.",
+          "solution": "Solution détaillée pour C4.5: Programs for Machine Learning."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser C4.5: Programs for Machine Learning",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "c4.5:_programs_for_machine_learning"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Question 1 ?",
+      "Réponse pour question 1."
+    ],
+    [
+      "Question 2 ?",
+      "Réponse pour question 2."
+    ],
+    [
+      "Question 3 ?",
+      "Réponse pour question 3."
+    ],
+    [
+      "Question 4 ?",
+      "Réponse pour question 4."
+    ],
+    [
+      "Question 5 ?",
+      "Réponse pour question 5."
+    ],
+    [
+      "Question 6 ?",
+      "Réponse pour question 6."
+    ],
+    [
+      "Question 7 ?",
+      "Réponse pour question 7."
+    ],
+    [
+      "Question 8 ?",
+      "Réponse pour question 8."
+    ],
+    [
+      "Question 9 ?",
+      "Réponse pour question 9."
+    ],
+    [
+      "Question 10 ?",
+      "Réponse pour question 10."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Module 1",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 2",
+      "Module 2",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 3",
+      "Module 3",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 4",
+      "Module 4",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 5",
+      "Module 5",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 6",
+      "Module 6",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 7",
+      "Module 7",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ]
+  ],
+  "meta": {
+    "source": "openalex",
+    "date_generation": "2026-03-25T10:52:06.676609Z"
+  }
+}

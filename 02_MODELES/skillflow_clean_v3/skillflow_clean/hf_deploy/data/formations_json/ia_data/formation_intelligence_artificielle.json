@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925707",
+    "cle": "intelligence_artificielle",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Intelligence Artificielle — Concepts et Applications",
+  "domaine": "ia_data",
+  "niveau": "débutant à avancé",
+  "description": "L'Intelligence Artificielle (IA) est un domaine de l'informatique qui vise à créer des systèmes capables d'effectuer des tâches nécessitant normalement l'intelligence humaine : reconnaissance d'images, compréhension du langage naturel, prise de décision et génération de contenu. De ChatGPT à la conduite autonome, l'IA transforme tous les secteurs.",
+  "urls_sources": [
+    "https://www.deeplearning.ai/",
+    "https://huggingface.co/",
+    "https://pytorch.org/tutorials/",
+    "https://openai.com/research/"
+  ],
+  "categories": [
+    "ia_data"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux de l'IA et Deep Learning",
+      "introduction": "Réseaux de neurones, backpropagation et architectures.",
+      "sections": [
+        {
+          "titre": "Réseaux de Neurones",
+          "contenu": "**Le neurone artificiel (Perceptron) :**\n\nUn neurone calcule la somme pondérée de ses entrées, ajoute un biais, puis applique une fonction d'activation :\n\n`sortie = activation(Σ(wi × xi) + b)`\n\n**Fonctions d'activation courantes :**\n- **ReLU** : max(0, x) — la plus utilisée dans les couches cachées\n- **Sigmoid** : 1/(1+e^-x) — pour la classification binaire\n- **Softmax** : normalise en probabilités — pour la classification multi-classe\n\n```python\nimport torch\nimport torch.nn as nn\n\n# Réseau de neurones simple avec PyTorch\nclass ClassifieurImages(nn.Module):\n    def __init__(self, input_size, hidden_size, num_classes):\n        super().__init__()\n        self.model = nn.Sequential(\n            nn.Linear(input_size, hidden_size),\n            nn.ReLU(),\n            nn.Dropout(0.3),\n            nn.Linear(hidden_size, hidden_size // 2),\n            nn.ReLU(),\n            nn.Linear(hidden_size // 2, num_classes)\n        )\n    \n    def forward(self, x):\n        return self.model(x)\n\n# Entraînement\nmodel = ClassifieurImages(784, 256, 10)  # MNIST\ncriterion = nn.CrossEntropyLoss()\noptimizer = torch.optim.Adam(model.parameters(), lr=0.001)\n\nfor epoch in range(10):\n    for images, labels in train_loader:\n        outputs = model(images)\n        loss = criterion(outputs, labels)\n        optimizer.zero_grad()\n        loss.backward()\n        optimizer.step()\n```",
+          "points_cles": [
+            "Un réseau de neurones est un approximateur universel de fonctions",
+            "La backpropagation calcule les gradients pour optimiser les poids",
+            "Dropout (0.2-0.5) prévient l'overfitting en désactivant des neurones aléatoirement",
+            "Adam est l'optimiseur le plus populaire (combine momentum et RMSprop)"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Fondamentaux de l'IA et Deep Learning' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Fondamentaux de l'IA et Deep Learning', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Fondamentaux de l'IA et Deep Learning",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Fondamentaux de l'IA et Deep Learning' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Fondamentaux de l'IA et Deep Learning.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "NLP et Transformers",
+      "introduction": "Traitement du langage naturel avec les modèles Transformers.",
+      "sections": [
+        {
+          "titre": "Transformers et Hugging Face",
+          "contenu": "```python\nfrom transformers import pipeline\n\n# Classification de texte\nclassifier = pipeline('sentiment-analysis')\nresult = classifier('Ce produit est excellent !')\n# [{'label': 'POSITIVE', 'score': 0.9998}]\n\n# Résumé automatique\nsummarizer = pipeline('summarization')\nresume = summarizer(long_text, max_length=150, min_length=50)\n\n# Question-Answering\nqa = pipeline('question-answering')\nresult = qa({\n    'question': 'Qui a créé Python ?',\n    'context': 'Python a été créé par Guido van Rossum en 1991.'\n})\n# {'answer': 'Guido van Rossum', 'score': 0.99}\n\n# Génération de texte avec un LLM\ngenerator = pipeline('text-generation', model='gpt2')\ntext = generator('L\\'intelligence artificielle', max_length=100)\n```\n\n**Architecture Transformer :**\n- **Self-Attention** : chaque mot 'regarde' tous les autres mots\n- **Encodeur** (BERT) : compréhension du texte\n- **Décodeur** (GPT) : génération de texte\n- **Encodeur-Décodeur** (T5) : traduction, résumé",
+          "points_cles": [
+            "Les Transformers ont remplacé les RNN/LSTM grâce à la parallélisation",
+            "BERT excelle en compréhension (classification, NER, QA)",
+            "GPT excelle en génération (chatbots, génération de code)",
+            "Hugging Face simplifie l'utilisation des modèles pré-entraînés"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'NLP et Transformers' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'NLP et Transformers', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — NLP et Transformers",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'NLP et Transformers' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur NLP et Transformers.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "IA Générative et LLMs",
+      "introduction": "GPT, Stable Diffusion, RAG et fine-tuning.",
+      "sections": [
+        {
+          "titre": "LLMs et RAG",
+          "contenu": "```python\n# RAG (Retrieval-Augmented Generation)\nfrom langchain.vectorstores import Chroma\nfrom langchain.embeddings import OpenAIEmbeddings\nfrom langchain.chat_models import ChatOpenAI\nfrom langchain.chains import RetrievalQA\n\n# 1. Créer la base vectorielle\nembeddings = OpenAIEmbeddings()\nvectordb = Chroma.from_documents(documents, embeddings)\n\n# 2. Créer le retriever\nretriever = vectordb.as_retriever(search_kwargs={'k': 5})\n\n# 3. Pipeline RAG\nllm = ChatOpenAI(model='gpt-4', temperature=0)\nqa_chain = RetrievalQA.from_chain_type(\n    llm=llm,\n    retriever=retriever,\n    chain_type='stuff'\n)\n\n# 4. Poser une question\nreponse = qa_chain.run('Comment fonctionne l\\'attention dans les Transformers ?')\n```\n\n**Fine-tuning avec LoRA :**\n```python\nfrom peft import LoraConfig, get_peft_model\n\nlora_config = LoraConfig(\n    r=16,           # Rang de la décomposition\n    lora_alpha=32,  # Facteur d'échelle\n    target_modules=['q_proj', 'v_proj'],\n    lora_dropout=0.1\n)\nmodel = get_peft_model(base_model, lora_config)\n```",
+          "points_cles": [
+            "RAG combine la recherche documentaire avec la génération LLM",
+            "Les embeddings transforment le texte en vecteurs pour la recherche sémantique",
+            "LoRA permet le fine-tuning avec seulement ~1% des paramètres modifiés",
+            "Temperature contrôle la créativité : 0 = déterministe, 1 = créatif"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'IA Générative et LLMs' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'IA Générative et LLMs', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — IA Générative et LLMs",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'IA Générative et LLMs' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur IA Générative et LLMs.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Intelligence Artificielle",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Intelligence Artificielle."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://www.deeplearning.ai/",
+      "type": "documentation"
+    }
+  ]
+}

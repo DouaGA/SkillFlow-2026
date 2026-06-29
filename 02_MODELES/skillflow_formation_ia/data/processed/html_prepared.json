@@ -1,0 +1,66 @@
+{
+    "meta": {
+        "version": "1.0",
+        "date": "2026-04-01T12:46:32.250020",
+        "sujet": "html",
+        "source_fichier": "html_raw.json"
+    },
+    "sujet": "html",
+    "titre": "HTML — Formation Complète",
+    "description": "Le HyperText Markup Language, généralement abrégé HTML ou, dans sa dernière version, HTML5, est le langage de balisage conçu pour écrire les pages web. Il s'agit d'un format ouvert très utilisé en informatique. Comme son nom l'indique, HTML permet d’écrire de l’hypertexte. Il permet aussi de structurer sémantiquement le texte, de créer des formulaires de saisie, d’inclure des ressources multimédias dont des images, des vidéos et des programmes informatiques. Il a été conçu pour créer des docu",
+    "chapitres": [
+        {
+            "titre": "Introduction et fondamentaux",
+            "contenu": "Le HyperText Markup Language, généralement abrégé HTML ou, dans sa dernière version, HTML5, est le langage de balisage conçu pour écrire les pages web. Il s'agit d'un format ouvert très utilisé en informatique. Comme son nom l'indique, HTML permet d’écrire de l’hypertexte. Il permet aussi de structurer sémantiquement le texte, de créer des formulaires de saisie, d’inclure des ressources multimédias dont des images, des vidéos et des programmes informatiques. Il a été conçu pour créer des documents interopérables avec des équipements informatiques variés ; l’accessibilité du web est ainsi accrue en supportant des équipements destinés aux handicapés. Cette page a Ã©tÃ© traduite Ã partir de l'anglais par la communautÃ©. Vous pouvez contribuer en rejoignant la communautÃ© francophone sur MDN Web Docs.",
+            "sections": [],
+            "concepts_cles": []
+        },
+        {
+            "titre": "Concepts clés et approfondissements",
+            "contenu": "## Tutoriels pour les dÃ©butantÂ·eÂ·s Nos modules de base pour apprendre le dÃ©veloppement web proposent des tutoriels modernes et Ã jour couvrant les fondamentaux de HTML. ## Guides Les guides HTML vous aident Ã construire avec HTML sur le Web, couvrant des sujets comme les formulaires, CORS, le prÃ©chargement de contenu et les images rÃ©actives.",
+            "concepts_cles": [
+                "aident",
+                "vous",
+                "modules",
+                "guides",
+                "base",
+                "pour",
+                "avec",
+                "veloppement",
+                "apprendre",
+                "construire"
+            ]
+        }
+    ],
+    "quiz": [
+        {
+            "question": "Qu'est-ce que html ?",
+            "reponse": ""
+        },
+        {
+            "question": "Quels sont les avantages de html ?",
+            "reponse": ""
+        },
+        {
+            "question": "Comment bien démarrer avec html ?",
+            "reponse": ""
+        }
+    ],
+    "ressources": [
+        {
+            "nom": "Hypertext Markup Language",
+            "type": "WIKIPEDIA_FR",
+            "disponible": true
+        },
+        {
+            "nom": "HTML : HyperText Markup Language",
+            "type": "MDN",
+            "disponible": true
+        }
+    ],
+    "statistiques": {
+        "nb_sources": 2,
+        "nb_chapitres": 2,
+        "nb_quiz": 3
+    }
+}

@@ -1,0 +1,9 @@
+CERTIFICAT DE FORMATION
+Nom: Jean Dupont
+
+Formation: Python pour Data Science
+Organisme: Alight Learning
+
+Date: 15/03/2025
+
+Note: 92%

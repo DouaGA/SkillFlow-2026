@@ -1,0 +1,62 @@
+{
+  "titre": "Visualisation de Données avec Power BI",
+  "description": "Apprenez à transformer des données brutes en tableaux de bord interactifs et percutants avec Microsoft Power BI.",
+  "objectifs": [
+    "Connecter Power BI à diverses sources de données",
+    "Nettoyer et transformer les données avec Power Query",
+    "Créer des modèles de données relationnels",
+    "Concevoir des rapports et des dashboards interactifs"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 25,
+  "domaine": "ia_data",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.microsoft.com/power-bi",
+      "titre": "Documentation Microsoft Power BI"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "L'écosystème Power BI",
+      "description": "Desktop, Service et Mobile.",
+      "sections": [
+        {
+          "titre": "Installation et Power BI Desktop",
+          "contenu": "Power BI Desktop est l'application principale pour créer vos rapports. C'est ici que vous effectuez la connexion aux données, la modélisation et la création visuelle."
+        },
+        {
+          "titre": "Le processus ETL avec Power Query",
+          "contenu": "Power Query est l'outil intégré pour Extraire, Transformer et Charger vos données. Vous pouvez supprimer des colonnes, filtrer des lignes, pivoter des tables et nettoyer vos données sans écrire de code complexe."
+        }
+      ]
+    },
+    {
+      "titre": "Modélisation et DAX",
+      "description": "Donner de l'intelligence aux données.",
+      "sections": [
+        {
+          "titre": "Modèle en étoile (Star Schema)",
+          "contenu": "Un bon modèle Power BI repose sur un schéma en étoile : une table de faits au centre (ex: Ventes) entourée de tables de dimensions (ex: Produits, Dates, Clients)."
+        },
+        {
+          "titre": "Introduction au langage DAX",
+          "contenu": "Le DAX (Data Analysis Expressions) est le langage de formule de Power BI. Il permet de créer des mesures calculées puissantes comme le cumul annuel (YTD) ou la variation d'une année sur l'autre."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel composant de Power BI est utilisé pour le nettoyage et la transformation des données ?",
+      "reponses": [
+        { "texte": "Power Query", "correct": true },
+        { "texte": "Power Maps", "correct": false },
+        { "texte": "DAX Editor", "correct": false },
+        { "texte": "Power Pivot", "correct": false }
+      ],
+      "explication": "Power Query est l'éditeur de requêtes dédié à la préparation des données."
+    }
+  ]
+}

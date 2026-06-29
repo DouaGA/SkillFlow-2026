@@ -1,0 +1,47 @@
+<mxfile host="Electron" modified="2024-01-01" agent="Mozilla/5.0" version="21.0.0" type="device">
+  <diagram id="UC_Workflow_2" name="UC Proposition Catalogue">
+    <mxGraphModel dx="1000" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <mxCell id="sys" value="Système SkillFlow : Gestion du Catalogue de Formations" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="50" width="550" height="400" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="mgr" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="40" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="rh" value="RH" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="750" y="250" width="40" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Manager -->
+        <mxCell id="uc_proposer" value="Proposer Formation au Catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;" vertex="1" parent="sys">
+          <mxGeometry x="50" y="80" width="160" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_comp" value="Définir Compétences Requises" style="ellipse;whiteSpace=wrap;html=1;dashed=1;fillColor=#ffe6cc;" vertex="1" parent="sys">
+          <mxGeometry x="300" y="85" width="170" height="40" as="geometry" />
+        </mxCell>
+        
+        <!-- RH -->
+        <mxCell id="uc_valider_cat" value="Valider/Publier la Proposition" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;" vertex="1" parent="sys">
+          <mxGeometry x="300" y="180" width="170" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_refuser_cat" value="Refuser/Archiver la Proposition" style="ellipse;whiteSpace=wrap;html=1;dashed=1;fillColor=#d5e8d4;" vertex="1" parent="sys">
+          <mxGeometry x="300" y="270" width="170" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Lignes Acteurs -->
+        <mxCell id="e_mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="mgr" target="uc_proposer"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="rh" target="uc_valider_cat"><mxGeometry relative="1" as="geometry" /></mxCell>
+        <mxCell id="e_rh2" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="rh" target="uc_refuser_cat"><mxGeometry relative="1" as="geometry" /></mxCell>
+        
+        <!-- Includes -->
+        <mxCell id="inc1" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;" edge="1" parent="sys" source="uc_proposer" target="uc_comp">
+          <mxGeometry relative="1" as="geometry" /><mxCell value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="edgeLabel;html=1;align=center;" vertex="1" connectable="0" parent="inc1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

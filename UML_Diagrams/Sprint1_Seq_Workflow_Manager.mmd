@@ -1,0 +1,40 @@
+sequenceDiagram
+    autonumber
+    actor EMP as Employé (Acteur)
+    participant PF as Vue (Portail React)
+    participant PNP as Contrôleur (Service PnPjs)
+    participant SP as Modèle (SharePoint DB)
+    actor MGR as Manager (Acteur)
+
+    Note over EMP, SP: 1. Soumission de la demande
+    EMP->>PF: Sélectionne une formation et clique "Soumettre"
+    PF->>PNP: addDemande(DeployéID, FormationID, Motif)
+    PNP->>SP: POST /Demandes_Formation
+    Note right of SP: Statut Initial: En attente Manager
+    SP-->>PNP: 201 Created (Item_ID)
+    PNP-->>PF: Succès (Demande Créée)
+    PF-->>EMP: Afficher la vue "Demande envoyée"
+
+    Note over MGR, SP: 2. Examen de la demande par le Manager
+    MGR->>PF: Clique sur "Requêtes de mon équipe"
+    PF->>PNP: getDemandesParManager(MGR_ID)
+    PNP->>SP: GET /Items?$filter=Statut eq 'En attente Manager'
+    SP-->>PNP: JSON Array Data
+    PNP-->>PF: Données formatées
+    PF-->>MGR: Actualiser la vue avec la liste
+    
+    alt information valide (approbation)
+        MGR->>PF: Clique sur "Approuver"
+        PF->>PNP: updateStatut(Demande_ID, 'En attente RH')
+        PNP->>SP: PATCH /Demandes_Formation
+        SP-->>PNP: 204 No Content
+        PNP-->>PF: Succès Mise à jour
+        PF-->>MGR: Alerte "Demande approuvée"
+    else information invalide (rejet optionnel)
+        MGR->>PF: Clique sur "Refuser"
+        PF->>PNP: updateStatut(Demande_ID, 'Rejetée')
+        PNP->>SP: PATCH /Demandes_Formation
+        SP-->>PNP: 204 No Content
+        PNP-->>PF: Echec/Rejet enregistré
+        PF-->>MGR: Alerte "Demande refusée"
+    end

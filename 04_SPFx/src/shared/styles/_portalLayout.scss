@@ -1,0 +1,95 @@
+// Shared Portal Layout Styles
+// Use with: @import 'path/to/portalLayout';
+
+@import 'designTokens';
+
+.portal {
+  font-family: $sf-font-family;
+  padding: $sf-space-8;
+  min-height: 100vh;
+  background: linear-gradient(135deg, $sf-gray-50 0%, $sf-gray-100 100%);
+}
+
+.header {
+  padding: $sf-space-8;
+  border-radius: $sf-radius-xl;
+  margin-bottom: $sf-space-8;
+  position: relative;
+  overflow: hidden;
+  color: $sf-white;
+  background: linear-gradient(135deg, $sf-navy-dark 0%, $sf-navy-mid 100%);
+  box-shadow: $sf-shadow-lg;
+
+  &::after {
+    content: '';
+    position: absolute;
+    top: -30%;
+    right: -20%;
+    width: 50%;
+    height: 150%;
+    background: radial-gradient(circle, rgba($sf-orange, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+  }
+}
+
+.headerTitle {
+  margin: 0;
+  font-size: $sf-font-size-3xl;
+  font-weight: $sf-font-weight-extrabold;
+  position: relative;
+  z-index: 1;
+  letter-spacing: -0.02em;
+}
+
+.headerSubtitle {
+  margin: $sf-space-3 0 0 0;
+  opacity: 0.9;
+  font-size: $sf-font-size-base;
+  position: relative;
+  z-index: 1;
+}
+
+.navigation {
+  display: flex;
+  gap: $sf-space-2;
+  margin-bottom: $sf-space-8;
+  flex-wrap: wrap;
+  background: $sf-white;
+  padding: $sf-space-2;
+  border-radius: $sf-radius-xl;
+  box-shadow: $sf-shadow;
+}
+
+.tabButton {
+  padding: $sf-space-4 $sf-space-6;
+  border: none;
+  background: transparent;
+  color: $sf-text-muted;
+  cursor: pointer;
+  font-size: $sf-font-size-sm;
+  font-weight: $sf-font-weight-medium;
+  border-radius: $sf-radius-lg;
+  transition: all $sf-transition-base;
+  position: relative;
+
+  &:hover {
+    background: $sf-gray-100;
+    color: $sf-slate;
+  }
+
+  &.active {
+    font-weight: $sf-font-weight-semibold;
+    color: $sf-white;
+    background: linear-gradient(135deg, $sf-orange 0%, $sf-orange-hover 100%);
+    box-shadow: 0 4px 12px rgba($sf-orange, 0.3);
+  }
+}
+
+.content {
+  min-height: 400px;
+  background: $sf-white;
+  border-radius: $sf-radius-xl;
+  padding: $sf-space-8;
+  box-shadow: $sf-shadow;
+  border: 1px solid $sf-gray-200;
+}

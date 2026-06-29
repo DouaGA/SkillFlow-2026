@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19" version="20.0">
+    <diagram id="seq_demande" name="Sequence - Demande Formation">
+        <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                
+                <!-- Titre -->
+                <mxCell id="titre" value="Sequence - Workflow Demande de Formation" style="text;html=1;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="1">
+                    <mxGeometry x="200" y="15" width="800" height="25" as="geometry" />
+                </mxCell>
+                
+                <!-- Participants -->
+                <mxCell id="emp" value="Employee" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="60" width="30" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="empPortal" value="Portal\nEmployé" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#0066cc;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="60" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="pa" value="Power\nAutomate" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffcccc;strokeColor=#cc0000;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="400" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="mgrPortal" value="Portal\nManager" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4d9b8;strokeColor=#8b6f47;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="720" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="rh" value="Portal\nRH" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6d5e6;strokeColor=#cc66cc;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="1040" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <!-- Timeline lines -->
+                <mxCell id="line1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#999999;" edge="1" parent="1" source="empPortal" target="empPortal">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="line2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#999999;" edge="1" parent="1" source="pa" target="pa">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="line3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor=#999999;" edge="1" parent="1" source="mgrPortal" target="mgrPortal">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="line4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor:#999999;" edge="1" parent="1" source="rh" target="rh">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Interactions -->
+                <!-- Employee create request -->
+                <mxCell id="m1" value="1: Créer Demande" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="100" y="220" width="80" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a1" edge="1" parent="1" source="emp" target="empPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Portal sends to PA -->
+                <mxCell id="m2" value="2: Envoyer Données" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="220" y="280" width="80" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a2" edge="1" parent="1" source="empPortal" target="pa" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- PA notifies Manager -->
+                <mxCell id="m3" value="3: Notifier Manager" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="540" y="340" width="100" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a3" edge="1" parent="1" source="pa" target="mgrPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Manager approves -->
+                <mxCell id="m4" value="4: Approuver/Refuser" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="640" y="400" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a4" edge="1" parent="1" source="mgrPortal" target="mgrPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;curved=1;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="800" y="430" as="targetPoint" />
+                    </mxGeometry>
+                </mxCell>
+                
+                <!-- PA notifies RH -->
+                <mxCell id="m5" value="5: Envoyer à RH" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="860" y="460" width="80" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a5" edge="1" parent="1" source="mgrPortal" target="rh" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- RH final approval -->
+                <mxCell id="m6" value="6: Approuver Final" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="1040" y="520" width="80" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a6" edge="1" parent="1" source="rh" target="rh" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;curved=1;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1120" y="550" as="targetPoint" />
+                    </mxGeometry>
+                </mxCell>
+                
+                <!-- Notification back to Employee -->
+                <mxCell id="m7" value="7: Confirmation" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="480" y="580" width="80" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a7" edge="1" parent="1" source="rh" target="empPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=open;dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Display result -->
+                <mxCell id="m8" value="8: Afficher Résultat" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="100" y="640" width="80" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a8" edge="1" parent="1" source="empPortal" target="emp" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=open;dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Legend -->
+                <mxCell id="leg" value="Workflow: Demande → Manager → RH → Confirmation Employee" style="text;html=1;fontSize=10;italic=1;" vertex="1" parent="1">
+                    <mxGeometry x="200" y="720" width="800" height="20" as="geometry" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

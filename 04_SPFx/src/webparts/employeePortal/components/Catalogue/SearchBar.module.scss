@@ -1,0 +1,26 @@
+@import '../../../../shared/styles/designTokens';
+
+.container {
+  margin-bottom: $sf-space-6;
+  width: 100%;
+}
+
+.input {
+  width: 100%;
+  padding: $sf-space-3 $sf-space-4;
+  font-size: $sf-font-size-base;
+  border: 1px solid $sf-border;
+  border-radius: $sf-radius-md;
+  outline: none;
+  transition: border-color $sf-transition-fast;
+  box-sizing: border-box;
+  background: $sf-white;
+
+  &:focus {
+    border-color: $sf-brand;
+  }
+
+  &::placeholder {
+    color: $sf-text-muted;
+  }
+}

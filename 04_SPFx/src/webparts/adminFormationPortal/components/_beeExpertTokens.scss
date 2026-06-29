@@ -1,0 +1,148 @@
+// BeeExpert Design System Tokens
+// Derived from the professional template
+
+// --- Core Colors ---
+$bee-navy: #0A192F;
+$bee-navy-light: #1B2A47;
+$bee-navy-dark: #050C19;
+
+$bee-gold: #F5A623;
+$bee-gold-light: #FF7D29;
+$bee-gold-dark: #B34D0A;
+
+$bee-white:       var(--bee-white, #FFFFFF);
+$bee-bg:          var(--bee-bg, #F4F7FE);
+$bee-bg-secondary:var(--bee-bg-secondary, #EEF2FB);
+
+$bee-border:      var(--bee-border, #E0E5F2);
+$bee-border-light:var(--bee-border-light, #F1F5F9);
+$bee-border-dark: var(--bee-border-dark, #CDD3E8);
+
+$bee-ink:         var(--bee-ink, #1B2559);
+$bee-ink-primary: var(--bee-ink-primary, #1B2559);
+$bee-ink-secondary:var(--bee-ink-secondary, #2D3869);
+$bee-ink-muted:   var(--bee-ink-muted, #707EAE);
+$bee-ink-placeholder:var(--bee-ink-placeholder, #A3AED0);
+
+$bee-ok: #05CD99;
+$bee-ok-bg: #E6FAF5;
+$bee-ok-text: #02956E;
+
+$bee-warn: #FFB547;
+$bee-warn-bg: #FFF8EC;
+$bee-warn-text: #8A5A00;
+
+$bee-err: #EE5D50;
+$bee-err-bg: #FEE9E7;
+$bee-err-text: #C0392B;
+
+$bee-info: #4318FF;
+$bee-info-bg: #EEE9FF;
+$bee-info-text: #2F09E0;
+
+// --- Spacing & Radius ---
+$bee-radius: 10px;
+$bee-radius-md: 12px;
+$bee-radius-lg: 14px;
+$bee-radius-xl: 18px;
+$bee-radius-full: 30px;
+
+// Aliases for compatibility
+$bee-space-1: 4px;
+$bee-space-2: 8px;
+$bee-space-3: 12px;
+$bee-space-4: 16px;
+$bee-space-5: 20px;
+$bee-space-6: 24px;
+$bee-space-8: 32px;
+$bee-space-10: 40px;
+
+$sf-space-1: $bee-space-1;
+$sf-space-2: $bee-space-2;
+$sf-space-3: $bee-space-3;
+$sf-space-4: $bee-space-4;
+$sf-space-5: $bee-space-5;
+$sf-space-6: $bee-space-6;
+$sf-space-8: $bee-space-8;
+$sf-space-10: $bee-space-10;
+
+$sf-radius-2xl: 20px;
+$sf-transition-base: 200ms ease;
+
+// --- Shadows ---
+$bee-shadow-sm: 0 1px 4px rgba(27, 37, 89, 0.07), 0 1px 2px rgba(27, 37, 89, 0.04);
+$bee-shadow-md: 0 4px 20px rgba(27, 37, 89, 0.10), 0 2px 6px rgba(27, 37, 89, 0.05);
+$bee-shadow-lg: 0 14px 40px rgba(27, 37, 89, 0.14), 0 4px 12px rgba(27, 37, 89, 0.07);
+
+$sf-shadow-md: $bee-shadow-md;
+
+// --- Colors extra ---
+$bee-gray-100: #F1F5F9;
+$bee-gray-200: #E2E8F0;
+$bee-gray-300: #CBD5E1;
+$bee-gray-400: #94A3B8;
+$bee-gray-500: #64748B;
+$bee-gray-600: #475569;
+$bee-gray-700: #334155;
+$bee-gray-800: #1E293B;
+
+$sf-gray-100: $bee-gray-100;
+$sf-gray-200: $bee-gray-200;
+$sf-orange: $bee-gold;
+$sf-orange-hover: $bee-gold-dark;
+$sf-slate: $bee-navy;
+
+$sf-font-weight-semibold: 600;
+$sf-radius-full: 9999px;
+$sf-font-size-xs: 11px;
+$sf-text-muted: $bee-ink-muted;
+
+$sf-navy: $bee-navy;
+$sf-brand: $bee-gold;
+$sf-gray-500: $bee-gray-500;
+$sf-gray-600: $bee-gray-600;
+$sf-danger: $bee-err;
+$sf-indigo: $bee-info;
+$sf-indigo-light: $bee-info-bg;
+
+$sf-gradient-primary: linear-gradient(135deg, $bee-gold 0%, $bee-gold-dark 100%);
+$sf-gradient-vibrant: linear-gradient(135deg, $bee-info 0%, #704AFF 100%);
+
+$sf-shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+
+$font-family-base: 'Poppins', sans-serif;
+$shadow-lg: $bee-shadow-lg;
+
+// --- Font Size & Weight aliases ---
+$bee-font-size-xs: 11px;
+$bee-font-size-sm: 13px;
+$bee-font-size-base: 14px;
+$bee-font-size-lg: 16px;
+$bee-font-size-xl: 18px;
+$bee-font-size-2xl: 20px;
+$bee-font-size-3xl: 24px;
+$bee-font-size-4xl: 32px;
+
+$bee-font-weight-normal: 400;
+$bee-font-weight-medium: 500;
+$bee-font-weight-semibold: 600;
+$bee-font-weight-bold: 700;
+$bee-font-weight-extrabold: 800;
+
+$bee-text: $bee-ink;
+
+// --- Typography ---
+$bee-font: 'Poppins', sans-serif;
+$sf-font-family: 'Poppins', sans-serif;
+
+// --- Mixins ---
+@mixin glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(224, 229, 242, 0.6);
+  box-shadow: $bee-shadow-sm;
+}
+
+@mixin transition-premium {
+  transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}

@@ -1,0 +1,48 @@
+sequenceDiagram
+    autonumber
+    actor M as Manager
+    actor RH as Responsable RH
+    participant I as IHM SPFx
+    participant S as ApprobationService
+    participant SP as SharePoint
+    participant PA as Power Automate
+
+    %% Proposition
+    M->>+I: Renseigner intitulé, objectifs, coût
+    I->>+S: Soumettre proposition de formation
+    S->>+SP: Créer fiche temporaire (Actif = Non)
+    SP-->>-S: Confirmation
+    S-->>-I: Succès
+    I-->>-M: Afficher succès
+    SP->>+PA: Déclencher alerte mail Outlook
+    PA->>-RH: Notification nouveau cours à valider
+
+    %% Approbation / Refus
+    RH->>I: Accéder aux propositions en attente
+    activate I
+    I->>+S: Demander les propositions à examiner
+    S->>+SP: Récupérer tâches de validation
+    SP-->>-S: Tâches récupérées
+    S-->>-I: Données envoyées
+    I-->>RH: Afficher les propositions à l'écran
+    deactivate I
+
+    alt La RH approuve le cours
+        RH->>I: Cliquer sur "Approuver et Publier"
+        activate I
+        I->>+S: Confirmer ajout au catalogue
+        S->>+SP: Publier officiellement (Actif = Oui)
+        SP-->>-S: Confirmation
+        S-->>-I: Affichage dans le catalogue général
+        I-->>M: Alerte mail Outlook (cours publié)
+        deactivate I
+    else La RH refuse le cours
+        RH->>I: Cliquer sur "Refuser" + motif
+        activate I
+        I->>+S: Refuser la proposition
+        S->>+SP: Enregistrer motif et statut Refusé
+        SP-->>-S: Confirmation
+        S-->>-I: Confirmation de refus
+        I-->>M: Alerte mail Outlook (cours décliné + motif)
+        deactivate I
+    end

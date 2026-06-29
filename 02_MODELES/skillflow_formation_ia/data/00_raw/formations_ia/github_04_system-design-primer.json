@@ -1,0 +1,25 @@
+{
+  "titre": "system-design-primer",
+  "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+  "domaine": "informatique",
+  "sous_domaine": "system-design-primer",
+  "format": "technique",
+  "niveau": "intermédiaire",
+  "source": "github",
+  "url_source": "https://github.com/donnemartin/system-design-primer",
+  "date_collecte": "2026-03-25T15:52:16.888934",
+  "chapitres": [],
+  "quiz": [],
+  "ressources": {
+    "liens": [
+      "https://github.com/donnemartin/system-design-primer"
+    ],
+    "tutoriels_video": []
+  },
+  "plan_jours": [],
+  "stats": {
+    "stars": 340167,
+    "forks": 55023,
+    "contributors": "https://api.github.com/repos/donnemartin/system-design-primer/contributors"
+  }
+}

@@ -1,0 +1,433 @@
+{
+  "titre": "MLOps — Machine Learning en Production",
+  "description": "Apprenez à déployer, monitorer et maintenir des modèles de ML en production avec les outils MLOps modernes.",
+  "objectifs": [
+    "Comprendre les défis du ML en production",
+    "Mettre en place des pipelines ML reproductibles",
+    "Déployer des modèles avec FastAPI et Docker",
+    "Monitorer les modèles en production"
+  ],
+  "niveau": "Avancé",
+  "duree_estimee_heures": 38,
+  "domaine": "ia_data",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.io",
+      "titre": "Documentation officielle - MLOps — Machine Learning en Production"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/results",
+      "titre": "Tutoriels video - MLOps — Machine Learning en Production"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/search",
+      "titre": "Articles techniques - MLOps — Machine Learning en Production"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com/s",
+      "titre": "Livres de reference - MLOps — Machine Learning en Production"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/search",
+      "titre": "Projets exemples - MLOps — Machine Learning en Production"
+    },
+    {
+      "type": "cours-en-ligne",
+      "url": "https://coursera.org",
+      "titre": "Cours interactif - MLOps — Machine Learning en Production"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Introduction au MLOps",
+      "description": "Introduction aux concepts fondamentaux de Introduction au MLOps",
+      "sections": [
+        {
+          "titre": "ML lifecycle et problèmes de production",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Versioning des données avec DVC",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Expérimentation avec MLflow",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Packaging et containerisation",
+      "description": "Introduction aux concepts fondamentaux de Packaging et containerisation",
+      "sections": [
+        {
+          "titre": "Docker pour modèles ML",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "APIs avec FastAPI",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Tests de modèles",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Orchestration de pipelines",
+      "description": "Introduction aux concepts fondamentaux de Orchestration de pipelines",
+      "sections": [
+        {
+          "titre": "Apache Airflow",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Kubeflow pipelines",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Automatisation du réentraînement",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Déploiement de modèles",
+      "description": "Introduction aux concepts fondamentaux de Déploiement de modèles",
+      "sections": [
+        {
+          "titre": "Serving avec TorchServe",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "A/B testing de modèles",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Edge deployment",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    },
+    {
+      "titre": "Monitoring et observabilité",
+      "description": "Introduction aux concepts fondamentaux de Monitoring et observabilité",
+      "sections": [
+        {
+          "titre": "Détection de data drift",
+          "contenu": "• ._cropped-image-link_style_carouselContainer__3N7M1{-webkit-overflow-scrolling:touch;background-color:transparent;overflow-x:scroll;overflow-y:hidden!important}._cropped-image-link_style_carouselContainer__3N7M1::-webkit-scrollbar{background:transparent;background-color:transparent;display:none;width:0}._cropped-image-link_style_carouselContainer__3N7M1 li.a-carousel-card:not(:first-child){margin-left:8px!important}\n._cropped-image-link_style_wd-backdrop-data__1znxG{height:100%}\n._cropped-image-link_style_atc-btn-container__1v0j4{float:right}._cropped-image-link_style_faceout-position__yMHUR{position:relative;z-index:2}\n.\n\n• Box Office Mojo Find Movie Box Office Data • Consumer Health Data Privacy Disclosure ## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Evidently AI",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        },
+        {
+          "titre": "Alertes et retraining automatique",
+          "contenu": "## New home arrivals under $50 ## Top categories in Kitchen appliances ## Easy updates for elevated spaces ## New international customers purchased ## Best Sellers in Sports & Outdoors ## Most-loved travel essentials ## Popular products in Wireless internationally",
+          "ressources": [],
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    },
+    {
+      "question": "Quelle est une caracteristique importante de MLOps — Machine Learning en Production ? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Reponse A - Correcte",
+          "correct": true
+        },
+        {
+          "texte": "Reponse B - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse C - Incorrecte",
+          "correct": false
+        },
+        {
+          "texte": "Reponse D - Incorrecte",
+          "correct": false
+        }
+      ],
+      "explication": "La reponse correcte est A car elle represente le concept cle de MLOps — Machine Learning en Production traite dans cette question."
+    }
+  ]
+}

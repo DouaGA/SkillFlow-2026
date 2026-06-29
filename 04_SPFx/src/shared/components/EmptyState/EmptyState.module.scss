@@ -1,0 +1,50 @@
+$color-primary: #E8610A;
+$color-gray-400: #9CA3AF;
+$color-gray-500: #6B7280;
+$color-gray-700: #374151;
+$color-white: #FFFFFF;
+
+.emptyState {
+  text-align: center;
+  padding: 60px 20px;
+  color: $color-gray-500;
+}
+
+.icon {
+  font-size: 64px;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: $color-gray-700;
+  margin: 0 0 8px;
+}
+
+.description {
+  font-size: 14px;
+  color: $color-gray-500;
+  margin: 0 0 24px;
+  max-width: 400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.actionBtn {
+  padding: 12px 24px;
+  background: $color-primary;
+  color: $color-white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: darken($color-primary, 10%);
+    transform: scale(1.05);
+  }
+}

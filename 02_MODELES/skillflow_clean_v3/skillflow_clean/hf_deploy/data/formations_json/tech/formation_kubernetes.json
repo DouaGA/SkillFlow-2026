@@ -1,0 +1,62 @@
+{
+  "titre": "Kubernetes — Orchestration de Conteneurs à l Échelle",
+  "description": "Maîtrisez le déploiement, le scaling et la gestion des applications conteneurisées avec Kubernetes (K8s).",
+  "objectifs": [
+    "Comprendre l architecture Master/Worker",
+    "Maîtriser les Pods, Deployments et Services",
+    "Gérer le stockage persistant et la configuration",
+    "Mettre en œuvre l autoscaling et le monitoring"
+  ],
+  "niveau": "Avancé",
+  "duree_estimee_heures": 40,
+  "domaine": "tech",
+  "ressources": [
+    {"type": "livre", "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker%2C%20Kubernetes%2C%20etc.)/Kubernetes%20in%20Action.pdf", "titre": "Kubernetes in Action (Premium)"},
+    {"type": "documentation", "url": "https://kubernetes.io/docs/", "titre": "Documentation K8s"}
+  ],
+  "chapitres": [
+    {
+      "titre": "Architecture et Concepts Fondamentaux",
+      "description": "Les bases du cluster K8s",
+      "sections": [
+        {
+          "titre": "Le Control Plane et les Nodes",
+          "contenu": "Kubernetes orchestre des conteneurs sur un cluster de machines. Le **Control Plane** (Master) gère l'état du cluster via `etcd`, `api-server`, `scheduler` et `controller-manager`. Les **Nodes** (Workers) exécutent les applications via le `kubelet` et `kube-proxy`.\n\nL'unité de base est le **POD**, qui encapsule un ou plusieurs conteneurs partageant le même réseau et stockage.",
+          "ressources": []
+        },
+        {
+          "titre": "Deployments et Services",
+          "contenu": "Un **Deployment** assure que le nombre désiré de réplicas d'un Pod est toujours en cours d'exécution. Il gère les mises à jour (Rolling Updates) et les rollbacks.\n\nUn **Service** fournit une adresse IP stable et un nom DNS pour accéder aux Pods, qui sont par nature éphémères. Les types incluent `ClusterIP`, `NodePort` et `LoadBalancer`.",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Gestion de l État et Configuration",
+      "description": "Volumes, ConfigMaps et Secrets",
+      "sections": [
+        {
+          "titre": "Stockage Persistant",
+          "contenu": "Pour les bases de données, on utilise des **PersistentVolumes (PV)** et des **PersistentVolumeClaims (PVC)**. Cela permet de détacher le cycle de vie du stockage de celui du Pod.",
+          "ressources": []
+        },
+        {
+          "titre": "ConfigMaps et Secrets",
+          "contenu": "Les **ConfigMaps** stockent la configuration non sensible. Les **Secrets** stockent les mots de passe et clés API (encodés en Base64). Ils sont injectés dans les conteneurs comme variables d'environnement ou fichiers.",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel composant stocke l'état complet du cluster ?",
+      "reponses": [
+        {"texte": "etcd", "correct": true},
+        {"texte": "kube-apiserver", "correct": false},
+        {"texte": "kubelet", "correct": false}
+      ],
+      "explication": "etcd est la base de données clé-valeur distribuée de Kubernetes."
+    }
+  ]
+}

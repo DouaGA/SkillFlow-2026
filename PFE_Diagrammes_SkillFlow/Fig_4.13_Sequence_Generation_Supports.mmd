@@ -1,0 +1,36 @@
+sequenceDiagram
+    autonumber
+    actor F as Formateur
+    participant I as IHM SPFx
+    participant S as Service Sentinel (IA & Sécurité)
+    participant M as Moteur IA (Local Llama)
+    participant G as Générateur PPTX
+    participant SP as SharePoint
+
+    F->>I: Saisir le thème de la formation
+    activate I
+    I->>S: Demander génération du support (sujet, rôle)
+    activate S
+
+    alt Limite de requêtes dépassée
+        S-->>I: Erreur 429 (Trop de requêtes)
+        I-->>F: Afficher "Veuillez patienter 10 secondes"
+    else Tentative d'injection détectée
+        S-->>I: Erreur de sécurité (Requête non valide)
+        I-->>F: Afficher "Saisie invalide ou non autorisée"
+    else Requête valide et sécurisée (Cas nominal)
+        S->>+M: Transmettre demande de génération
+        Note over M: Générer plan pédagogique en JSON
+        Note over M: Développer contenu rédigé par IA
+        Note over M: Générer quiz (5 questions QCM)
+        M-->>-S: Retourner le pack de formation en JSON
+        S->>+G: Demander assemblage du fichier de présentation
+        G-->>-S: Fichier généré (.pptx ou .pdf)
+        S->>+SP: Archiver et enregistrer le document
+        SP-->>-S: URL de stockage sécurisé
+        S-->>I: Retourner URL du document
+        I-->>F: Afficher aperçu et bouton de téléchargement
+    end
+    
+    deactivate S
+    deactivate I

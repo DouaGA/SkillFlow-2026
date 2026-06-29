@@ -1,0 +1,476 @@
+@import '../_beeExpertTokens.scss';
+
+.talents {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.headerSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.pageTitle {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1B2559;
+  margin: 0;
+}
+
+.viewSelector {
+  display: flex;
+  background: #F4F7FE;
+  padding: 4px;
+  border-radius: 12px;
+  gap: 4px;
+
+  button {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: transparent;
+    color: #A3AED0;
+
+    &.active {
+      background: white;
+      color: #4318FF;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+  }
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.kpiCard {
+  background: white;
+  border-radius: $bee-radius-lg;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: $bee-shadow-sm;
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.iconBox {
+  width: 52px;
+  height: 52px;
+  border-radius: $bee-radius-lg;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.kpiContent {
+  .kpiValue {
+    font-size: 22px;
+    font-weight: 800;
+    color: #1B2559;
+    line-height: 1.2;
+  }
+
+  .kpiLabel {
+    font-size: 13px;
+    color: #A3AED0;
+    font-weight: 500;
+    margin-top: 2px;
+  }
+}
+
+.tableCard {
+  background: white;
+  border-radius: $bee-radius-xl;
+  padding: 30px;
+  box-shadow: $bee-shadow-sm;
+}
+
+.tableHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+
+  h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1B2559;
+  }
+}
+
+.searchContainer {
+  background: #F4F7FE;
+  border-radius: $bee-radius-full;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #A3AED0;
+  width: 320px;
+
+  input {
+    background: none;
+    border: none;
+    width: 100%;
+    font-size: 14px;
+    outline: none;
+    color: #1B2559;
+    font-weight: 500;
+  }
+}
+
+.modernTable {
+  width: 100%;
+  border-collapse: collapse;
+
+  tr {
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: #F8FAFF;
+    }
+  }
+
+  th {
+    text-align: left;
+    padding: 16px 12px;
+    font-size: 11px;
+    font-weight: 700;
+    color: $bee-ink-placeholder;
+    text-transform: uppercase;
+    border-bottom: 2px solid #F4F7FE;
+    letter-spacing: 0.5px;
+  }
+
+  td {
+    padding: 20px 12px;
+    font-size: 14px;
+    color: $bee-ink-primary;
+    font-weight: 600;
+    border-bottom: 1px solid #F4F7FE;
+  }
+}
+
+.userCell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 700;
+  color: $bee-ink-primary;
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  background: #F4F7FE;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $bee-info;
+  font-size: 13px;
+  font-weight: 800;
+  border: 2px solid white;
+  box-shadow: $bee-shadow-sm;
+}
+
+.deptCell {
+  color: $bee-ink-secondary;
+  font-weight: 600;
+}
+
+.mutedCell {
+  color: $bee-ink-muted;
+  font-weight: 500;
+}
+
+.successBadge {
+  padding: 6px 14px;
+  background: $bee-ok-bg;
+  color: $bee-ok;
+  border-radius: $bee-radius-full;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  &::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background: $bee-ok;
+    border-radius: 50%;
+  }
+}
+
+.actionIcon {
+  background: none;
+  border: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: $bee-ink-placeholder;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background: #F4F7FE;
+    color: $bee-info;
+    transform: translateY(-2px);
+  }
+}
+
+.loadingState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 0;
+  gap: 20px;
+
+  .spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #1B2559;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+
+  p {
+    color: #6B7280;
+    font-weight: 500;
+    font-family: 'Poppins';
+  }
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.tableResponsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+// ─── EmployeDetails Modal Responsive ───
+.detailOverlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(8px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  padding: 12px;
+}
+
+.detailModal {
+  background: white;
+  border-radius: 20px;
+  max-width: 580px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+  display: flex;
+  flex-direction: column;
+}
+
+.detailBanner {
+  background: linear-gradient(135deg, #1e1b4b 0%, #172554 100%);
+  height: 70px;
+  position: relative;
+  border-radius: 20px 20px 0 0;
+  flex-shrink: 0;
+}
+
+.detailCloseBtn {
+  position: absolute;
+  top: 14px; right: 14px;
+  background: rgba(255,255,255,0.2);
+  border: none;
+  border-radius: 50%;
+  width: 30px; height: 30px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  transition: background 0.2s;
+  &:hover { background: rgba(255,255,255,0.35); }
+}
+
+.detailBody {
+  padding: 0 24px 24px 24px;
+  margin-top: -36px;
+}
+
+.detailProfile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.detailAvatar {
+  width: 72px; height: 72px;
+  border-radius: 18px;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  
+  > div {
+    width: 100%;
+    height: 100%;
+    border-radius: 15px;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    font-weight: 800;
+    color: #1e1b4b;
+  }
+}
+
+.detailGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.detailInfoCard {
+  background: #f9fafb;
+  border-radius: 14px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 14px;
+
+  h4 {
+    margin: 0 0 10px 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #111827;
+  }
+}
+
+.detailMetrics {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+.detailMetricCard {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  .metricIcon {
+    background: #f9fafb;
+    padding: 8px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .metricLabel {
+    font-size: 11px;
+    color: #6b7280;
+  }
+
+  .metricValue {
+    font-size: 14px;
+    font-weight: 800;
+    color: #111827;
+  }
+}
+
+.detailActions {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.detailPrimaryBtn {
+  width: 100%;
+  padding: 10px;
+  background: #1e1b4b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: background 0.2s;
+  &:hover { background: #312e81; }
+}
+
+.detailSecondaryBtn {
+  width: 100%;
+  padding: 10px;
+  background: white;
+  color: #4b5563;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  transition: all 0.2s;
+  &:hover { background: #f9fafb; border-color: #d1d5db; }
+}

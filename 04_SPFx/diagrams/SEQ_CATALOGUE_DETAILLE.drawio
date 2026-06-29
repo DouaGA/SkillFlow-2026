@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19" version="20.0">
+    <diagram id="seq_catalogue" name="Sequence - Gestion Catalogue">
+        <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                
+                <!-- Titre -->
+                <mxCell id="titre" value="Sequence - Gestion et Consultation Catalogue Formation" style="text;html=1;fontSize=14;fontStyle=1;align=center;" vertex="1" parent="1">
+                    <mxGeometry x="200" y="15" width="800" height="25" as="geometry" />
+                </mxCell>
+                
+                <!-- Participants -->
+                <mxCell id="emp" value="Employee" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="50" y="60" width="30" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="empPortal" value="Portal\nEmployé" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#0066cc;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="30" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="rh" value="RH" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="350" y="60" width="30" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="rhPortal" value="Portal\nRH" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6d5e6;strokeColor=#cc66cc;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="sp" value="SharePoint\nCatalogue" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ccffff;strokeColor=#0099cc;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="630" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="search" value="Search/Filter\nEngine" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffff99;strokeColor:#ffaa00;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="930" y="140" width="70" height="50" as="geometry" />
+                </mxCell>
+                
+                <!-- Timeline lines -->
+                <mxCell id="line1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor:#999999;" edge="1" parent="1" source="empPortal" target="empPortal">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="line2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor:#999999;" edge="1" parent="1" source="rhPortal" target="rhPortal">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="line3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor:#999999;" edge="1" parent="1" source="sp" target="sp">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="line4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor:#999999;" edge="1" parent="1" source="search" target="search">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Interactions -->
+                <mxCell id="m1" value="1: Rechercher Formation" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="50" y="220" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a1" edge="1" parent="1" source="emp" target="empPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Portal to Search -->
+                <mxCell id="m2" value="2: Critères Recherche" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="450" y="280" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a2" edge="1" parent="1" source="empPortal" target="search" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Search queries SP -->
+                <mxCell id="m3" value="3: Chercher Formations" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="750" y="340" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a3" edge="1" parent="1" source="search" target="sp" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- SP returns results -->
+                <mxCell id="m4" value="4: Formations Trouvées" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="750" y="400" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a4" edge="1" parent="1" source="sp" target="search" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=open;dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Display results -->
+                <mxCell id="m5" value="5: Afficher Résultats" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="450" y="460" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a5" edge="1" parent="1" source="search" target="empPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=open;dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- RH manages catalog -->
+                <mxCell id="m6" value="6: Ajouter Proposition" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="520" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a6" edge="1" parent="1" source="rh" target="rhPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Portal to SP -->
+                <mxCell id="m7" value="7: Enregistrer Formation" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="450" y="580" width="90" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a7" edge="1" parent="1" source="rhPortal" target="sp" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=block;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Confirmation -->
+                <mxCell id="m8" value="8: Confirmation Enregistrement" style="text;html=1;fontSize=11;" vertex="1" parent="1">
+                    <mxGeometry x="450" y="640" width="110" height="20" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="a8" edge="1" parent="1" source="sp" target="rhPortal" style="edgeStyle=orthogonalEdgeStyle;html=1;fontSize=11;endArrow=open;dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Legend -->
+                <mxCell id="leg" value="Processus: Employee Recherche → Search Engine → SharePoint → Affichage | RH Gère Catalogue" style="text;html=1;fontSize=10;italic=1;" vertex="1" parent="1">
+                    <mxGeometry x="150" y="720" width="900" height="20" as="geometry" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

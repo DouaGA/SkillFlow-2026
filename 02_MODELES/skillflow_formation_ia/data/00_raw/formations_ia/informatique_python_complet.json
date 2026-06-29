@@ -1,0 +1,280 @@
+{
+  "titre": "Python - Maîtriser le langage de programmation",
+  "description": "Python est un langage de programmation interprété, multi-paradigme et multiplateformes. Cette formation couvre les bases jusqu'aux concepts avancés, avec des exercices pratiques et des projets réels.",
+  "domaine": "informatique",
+  "sous_domaine": "python",
+  "format": "technique",
+  "date_generation": "2026-03-25T11:30:00",
+  
+  "sources": {
+    "kaggle": {
+      "dataset_id": "dataml999/python-course",
+      "url": "https://www.kaggle.com/datasets/dataml999/python-course",
+      "description": "Cours complet Python avec exercices, projets et QCM interactif"
+    },
+    "wikipedia": {
+      "url": "https://fr.wikipedia.org/wiki/Python_(langage)",
+      "extrait": "Python est un langage de programmation interprété, multi-paradigme et multiplateformes, créé en 1991 par Guido van Rossum. Il favorise la lisibilité du code et dispose d'une syntaxe simple."
+    },
+    "livres": [
+      {"titre": "Python Crash Course", "auteur": "Eric Matthes", "url": "https://nostarch.com/pythoncrashcourse2e", "description": "Guide complet pour débutants"},
+      {"titre": "Fluent Python", "auteur": "Luciano Ramalho", "url": "https://www.oreilly.com/library/view/fluent-python", "description": "Concepts avancés et design patterns"},
+      {"titre": "Effective Python", "auteur": "Brett Slatkin", "url": "https://effectivepython.com/", "description": "90 bonnes pratiques essentielles"}
+    ],
+    "documentation_officielle": [
+      {"titre": "Documentation Python FR", "url": "https://docs.python.org/fr/3/", "description": "Référence officielle complète"},
+      {"titre": "PEP 8 - Style Guide", "url": "https://peps.python.org/pep-0008/", "description": "Guide de style officiel"},
+      {"titre": "Real Python", "url": "https://realpython.com/", "description": "Tutoriels de qualité professionnelle"},
+      {"titre": "Python.org", "url": "https://www.python.org/", "description": "Site officiel de la Fondation Python"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Graven - Python Gratuit", "url": "https://www.youtube.com/@Gravenilvectuto", "description": "Cours progressif très complet"},
+      {"titre": "Docstring - Python", "url": "https://www.youtube.com/@Docstring", "description": "Tutoriels avancés et libellés"},
+      {"titre": "OpenClassrooms - Python", "url": "https://www.youtube.com/@OpenClassrooms", "description": "Formations structurées avec certificats"},
+      {"titre": "Tech with Tim", "url": "https://www.youtube.com/@TechWithTim", "description": "Projets pratiques et astuces"}
+    ],
+    "communautes": [
+      {"titre": "r/Python (Reddit)", "url": "https://www.reddit.com/r/Python/", "description": "Communauté active de 900k+ membres"},
+      {"titre": "Stack Overflow Python", "url": "https://stackoverflow.com/questions/tagged/python", "description": "Forum d'entraide technique"},
+      {"titre": "Python Discord", "url": "https://discord.com/invite/python", "description": "Chat en temps réel avec mentors"},
+      {"titre": "Python Software Foundation", "url": "https://www.python.org/psf/", "description": "Organisation officielle"}
+    ],
+    "outils": [
+      {"titre": "PyCharm (IDE)", "url": "https://www.jetbrains.com/pycharm/", "description": "IDE professionnel avec version gratuite"},
+      {"titre": "Visual Studio Code", "url": "https://code.visualstudio.com/", "description": "Éditeur léger et extensible"},
+      {"titre": "Jupyter Notebook", "url": "https://jupyter.org/", "description": "Cahier interactif pour l'exploration"},
+      {"titre": "Anaconda", "url": "https://www.anaconda.com/", "description": "Distribution Python avec packages inclus"}
+    ]
+  },
+  
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Installation et Configuration",
+      "sections": [
+        ["Histoire et Philosophie de Python", "Python a été créé en 1991 par Guido van Rossum. Son nom vient du groupe comique Monty Python. La philosophie de Python prône la lisibilité et l'élégance du code (PEP 20 - The Zen of Python).", "import this"],
+        ["Installation sur Windows/Mac/Linux", "Téléchargez Python depuis python.org. Sur Windows, cochez 'Add Python to PATH'. Vérifiez l'installation avec: python --version et pip --version", ""],
+        ["Configuration de l'environnement", "Créez un environnement virtuel avec: python -m venv mon_env. Activez-le: source mon_env/bin/activate (Linux/Mac) ou mon_env\\Scripts\\activate (Windows)", ""],
+        ["Outils essentiels", "Installez pip (gestionnaire de packages), setuptools, et wheel. Utilisez pip install pour ajouter des bibliothèques.", "pip install requests"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Installation et Premier Script",
+          "difficulte": "Débutant",
+          "duree": "20 min",
+          "enonce": "1. Installez Python 3.10+\n2. Vérifiez l'installation\n3. Créez votre premier script qui affiche 'Bonjour Python'",
+          "solution": "# script.py\nprint('Bonjour Python')\n\n# Exécution\n# python script.py"
+        }
+      ],
+      "erreurs": [
+        "Oublier de cocher 'Add to PATH' lors de l'installation Windows",
+        "Confondre python et python3 selon les versions installées",
+        "Ne pas utiliser d'environnement virtuel et polluer l'environnement global"
+      ],
+      "objectifs": [
+        "Installer Python correctement sur son système",
+        "Comprendre les virtualenv et leur importance",
+        "Savoir gérer les dépendances avec pip"
+      ],
+      "concepts_cles": ["Interpréteur", "PEP", "Virtualenv", "Pip", "Packages", "Site-packages"]
+    },
+    {
+      "titre": "Chapitre 2 - Concepts Fondamentaux",
+      "sections": [
+        ["Variables et Types de Données", "Python utilise le typage dynamique. Les types principaux: int (entiers), float (décimaux), str (chaînes), bool (booléens), list, dict, tuple, set.", "name = 'Alice'\nage = 30\ntype(name)  # <class 'str'>"],
+        ["Opérateurs et Expressions", "Opérateurs arithmétiques (+, -, *, /, //, %, **), de comparaison (==, !=, <, >, <=, >=), logiques (and, or, not).", "result = 10 + 5 * 2\nlogique = True and False"],
+        ["Structures de Contrôle", "Utilisez if/elif/else pour les conditions, for pour les boucles déterministes, while pour les boucles indéterminées.", "if age >= 18:\n    print('Adulte')\nelse:\n    print('Mineur')"],
+        ["Fonctions", "Définissez des fonctions avec def pour réutiliser le code. Utilisez les paramètres et return pour récupérer les valeurs.", "def saluer(nom):\n    return f'Bonjour {nom}!'"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 2 - Variables et Contrôle",
+          "difficulte": "Débutant",
+          "duree": "30 min",
+          "enonce": "1. Déclarez 3 variables (name, age, email)\n2. Vérifiez leurs types\n3. Créez une fonction qui renvoie un message personnalisé si age >= 18",
+          "solution": "name = 'Bob'\nage = 25\nemail = 'bob@example.com'\n\ndef check_adult(age):\n    if age >= 18:\n        return f'{name} est un adulte'\n    else:\n        return f'{name} est un mineur'\n\nprint(check_adult(age))"
+        }
+      ],
+      "erreurs": [
+        "Utiliser = (assignation) au lieu de == (comparaison)",
+        "Oublier les : après if, for, def, etc.",
+        "Indentation incorrecte (Python utilise l'indentation pour les blocs)"
+      ],
+      "objectifs": [
+        "Maîtriser les variables et les types de données",
+        "Comprendre les structures de contrôle",
+        "Savoir créer et utiliser des fonctions"
+      ],
+      "concepts_cles": ["Variables", "Types dynamiques", "Indentation", "Fonctions", "Paramètres", "Return"]
+    },
+    {
+      "titre": "Chapitre 3 - Structures de Données",
+      "sections": [
+        ["Listes", "Collections ordonnées modifiables. Créez avec []. Accédez aux éléments par index (0 pour le premier). Utilisez append(), remove(), sort().", "fruits = ['pomme', 'banane', 'orange']\nfruits.append('raisin')\nprint(fruits[0])  # pomme"],
+        ["Dictionnaires", "Collections de paires clé-valeur non ordonnées. Créez avec {}. Accédez avec dict[clé].", "personne = {'nom': 'Alice', 'age': 30}\nprint(personne['nom'])  # Alice"],
+        ["Tuples", "Collections ordonnées immuables. Créez avec (). Utiles pour la performance et comme clé de dict.", "coordonnees = (10, 20)"],
+        ["Ensembles (Set)", "Collections non ordonnées sans doublons. Parfaits pour supprimer les doublons et les opérations ensemblistes.", "nombres = {1, 2, 3, 3, 4}\nprint(nombre)  # {1, 2, 3, 4}"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 3 - Manipulation de Structures de Données",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "1. Créez une liste de 5 noms\n2. Créez un dict stockant nom -> age\n3. Parcourez le dict et affichez 'Nom: Age'\n4. Supprimez les doublons d'une liste avec set",
+          "solution": "noms = ['Alice', 'Bob', 'Carol', 'Dave', 'Eve']\npersonne = {'Alice': 30, 'Bob': 25, 'Carol': 35}\n\nfor nom, age in personne.items():\n    print(f'{nom}: {age}')\n\ndoublons = [1, 2, 2, 3, 3, 3]\nunique = list(set(doublons))\nprint(unique)"
+        }
+      ],
+      "erreurs": [
+        "Confondre list.remove() (supprime par valeur) et list.pop() (supprime par index)",
+        "Essayer de modifier un tuple (immuable)",
+        "Oublier que dict[clé] lève une erreur KeyError si clé n'existe pas (utiliser .get())"
+      ],
+      "objectifs": [
+        "Maîtriser les listes, dicts, tuples et sets",
+        "Savoir choisir la bonne structure de données",
+        "Connaître les méthodes courantes"
+      ],
+      "concepts_cles": ["Listes", "Dictionnaires", "Tuples", "Sets", "Indexation", "Slicing", "Itération"]
+    },
+    {
+      "titre": "Chapitre 4 - Programmation Orientée Objet",
+      "sections": [
+        ["Classes et Objets", "Une classe est un modèle pour créer des objets. Utilisez class NomClasse: pour définir. Utilisez self pour accéder aux attributs de l'instance.", "class Personne:\n    def __init__(self, nom, age):\n        self.nom = nom\n        self.age = age"],
+        ["Héritage", "Une classe peut hériter d'une autre avec class Enfant(Parent). Cela permet la réutilisation de code.", "class Employe(Personne):\n    def __init__(self, nom, age, salaire):\n        super().__init__(nom, age)\n        self.salaire = salaire"],
+        ["Méthodes et Métaméthodes", "Définissez des méthodes pour les actions. Utilisez __init__ (constructeur), __str__ (représentation texte), __repr__ (représentation développeur).", "def saluer(self):\n    return f'Bonjour {self.nom}'"],
+        ["Encapsulation", "Utilisez _attribut (privée par convention) et attribut public. Python n'impose pas l'encapsulation mais c'est une bonne pratique.", "class BanqueCompte:\n    def __init__(self, solde):\n        self._solde = solde  # Privé"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 4 - Création de Classes",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "1. Créez une classe Voiture avec marque, modele, annee\n2. Ajoutez une méthode afficher_info()\n3. Créez une classe VoitureElectrique héritant de Voiture avec attribut autonomie\n4. Testez l'héritage",
+          "solution": "class Voiture:\n    def __init__(self, marque, modele, annee):\n        self.marque = marque\n        self.modele = modele\n        self.annee = annee\n    \n    def afficher_info(self):\n        return f'{self.marque} {self.modele} ({self.annee})'\n\nclass VoitureElectrique(Voiture):\n    def __init__(self, marque, modele, annee, autonomie):\n        super().__init__(marque, modele, annee)\n        self.autonomie = autonomie\n\ntesla = VoitureElectrique('Tesla', 'Model 3', 2024, 500)\nprint(tesla.afficher_info())"
+        }
+      ],
+      "erreurs": [
+        "Oublier self en premier paramètre des méthodes",
+        "Oublier super().__init__() dans l'héritage",
+        "Confondre __init__ (instance) et __new__ (création)"
+      ],
+      "objectifs": [
+        "Maîtriser les classes et objets",
+        "Comprendre l'héritage et le polymorphisme",
+        "Savoir encapsuler le code"
+      ],
+      "concepts_cles": ["Classes", "Objets", "Héritage", "Polymorphisme", "Encapsulation", "Self", "Super"]
+    },
+    {
+      "titre": "Chapitre 5 - Bonnes Pratiques et Performance",
+      "sections": [
+        ["Gestion des Erreurs", "Utilisez try/except/finally pour gérer les exceptions. Cela rend votre code robuste.", "try:\n    result = 10 / 0\nexcept ZeroDivisionError:\n    print('Division par zéro!')"],
+        ["Modules et Packages", "Groupez le code en modules (fichiers .py). Importez avec import ou from. Les packages sont des dossiers avec __init__.py.", "import os\nfrom pathlib import Path"],
+        ["Conventions de Code (PEP 8)", "Noms en snake_case, max 79 caractères par ligne, 4 espaces d'indentation. Utilisez un linter comme flake8.", "# Bon\nma_variable = 10\n# Mauvais\nmaVariable = 10"],
+        ["Performance et Optimisation", "Utilisez des list comprehensions pour plus de rapidité. Évitez les boucles imbriquées. Profilez avec timeit pour trouve les goulots.", "# Rapide\nsquares = [x**2 for x in range(1000)]\n# Lent\nsquares = []\nfor x in range(1000):\n    squares.append(x**2)"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 5 - Code Robuste et Optimisé",
+          "difficulte": "Avancé",
+          "duree": "1h",
+          "enonce": "1. Écrivez une fonction qui divise deux nombres avec gestion d'erreur\n2. Créez un module utils avec 2 fonctions\n3. Optimisez une fonction lente avec list comprehension\n4. Respectez PEP 8",
+          "solution": "# utils.py\ndef diviser_nombres(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError:\n        print('Erreur: division par zéro')\n        return None\n\ndef additionner_liste(nombres):\n    return sum(nombres)\n\n# Optimisation\n# Avant\nresult = []\nfor i in range(100):\n    result.append(i * i)\n\n# Après\nresult = [i * i for i in range(100)]"
+        }
+      ],
+      "erreurs": [
+        "Ne pas gérer les exceptions peut causer des crashes",
+        "Code peu lisible ne respectant pas PEP 8",
+        "Algorithmes inefficaces (O(n²) au lieu du O(n) possible)"
+      ],
+      "objectifs": [
+        "Savoir gérer les erreurs correctement",
+        "Écrire du code lisible et suivant PEP 8",
+        "Optimiser les performances"
+      ],
+      "concepts_cles": ["Exceptions", "Try/Except", "Modules", "Packages", "PEP 8", "Performance", "Profiling"]
+    },
+    {
+      "titre": "Chapitre 6 - Projets Pratiques",
+      "sections": [
+        ["Projet 1: Web Scraping", "Utilisez requests et BeautifulSoup pour extraire des données de sites web. Parsez le HTML et extrayez les informations.", "import requests\nfrom bs4 import BeautifulSoup\nresponse = requests.get('https://fr.wikipedia.org')\nsoup = BeautifulSoup(response.content, 'html.parser')"],
+        ["Projet 2: Application CLI", "Créez des applications en ligne de commande avec click ou argparse. Gérées les arguments et les options.", "import click\n@click.command()\n@click.option('--name', prompt='Votre nom')\ndef hello(name):\n    click.echo(f'Bonjour {name}')"],
+        ["Projet 3: API REST", "Développez des APIs avec Flask ou FastAPI. Créez des routes, gérez les requêtes HTTP.", "from flask import Flask\napp = Flask(__name__)\n@app.route('/api/hello', methods=['GET'])\ndef hello():\n    return {'message': 'Bonjour'}"],
+        ["Projet 4: Data Analysis", "Analysez des données avec pandas, numpy, matplotlib. Créez des visualisations.", "import pandas as pd\ndf = pd.read_csv('data.csv')\nprint(df.describe())"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 6 - Mini Projet",
+          "difficulte": "Avancé",
+          "duree": "2-3h",
+          "enonce": "Créez une application CLI de gestion de tâches:\n1. Ajouter une tâche\n2. Lister les tâches\n3. Marquer une tâche comme complétée\n4. Supprimer une tâche\n5. Sauvegarder en JSON",
+          "solution": "import json\nimport click\nfrom pathlib import Path\n\nTASK_FILE = Path('tasks.json')\n\ndef load_tasks():\n    if TASK_FILE.exists():\n        with open(TASK_FILE) as f:\n            return json.load(f)\n    return []\n\ndef save_tasks(tasks):\n    with open(TASK_FILE, 'w') as f:\n        json.dump(tasks, f)\n\n@click.group()\ndef cli():\n    pass\n\n@cli.command()\n@click.option('--titre')\ndef add(titre):\n    tasks = load_tasks()\n    tasks.append({'titre': titre, 'done': False})\n    save_tasks(tasks)\n    click.echo(f'Tâche ajoutée: {titre}')\n\nif __name__ == '__main__':\n    cli()"
+        }
+      ],
+      "erreurs": [
+        "Ne pas tester le projet avant de le publier",
+        "Ne pas documenter le code",
+        "Gestion insuffisante des erreurs en production"
+      ],
+      "objectifs": [
+        "Appliquer Python à des projets réels",
+        "Maîtriser les bibliothèques populaires",
+        "Développer des applications complètes"
+      ],
+      "concepts_cles": ["Web Scraping", "CLI", "APIs REST", "Data Analysis", "Testing", "Documentation"]
+    }
+  ],
+  
+  "quiz": [
+    ["Qui a créé Python et en quelle année?", "Guido van Rossum en 1991"],
+    ["Quel est le symbol utilisé pour les commentaires en Python?", "Le symbol # (diese)"],
+    ["Quelle est la différence entre list et tuple?", "Les lists sont modifiables (mutable), les tuples sont immuables (immutable)"],
+    ["Qu'est-ce que PEP 8?", "Le guide de style officiel pour le code Python, promouvant la lisibilité et la cohérence"],
+    ["Comment créer un environnement virtuel?", "Avec: python -m venv nom_env"]
+  ],
+  
+  "ressources": {
+    "livres": [
+      {"titre": "Python Crash Course", "auteur": "Eric Matthes", "url": "https://nostarch.com/pythoncrashcourse2e", "type": "Débutant"},
+      {"titre": "Fluent Python", "auteur": "Luciano Ramalho", "url": "https://www.oreilly.com/library/view/fluent-python", "type": "Avancé"},
+      {"titre": "Effective Python", "auteur": "Brett Slatkin", "url": "https://effectivepython.com/", "type": "Bonnes pratiques"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Graven - Python Gratuit", "url": "https://www.youtube.com/@Gravenilvectuto", "duree": "40+ heures"},
+      {"titre": "Docstring - Python", "url": "https://www.youtube.com/@Docstring", "duree": "20+ heures"},
+      {"titre": "OpenClassrooms - Python", "url": "https://www.youtube.com/@OpenClassrooms", "duree": "Certification"}
+    ],
+    "communautes": [
+      {"titre": "r/Python (Reddit)", "url": "https://www.reddit.com/r/Python/", "size": "900k+ membres"},
+      {"titre": "Python Discord", "url": "https://discord.com/invite/python", "type": "Chat en temps réel"},
+      {"titre": "Stack Overflow", "url": "https://stackoverflow.com/questions/tagged/python", "type": "Support technique"}
+    ],
+    "outils": [
+      {"titre": "PyCharm", "url": "https://www.jetbrains.com/pycharm/", "prix": "Freemium"},
+      {"titre": "Visual Studio Code", "url": "https://code.visualstudio.com/", "prix": "Gratuit"},
+      {"titre": "Jupyter Notebook", "url": "https://jupyter.org/", "prix": "Gratuit"}
+    ]
+  },
+  
+  "lexique": {
+    "Indentation": "Espaces au début d'une ligne qui délimitent les blocs de code en Python",
+    "Interpréteur": "Programme qui exécute le code Python ligne par ligne",
+    "PEP": "Python Enhancement Proposal - proposition d'amélioration pour Python",
+    "Virtualenv": "Environnement Python isolé pour la gestion des dépendances",
+    "Pip": "Python Package Installer - outil de gestion des packages",
+    "Itérable": "Objet que vous pouvez parcourir avec une boucle (list, dict, str, etc.)",
+    "Mutabilité": "Capacité d'un objet à être modifié après sa création",
+    "Polymorphisme": "Capacité d'objets de classes différentes à réagir de manière appropriée à un appel",
+    "Décorateur": "Fonction qui modifie le comportement d'une autre fonction sans la modifier directement",
+    "Exception": "Erreur détectée lors de l'exécution causing an interruption"
+  },
+  
+  "plan_jours": [
+    ["Jour 1", "Installation et Configuration", ["Installation Python", "Virtualenv", "Premiers scripts"]],
+    ["Jour 2", "Concepts Fondamentaux", ["Variables et types", "Opérateurs", "Structures de contrôle"]],
+    ["Jour 3", "Structures de Données", ["Listes", "Dictionnaires", "Tuples et sets"]],
+    ["Jour 4", "Programmation Orientée Objet", ["Classes", "Héritage", "Polymorphisme"]],
+    ["Jour 5", "Bonnes Pratiques", ["Gestion d'erreurs", "PEP 8", "Performance"]],
+    ["Jour 6", "Modules et Packages", ["Imports", "Organisation du code", "Création de packages"]],
+    ["Jour 7", "Projet Pratique", ["Mini-projet complet", "Testing", "Déploiement"]]
+  ]
+}

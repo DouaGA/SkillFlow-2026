@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19T00:00:00.000Z" agent="5.0" etag="comprehensive_uc" version="20.0.0" type="device">
+  <diagram id="comprehensive_uc" name="Comprehensive Use Case - All Details">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="SKILLFLOW - Comprehensive Use Case Diagram with Include/Extend/Generalization Relations" style="text;html=1;fontSize=17;fontStyle=1;align=center;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="300" y="10" width="1000" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- System boundary -->
+        <mxCell id="system" value="SkillFlow Formation Management System - Complete Lifecycle" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecf0f1;strokeColor=#2c3e50;strokeWidth=3;fontStyle=1;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="120" y="60" width="1360" height="900" as="geometry" />
+        </mxCell>
+
+        <!-- ================= ACTORS (LEFT SIDE) ================= -->
+
+        <mxCell id="employee" value="Employee" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="120" width="80" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="manager" value="Manager" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="220" width="80" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="rh" value="RH" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="320" width="80" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="admin" value="Admin" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="420" width="80" height="70" as="geometry" />
+        </mxCell>
+
+        <mxCell id="formateur" value="Formateur" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=12;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="30" y="520" width="80" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- ================= USE CASES - EMPLOYEE PORTAL (Column 1) ================= -->
+
+        <mxCell id="label1" value="EMPLOYEE PORTAL" style="text;html=1;fontSize=12;fontStyle=1;align=center;fillColor=none;strokeColor=none;fontColor=#27ae60" vertex="1" parent="1">
+          <mxGeometry x="180" y="80" width="150" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- UC1: Browse Catalogue -->
+        <mxCell id="uc_emp_1" value="Browse Training&#10;Catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="180" y="120" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_emp_1" edge="1" parent="1" source="employee" target="uc_emp_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC2: View Formation Details -->
+        <mxCell id="uc_emp_2" value="View Formation&#10;Details" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="180" y="240" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_emp_2" edge="1" parent="1" source="employee" target="uc_emp_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC3: Search & Filter -->
+        <mxCell id="uc_emp_3" value="Search &amp; Filter&#10;Trainings" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="180" y="360" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_emp_3" edge="1" parent="1" source="employee" target="uc_emp_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC1 <<include>> UC3 -->
+        <mxCell id="rel_inc_1_3" edge="1" parent="1" source="uc_emp_1" target="uc_emp_3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab_inc_1_3" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontStyle=1;labelBackgroundColor=white;rounded=1" vertex="1" connectable="0" parent="rel_inc_1_3">
+          <mxGeometry x="-40" y="-5" as="geometry" />
+        </mxCell>
+
+        <!-- UC4: Submit Training Request -->
+        <mxCell id="uc_emp_4" value="Submit Training&#10;Request" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="180" y="480" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_emp_4" edge="1" parent="1" source="employee" target="uc_emp_4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC5: Track Request Status -->
+        <mxCell id="uc_emp_5" value="Track Request&#10;Status" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="180" y="600" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_emp_5" edge="1" parent="1" source="employee" target="uc_emp_5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ================= USE CASES - MANAGER PORTAL (Column 2) ================= -->
+
+        <mxCell id="label2" value="MANAGER PORTAL" style="text;html=1;fontSize=12;fontStyle=1;align=center;fillColor=none;strokeColor=none;fontColor=#27ae60" vertex="1" parent="1">
+          <mxGeometry x="360" y="80" width="150" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- UC6: Review Requests -->
+        <mxCell id="uc_mgr_1" value="Review Training&#10;Requests" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="360" y="120" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mgr_1" edge="1" parent="1" source="manager" target="uc_mgr_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC7: Approve/Reject Request -->
+        <mxCell id="uc_mgr_2" value="Approve/Reject&#10;Request" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="360" y="240" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mgr_2" edge="1" parent="1" source="manager" target="uc_mgr_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC6 <<include>> UC7 -->
+        <mxCell id="rel_inc_6_7" edge="1" parent="1" source="uc_mgr_1" target="uc_mgr_2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="30" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lab_inc_6_7" value="&lt;&lt;include&gt;&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontStyle=1;labelBackgroundColor=white;rounded=1" vertex="1" connectable="0" parent="rel_inc_6_7">
+          <mxGeometry x="-40" y="-5" as="geometry" />
+        </mxCell>
+
+        <!-- UC8: Bulk Operations -->
+        <mxCell id="uc_mgr_3" value="Bulk Upload&#10;Trainings" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="360" y="360" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_mgr_3" edge="1" parent="1" source="manager" target="uc_mgr_3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC9: Request Budget -->
+        <mxCell id="uc_mgr_4" value="Request Budget&#10;Allocation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f8b88b;strokeColor:#e74c3c;strokeWidth=2;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="360" y="480" width="120" height="80" as="geometry" />
+        

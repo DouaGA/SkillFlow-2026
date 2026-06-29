@@ -1,0 +1,84 @@
+<mxfile host="Electron" modified="2024-01-01T00:00:00.000Z" agent="Mozilla/5.0" version="21.0.0" type="device">
+  <diagram id="UC_Sprint1" name="Use Cases Sprint 1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Système (Cadre) -->
+        <mxCell id="system" value="Module de Gestion de Formation" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="250" y="40" width="350" height="420" as="geometry" />
+        </mxCell>
+        
+        <!-- Acteurs -->
+        <mxCell id="emp" value="Employé" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="100" width="40" height="80" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="mgr" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="80" y="280" width="40" height="80" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="rh" value="RH / Admin" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="180" width="40" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Cas d'utilisation -->
+        <mxCell id="uc1" value="Consulter le Catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="350" y="80" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc2" value="Demander une Formation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="350" y="150" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc3" value="Approuver Demande (Niv. 1)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+          <mxGeometry x="350" y="220" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc4" value="Approuver Demande (Niv. 2)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="350" y="290" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="uc5" value="Gérer le Catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" vertex="1" parent="1">
+          <mxGeometry x="350" y="370" width="150" height="50" as="geometry" />
+        </mxCell>
+        
+        <!-- Liens -->
+        <!-- Employé -> UC1 & UC2 -->
+        <mxCell id="edge1" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="emp" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge2" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="emp" target="uc2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Manager -> UC1 & UC3 -->
+        <mxCell id="edge3" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="mgr" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge4" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="mgr" target="uc3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- RH -> UC4 & UC5 -->
+        <mxCell id="edge5" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="rh" target="uc4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge6" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" edge="1" parent="1" source="rh" target="uc5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Include relation UC2 -> UC1 -->
+        <mxCell id="edge7" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;" edge="1" parent="1" source="uc2" target="uc1">
+          <mxGeometry relative="1" as="geometry" />
+          <mxCell id="label_include" value="&amp;lt;&amp;lt;include&amp;gt;&amp;gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="edge7">
+            <mxGeometry x="0.2" y="0" relative="1" as="geometry">
+              <mxPoint as="offset" />
+            </mxGeometry>
+          </mxCell>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

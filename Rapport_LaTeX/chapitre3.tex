@@ -1,0 +1,605 @@
+% ============================================================
+%  Chapitre 3 : Release 1 — MVP Core Features
+%  SkillFlow AI 2026 — Version humanisée
+% ============================================================
+
+\chapter{Release 1 : MVP Core Features}
+
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+
+\lettrine{L}{a} première release de SkillFlow constitue le socle fonctionnel sur lequel repose
+l'ensemble de la plateforme. Répartie sur les mois de février et mars 2026, elle suit une
+logique incrémentale assez naturelle : poser d'abord les bases techniques avec la gestion
+des utilisateurs, le catalogue et les recommandations, puis superposer la couche financière
+avec Power~BI et la gouvernance budgétaire.
+
+% ============================================================
+\section{Sprint 1 : Gestion des comptes utilisateurs, catalogue et recommandations IA}
+% ============================================================
+
+\subsection{Backlog du sprint}
+Nous organisons une réunion de planification avant le début de chaque sprint lors de laquelle nous sélectionnons les exigences les plus cruciales pour le client parmi le backlog du produit. Par la suite, ces exigences sont développées, testées et livrées au client à la fin du sprint.
+Le tableau ci-dessous présente le backlog du sprint.
+\noindent\textbf{Date de début du sprint :} Lundi 2 Février 2026 \\
+\textbf{Date de fin du sprint :} Vendredi 27 Février 2026 \\
+\textbf{Temps estimé en heures :} 160h \\
+\textbf{Echelle de mesure :} Une journée égale 8 h de travail (de 8h à 12h et de 13h à 17h) \\
+\textbf{Objectifs du sprint :} Mettre en place l'authentification RBAC Azure AD, configurer le catalogue SharePoint et développer le moteur de recommandation hybride en local.
+
+\renewcommand{\arraystretch}{1.8}
+\begin{longtable}{|c|p{14cm}|c|}
+\caption{Backlog du Sprint 1}
+\label{tab:backlog-sprint1} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endhead
+\hline
+\multicolumn{3}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US01 & En tant qu'administrateur, je veux ajouter un utilisateur à la plateforme afin de lui donner accès aux fonctionnalités correspondant à son rôle. & P0 \\
+\hline
+US02 & En tant qu'administrateur, je veux attribuer un rôle à chaque utilisateur (Admin, RH, Manager, Employé, Formateur) afin de contrôler les accès RBAC de chaque portail. & P0 \\
+\hline
+US03 & En tant qu'employé, je veux disposer d'un tableau de bord personnalisé afin de voir en un coup d'œil mes formations en cours, mes certifications et mes demandes. & P0 \\
+\hline
+US04 & En tant que Manager, je veux proposer une nouvelle formation pour mon équipe afin de l'ajouter au catalogue après validation par la RH. & P0 \\
+\hline
+US05 & En tant que Responsable RH, je veux consulter les propositions de formations soumises par les managers afin de les accepter ou les rejeter. & P0 \\
+\hline
+US06 & En tant que Responsable RH, je veux accepter une proposition de formation afin de la publier au catalogue officiel visible par les employés. & P0 \\
+\hline
+US07 & En tant qu'employé, je veux parcourir, rechercher et filtrer le catalogue des formations validées afin de trouver rapidement ce dont j'ai besoin. & P0 \\
+\hline
+US08 & En tant qu'employé, je veux consulter la fiche détaillée d'une formation afin de vérifier si elle correspond à mes objectifs avant de postuler. & P0 \\
+\hline
+US09 & En tant qu'employé, je veux recevoir des recommandations de formations IA adaptées à mon profil, mes compétences et mon budget afin de choisir plus facilement. & P0 \\
+\hline
+US10 & En tant qu'employé, je veux consulter mon profil de compétences afin de suivre l'évolution de mes certifications et de mon parcours. & P0 \\
+\hline
+US41 & L'administrateur doit pouvoir gérer les formateurs (ajout, modification, désactivation) afin de constituer le vivier de compétences internes. & P0 \\
+\hline
+US42 & L'employé doit pouvoir basculer entre un thème clair et un thème sombre sur l'ensemble de l'interface. & P2 \\
+\hline
+US43 & L'administrateur doit pouvoir paramétrer les réglages globaux de la plateforme afin d'adapter le comportement du système. & P1 \\
+\end{longtable}
+
+\renewcommand{\arraystretch}{1.0}
+\subsection{Spécifications des besoins}
+
+\subsubsection{Diagramme de cas d'utilisation — Sprint 1}
+
+Ce diagramme illustre les interactions entre l'Administrateur, le Formateur et l'Employé pour la planification, l'animation et l'inscription aux sessions de formation.
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/diag cu sprint 1 vf.drawio (2).png}
+    \caption{Diagramme de cas d'utilisation — Sprint 1}
+    \label{fig:cu-sprint1}
+\end{figure}
+
+
+\subsubsection{Description textuelle des cas d'utilisation — Sprint 1}
+
+\vspace{0.4cm}
+\noindent\underline{\textbf{Cas d'utilisation 1 : Gérer les utilisateurs}}
+\vspace{0.3cm}
+
+\begin{longtable}{|p{2.5cm}|p{13.5cm}|}
+\caption{Description textuelle — « Gérer les utilisateurs »}
+\label{tab:uc-gerer-utilisateurs} \\
+
+\hline
+\multicolumn{2}{|l|}{\textbf{Cas d'utilisation — Gérer les utilisateurs}} \\
+\hline
+\endfirsthead
+
+\hline
+\multicolumn{2}{|l|}{\textbf{Cas d'utilisation — Gérer les utilisateurs (suite)}} \\
+\hline
+\endhead
+
+\hline
+\multicolumn{2}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+
+\hline
+\lastfoot
+
+\textbf{Titre}          & Gérer les utilisateurs \\
+\hline
+\textbf{But}            & Permettre à l'administrateur de structurer les droits d'accès et les profils métiers de la plateforme. \\
+\hline
+\textbf{Acteur}         & Administrateur \\
+\hline
+\textbf{Pré-conditions} & L'administrateur est authentifié via SSO Azure~AD et dispose d'un accès à la liste SharePoint \texttt{UsersApp}. \\
+\hline
+\textbf{Post-conditions}& Les informations de l'utilisateur et son rôle RBAC sont enregistrés dans les listes SharePoint. \\
+\hline
+\textbf{Scénario nominal — Ajout} &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{enumerate}
+    \item L'administrateur ouvre l'interface de gestion des utilisateurs.
+    \item Le système affiche la liste des collaborateurs via Microsoft Graph~API (lecture seule).
+    \item L'administrateur sélectionne un employé et renseigne ses informations (nom, email, département).
+    \item Il lui attribue un rôle (RH, Manager, Employé ou Formateur).
+    \item Le système enregistre ces données dans la liste SharePoint \texttt{Users}.
+    \item L'utilisateur reçoit un email de bienvenue via Outlook.
+\end{enumerate}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\textbf{Scénario nominal — Modification} &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{enumerate}
+    \item L'administrateur sélectionne le profil concerné.
+    \item Il modifie le rôle ou le département.
+    \item SharePoint est mis à jour ; les nouveaux droits prennent effet à la prochaine connexion.
+\end{enumerate}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\textbf{Scénario nominal — Désactivation} &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{enumerate}
+    \item L'administrateur passe le statut de l'utilisateur à « Inactif ».
+    \item Le champ \texttt{IsActive} est mis à jour dans SharePoint.
+    \item L'accès est bloqué lors de la prochaine tentative de connexion.
+\end{enumerate}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\textbf{Scénarios alternatifs} &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\textbf{A1 :} L'utilisateur existe déjà — le système propose de modifier le profil existant. \\
+\vspace{0.3cm}
+\textbf{A2 :} Identifiant introuvable lors de la modification — message d'erreur.
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\end{longtable}
+
+\vspace{0.2cm}
+\noindent Le tableau~\ref{tab:uc-catalogue} représente la description textuelle du cas d'utilisation « Gérer et consulter le catalogue de formations » :
+\begin{longtable}{|p{3.2cm}|p{12.8cm}|}
+\caption{Description textuelle du cas d'utilisation « Gérer et consulter le catalogue »}
+\label{tab:uc-catalogue} \\
+\hline
+\textbf{Champ} & \textbf{Description} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Champ} & \textbf{Description (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{2}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+Use Case         & Gérer et consulter le catalogue de formations \\
+\hline
+Acteurs          & Manager, Responsable~RH, Employé \\
+\hline
+Pré-condition    & Les acteurs sont authentifiés via SSO Azure~AD avec leurs droits RBAC respectifs. \\
+\hline
+Scénario principal &
+\begin{minipage}[t]{\linewidth}\vspace{0.15cm}
+\textit{Proposition par le Manager :}
+\begin{itemize}
+  \item[--] Le manager accède à la section « Proposer une formation » de son portail.
+  \item[--] Il renseigne l'intitulé, les objectifs, le coût estimé, le domaine et la justification métier.
+  \item[--] La proposition est enregistrée dans SharePoint au statut \texttt{SOUMIS} et le Responsable~RH est notifié par courriel via Power~Automate.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Validation par le Responsable RH :}
+\begin{itemize}
+  \item[--] Le RH consulte les propositions au statut \texttt{SOUMIS}.
+  \item[--] S'il approuve, le statut bascule à \texttt{VALIDE\_RH} et la formation est publiée au catalogue officiel (statut \texttt{PUBLIEE}).
+  \item[--] S'il refuse, il saisit un motif obligatoire~; le statut passe à \texttt{REFUSE\_RH} et le manager est notifié.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Consultation et recommandations pour l'Employé :}
+\begin{itemize}
+  \item[--] L'employé accède à l'onglet « Catalogue \& Recommandations ».
+  \item[--] Le moteur \texttt{RecommandationService.ts} lance cinq requêtes SharePoint en parallèle via \texttt{Promise.all}~: profil employé, catalogue des formations validées, demandes existantes, certifications et sessions suivies.
+  \item[--] Les formations déjà demandées, certifiées ou suivies sont automatiquement exclues du calcul pour éviter les doublons.
+  \item[--] Un score de pertinence hybride est calculé en local côté client selon trois critères : le profil métier (Content-Based, 50\,\%), le coût restant du budget de l'employé (Budget, 25\,\%) et les demandes de ses pairs (Collaboratif, 20\,\%).
+  \item[--] Le Top~5 s'affiche sous forme de cartes avec indicateur de pertinence (\,\%)~; le catalogue complet reste accessible par domaine et niveau.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+Post-condition   & Les propositions validées sont publiées au catalogue officiel. Les recommandations personnalisées sont calculées et affichées pour chaque employé connecté. \\
+\hline
+Exception        &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{itemize}
+  \item[--] Profil employé vierge (aucune compétence renseignée)~: le moteur bascule en mode démarrage à froid (\textit{Cold Start}) et propose les 5 formations les plus populaires du département.
+  \item[--] Moteur de recommandation ou session SharePoint indisponible~: le catalogue classique des formations s'affiche, sans suggestions de pertinence personnalisées.
+  \item[--] Catalogue vide~: un message informatif invite l'utilisateur à contacter l'administrateur.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\end{longtable}
+\subsection{Conception}
+
+\subsubsection{Diagramme de classes — Sprint 1}
+
+Ce diagramme de classes pour le Sprint 1 modélise la structure statique du catalogue et du système de recommandation. Il intègre les entités fondamentales suivantes : l'\textbf{Employe} qui consulte les propositions de \textbf{Recommandation} (calculées en local par le \textbf{MoteurRecommandationIA} et associées à une priorité), le cycle de vie de la \textbf{Formation} (gérée via son statut), les demandes de création du \textbf{Manager} modélisées par \textbf{DemandeAjoutCatalogue}, et les actions d'évaluation et de publication assurées par le \textbf{ResponsableRH}.
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.6\textwidth]{images/classegloabele-Page-17.drawio.png}}
+\caption{Diagramme de classes — Sprint 1}
+\label{fig:classes-sprint1}
+\end{figure}
+
+\subsubsection{Diagrammes de séquence — Sprint 1}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.6\textwidth]{images/useraccessseq.png}}
+\caption{Diagramme de séquence — Sprint 1 (Workflow 1 : Gestion des rôles)}
+\label{fig:seq-sprint1-w1}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.82\textwidth]{images/catalogue+recommandation.png}}
+\caption{Diagramme de séquence — Sprint 1 (Workflow 2 : Catalogue et recommandations)}
+\label{fig:seq-sprint1-w2}
+\end{figure}
+
+\subsection{Réalisation du Sprint 1}
+
+Le Sprint~1 a livré l'intégralité de ses dix user stories P0. Les captures ci-dessous
+illustrent les quatre interfaces principales.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.82\textwidth]{images/Capture_d_ecran_2026-05-09_174002.png}
+\caption{Interface finale — Catalogue et recommandations IA}
+\label{fig:final-catalogue}
+\end{figure}
+
+\subsection{Revue de Sprint}
+
+La revue de Sprint a pour but d'évaluer les réalisations effectuées durant le Sprint et d'identifier les ajustements éventuels. C'est l'occasion pour l'équipe Scrum de présenter les livrables aux parties prenantes et d'échanger sur l'avancement global vers l'objectif produit~\cite{scrum}.
+
+La table~\ref{tab:revue-sprint1} présente un résumé de l'état d'avancement de chaque User Story, accompagné des remarques associées :
+
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|c|p{5.5cm}|c|p{1.8cm}|p{5.2cm}|}
+\caption{Revue d'avancement du Sprint 1}
+\label{tab:revue-sprint1} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{5}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US01 & Ajouter un utilisateur & P0 & Terminé & Intégration de MS Graph API et configuration SharePoint terminées. \\
+\hline
+US02 & Attribuer un rôle & P0 & Terminé & Rôles de sécurité RBAC (Admin, RH, Manager, Employé, Formateur) actifs. \\
+\hline
+US03 & Tableau de bord personnalisé & P0 & Terminé & IHM SPFx dynamique du portail Employé finalisée. \\
+\hline
+US04 & Proposer une formation & P0 & Terminé & Formulaire de proposition Manager connecté à SharePoint. \\
+\hline
+US05 & Consulter les propositions & P0 & Terminé & Interface d'évaluation et de tri RH livrée. \\
+\hline
+US06 & Publication au catalogue & P0 & Terminé & Workflow de validation et d'activation au catalogue opérationnel. \\
+\hline
+US07 & Recherche et filtres catalogue & P0 & Terminé & Recherche par mots-clés et filtres par domaine actifs. \\
+\hline
+US08 & Consultation fiche détaillée & P0 & Terminé & Vue modale de détails de formation opérationnelle. \\
+\hline
+US09 & Recommandations IA & P0 & Terminé & Moteur de recommandation hybride en local (TypeScript) actif. \\
+\hline
+US10 & Consultation du profil & P0 & Terminé & Visualisation dynamique des compétences et certifications. \\
+\hline
+US41 & Gestion des formateurs & P0 & Terminé & Écran de gestion CRUD dans le portail administration fonctionnel. \\
+\hline
+US42 & Thème clair/sombre & P2 & Terminé & Changement global de thème esthétique et fonctionnel. \\
+\hline
+US43 & Paramètres globaux & P1 & Terminé & Interface d'administration pour la configuration système. \\
+\hline
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+
+% ============================================================
+\section{Sprint 2 : Gestion budgétaire et tableaux de bord Power BI}
+% ============================================================
+
+\subsection{Backlog du sprint}
+Nous organisons une réunion de planification avant le début de chaque sprint lors de laquelle nous sélectionnons les exigences les plus cruciales pour le client parmi le backlog du produit. Par la suite, ces exigences sont développées, testées et livrées au client à la fin du sprint.
+Le tableau ci-dessous présente le backlog du sprint.
+\noindent\textbf{Date de début du sprint :} Lundi 2 Mars 2026 \\
+\textbf{Date de fin du sprint :} Vendredi 27 Mars 2026 \\
+\textbf{Temps estimé en heures :} 160h \\
+\textbf{Echelle de mesure :} Une journée égale 8 h de travail (de 8h à 12h et de 13h à 17h) \\
+\textbf{Objectifs du sprint :} Déployer la couche budgétaire bloquante côté SPFx et concevoir les indicateurs décisionnels sous Power BI.
+
+\renewcommand{\arraystretch}{1.8}
+\begin{longtable}{|c|p{14cm}|c|}
+\caption{Backlog du Sprint 2}
+\label{tab:backlog-sprint2} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endhead
+\hline
+\multicolumn{3}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US11 & En tant que Responsable RH, je veux définir le budget annuel de formation d'un département afin de contrôler l'enveloppe globale. & P0 \\
+\hline
+US12 & En tant que Manager, je veux visualiser une jauge de consommation budgétaire afin de suivre le solde restant de mon département en temps réel. & P0 \\
+\hline
+US13 & En tant que Manager, je veux que le système bloque automatiquement toute approbation si le solde trimestriel est insuffisant afin de prévenir tout dépassement. & P0 \\
+\hline
+US14 & En tant que Responsable RH, je veux estimer le risque de dépassement prévisionnel afin d'anticiper les tensions financières. & P1 \\
+\hline
+US15 & En tant que Responsable RH, je veux consulter des rapports Power BI interactifs afin d'analyser le ROI global de la formation. & P0 \\
+\hline
+US16 & En tant que Manager, je veux consulter les KPIs budgétaires de mon équipe afin de piloter la formation au niveau de mon département. & P0 \\
+\hline
+US17 & En tant que Responsable RH, je veux suivre le taux de complétion des formations afin d'évaluer la performance globale du programme. & P1 \\
+\hline
+US18 & En tant que Manager, je veux exporter un rapport de synthèse budgétaire afin de le présenter en réunion de direction. & P2 \\
+\hline
+US19 & En tant que Manager, je veux consulter le détail de mes allocations trimestrielles restantes afin de planifier les futures demandes. & P2 \\
+\hline
+US20 & En tant que Responsable RH, je veux être alerté automatiquement par courriel Outlook lorsque le budget consommé atteint le seuil de 80\%. & P1 \\
+\hline
+US21 & En tant que Manager, je veux être notifié par courriel Outlook lors d'une modification du budget alloué à mon département. & P2 \\
+\hline
+US44 & Le manager doit pouvoir consulter la matrice des talents 9-Box de ses collaborateurs afin d'identifier les profils à haut potentiel. & P1 \\
+\hline
+US45 & Le manager doit pouvoir visualiser les indicateurs analytiques de son équipe (taux de complétion, progression) afin de piloter la montée en compétences. & P1 \\
+\hline
+US46 & Le manager doit pouvoir exporter les données de formation de son équipe au format Excel afin de les exploiter dans des outils externes. & P2 \\
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+\subsection{Spécifications des besoins}
+
+\subsubsection{Diagramme de cas d'utilisation — Sprint 2}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/sprint2 cu.drawio.png}
+    \caption{Diagramme de cas d'utilisation — Sprint 2}
+    \label{fig:cu-sprint2}
+\end{figure}
+
+Les Responsables RH et les Managers interviennent ici pour définir, allouer et suivre la consommation des budgets de formation.
+
+\subsubsection{Description textuelle des cas d'utilisation — Sprint 2}
+
+\noindent Le tableau~\ref{tab:uc-budget} représente la description textuelle du cas d'utilisation « Gérer les budgets de formation » :
+\begin{longtable}{|p{3.2cm}|p{12.8cm}|}
+\caption{Description textuelle du cas d'utilisation « Gérer les budgets de formation »}
+\label{tab:uc-budget} \\
+\hline
+\textbf{Champ} & \textbf{Description} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Champ} & \textbf{Description (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{2}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\lastfoot
+Use Case         & Gérer les budgets de formation \\
+\hline
+Acteurs          & Responsable~RH, Manager \\
+\hline
+Pré-condition    & Les budgets annuels sont initialisés dans la liste SharePoint \texttt{BudgetsFormation}. Les acteurs sont authentifiés via SSO Azure~AD. \\
+\hline
+Scénario principal &
+\begin{minipage}[t]{\linewidth}\vspace{0.15cm}
+\textit{Définition de l'enveloppe budgétaire (RH) :}
+\begin{itemize}
+  \item[--] Le Responsable~RH accède à la section budgétaire de son portail.
+  \item[--] Il ventile l'enveloppe annuelle par département.
+  \item[--] \texttt{BudgetService.ts} crée les items dans SharePoint via PnPjs.
+  \item[--] Power~Automate notifie chaque manager concerné par courriel Outlook.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Suivi de la consommation (Manager) :}
+\begin{itemize}
+  \item[--] Le manager consulte la jauge de consommation de son département.
+  \item[--] Le taux est recalculé à chaque chargement~: vert ($<$80\,\%), orange ($\geq$80\,\%), rouge (100\,\%).
+  \item[--] Avant toute validation, \texttt{BudgetService.canApprove()} interroge SharePoint pour vérifier le solde restant \textbf{avant toute écriture}.
+  \item[--] Si le solde est suffisant, la validation est autorisée et \texttt{updateSpentBudget()} déduit le montant.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Consultation des tableaux de bord Power~BI :}
+\begin{itemize}
+  \item[--] L'acteur clique sur le bouton d'accès Power~BI du portail.
+  \item[--] Le rapport s'ouvre dans un nouvel onglet sur Power~BI Service.
+  \item[--] Les KPIs affichés incluent~: ROI, consommation par département, satisfaction et délai moyen de traitement.
+  \item[--] Les données sont alimentées par le pipeline ETL n8n depuis SharePoint Online.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+Post-condition   & Les enveloppes budgétaires sont allouées dans SharePoint. Les dashboards Power~BI sont accessibles et à jour. Les alertes automatiques sont configurées. \\
+\hline
+Exception        &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{itemize}
+  \item[--] Budget insuffisant~: \texttt{canApprove()} retourne \texttt{false}, l'opération est bloquée côté SPFx, aucun montant n'est déduit et une alerte courriel est envoyée au Responsable~RH via Power~Automate.
+  \item[--] Power~BI indisponible~: un message invite l'utilisateur à réessayer ultérieurement.
+  \item[--] Consommation atteignant~80\,\% ou~100\,\%~: Power~Automate déclenche automatiquement une alerte courriel au RH.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\end{longtable}
+
+\subsection{Conception — Sprint 2}
+
+\subsubsection{Diagramme de classes — Sprint 2}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.4\textwidth]{images/classegloabele-Page-5.drawio (1).png}
+\caption{Diagramme de classes — Sprint 2 (BudgetService, Allocation, Département)}
+\label{fig:classes-sprint2}
+\end{figure}
+
+Ce diagramme de classes pour le Sprint 2 modélise la structure statique de la gestion budgétaire et décisionnelle. Il intègre les entités fondamentales suivantes : les acteurs \textbf{Employe}, \textbf{Manager} et \textbf{ResponsableRH} qui consultent le \textbf{TableauDeBordKPI}, le \textbf{Departement} qui gère son \textbf{BudgetAnnuel} (subdivisé en \textbf{Allocation} trimestrielles), l'\textbf{Approbation} de demandes consommant ce budget, et le service \textbf{IntegrationService} chargé de consigner les transactions d'audit.
+
+
+\subsubsection{Diagramme de séquence — Sprint 2}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{images/seq_us11_us13_budget.png}
+\caption{Diagramme de séquence — US11/US13 : Allocation budgétaire, blocage dépassement et alertes Power Automate}
+\label{fig:seq-us11-13}
+\end{figure}
+
+\subsection{Intégration Power BI et Business Intelligence}
+
+\subsubsection{Architecture BI}
+
+L'architecture décisionnelle repose sur un pipeline clair. n8n joue le rôle de moteur ETL : il extrait périodiquement les données des listes SharePoint et alimente les modèles Power~BI, garantissant que les rapports reflètent fidèlement l'état réel des budgets et des formations. La Row-Level Security assure la confidentialité en filtrant les données selon le profil connecté.
+
+Dans cette version prototype, le pipeline n8n est configuré en environnement local via Ollama (port 11434). Pour un déploiement production, ce pipeline sera consolidé vers une instance hébergée afin de garantir la disponibilité continue.
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{images/Capture_d_ecran_2026-05-12_010742.png}
+\caption{Architecture de la solution Business Intelligence (flux ETL via n8n)}
+\label{fig:archi-bi}
+\end{figure}
+
+\subsubsection{Indicateurs clés (KPIs)}
+
+\begin{itemize}
+    \item \textbf{ROI} : (Valeur compétences acquises / Budget investi) $\times$ 100.
+    \item \textbf{Consommation budgétaire} : (Dépensé / Alloué) $\times$ 100.
+    \item \textbf{Taux de complétion} : (Sessions terminées / Sessions planifiées) $\times$ 100.
+    \item \textbf{Satisfaction} : note moyenne des évaluations.
+    \item \textbf{Délai moyen d'approbation} : durée entre soumission et validation finale.
+\end{itemize}
+
+\subsection{Réalisation du Sprint 2}
+
+Le Sprint~2 a livré ses onze user stories, dont les alertes budgétaires Power Automate
+aux seuils 80\,\% et 100\,\%, la jauge temps réel et l'accès aux dashboards Power~BI Service.
+Le pipeline n8n génère également un rapport hebdomadaire envoyé par email.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/Capture_d_ecran_2026-05-16_093914.png}
+        \caption{Interface — Dashboard Power BI Service}
+        \label{fig:powerbi-sprint2}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/Capture_d_ecran_2026-05-11_200725.png}
+        \caption{Interface — Email hebdomadaire via n8n}
+        \label{fig:email-sprint2}
+    \end{minipage}
+\end{figure}
+
+\subsection{Revue de Sprint}
+
+La revue de Sprint a pour but d'évaluer les réalisations effectuées durant le Sprint et d'identifier les ajustements éventuels. C'est l'occasion pour l'équipe Scrum de présenter les livrables aux parties prenantes et d'échanger sur l'avancement global vers l'objectif produit~\cite{scrum}.
+
+La table~\ref{tab:revue-sprint2} présente un résumé de l'état d'avancement de chaque User Story, accompagné des remarques associées :
+
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|c|p{5.5cm}|c|p{1.8cm}|p{5.2cm}|}
+\caption{Revue d'avancement du Sprint 2}
+\label{tab:revue-sprint2} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{5}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US11 & Définir le budget annuel & P0 & Terminé & Interface d'allocation budgétaire SharePoint via PnPjs opérationnelle. \\
+\hline
+US12 & Jauge budgétaire & P0 & Terminé & Jauge de consommation dynamique (code couleur) affichée au manager. \\
+\hline
+US13 & Bloquer approbation & P0 & Terminé & Validation budgétaire canApprove() bloquant tout dépassement. \\
+\hline
+US14 & Estimer risque prévisionnel & P1 & Terminé & Algorithme prévisionnel de consommation livré et intégré. \\
+\hline
+US15 & Rapports Power BI ROI & P0 & Terminé & Rapports Power BI Desktop intégrés et fonctionnels. \\
+\hline
+US16 & KPIs budgétaires équipe & P0 & Terminé & Dashboard manager en temps réel opérationnel. \\
+\hline
+US17 & Suivre taux de complétion & P1 & Terminé & Indicateurs stratégiques RH actifs sur Power BI. \\
+\hline
+US18 & Exporter rapport de synthèse & P2 & Terminé & Module d'exportation de données Excel actif. \\
+\hline
+US19 & Détail allocations trimestrielles & P2 & Terminé & Vue détaillée du solde restant par trimestre opérationnelle. \\
+\hline
+US20 & Alerte Outlook à 80\% & P1 & Terminé & Déclencheur automatique Power Automate opérationnel. \\
+\hline
+US21 & Notification modification allouée & P2 & Terminé & Notification par courriel du Manager fonctionnelle. \\
+\hline
+US44 & Matrice des talents 9-Box & P1 & Terminé & Visualisation interactive de la matrice 9-Box pour les managers. \\
+\hline
+US45 & Indicateurs analytiques d'équipe & P1 & Terminé & Graphiques de progression et de complétion de l'équipe opérationnels. \\
+\hline
+US46 & Exporter données équipe & P2 & Terminé & Exportation Excel/CSV opérationnelle pour les données d'équipe. \\
+\hline
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+
+% ============================================================
+\section*{Conclusion de la Release 1}
+\addcontentsline{toc}{section}{Conclusion de la Release 1}
+% ============================================================
+
+Au terme de cette première release, SkillFlow dispose d'un socle fonctionnel complet.
+Le Sprint~1 a construit les fondations : gestion des utilisateurs par rôles RBAC, catalogue
+de formations SharePoint, et moteur de recommandations hybride TypeScript. Le Sprint~2 y a
+ajouté la dimension financière : enveloppes budgétaires ventilées par département, contrôle
+du solde avant toute validation, alertes Power Automate, et tableaux de bord Power~BI Service
+avec Row-Level Security.
+
+La Release~2 vient compléter le tableau avec des fonctionnalités plus avancées : gestion des
+sessions, assistant SkillBot, circuit de validation des demandes et extraction automatique
+des certificats par OCR.

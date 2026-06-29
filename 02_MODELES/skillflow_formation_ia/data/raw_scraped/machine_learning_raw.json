@@ -1,0 +1,16 @@
+{
+    "sujet": "machine_learning",
+    "timestamp": "2026-04-01T12:46:15.331458",
+    "sources": {
+        "wikipedia_fr": {
+            "title": "Apprentissage automatique",
+            "summary": "L'apprentissage automatique[1],[2] (en anglais : machine learning, litt. « apprentissage machine[1],[2] »), apprentissage artificiel[1] ou apprentissage statistique est un champ d'étude de l'intelligence artificielle qui se fonde sur des approches mathématiques et statistiques pour donner aux ordinateurs la capacité d'« apprendre » à partir de données, c'est-à-dire d'améliorer leurs performances à résoudre des tâches sans être explicitement programmés pour chacune. Plus largement, il concerne la conception, l'analyse, l'optimisation, le développement et l'implémentation de telles méthodes. On parle d'apprentissage statistique car l'apprentissage consiste à créer un modèle dont l'erreur statistique moyenne est la plus faible possible.\n\nL'apprentissage automatique comporte généralement deux phases. La première, \ndite phase d'apprentissage ou d'entraînement, consiste à estimer un modèle à partir d'un jeu de données d'entraînement. Cette étape est souvent formulée comme un problème d'optimisation.  \nLa seconde phase consiste à utiliser le modèle entraîné afin d'effectuer des prédictions sur de nouvelles données. \nLes méthodes d'apprentissage incrémental peuvent continuer à apprendre une fois en production.\n\nPlusieurs critères permettent de classifier les méthodes existantes. \nLe paradigme d'apprentissage (supervisé, non-supervisé, par renforcement…) est déterminé par la nature des données, et notamment la disponibilité ou non de données étiquetées, c'est-à-dire pour lesquelles la",
+            "sections": []
+        },
+        "coursera": {
+            "title": "Apprentissage automatique supervisÃ© : RÃ©gression et classification",
+            "summary": "Dans le premier cours de la spÃ©cialisation en apprentissage automatique, vous allez : - Construire des modÃ¨les d'apprentissage ... Inscrivez-vous gratuitement.",
+            "sections": []
+        }
+    }
+}

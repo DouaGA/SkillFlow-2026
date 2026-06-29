@@ -1,0 +1,397 @@
+{
+  "titre": "Python",
+  "description": "Formation professionnelle complete en Python. Apprenez les concepts, techniques, et implemen des solutions modernes.",
+  "objectifs": [
+    "Maitriser les fondamentaux de Python",
+    "Utiliser les technologies modernes",
+    "Resoudre des problemes pratiques",
+    "Appliquer les bonnes pratiques"
+  ],
+  "niveau": "Intermediaire",
+  "duree_estimee_heures": 40,
+  "domaine": "tech",
+  "chapitres": [
+    {
+      "titre": "Fondamentaux et concepts",
+      "description": "Introduction aux concepts cles",
+      "sections": [
+        {
+          "titre": "Definitions et histoire",
+          "contenu": "Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille Contenu detaille ",
+          "ressources": []
+        },
+        {
+          "titre": "Principes fondamentaux",
+          "contenu": "Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles Principes cles ",
+          "ressources": []
+        },
+        {
+          "titre": "Architecture et composants",
+          "contenu": "Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants Composants ",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Techniques et outils avances",
+      "description": "Outils et techniques professionnels",
+      "sections": [
+        {
+          "titre": "Outils et frameworks",
+          "contenu": "Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes Outils modernes ",
+          "ressources": []
+        },
+        {
+          "titre": "Bonnes pratiques",
+          "contenu": "Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees Pratiques recommandees ",
+          "ressources": []
+        },
+        {
+          "titre": "Optimisation et performance",
+          "contenu": "Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation Optimisation ",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Implementation pratique",
+      "description": "Mise en place et developpement",
+      "sections": [
+        {
+          "titre": "Configuration et setup",
+          "contenu": "Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config Installation et config ",
+          "ressources": []
+        },
+        {
+          "titre": "Developpement d'applications",
+          "contenu": "Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement Developpement ",
+          "ressources": []
+        },
+        {
+          "titre": "Tests et debogage",
+          "contenu": "Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage Tests et debogage ",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Cas d'usage et projets reels",
+      "description": "Applications professionnelles",
+      "sections": [
+        {
+          "titre": "Cas d'usage courants",
+          "contenu": "Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels Cas reels ",
+          "ressources": []
+        },
+        {
+          "titre": "Etudes de cas detaillees",
+          "contenu": "Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes Etudes ",
+          "ressources": []
+        },
+        {
+          "titre": "Bonnes pratiques de production",
+          "contenu": "Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production Production ",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.example.com",
+      "titre": "Docs officielles Python"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com",
+      "titre": "Tutoriels video Python"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com",
+      "titre": "Articles Python"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com",
+      "titre": "Livres references Python"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com",
+      "titre": "Codes exemples Python"
+    },
+    {
+      "type": "cours",
+      "url": "https://coursera.com",
+      "titre": "Cours interactif Python"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Question 1 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 1"
+    },
+    {
+      "question": "Question 2 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 2"
+    },
+    {
+      "question": "Question 3 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 3"
+    },
+    {
+      "question": "Question 4 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 4"
+    },
+    {
+      "question": "Question 5 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 5"
+    },
+    {
+      "question": "Question 6 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 6"
+    },
+    {
+      "question": "Question 7 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 7"
+    },
+    {
+      "question": "Question 8 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 8"
+    },
+    {
+      "question": "Question 9 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 9"
+    },
+    {
+      "question": "Question 10 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 10"
+    },
+    {
+      "question": "Question 11 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 11"
+    },
+    {
+      "question": "Question 12 sur Python?",
+      "reponses": [
+        {
+          "texte": "Reponse correcte",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise A",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise C",
+          "correct": false
+        }
+      ],
+      "explication": "Explication question 12"
+    }
+  ]
+}

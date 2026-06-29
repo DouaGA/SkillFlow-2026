@@ -1,0 +1,74 @@
+{
+  "titre": "Linux — Administration Système et Ligne de Commande",
+  "description": "Maîtrisez l'écosystème Linux : de la navigation dans le shell aux scripts Bash, en passant par la gestion des permissions, des processus et du réseau.",
+  "objectifs": [
+    "Naviguer avec aisance dans le système de fichiers Linux",
+    "Gérer les utilisateurs, les groupes et les permissions (chmod/chown)",
+    "Maîtriser les redirections, les pipes et les filtres (grep, sed, awk)",
+    "Rédiger des scripts Bash pour automatiser des tâches",
+    "Gérer les services et les processus système"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 25,
+  "domaine": "tech",
+  "ressources": [
+    {"type": "documentation", "url": "https://www.linux.org/docs/", "titre": "Documentation Linux"},
+    {"type": "livre", "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Misc.%20Programming/The%20Linux%20Command%20Line.pdf", "titre": "The Linux Command Line (Reference)"}
+  ],
+  "chapitres": [
+    {
+      "titre": "Le Shell et le Système de Fichiers",
+      "description": "Bases de la navigation et manipulation de fichiers",
+      "sections": [
+        {
+          "titre": "Navigation et commandes essentielles",
+          "contenu": "Le shell est l'interface texte de Linux. Le plus commun est BASH (Bourne Again SHell).\n\nHIÉRARCHIE DES DOSSIERS :\n- / : Racine du système\n- /home : Dossiers personnels des utilisateurs\n- /etc : Fichiers de configuration\n- /var : Données variables (logs, bases de données)\n- /bin, /usr/bin : Exécutables système\n- /root : Dossier personnel de l'administrateur\n\nCOMMANDES DE NAVIGATION :\n- pwd : Affiche le dossier actuel\n- ls -la : Liste les fichiers (incluant les cachés et détails)\n- cd [chemin] : Change de dossier\n- mkdir -p : Crée des dossiers récursifs\n- rm -rf : Supprime récursivement et de force (ATTENTION)\n- cp, mv : Copie et déplace/renomme",
+          "ressources": []
+        },
+        {
+          "titre": "Permissions et Propriétés",
+          "contenu": "Linux est un système multi-utilisateurs. Chaque fichier a un propriétaire et un groupe.\n\nMODÈLE DE PERMISSIONS (rwx) :\n- r (read) : 4\n- w (write) : 2\n- x (execute) : 1\nExemple : 755 signifie rwx pour le propriétaire (7), r-x pour le groupe (5) et r-x pour les autres (5).\n\nCOMMANDES :\n- chmod 600 fichier : Donne r/w uniquement au propriétaire.\n- chown user:group fichier : Change le propriétaire et le groupe.\n- sudo : Exécute une commande avec les privilèges root.",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Puissance de la Ligne de Commande",
+      "description": "Pipes, redirections et automatisation",
+      "sections": [
+        {
+          "titre": "Redirections et Pipes",
+          "contenu": "La philosophie Unix est de combiner des petits outils simples.\n\nREDIRECTIONS :\n- > : Redirige la sortie vers un fichier (écrase)\n- >> : Ajoute à la fin d'un fichier\n- 2> : Redirige les erreurs\n\nPIPES (|) :\nEnvoie la sortie d'une commande comme entrée de la suivante.\nExemple : ls -l /etc | grep 'conf' | wc -l (compte le nombre de fichiers de config dans /etc)\n\nOUTILS DE TEXTE :\n- grep : Recherche de motifs (regex)\n- find : Recherche de fichiers par nom, date, taille\n- sed : Stream editor (remplacement de texte)\n- awk : Traitement de données par colonnes",
+          "ressources": []
+        },
+        {
+          "titre": "Scripting Bash",
+          "contenu": "Un script Bash est un fichier contenant une suite de commandes.\n\nSTRUCTURE :\n#!/bin/bash\nNAME=\"SkillFlow\"\necho \"Bonjour $NAME\"\n\nVARIABLES ET BOUCLES :\nif [ $? -eq 0 ]; then\n  echo \"Succès\"\nfi\n\nfor i in {1..5}; do\n  echo \"Étape $i\"\ndone\n\nAutomatisation : Utilisation de CRON (crontab -e) pour planifier des tâches.",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle commande permet de changer les permissions d'un fichier ?",
+      "reponses": [
+        {"texte": "chmod", "correct": true},
+        {"texte": "chown", "correct": false},
+        {"texte": "ls", "correct": false},
+        {"texte": "pwd", "correct": false}
+      ],
+      "explication": "chmod (change mode) permet de modifier les droits de lecture, écriture et exécution."
+    },
+    {
+      "question": "Que signifie la permission 755 sur un dossier ?",
+      "reponses": [
+        {"texte": "rwx pour le proprio, r-x pour le groupe et les autres", "correct": true},
+        {"texte": "Tout le monde peut tout faire", "correct": false},
+        {"texte": "Lecture seule pour tout le monde", "correct": false},
+        {"texte": "Propriétaire uniquement", "correct": false}
+      ],
+      "explication": "7(rwx), 5(r-x), 5(r-x)."
+    }
+  ]
+}

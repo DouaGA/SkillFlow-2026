@@ -1,0 +1,135 @@
+@import '../../../../shared/styles/designTokens';
+@import '../../../../shared/styles/animations';
+
+.listContainer {
+  @include glass-panel;
+  border-radius: $bee-radius-lg;
+  overflow: hidden;
+  animation: fadeUp 0.5s ease-out;
+}
+
+.premiumTable {
+  width: 100%;
+  border-collapse: collapse;
+  
+  thead {
+    background: $bee-bg;
+    
+    th {
+      padding: 16px 24px;
+      text-align: left;
+      font-size: 11px;
+      font-weight: 800;
+      color: $bee-ink-muted;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid $bee-border;
+    }
+  }
+
+  tbody {
+    tr {
+      border-bottom: 1px solid $bee-border-light;
+      @include transition-premium;
+      background: white;
+
+      &:hover {
+        background: #F8FAFC;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    td {
+      padding: 20px 24px;
+      vertical-align: middle;
+    }
+  }
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: $bee-radius-full;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+
+  &.proposee   { background: rgba($bee-warn, 0.1); color: $bee-warn; }
+  &.programmee { background: rgba($bee-ink-muted, 0.1); color: $bee-ink-muted; }
+  &.confirmee  { background: rgba($bee-teal, 0.1); color: $bee-teal; }
+  &.encours    { background: rgba($bee-gold, 0.1); color: $bee-gold; }
+  &.terminee   { background: rgba($bee-navy, 0.1); color: $bee-navy; }
+}
+
+.statusDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  
+  &.proposee   { background: $bee-warn; }
+  &.programmee { background: $bee-ink-muted; }
+  &.confirmee  { background: $bee-teal; }
+  &.encours    { background: $bee-gold; }
+  &.terminee   { background: $bee-navy; }
+}
+
+.occWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+  max-width: 120px;
+}
+
+.occBar {
+  height: 6px;
+  background: $bee-border-light;
+  border-radius: $bee-radius-full;
+  overflow: hidden;
+  
+  .fill {
+    height: 100%;
+    background: $bee-gold;
+    border-radius: $bee-radius-full;
+    @include transition-premium;
+  }
+}
+
+.occText {
+  font-size: 11px;
+  font-weight: 800;
+  color: $bee-ink-muted;
+  display: flex;
+  justify-content: space-between;
+}
+
+.pillBtn {
+  padding: 10px;
+  border-radius: $bee-radius;
+  border: 1px solid $bee-border;
+  background: white;
+  color: $bee-ink-muted;
+  @include transition-premium;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    border-color: $bee-gold;
+    color: $bee-gold;
+    transform: translateY(-2px);
+    box-shadow: $bee-shadow-sm;
+  }
+
+  &.delete:hover {
+    border-color: $bee-warn;
+    color: $bee-warn;
+  }
+}

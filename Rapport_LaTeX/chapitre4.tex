@@ -1,0 +1,614 @@
+% ============================================================
+%  Chapitre 4 : Release 2 — Advanced Features
+%  SkillFlow AI 2026 — Version humanisée
+% ============================================================
+
+\chapter{Release 2 : Advanced Features}
+
+\section*{Introduction}
+\addcontentsline{toc}{section}{Introduction}
+
+\lettrine{L}{a} seconde release de SkillFlow, planifiée sur avril et mai 2026, marque le passage
+d'un système de gestion classique à une plateforme intelligente et collaborative. Elle ajoute
+deux modules complexes : d'une part la planification des sessions et la génération automatique
+de formation par IA (Sprint~3), d'autre part le circuit de validation des demandes, le SkillBot
+conversationnel et l'extraction de certificats par OCR (Sprint~4).
+
+% ============================================================
+\section{Sprint 3 : Gestion des sessions et génération automatique de formation par IA}
+% ============================================================
+
+\subsection{Backlog du sprint}
+Nous organisons une réunion de planification avant le début de chaque sprint lors de laquelle nous sélectionnons les exigences les plus cruciales pour le client parmi le backlog du produit. Par la suite, ces exigences sont développées, testées et livrées au client à la fin du sprint.
+Le tableau ci-dessous présente le backlog du sprint.
+\noindent\textbf{Date de début du sprint :} Lundi 30 Mars 2026 \\
+\textbf{Date de fin du sprint :} Vendredi 24 Avril 2026 \\
+\textbf{Temps estimé en heures :} 160h \\
+\textbf{Echelle de mesure :} Une journée égale 8 h de travail (de 8h à 12h et de 13h à 17h) \\
+\textbf{Objectifs du sprint :} Développer le module de planification des sessions et implémenter la génération de formations structurées par le LLM souverain.
+
+\renewcommand{\arraystretch}{1.8}
+\begin{longtable}{|c|p{14cm}|c|}
+\caption{Backlog du Sprint 3}
+\label{tab:backlog-sprint3} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endhead
+\hline
+\multicolumn{3}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US22 & En tant qu'administrateur, je veux planifier une session de formation afin de fixer une date, une salle et un formateur. & P0 \\
+\hline
+US23 & En tant qu'administrateur, je veux proposer une session à un formateur afin de lui demander confirmation de sa disponibilité. & P0 \\
+\hline
+US24 & En tant que formateur, je veux accepter une session qui m'est proposée afin de confirmer officiellement ma participation. & P0 \\
+\hline
+US25 & En tant que formateur, je veux refuser une session avec un motif obligatoire afin d'expliquer mon indisponibilité à l'administrateur. & P0 \\
+\hline
+US26 & En tant qu'employé, je veux consulter le calendrier des sessions actives afin de planifier mes inscriptions. & P0 \\
+\hline
+US27 & En tant qu'employé, je veux m'inscrire à une session planifiée afin de réserver ma place de formation. & P0 \\
+\hline
+US28 & En tant que formateur, je veux émarger les participants présents afin d'attester de leur présence effective à la session. & P1 \\
+\hline
+US29 & En tant que formateur, je veux générer automatiquement un support de cours PPTX via l'IA souveraine afin de gagner du temps de préparation. & P0 \\
+\hline
+US30 & En tant que formateur, je veux que le support généré soit archivé automatiquement dans SharePoint afin de le retrouver facilement. & P0 \\
+\hline
+US47 & Le formateur doit pouvoir consulter son planning hebdomadaire et mensuel afin de visualiser ses sessions à venir et éviter les conflits d'agenda. & P1 \\
+\hline
+US48 & Le formateur doit pouvoir consulter les statistiques de ses sessions passées (taux de présence, nombre de participants) afin d'améliorer la qualité de ses interventions. & P1 \\
+\hline
+US49 & Le formateur doit pouvoir gérer les ressources pédagogiques associées à une session (documents, liens, supports) afin de centraliser le matériel. & P1 \\
+\hline
+US50 & Le formateur doit pouvoir attribuer des badges de compétence aux participants ayant réussi une session afin de valoriser les acquis. & P2 \\
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+\subsection{Spécifications des besoins}
+
+\subsubsection{Diagramme de cas d'utilisation — Sprint 3}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/sprint 3 cu.drawio.png}
+    \caption{Diagramme de cas d'utilisation — Sprint 3}
+    \label{fig:cu-sprint3}
+\end{figure}
+
+Les Managers et la RH collaborent ici pour proposer, valider et rejeter les formations à inscrire au catalogue officiel.
+
+\subsubsection{Description textuelle des cas d'utilisation — Sprint 3}
+
+\noindent Le tableau~\ref{tab:uc-sessions} représente la description textuelle du cas d'utilisation « Planifier une session de formation et générer son contenu par IA » :
+\begin{longtable}{|p{3.2cm}|p{12.8cm}|}
+\caption{Description textuelle du cas d'utilisation « Planifier une session et générer par IA »}
+\label{tab:uc-sessions} \\
+\hline
+\textbf{Champ} & \textbf{Description} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Champ} & \textbf{Description (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{2}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\lastfoot
+Use Case         & Planifier une session de formation et générer son contenu par IA \\
+\hline
+Acteurs          & Administrateur, Formateur, Employé \\
+\hline
+Pré-condition    & L'administrateur et le formateur sont connectés. Le catalogue de formations SharePoint est initialisé. \\
+\hline
+Scénario principal &
+\begin{minipage}[t]{\linewidth}\vspace{0.15cm}
+\textit{Planification logistique (Administrateur) :}
+\begin{itemize}
+  \item[--] L'administrateur crée une session dans le calendrier de formation en renseignant la formation, la date, la salle, le nombre de places et le formateur proposé.
+  \item[--] Le statut de la session est mis à \texttt{PROPOSEE} et le formateur est notifié.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Validation par le Formateur :}
+\begin{itemize}
+  \item[--] Le formateur se connecte à son portail et voit la session.
+  \item[--] S'il accepte, la session passe au statut \texttt{CONFIRMEE} et s'affiche dans le calendrier de l'employé pour inscription.
+  \item[--] S'il refuse, il saisit un motif obligatoire ; la session passe à \texttt{REFUSEE} et l'administrateur est notifié.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Génération automatique de contenu par IA (Formateur) :}
+\begin{itemize}
+  \item[--] Sur la fiche de sa session validée, le formateur clique sur « Générer les supports ».
+  \item[--] Le service backend envoie le titre de la formation à la route FastAPI du microservice LLM (TinyLlama-1.1B) sur Hugging Face Spaces.
+  \item[--] Le prompt engineering s'exécute en 3 étapes : \texttt{get\_plan} (crée le plan de cours), \texttt{expand\_topic} (développe chaque section) et \texttt{make\_quiz} (génère 5 questions d'évaluation).
+  \item[--] Le contenu final structuré est converti en document PPTX et déposé automatiquement dans la bibliothèque SharePoint de la session.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Inscription et Émargement (Employé / Formateur) :}
+\begin{itemize}
+  \item[--] L'employé s'inscrit à une session \texttt{CONFIRMEE} via son calendrier.
+  \item[--] Le jour J, le formateur coche les présences sur son portail. Le statut de participation passe à \texttt{PRESENTE} dans la liste SharePoint des inscrits.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+Post-condition   & La session est planifiée et confirmée. Les supports PPTX et quiz associés sont générés par IA et stockés dans SharePoint. Les présences sont enregistrées. \\
+\hline
+Exception        &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{itemize}
+  \item[--] Formateur indisponible ou refus de la session : l'administrateur doit assigner un nouveau formateur.
+  \item[--] Indisponibilité du microservice LLM : le tuteur est informé et peut importer un support de cours manuellement.
+  \item[--] Session complète : l'employé est mis en liste d'attente.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\end{longtable}
+
+\subsection{Conception — Sprint 3}
+
+\subsubsection{Diagramme de classes — Sprint 3}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.6\textwidth]{images/classegloabele-Page-14.drawio (1).png}}
+\caption{Diagramme de classes — Sprint 3}
+\label{fig:classes-sprint3}
+\end{figure}
+
+Ce diagramme de classes pour le Sprint 3 structure la logique de planification des sessions, d'affectation des formateurs, de génération IA de supports de cours et de suivi des présences. Il comprend l'\textbf{Administrateur} qui planifie les \textbf{Session}, le \textbf{Formateur} qui utilise le moteur \textbf{LLMEngine} pour générer le contenu pédagogique et se voit décerner des \textbf{Badge}, l'\textbf{Employe} inscrit via \textbf{SessionParticipant}, et le service \textbf{CertificatPDFService} pour l'automatisation de l'envoi du certificat après validation de présence.
+
+
+\subsubsection{Diagramme de séquence — Sprint 3}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.88\textwidth]{images/sessionseq.png}}
+\caption{Diagramme de séquence — US22/US29 : Planification de session et génération IA du plan et du quiz}
+\label{fig:seq-us22-29}
+\end{figure}
+
+\subsection{Détails techniques de la génération IA (LLM Sovereignty)}
+
+\subsubsection{Prompt Engineering Structuré en 3 Étapes}
+Afin de contourner la limite de contexte du modèle TinyLlama-1.1B et d'obtenir des supports de cours riches et structurés sans coupure, le traitement est découpé en trois requêtes API séquentielles gérées par le backend FastAPI :
+
+\begin{enumerate}
+    \item \textbf{Étape 1 : Génération du plan (\texttt{get\_plan})} \\
+          \textbf{Prompt système :} \textit{"You are an expert curriculum designer. Generate a structured outline with 3 modules for the given course title. Return JSON format only."}
+    \item \textbf{Étape 2 : Développement des modules (\texttt{expand\_topic})} \\
+          \textbf{Prompt système :} \textit{"You are a technical trainer. For the given module title, generate detailed course slides and explanations. Limit to 3 slides per module."}
+    \item \textbf{Étape 3 : Création du quiz (\texttt{make\_quiz})} \\
+          \textbf{Prompt système :} \textit{"Generate 5 multiple choice questions (MCQ) based on the course outline. Format as JSON with question, options, and correctAnswer index."}
+\end{enumerate}
+
+\subsubsection{Génération PPTX et Intégration SharePoint}
+Le document final est généré en Python via la bibliothèque \texttt{python-pptx}. Un template de présentation aux couleurs de la charte graphique d'Alight MEA est appliqué. Le fichier est ensuite converti en flux binaire et téléversé dans la bibliothèque de documents SharePoint associée à la session de formation via l'API REST SharePoint.
+
+Sur le tier CPU gratuit de Hugging Face Spaces, le temps de génération d'un support PPTX complet varie entre 15 et 30 secondes. Cette contrainte est connue et documentée ; elle est acceptable dans le contexte d'une génération asynchrone de contenu pédagogique qui ne requiert pas d'interaction temps réel.
+
+\paragraph{Pont de communication Iframe (postMessage) :} \\
+Pour surmonter les restrictions de sécurité cross-origin et éviter de stocker des identifiants SharePoint sensibles (comme des secrets d'application client) dans le code Python hébergé sur Hugging Face Spaces, un pont de communication \texttt{postMessage} a été mis en œuvre.
+Lorsqu'un support de cours (PDF ou PPTX) est généré par l'IA :
+\begin{enumerate}
+    \item Le microservice Python convertit le fichier en Base64 et l'ajoute à une file d'attente d'upload dans son état de session Streamlit.
+    \item Une routine JavaScript injectée dans l'iframe envoie un message structuré \texttt{SKILLFLOW\_UPLOAD\_RESOURCE} contenant les métadonnées et le contenu du fichier au conteneur parent.
+    \item Le WebPart SPFx d'accueil intercepte ce message, utilise la connexion active de l'utilisateur (via PnPjs et MSGraph) pour téléverser le document vers la bibliothèque SharePoint \texttt{RessourcesDocuments}, puis crée une entrée associée dans la liste \texttt{Ressources}.
+\end{enumerate}
+Ce mécanisme garantit un niveau de sécurité optimal en déléguant l'authentification et les droits d'écriture directement au contexte du navigateur de l'utilisateur final.
+
+
+\subsection{Réalisation du Sprint 3}
+
+Le Sprint~3 a permis de finaliser la planification des sessions et l'intégration du
+LLM TinyLlama. Les captures d'écran ci-dessous montrent les formulaires de
+planification ainsi que le résultat de la génération de cours au format PPTX.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/Capture_d_ecran_2026-05-18_175057.png}
+        \caption{Interface — Planification logistique}
+        \label{fig:planif-sprint3}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/Capture_d_ecran_2026-05-18_180429.png}
+        \caption{Interface — Support PPTX généré par IA}
+        \label{fig:pptx-sprint3}
+    \end{minipage}
+\end{figure}
+
+\subsection{Revue de Sprint}
+
+La revue de Sprint a pour but d'évaluer les réalisations effectuées durant le Sprint et d'identifier les ajustements éventuels. C'est l'occasion pour l'équipe Scrum de présenter les livrables aux parties prenantes et d'échanger sur l'avancement global vers l'objectif produit~\cite{scrum}.
+
+La table~\ref{tab:revue-sprint3} présente un résumé de l'état d'avancement de chaque User Story, accompagné des remarques associées :
+
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|c|p{5.5cm}|c|p{1.8cm}|p{5.2cm}|}
+\caption{Revue d'avancement du Sprint 3}
+\label{tab:revue-sprint3} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{5}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US22 & Planifier une session & P0 & Terminé & Formulaire de planification logistique SharePoint actif. \\
+\hline
+US23 & Proposer session au formateur & P0 & Terminé & Envoi de notification Outlook et passage au statut PROPOSEE. \\
+\hline
+US24 & Accepter session par formateur & P0 & Terminé & Bascule au statut PROGRAMMEE et mise à jour du planning. \\
+\hline
+US25 & Refuser session par formateur & P0 & Terminé & Formulaire de refus avec motif obligatoire opérationnel. \\
+\hline
+US26 & Calendrier des sessions actives & P0 & Terminé & Composant de calendrier interactif SPFx livré. \\
+\hline
+US27 & Inscription à une session & P0 & Terminé & Enregistrement SharePoint avec contrôle de la capacité max. \\
+\hline
+US28 & Émarger les participants & P1 & Terminé & Feuille d'émargement électronique pour le formateur active. \\
+\hline
+US29 & Générer support PPTX via IA & P0 & Terminé & Pipeline de génération de slides PPTX TinyLlama fonctionnel. \\
+\hline
+US30 & Archiver le support & P0 & Terminé & Téléversement automatique du PPTX dans SharePoint. \\
+\hline
+US47 & Planning hebdomadaire/mensuel & P1 & Terminé & Interface calendrier dédiée au formateur finalisée. \\
+\hline
+US48 & Statistiques sessions passées & P1 & Terminé & Indicateurs de participation et taux de présence actifs. \\
+\hline
+US49 & Gérer les ressources & P1 & Terminé & Module d'association de documents pédagogiques livré. \\
+\hline
+US50 & Attribuer des badges & P2 & Terminé & Système d'attribution de badges de compétence intégré. \\
+\hline
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+
+% ============================================================
+\section{Sprint 4 : Gestion des demandes, SkillBot (RAG) et analyse OCR}
+% ============================================================
+
+\subsection{Backlog du sprint}
+Nous organisons une réunion de planification avant le début de chaque sprint lors de laquelle nous sélectionnons les exigences les plus cruciales pour le client parmi le backlog du produit. Par la suite, ces exigences sont développées, testées et livrées au client à la fin du sprint.
+Le tableau ci-dessous présente le backlog du sprint.
+\noindent\textbf{Date de début du sprint :} Lundi 27 Avril 2026 \\
+\textbf{Date de fin du sprint :} Vendredi 22 Mai 2026 \\
+\textbf{Temps estimé en heures :} 160h \\
+\textbf{Echelle de mesure :} Une journée égale 8 h de travail (de 8h à 12h et de 13h à 17h) \\
+\textbf{Objectifs du sprint :} Déployer le circuit de validation des demandes, finaliser l'assistant SkillBot en Hybrid RAG et implémenter l'OCR de certificats avec son mécanisme de fallback.
+
+\renewcommand{\arraystretch}{1.8}
+\begin{longtable}{|c|p{14cm}|c|}
+\caption{Backlog du Sprint 4}
+\label{tab:backlog-sprint4} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} \\
+\hline
+\endhead
+\hline
+\multicolumn{3}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US31 & En tant qu'employé, je veux soumettre une demande de formation afin d'obtenir l'accord de mon manager direct. & P0 \\
+\hline
+US32 & En tant qu'employé, je veux suivre en temps réel l'avancement de ma demande afin d'être informé de chaque changement de statut. & P0 \\
+\hline
+US33 & En tant qu'employé, je veux annuler ou modifier ma demande tant qu'elle n'a pas encore été traitée par le manager. & P1 \\
+\hline
+US34 & En tant que Manager, je veux approuver les demandes de mes collaborateurs afin de confirmer la pertinence de la formation demandée. & P0 \\
+\hline
+US35 & En tant que Manager, je veux rejeter une demande avec un motif obligatoire afin d'expliquer mon refus au collaborateur. & P0 \\
+\hline
+US36 & En tant que Responsable RH, je veux valider définitivement une demande après contrôle budgétaire afin de confirmer l'inscription de l'employé. & P0 \\
+\hline
+US37 & En tant que Responsable RH, je veux que le montant validé soit imputé sur l'allocation du département concerné. & P0 \\
+\hline
+US38 & En tant qu'employé, je veux être notifié par courriel Outlook à chaque changement de statut de ma demande. & P1 \\
+\hline
+US39 & En tant qu'employé, je veux converser avec l'assistant SkillBot afin d'obtenir des réponses instantanées sur les formations et mon profil. & P0 \\
+\hline
+US40 & En tant qu'employé, je veux téléverser mes certificats de formation afin d'extraire automatiquement mes compétences acquises via OCR. & P0 \\
+\hline
+US51 & L'employé doit pouvoir consulter un centre de notifications regroupant l'ensemble des alertes relatives à ses demandes, sessions et certifications. & P1 \\
+\hline
+US52 & L'employé doit pouvoir consulter un plan de développement personnel généré à partir de ses compétences actuelles et de ses objectifs. & P1 \\
+\hline
+US53 & Le responsable RH doit pouvoir suivre individuellement chaque employé (historique, certifications, compétences) afin de piloter les parcours au niveau organisationnel. & P1 \\
+\hline
+US54 & L'administrateur doit pouvoir configurer une barre de navigation sur l'ensemble des pages SharePoint afin de garantir un autre type de navigation pour les cinq portails. & P0 \\
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+\subsection{Spécifications des besoins}
+
+\subsubsection{Diagramme de cas d'utilisation — Sprint 4}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{images/sprint 4 cu.drawio.png}
+    \caption{Diagramme de cas d'utilisation — Sprint 4}
+    \label{fig:cu-sprint4}
+\end{figure}
+
+Ce diagramme de cas d'utilisation présente les intéractions des différents acteurs avec le module de gestion des demandes, le chatbot intelligent et le moteur OCR de SkillFlow.
+
+\subsubsection{Description textuelle des cas d'utilisation — Sprint 4}
+
+\noindent Le tableau~\ref{tab:uc-demandes} représente la description textuelle du cas d'utilisation « Soumettre et approuver une demande de formation » :
+\begin{longtable}{|p{3.2cm}|p{12.8cm}|}
+\caption{Description textuelle du cas d'utilisation « Soumettre et approuver une demande »}
+\label{tab:uc-demandes} \\
+\hline
+\textbf{Champ} & \textbf{Description} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Champ} & \textbf{Description (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{2}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\lastfoot
+Use Case         & Soumettre et approuver une demande de formation \\
+\hline
+Acteurs          & Employé, Manager, Responsable~RH \\
+\hline
+Pré-condition    & L'employé, le manager et la RH disposent d'un compte actif. Les enveloppes budgétaires sont initialisées. \\
+\hline
+Scénario principal &
+\begin{minipage}[t]{\linewidth}\vspace{0.15cm}
+\textit{Soumission de la demande (Employé) :}
+\begin{itemize}
+  \item[--] L'employé sélectionne une formation et soumet sa demande en renseignant le motif et le coût.
+  \item[--] La demande est enregistrée dans la liste SharePoint \texttt{DemandesFormation} au statut \texttt{SOUMIS\_MANAGER}.
+  \item[--] Power~Automate envoie un courriel de notification au manager direct.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Approbation N1 (Manager) :}
+\begin{itemize}
+  \item[--] Le manager consulte ses demandes en attente sur son portail.
+  \item[--] S'il approuve, la demande passe au statut \texttt{APPROUVE\_MANAGER} et Power~Automate notifie le Responsable~RH.
+  \item[--] S'il rejette, il saisit un motif obligatoire ; la demande passe à \texttt{REFUSE\_MANAGER} et l'employé est notifié.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Approbation N2 (Responsable RH) :}
+\begin{itemize}
+  \item[--] Le RH examine la demande. Le système appelle en arrière-plan \texttt{BudgetService.canApprove()} pour valider la disponibilité budgétaire.
+  \item[--] Si le solde est suffisant, le RH valide définitivement la demande : le statut passe à \texttt{VALIDE\_RH}, le montant est débité via \texttt{updateSpentBudget()}, et l'employé est inscrit à la session associée.
+  \item[--] Si le solde est insuffisant ou s'il décide de rejeter, le statut passe à \texttt{REFUSE\_RH} avec motif obligatoire.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+Post-condition   & La demande suit son circuit de validation. Le budget du département est imputé lors de la validation finale. L'employé est notifié à chaque étape. \\
+\hline
+Exception        &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{itemize}
+  \item[--] Dépassement budgétaire lors de l'approbation RH : l'opération de validation est bloquée, la demande reste en attente et une alerte est envoyée.
+  \item[--] Annulation par l'employé : possible uniquement si le statut est encore \texttt{SOUMIS\_MANAGER}. La demande passe au statut \texttt{ANNULE}.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\end{longtable}
+
+\noindent Le tableau~\ref{tab:uc-chatbot} représente la description textuelle du cas d'utilisation « Interagir avec le chatbot SkillBot et extraire un certificat par OCR » :
+\begin{longtable}{|p{3.2cm}|p{12.8cm}|}
+\caption{Description textuelle du cas d'utilisation « Interagir avec le chatbot et OCR »}
+\label{tab:uc-chatbot} \\
+\hline
+\textbf{Champ} & \textbf{Description} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Champ} & \textbf{Description (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{2}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\lastfoot
+Use Case         & Interagir avec le chatbot SkillBot et extraire un certificat par OCR \\
+\hline
+Acteurs          & Employé \\
+\hline
+Pré-condition    & L'employé est connecté et dispose d'une session de chat active. L'accès à la caméra ou au téléversement de fichiers est autorisé. \\
+\hline
+Scénario principal &
+\begin{minipage}[t]{\linewidth}\vspace{0.15cm}
+\textit{Interaction Conversationnelle (SkillBot) :}
+\begin{itemize}
+  \item[--] L'employé saisit un message dans l'interface du chatbot.
+  \item[--] Le système intercepte la requête et exécute la fonction de classification d'intention \texttt{detectIntent()}.
+  \item[--] Si la requête concerne des données structurées (ses demandes, le solde de son budget, les sessions disponibles), le système extrait les informations directement depuis les listes SharePoint et formule une réponse immédiate.
+  \item[--] Si la requête est générale, le message est envoyé au pipeline Hybrid RAG :
+    \begin{itemize}
+      \item[--] Recherche lexicale BM25 ($k_1\!=\!1.2$, $b\!=\!0.75$) sur le corpus local.
+      \item[--] Recherche vectorielle ChromaDB sur Hugging Face Spaces (modèle d'embeddings \texttt{all-MiniLM-L6-v2}).
+      \item[--] Fusion et déduplication des contextes trouvés.
+      \item[--] Inférence via TinyLlama-1.1B avec injection du contexte extrait.
+    \end{itemize}
+  \item[--] Le chatbot affiche la réponse générée avec ses sources bibliographiques.
+\end{itemize}
+\vspace{0.2cm}
+\textit{Extraction automatique de certificat (OCR) :}
+\begin{itemize}
+  \item[--] L'employé téléverse l'image ou le PDF de son certificat.
+  \item[--] Le système appelle la route \texttt{/api/ocr} sur Hugging Face Spaces.
+  \item[--] Le microservice exécute Tesseract OCR avec le dictionnaire \texttt{fra+eng}.
+  \item[--] Les données brutes extraites sont analysées par expressions régulières pour structurer l'intitulé, l'organisme et la date d'obtention.
+  \item[--] L'employé valide ou corrige les données extraites via un formulaire de confirmation.
+  \item[--] Après validation, la compétence est ajoutée à son profil et le certificat est archivé dans SharePoint.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+Post-condition   & L'employé obtient des réponses fiables et contextualisées. Ses certificats sont numérisés, analysés et intégrés à son profil de compétences sans saisie manuelle fastidieuse. \\
+\hline
+Exception        &
+\begin{minipage}[t]{\linewidth}\vspace{0.1cm}
+\begin{itemize}
+  \item[--] Indisponibilité du service OCR distant : le système bascule automatiquement sur la bibliothèque locale \textbf{Tesseract.js} s'exécutant directement dans le navigateur.
+  \item[--] Échec total de l'extraction : un formulaire vide s'affiche pour permettre à l'employé de saisir manuellement les informations de son certificat.
+  \item[--] Message hors-sujet ou malveillant dans le chatbot : SkillGuard Sentinel intercepte la requête, bloque l'envoi et affiche un message d'alerte de sécurité.
+\end{itemize}
+\vspace{0.1cm}\end{minipage} \\
+\hline
+\end{longtable}
+
+\subsection{Conception — Sprint 4}
+
+\subsubsection{Diagramme de classes — Sprint 4}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.75\textwidth]{images/classegloabele-Page-15.drawio (1).png}}
+\caption{Diagramme de classes — Sprint 4}
+\label{fig:classes-sprint4}
+\end{figure}
+
+Ce diagramme de classes pour le Sprint 4 modélise la structure statique du processus de demande, d'approbation et d'analyse intelligente. Il intègre les classes métiers \textbf{Employe}, \textbf{Manager} et \textbf{ResponsableRH} collaborant au sein du workflow de validation via la classe \textbf{Approbation} et les entités de \textbf{DemandeFormation}. De plus, il modélise le service d'extraction automatique \textbf{OcrService} (qui produit un \textbf{OcrResult} pour alimenter le profil de l'employé avec son \textbf{CertificatCompetence}) et le service conversationnel \textbf{SkillBotService} (utilisant l'énumération des intentions \textbf{Intent}).
+
+
+\subsubsection{Diagramme de séquence — Sprint 4}
+
+\begin{figure}[H]
+\centering
+\fbox{\includegraphics[width=0.92\textwidth]{images/workflow_seq_ocr_bot_requests.png}}
+\caption{Diagramme de séquence — Sprint 4 (Workflow 3 : Demandes, Chatbot RAG \& double flux OCR)}
+\label{fig:seq-sprint4-w3}
+\end{figure}
+
+\subsection{Détails techniques : Le double flux d'exécution OCR}
+
+Afin de garantir une continuité de service absolue en production, l'extraction de texte sur les documents téléchargés utilise un mécanisme de bascule automatique (fallback) :
+
+\begin{enumerate}
+    \item \textbf{Flux primaire (Cloud) :} Le document est envoyé par requête POST à la route \texttt{/api/ocr} de Hugging Face Spaces. L'extraction est réalisée par Tesseract (binaire système) et structurée par expressions régulières (Regex) pour identifier le nom de la formation, l'organisme émetteur et la date.
+    \item \textbf{Flux secondaire (Navigateur / Fallback) :} Si le microservice cloud renvoie une erreur (code $\geq$ 500 ou timeout dépassé), le client SPFx charge dynamiquement la bibliothèque \textbf{Tesseract.js} et réalise l'extraction de texte localement, dans le thread du navigateur de l'utilisateur.
+    \item \textbf{Flux tertiaire (Formulaire manuel) :} Si le chargement de Tesseract.js échoue ou si le texte extrait est inexploitable, l'interface présente le formulaire standard de saisie, permettant au collaborateur de renseigner manuellement ses informations de certification.
+\end{enumerate}
+
+\subsection{Réalisation du Sprint 4}
+
+Le Sprint~4 a complété le backlog avec la livraison des modules de demandes,
+du chatbot RAG hybride et de l'extraction OCR de certificats.
+Les captures suivantes illustrent l'interface d'échange avec le chatbot et l'analyse de certificat.
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/Capture_d_ecran_2026-05-19_152735.png}
+        \caption{Interface — Chatbot SkillBot (RAG)}
+        \label{fig:chatbot-sprint4}
+    \end{minipage}
+    \hfill
+    \begin{minipage}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{images/Capture_d_ecran_2026-05-19_153810.png}
+        \caption{Interface — Extraction OCR de Certificat}
+        \label{fig:ocr-sprint4}
+    \end{minipage}
+\end{figure}
+
+\subsection{Revue de Sprint}
+
+La revue de Sprint a pour but d'évaluer les réalisations effectuées durant le Sprint et d'identifier les ajustements éventuels. C'est l'occasion pour l'équipe Scrum de présenter les livrables aux parties prenantes et d'échanger sur l'avancement global vers l'objectif produit~\cite{scrum}.
+
+La table~\ref{tab:revue-sprint4} présente un résumé de l'état d'avancement de chaque User Story, accompagné des remarques associées :
+
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|c|p{5.5cm}|c|p{1.8cm}|p{5.2cm}|}
+\caption{Revue d'avancement du Sprint 4}
+\label{tab:revue-sprint4} \\
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Id US} & \textbf{User Story} & \textbf{Prio.} & \textbf{État} & \textbf{Remarques \& Livrables (suite)} \\
+\hline
+\endhead
+\hline
+\multicolumn{5}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+US31 & Soumettre demande de formation & P0 & Terminé & Formulaire de demande en ligne fonctionnel. \\
+\hline
+US32 & Suivre avancement en temps réel & P0 & Terminé & Tableau de bord dynamique avec statuts de validation. \\
+\hline
+US33 & Annuler/modifier demande & P1 & Terminé & Bouton d'action dynamique conditionné au statut initial. \\
+\hline
+US34 & Approuver demande (Manager) & P0 & Terminé & Validation de niveau 1 fonctionnelle et notifiée. \\
+\hline
+US35 & Rejeter demande (Manager) & P0 & Terminé & Refus N1 avec motif obligatoire opérationnel. \\
+\hline
+US36 & Valider demande (RH) & P0 & Terminé & Validation N2 définitive avec contrôle budgétaire canApprove(). \\
+\hline
+US37 & Imputer le montant validé & P0 & Terminé & Déduction automatique du budget via updateSpentBudget(). \\
+\hline
+US38 & Notifier changement de statut & P1 & Terminé & Flux Power Automate actif pour les notifications d'état. \\
+\hline
+US39 & Converser avec SkillBot & P0 & Terminé & Chatbot Hybrid RAG (SharePoint + BM25/ChromaDB) opérationnel. \\
+\hline
+US40 & Téléverser certificat et OCR & P0 & Terminé & Extraction OCR via service cloud et fallback local Tesseract.js. \\
+\hline
+US51 & Centre de notifications & P1 & Terminé & Composant de cloche avec alertes et notifications temps réel. \\
+\hline
+US52 & Plan de développement personnel & P1 & Terminé & Module de génération de plan de compétences opérationnel. \\
+\hline
+US53 & Suivi individuel par RH & P1 & Terminé & Tableau de bord de suivi RH global pour chaque collaborateur. \\
+\hline
+US54 & Barre de navigation globale & P0 & Terminé & Composant de navigation transversale SPFx configuré. \\
+\hline
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+
+\section*{Conclusion}
+\addcontentsline{toc}{section}{Conclusion}
+
+Ce chapitre a détaillé la conception et la réalisation de la seconde release du projet
+SkillFlow AI.
+
+Le Sprint~3 a doté la plateforme d'un système robuste d'organisation logistique
+des formations et d'un assistant de génération de cours performant basé sur le LLM TinyLlama.
+
+Le Sprint~4 a parachevé le projet en livrant l'outil de gestion des demandes, le chatbot
+interactif basé sur une architecture Hybrid RAG (alliant la rapidité des requêtes directes
+SharePoint et la pertinence du couplage BM25/ChromaDB), ainsi que le double flux d'exécution
+OCR pour la numérisation des certificats.
+
+L'ensemble des objectifs opérationnels définis au début du projet ont été atteints, comme
+en témoignent les tests de validation unitaires et d'intégration présentés au chapitre suivant.
+
+Le projet est prêt pour le déploiement en production et la phase de soutenance.

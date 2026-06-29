@@ -1,0 +1,376 @@
+/**
+ * EmployeeWebPart.tsx
+ * Exemple d'intégration du widget de recommandations dans un webpart existant
+ * 
+ * Ce fichier montre comment :
+ * 1. Importer le widget RecommandationsWidget
+ * 2. Récupérer l'ID de l'employé courant
+ * 3. Afficher les recommandations
+ * 4. Gérer les erreurs
+ */
+
+import * as React from 'react';
+import { useEffect, useState } from 'react';
+import {
+  BaseClientSideWebPart,
+  IPropertyPaneConfiguration,
+  PropertyPaneSlider
+} from '@microsoft/sp-webpart-base';
+import { spfi, SPFI, SPFx } from '@pnp/sp';
+
+import RecommandationsWidget from '../../shared/components/RecommandationsWidget';
+
+interface IEmployeeWebPartProps {
+  context: any;
+  topN: number;
+}
+
+interface IEmployeeData {
+  Id: number;
+  Title: string;
+  Email: string;
+  Poste: string;
+}
+
+/**
+ * Composant principal du webpart
+ */
+export const EmployeeWebPart: React.FunctionComponent<IEmployeeWebPartProps> = (props) => {
+  const [employeeId, setEmployeeId] = useState<number | null>(null);
+  const [employeeData, setEmployeeData] = useState<IEmployeeData | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  /**
+   * ÉTAPE 1 : Initialiser PnPjs et récupérer l'ID de l'employé courant
+   */
+  useEffect(() => {
+    const initializeEmployee = async () => {
+      try {
+        // Initialiser PnPjs
+        sp.setup({
+          spfxContext: props.context
+        });
+
+        // Récupérer l'utilisateur courant
+        const currentUser = await sp.web.currentUser.get();
+        console.log('👤 Utilisateur courant:', currentUser);
+
+        // Chercher dans la liste Employes
+        const items = await sp.web.lists
+          .getByTitle('Employes')
+          .items
+          .filter(`Email eq '${currentUser.Email}'`)
+          .select('Id', 'Title', 'Email', 'Poste')
+          .top(1)
+          .get();
+
+        if (items && items.length > 0) {
+          const emp = items[0];
+          setEmployeeId(emp.Id);
+          setEmployeeData(emp);
+          console.log('✅ Employé trouvé:', emp);
+        } else {
+          setError(`Employé non trouvé pour ${currentUser.Email}`);
+          console.warn('⚠️  Employé non trouvé dans la liste');
+        }
+
+        setLoading(false);
+      } catch (err) {
+        console.error('❌ Erreur lors de l\'initialisation:', err);
+        setError(`Erreur: ${(err as Error).message}`);
+        setLoading(false);
+      }
+    };
+
+    initializeEmployee();
+  }, [props.context]);
+
+  /**
+   * ÉTAPE 2 : Rendu du composant
+   */
+  if (loading) {
+    return (
+      <div style={{ padding: '20px', textAlign: 'center' }}>
+        <h3>⏳ Chargement des recommandations...</h3>
+      </div>
+    );
+  }
+
+  if (error) {
+    return (
+      <div style={{
+        padding: '20px',
+        backgroundColor: '#fff3cd',
+        borderLeft: '4px solid #ffc107',
+        borderRadius: '4px'
+      }}>
+        <h3>⚠️  Erreur</h3>
+        <p>{error}</p>
+      </div>
+    );
+  }
+
+  if (!employeeId) {
+    return (
+      <div style={{ padding: '20px' }}>
+        <h3>❌ Impossible de charger votre profil employé</h3>
+        <p>Assurez-vous que votre email est configuré dans la liste Employes.</p>
+      </div>
+    );
+  }
+
+  /**
+   * ÉTAPE 3 : Afficher le widget de recommandations
+   */
+  return (
+    <div style={{ padding: '20px' }}>
+      <div style={{
+        backgroundColor: '#f8f9fa',
+        padding: '15px',
+        borderRadius: '8px',
+        marginBottom: '20px'
+      }}>
+        <h2>👋 Bienvenue {employeeData?.Title}</h2>
+        <p>Poste: <strong>{employeeData?.Poste}</strong></p>
+        <p style={{ fontSize: '12px', color: '#666' }}>
+          ID: {employeeId} | Email: {employeeData?.Email}
+        </p>
+      </div>
+
+      {/* ⭐ WIDGET DE RECOMMANDATIONS */}
+      <RecommandationsWidget
+        context={props.context}
+        employeId={employeeId}
+        topN={props.topN || 5}
+      />
+    </div>
+  );
+};
+
+/**
+ * Classe du webpart SPFx
+ */
+export default class EmployeeWebPartWebPart extends BaseClientSideWebPart<IEmployeeWebPartProps> {
+
+  public onInit(): Promise<void> {
+    return super.onInit();
+  }
+
+  public render(): void {
+    const element: React.ReactElement<IEmployeeWebPartProps> = React.createElement(
+      EmployeeWebPart,
+      {
+        context: this.context,
+        topN: this.properties.topN || 5
+      }
+    );
+
+    const root = React.createElement('div', null, element);
+    import('react-dom').then(module => {
+      module.render(root, this.domElement);
+    });
+  }
+
+  protected onDispose(): void {
+    // Nettoyage si nécessaire
+  }
+
+  protected getPropertyPaneConfiguration(): IPropertyPaneConfiguration {
+    return {
+      pages: [
+        {
+          header: {
+            description: '⚙️  Configuration des recommandations'
+          },
+          groups: [
+            {
+              groupName: 'Affichage',
+              groupFields: [
+                PropertyPaneSlider('topN', {
+                  label: 'Nombre de recommandations à afficher',
+                  min: 1,
+                  max: 20,
+                  step: 1,
+                  value: this.properties.topN || 5
+                })
+              ]
+            }
+          ]
+        }
+      ]
+    };
+  }
+}
+
+/**
+ * ============================================================
+ * EXEMPLE AVANCÉ : Avec gestion d'état et callbacks
+ * ============================================================
+ */
+
+interface IAdvancedEmployeeWebPartState {
+  employeeId: number | null;
+  recommendations: any[];
+  selectedFormation: any | null;
+  showApprovals: boolean;
+}
+
+export const AdvancedEmployeeWebPart: React.FunctionComponent<IEmployeeWebPartProps> = (props) => {
+  const [state, setState] = useState<IAdvancedEmployeeWebPartState>({
+    employeeId: null,
+    recommendations: [],
+    selectedFormation: null,
+    showApprovals: false
+  });
+
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  /**
+   * Initialiser et récupérer l'employé
+   */
+  useEffect(() => {
+    const initEmployee = async () => {
+      try {
+        sp.setup({ spfxContext: props.context });
+
+        const currentUser = await sp.web.currentUser.get();
+        const items = await sp.web.lists
+          .getByTitle('Employes')
+          .items
+          .filter(`Email eq '${currentUser.Email}'`)
+          .select('Id')
+          .top(1)
+          .get();
+
+        if (items?.length > 0) {
+          setState(prev => ({ ...prev, employeeId: items[0].Id }));
+        } else {
+          setError('Employé non trouvé');
+        }
+        setLoading(false);
+      } catch (err) {
+        setError((err as Error).message);
+        setLoading(false);
+      }
+    };
+
+    initEmployee();
+  }, [props.context]);
+
+  /**
+   * Callback : Quand une formation est cliquée
+   */
+  const handleFormationSelected = (formation: any) => {
+    console.log('📚 Formation sélectionnée:', formation);
+    setState(prev => ({
+      ...prev,
+      selectedFormation: formation,
+      showApprovals: true
+    }));
+  };
+
+  /**
+   * Callback : Soumettre une demande de formation
+   */
+  const handleRequestFormation = async (formationId: number) => {
+    try {
+      const item = await sp.web.lists
+        .getByTitle('DemandesFormation')
+        .items
+        .add({
+          EmployeId: state.employeeId,
+          FormationId: formationId,
+          Statut: 'En attente',
+          DateDemande: new Date().toISOString()
+        });
+
+      console.log('✅ Demande créée:', item);
+      alert('✅ Demande soumise avec succès!');
+    } catch (err) {
+      console.error('❌ Erreur lors de la soumission:', err);
+      alert('❌ Erreur lors de la soumission');
+    }
+  };
+
+  if (loading) return <div>Chargement...</div>;
+  if (error) return <div>❌ {error}</div>;
+  if (!state.employeeId) return <div>Employé non trouvé</div>;
+
+  return (
+    <div>
+      <RecommandationsWidget
+        context={props.context}
+        employeId={state.employeeId}
+        topN={props.topN || 5}
+      />
+
+      {/* Section des approbations (optionnel) */}
+      {state.showApprovals && state.selectedFormation && (
+        <div style={{
+          marginTop: '20px',
+          padding: '15px',
+          border: '1px solid #dee2e6',
+          borderRadius: '8px',
+          backgroundColor: '#f8f9fa'
+        }}>
+          <h3>📋 Détails de la formation</h3>
+          <p><strong>Formation:</strong> {state.selectedFormation.formation.Title}</p>
+          <p><strong>Score:</strong> {(state.selectedFormation.scoreTotal * 100).toFixed(0)}%</p>
+
+          <button
+            onClick={() => handleRequestFormation(state.selectedFormation.formation.Id)}
+            style={{
+              padding: '10px 20px',
+              backgroundColor: '#0078d4',
+              color: 'white',
+              border: 'none',
+              borderRadius: '4px',
+              cursor: 'pointer'
+            }}
+          >
+            ✅ Demander cette formation
+          </button>
+        </div>
+      )}
+    </div>
+  );
+};
+
+/**
+ * ============================================================
+ * EXEMPLE : Intégration dans un webpart existant
+ * ============================================================
+ * 
+ * Dans votre webpart existant, ajoutez simplement:
+ * 
+ * import RecommandationsWidget from '../../shared/components/RecommandationsWidget';
+ * 
+ * // Dans render():
+ * const element = React.createElement(RecommandationsWidget, {
+ *   context: this.context,
+ *   employeId: employeeId,  // À récupérer de votre logique
+ *   topN: 5
+ * });
+ * 
+ * ReactDOM.render(element, this.domElement);
+ */
+
+/**
+ * ============================================================
+ * CHECKLIST D'INTÉGRATION
+ * ============================================================
+ * 
+ * ✅ RecommandationsWidget.tsx créé dans src/shared/components/
+ * ✅ RecommandationService.ts créé dans src/shared/services/
+ * ✅ Listes SharePoint créées (Employes, Formations, Historique, etc.)
+ * ✅ Données peuplées dans SharePoint
+ * ✅ Import du composant dans votre webpart
+ * ✅ Récupération de l'ID employé courant
+ * ✅ Affichage du widget
+ * ✅ Gestion des erreurs
+ * ✅ Tests utilisateur
+ * 
+ * 🎉 Intégration complète!
+ */

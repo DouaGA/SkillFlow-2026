@@ -1,0 +1,29 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/spfx-serve.schema.json",
+  "port": 4321,
+  "https": true,
+  "serveConfigurations": {
+    "default": {
+      "pageUrl": "https://yml6b.sharepoint.com/sites/SkillFlow/SitePages/Accueil.aspx",
+      "customActions": {
+        "2780e542-9823-486c-bde5-5a952fb3f2a3": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    },
+    "myCustomizer": {
+      "pageUrl": "https://yml6b.sharepoint.com/sites/SkillFlow/SitePages/Accueil.aspx",
+      "customActions": {
+        "2780e542-9823-486c-bde5-5a952fb3f2a3": {
+          "location": "ClientSideExtension.ApplicationCustomizer",
+          "properties": {
+            "testMessage": "Test message"
+          }
+        }
+      }
+    }
+  }
+}

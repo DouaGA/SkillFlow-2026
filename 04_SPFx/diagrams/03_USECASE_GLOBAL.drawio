@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19T00:00:00.000Z" agent="5.0" etag="abc125" version="20.0.0" type="device">
+  <diagram id="usecase_global" name="Use Case Global">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- System boundary -->
+        <mxCell id="system" value="SkillFlow - Training Management System" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ecf0f1;strokeColor=#2c3e50;strokeWidth=2;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="100" y="50" width="1200" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- Actors (left side) -->
+        <mxCell id="employee_actor" value="Employee" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="20" y="250" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="manager_actor" value="Manager" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="20" y="150" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="rh_actor" value="RH" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="20" y="350" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_actor" value="Admin" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="20" y="450" width="60" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="formateur_actor" value="Formateur" style="shape=ellipse;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="20" y="550" width="60" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- ============ EMPLOYEE USE CASES (Blue column) ============ -->
+
+        <!-- UC1: Browse Catalogue -->
+        <mxCell id="uc_browse" value="Browse Training Catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor=#27ae60;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="150" y="100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC1 -->
+        <mxCell id="emp_browse" edge="1" parent="1" source="employee_actor" target="uc_browse">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC2: Submit Training Request -->
+        <mxCell id="uc_submit" value="Submit Training Request" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="150" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC2 -->
+        <mxCell id="emp_submit" edge="1" parent="1" source="employee_actor" target="uc_submit">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC3: Track Training Requests -->
+        <mxCell id="uc_track" value="Track My Training Requests" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="150" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC3 -->
+        <mxCell id="emp_track" edge="1" parent="1" source="employee_actor" target="uc_track">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC4: View My Trainings -->
+        <mxCell id="uc_mytrainings" value="View My Trainings &amp; Progress" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor:#27ae60;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="150" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC4 -->
+        <mxCell id="emp_mytrainings" edge="1" parent="1" source="employee_actor" target="uc_mytrainings">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============ MANAGER USE CASES (Orange column) ============ -->
+
+        <!-- UC5: Approve Requests -->
+        <mxCell id="uc_approve_req" value="Approve Training Requests" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffeaa7;strokeColor:#f39c12;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="330" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC5 -->
+        <mxCell id="mgr_approve" edge="1" parent="1" source="manager_actor" target="uc_approve_req">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC6: Propose Formation -->
+        <mxCell id="uc_propose" value="Propose New Training" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffeaa7;strokeColor:#f39c12;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="330" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC6 -->
+        <mxCell id="mgr_propose" edge="1" parent="1" source="manager_actor" target="uc_propose">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC7: Manager Dashboard -->
+        <mxCell id="uc_mgr_dash" value="View Manager Dashboard" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffeaa7;strokeColor:#f39c12;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="330" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC7 -->
+        <mxCell id="mgr_dash" edge="1" parent="1" source="manager_actor" target="uc_mgr_dash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============ RH USE CASES (Red column) ============ -->
+
+        <!-- UC8: Validate Requests -->
+        <mxCell id="uc_validate" value="Validate Requests (Budget/Policy)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5b7b1;strokeColor:#e74c3c;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="510" y="120" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC8 -->
+        <mxCell id="rh_validate" edge="1" parent="1" source="rh_actor" target="uc_validate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC9: Evaluate Propositions -->
+        <mxCell id="uc_eval_prop" value="Evaluate Catalogue Propositions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5b7b1;strokeColor:#e74c3c;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="510" y="210" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC9 -->
+        <mxCell id="rh_eval" edge="1" parent="1" source="rh_actor" target="uc_eval_prop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC10: RH Dashboard -->
+        <mxCell id="uc_rh_dash" value="View RH Dashboard" style="ellipse;whiteSpace=wrap;html=1;fillColor=#f5b7b1;strokeColor:#e74c3c;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="510" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC10 -->
+        <mxCell id="rh_dash" edge="1" parent="1" source="rh_actor" target="uc_rh_dash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============ ADMIN USE CASES (Purple column) ============ -->
+
+        <!-- UC11: Manage Catalogue -->
+        <mxCell id="uc_manage_cat" value="Manage Training Catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d7bde2;strokeColor:#9b59b6;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="690" y="100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC11 -->
+        <mxCell id="admin_cat" edge="1" parent="1" source="admin_actor" target="uc_manage_cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC12: Manage Sessions -->
+        <mxCell id="uc_manage_ses" value="Manage Training Sessions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#d7bde2;strokeColor:#9b59b6;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="690" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC12 -->
+        <mxCell id="admin_ses" edge="1" parent="1" source="admin_actor" target="uc_manage_ses">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC13: Generate Certificates -->
+        <mxCell id="uc_cert" value="Generate &amp; Manage Certificates" style="ellipse;whiteSpace=wrap;html=1;fillColor:#d7bde2;strokeColor:#9b59b6;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="690" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC13 -->
+        <mxCell id="admin_cert" edge="1" parent="1" source="admin_actor" target="uc_cert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC14: Admin Dashboard -->
+        <mxCell id="uc_admin_dash" value="View Admin Dashboard" style="ellipse;whiteSpace=wrap;html=1;fillColor:#d7bde2;strokeColor:#9b59b6;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="690" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC14 -->
+        <mxCell id="admin_dash" edge="1" parent="1" source="admin_actor" target="uc_admin_dash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============ FORMATEUR USE CASES (Green column) ============ -->
+
+        <!-- UC15: Manage Sessions -->
+        <mxCell id="uc_fmt_sessions" value="Manage My Sessions" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a2d5c6;strokeColor:#1abc9c;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="870" y="100" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC15 -->
+        <mxCell id="fmt_sessions" edge="1" parent="1" source="formateur_actor" target="uc_fmt_sessions">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC16: Track Attendance -->
+        <mxCell id="uc_attendance" value="Track Attendance (QR)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a2d5c6;strokeColor:#1abc9c;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="870" y="200" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC16 -->
+        <mxCell id="fmt_attendance" edge="1" parent="1" source="formateur_actor" target="uc_attendance">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC17: Evaluate Employees -->
+        <mxCell id="uc_evaluate" value="Evaluate Employees" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a2d5c6;strokeColor:#1abc9c;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="870" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC17 -->
+        <mxCell id="fmt_evaluate" edge="1" parent="1" source="formateur_actor" target="uc_evaluate">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- UC18: Formateur Dashboard -->
+        <mxCell id="uc_fmt_dash" value="View Formateur Dashboard" style="ellipse;whiteSpace=wrap;html=1;fillColor=#a2d5c6;strokeColor:#1abc9c;strokeWidth=1.5" vertex="1" parent="1">
+          <mxGeometry x="870" y="400" width="120" height="60" as="geometry" />
+        </mxCell>
+        <!-- Actor to UC18 -->
+        <mxCell id="fmt_dash" edge="1" parent="1" source="formateur_actor" target="uc_fmt_dash">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SHARED/CROSS-CUTTING USE CASES (Center area) ============ -->
+
+        <!-- UC19: Workflow Automation -->
+        <mxCell id="uc_automation" value="Automate Approval Workflows" style="ellipse;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#2e7d32;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="330" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- UC20: Generate Insights (BI) -->
+        <mxCell id="uc_insights" value="Generate Analytics &amp; Insights (BI)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor:#2e7d32;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="510" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- UC21: AI Recommendations -->
+        <mxCell id="uc_ai" value="AI-Powered Recommendations" style="ellipse;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor:#2e7d32;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="690" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- UC22: Send Notifications -->
+        <mxCell id="uc_notif" value="Send Notifications (Email/Teams)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor:#2e7d32;strokeWidth=2" vertex="1" parent="1">
+          <mxGeometry x="870" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+
+        <!-- ============ INCLUSIONS (extends/includes) ============ -->
+
+        <!-- UC2 includes Validate Budget -->
+        <mxCell id="inc_budget" edge="1" parent="1" source="uc_submit" target="uc_validate" style="edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=5 5;strokeColor=#95a5a6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="230" as="sourcePoint" />
+            <mxPoint x="510" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC5 includes validation -->
+        <mxCell id="inc_val2" edge="1" parent="1" source="uc_approve_req" target="uc_validate" style="edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=5 5;strokeColor:#95a5a6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="410" y="150" as="sourcePoint" />
+            <mxPoint x="510" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- UC11 extends UC6 -->
+        <mxCell id="ext_cat" edge="1" parent="1" source="uc_propose" target="uc_manage_cat" style="edgeStyle=orthogonalEdgeStyle;dashed=1;dashPattern=3 3;strokeColor:#95a5a6;label=&quot;&lt;&lt;extends&gt;&gt;&quot;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="240" as="sourcePoint" />
+            <mxPoint x="690" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Multi-actor connections to shared use cases -->
+        <mxCell id="mp_notif" edge="1" parent="1" source="manager_actor" target="uc_notif">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="80" y="180" as="sourcePoint" />
+            <mxPoint x="870" y="550" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="450" y="550" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="note1" value="Legend: Solid = Actor | Ellipse = Use Case | Dashed = Includes | Dash-dot = Extends" style="text;html=1;align=left;verticalAlign=top;fillColor=#ecf0f1;rounded=1;strokeColor=#95a5a6;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="150" y="680" width="500" height="30" as="geometry" />
+        </mxCell>
+
+        <mxCell id="note2" value="Colors: Blue=Employee | Orange=Manager | Red=RH | Purple=Admin | Green=Formateur | Light Green=Cross-cutting" style="text;html=1;align=left;verticalAlign=top;fillColor=#ecf0f1;rounded=1;strokeColor:#95a5a6;fontSize=11" vertex="1" parent="1">
+          <mxGeometry x="150" y="720" width="600" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

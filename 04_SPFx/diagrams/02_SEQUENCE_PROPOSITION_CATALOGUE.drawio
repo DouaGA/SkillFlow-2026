@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19T00:00:00.000Z" agent="5.0" etag="abc124" version="20.0.0" type="device">
+  <diagram id="sequence_proposition_catalogue" name="Proposition Catalogue Sequence">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Actors -->
+        <mxCell id="manager" value="Manager" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="50" y="20" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="managerPortal" value="Manager Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#a9dfbf;strokeColor=#2c3e50;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="200" y="20" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sp" value="SharePoint" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5b7b1;strokeColor=#2c3e50;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="370" y="20" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rh" value="RH Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="530" y="20" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="Admin Portal" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="690" y="20" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="employees" value="Employees" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="850" y="20" width="80" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Lifelines -->
+        <mxCell id="line_mgr" value="" style="line;strokeWidth=2;direction=south;html=1;strokeColor=#2c3e50" vertex="1" parent="1">
+          <mxGeometry x="90" y="60" width="1" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="line_mportal" value="" style="line;strokeWidth=2;direction=south;html=1;strokeColor=#2c3e50" vertex="1" parent="1">
+          <mxGeometry x="250" y="60" width="1" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="line_sp" value="" style="line;strokeWidth=2;direction=south;html=1;strokeColor:#2c3e50" vertex="1" parent="1">
+          <mxGeometry x="410" y="60" width="1" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="line_rh" value="" style="line;strokeWidth=2;direction=south;html=1;strokeColor:#2c3e50" vertex="1" parent="1">
+          <mxGeometry x="570" y="60" width="1" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="line_admin" value="" style="line;strokeWidth=2;direction=south;html=1;strokeColor:#2c3e50" vertex="1" parent="1">
+          <mxGeometry x="740" y="60" width="1" height="720" as="geometry" />
+        </mxCell>
+        <mxCell id="line_emp" value="" style="line;strokeWidth=2;direction=south;html=1;strokeColor:#2c3e50" vertex="1" parent="1">
+          <mxGeometry x="890" y="60" width="1" height="720" as="geometry" />
+        </mxCell>
+
+        <!-- Messages -->
+        <!-- 1. Manager accesses proposition -->
+        <mxCell id="msg1" value="1. Accès 'Proposer Formation'" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=0;dashPattern=1 4;strokeColor:#2c3e50;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="90" y="100" width="160" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="120" />
+              <mxPoint x="170" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 2. Manager fills form -->
+        <mxCell id="msg2" value="2. Enter: Title, Duration, Level, Skills, Budget, Justification" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor:#2c3e50;exitX=0.5;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="250" y="160" width="160" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="180" />
+              <mxPoint x="170" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 3. Portal saves proposition -->
+        <mxCell id="msg3" value="3. Save PropositionCatalogue (Status: 'EnAttente')" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor:#2c3e50;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="250" y="220" width="160" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="240" />
+              <mxPoint x="330" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 4. Confirmation to Manager -->
+        <mxCell id="msg4" value="4. Confirm: Proposition submitted" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;strokeColor:#2c3e50;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="250" y="280" width="160" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="300" />
+              <mxPoint x="170" y="300" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 5. Notify RH -->
+        <mxCell id="msg5" value="5. Email: New proposition for review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f39c12;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="250" y="340" width="320" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="360" />
+              <mxPoint x="410" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 6. RH reviews -->
+        <mxCell id="msg6" value="6. RH examines: Budget fit, Strategic alignment, Compliance" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=0;strokeColor=#2c3e50;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="410" y="400" width="160" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="490" y="420" />
+              <mxPoint x="490" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 7a. RH APPROVED -->
+        <mxCell id="msg7a" value="7a. APPROVED: Status = 'Approuvee'" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#27ae60;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="570" y="460" width="170" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="480" />
+              <mxPoint x="655" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 7b. RH REQUEST MODIFICATIONS -->
+        <mxCell id="msg7b" value="7b. REQUEST MODIFICATIONS: Return to Manager" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f39c12;exitX=0.5;exitY=0.5;dashed=1" vertex="1" parent="1">
+          <mxGeometry x="570" y="500" width="160" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="540" />
+              <mxPoint x="170" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 7c. RH REJECTED -->
+        <mxCell id="msg7c" value="7c. REJECTED: Status = 'Rejetee'" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#e74c3c;dashed=1;exitX=0.5;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="570" y="540" width="160" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="580" />
+              <mxPoint x="170" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 8. Forward to Admin -->
+        <mxCell id="msg8" value="8. Email: Approved proposition - Add to Catalogue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#f39c12;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="570" y="460" width="170" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="480" />
+              <mxPoint x="655" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 9. Admin adds to catalogue -->
+        <mxCell id="msg9" value="9. Create Formation in CatalogueFormations" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor:#2c3e50;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="740" y="460" width="150" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="480" />
+              <mxPoint x="815" y="480" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 10. Update SharePoint list -->
+        <mxCell id="msg10" value="10. Save Formation (Status: 'Active')" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2c3e50;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="740" y="500" width="150" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="520" />
+              <mxPoint x="815" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 11. Broadcast to Employees -->
+        <mxCell id="msg11" value="11. Email: New training available in catalogue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor:#f39c12;exitX=1;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="740" y="540" width="150" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="560" />
+              <mxPoint x="815" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 12. Update Dashboard -->
+        <mxCell id="msg12" value="12. Update Analytics: New formation in catalogue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#9b59b6;exitX=0.5;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="740" y="580" width="150" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="600" />
+              <mxPoint x="815" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- 13. Employees see catalogue update -->
+        <mxCell id="msg13" value="13. Employees browse updated catalogue" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#27ae60;dashed=1;exitX=0.5;exitY=0.5" vertex="1" parent="1">
+          <mxGeometry x="890" y="620" width="200" height="40" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="640" />
+              <mxPoint x="815" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Legend -->
+        <mxCell id="legend" value="Solid = Action | Dashed = Return/Email | Dotted = Decision Path" style="text;html=1;align=left;verticalAlign=top;fillColor=#ecf0f1;rounded=1;strokeColor=#95a5a6" vertex="1" parent="1">
+          <mxGeometry x="50" y="770" width="400" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

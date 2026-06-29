@@ -1,0 +1,9 @@
+{
+  "domaine": "Finance d'entreprise",
+  "niveau": "débutant",
+  "duree_jours": 5,
+  "date_generation": "2026-03-22T15:35:59.699775",
+  "contenu": "Les formateurs doivent générer une formation comme suit pour chaque cours :\n\n1. Le programme de formation doit indiquer un temps de début et de terme.\n\n2. Il faut tenir compte du nombre maximal d’hommes qui peuvent participer à une formation.\n\n3. Les épreuves de pratiques doivent s'adresser aux participants tout au long de l'année.\n\n4. Les présentations doivent être faits sous forme de présentation écrite ou vidéo.\n\n5. L'exposition d'une ressource recommandée doit permettre de rencontrer le lecteur.\n\n6. La rubrique 'Prérégler les ressources' doit indiquer un montant maximum d'argent versé par les participants.",
+  "longueur_caracteres": 617,
+  "mots": 95
+}

@@ -1,0 +1,187 @@
+.userManagementContainer {
+  display: flex;
+  height: calc(100vh - 70px); // Subtract header height
+  width: 100%;
+  background-color: #ffffff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow: hidden;
+
+  // Gecamines Simulation - Gold SideBar
+  .gecaminesSidebar {
+    width: 260px;
+    background-color: #F5A623; // Gold from theme
+    color: #0F1B2F; // Dark navy for better contrast over gold
+    display: flex;
+    flex-direction: column;
+    padding: 24px 0;
+
+    .sidebarBrand {
+      padding: 0 24px 32px;
+      font-size: 20px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+
+      img {
+        width: 24px;
+        height: 24px;
+      }
+    }
+
+    .navItem {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      padding: 16px 24px;
+      cursor: pointer;
+      font-size: 15px;
+      color: rgba(15, 27, 47, 0.7);
+      transition: all 0.2s ease;
+
+      &:hover {
+        background-color: rgba(15, 27, 47, 0.05);
+        color: #0F1B2F;
+      }
+
+      &.active {
+        background-color: white;
+        color: #F5A623;
+        font-weight: 700;
+        border-radius: 4px 0 0 4px;
+        margin-left: 8px;
+        padding-left: 16px;
+      }
+
+      svg {
+        width: 18px;
+        height: 18px;
+      }
+    }
+  }
+
+  .mainContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 32px 40px;
+    overflow-y: auto;
+    background-color: #ffffff;
+
+    .breadcrumb {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 24px;
+
+      .retour {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 12px;
+        border: 1px solid #e1e4e8;
+        border-radius: 4px;
+        background: white;
+        color: #333;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+
+        &:hover {
+          background-color: #f8fafc;
+        }
+      }
+
+      .path {
+        color: #F5A623;
+        font-weight: 600;
+
+        span {
+          color: #64748b;
+          margin: 0 6px;
+        }
+      }
+    }
+
+    .pageTitle {
+      font-size: 28px;
+      color: #1e293b;
+      font-weight: 700;
+      margin-bottom: 32px;
+      margin-top: 0;
+    }
+
+    .groupsGrid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+
+      .groupCard {
+        border: 1px solid #e2e8f0;
+        border-radius: 8px;
+        padding: 24px;
+        display: flex;
+        flex-direction: column;
+        background: white;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+
+        &:hover {
+          transform: translateY(-2px);
+          box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .cardHeader {
+          display: flex;
+          align-items: flex-start;
+          gap: 16px;
+          margin-bottom: 16px;
+
+          .iconContainer {
+            width: 40px;
+            height: 40px;
+            background-color: #fdf5f4;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #F5A623;
+          }
+
+          h3 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: 600;
+            color: #334155;
+            line-height: 1.4;
+          }
+        }
+
+        .voirGroupeBtn {
+          margin-top: auto;
+          background: none;
+          border: none;
+          color: #F5A623;
+          font-weight: 700;
+          font-size: 14px;
+          display: flex;
+          align-items: center;
+          gap: 4px;
+          padding: 0;
+          cursor: pointer;
+          
+          &:hover {
+            text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}
+
+.loaderContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  width: 100%;
+}

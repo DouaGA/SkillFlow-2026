@@ -1,0 +1,280 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925538",
+    "cle": "react",
+    "nb_chapitres": 5,
+    "nb_sections": 15,
+    "nb_quiz": 10,
+    "sources_noms": [
+      "React.dev",
+      "MDN",
+      "OverReacted (Dan Abramov)",
+      "Kent C. Dodds"
+    ]
+  },
+  "sujet": "React — Interfaces Utilisateur Modernes",
+  "domaine": "tech",
+  "niveau": "intermédiaire",
+  "description": "React est une bibliothèque JavaScript créée par Meta (Facebook) en 2013 pour construire des interfaces utilisateur composables et réactives. Avec son approche déclarative, son DOM virtuel et son écosystème riche (Next.js, React Native), React est le framework frontend le plus utilisé au monde, powering des applications comme Facebook, Instagram, Netflix et Airbnb.",
+  "urls_sources": [
+    "https://react.dev/",
+    "https://react.dev/learn",
+    "https://nextjs.org/docs"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Composants, JSX et Props",
+      "introduction": "React repose sur des composants réutilisables. Le JSX est une extension syntaxique qui permet d'écrire du HTML dans JavaScript.",
+      "sections": [
+        {
+          "titre": "Composants Fonctionnels et JSX",
+          "contenu": "```jsx\n// Composant fonctionnel moderne\nfunction Greeting({ name, role = 'user' }) {\n  return (\n    <div className=\"greeting\">\n      <h1>Bonjour {name}!</h1>\n      <p>Rôle: {role}</p>\n    </div>\n  );\n}\n\n// Rendu conditionnel\nfunction UserStatus({ isOnline }) {\n  return <span className={isOnline ? 'online' : 'offline'}>\n    {isOnline ? '🟢 En ligne' : '🔴 Hors ligne'}\n  </span>;\n}\n\n// Listes avec keys\nfunction TodoList({ todos }) {\n  return (\n    <ul>\n      {todos.map(todo => (\n        <li key={todo.id}>{todo.text}</li>\n      ))}\n    </ul>\n  );\n}\n```",
+          "points_cles": [
+            "Les composants fonctionnels sont la norme depuis React 16.8+",
+            "JSX est transpilé en React.createElement() par Babel/SWC",
+            "Les props sont en lecture seule (unidirectional data flow)",
+            "Toujours fournir une key unique aux éléments de liste"
+          ],
+          "source": "React.dev",
+          "exemple": "// Composition de composants\nfunction App() {\n  return <Layout><Header /><Main /><Footer /></Layout>;\n}"
+        }
+      ],
+      "exercice": {
+        "titre": "Composant de Carte Produit",
+        "difficulte": "Débutant",
+        "duree": "30 min",
+        "enonce": "Créez un composant ProductCard réutilisable avec image, titre, prix, badge de promotion et bouton d'ajout au panier.",
+        "solution": "function ProductCard({ name, price, image, discount }) {\n  const finalPrice = discount ? price * (1 - discount/100) : price;\n  return (\n    <div className='card'>\n      {discount && <span className='badge'>-{discount}%</span>}\n      <img src={image} alt={name} />\n      <h3>{name}</h3>\n      <div className='price'>\n        {discount && <span className='old'>{price}€</span>}\n        <span className='current'>{finalPrice.toFixed(2)}€</span>\n      </div>\n      <button>Ajouter au panier</button>\n    </div>\n  );\n}",
+        "criteres": [
+          "✓ Props destructurées",
+          "✓ Rendu conditionnel du badge",
+          "✓ Calcul du prix promotionnel",
+          "✓ Accessibilité alt image"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Pourquoi les keys sont-elles importantes dans les listes React ?",
+          "options": [
+            "Pour le style CSS",
+            "Pour que React identifie les changements efficacement",
+            "Pour le SEO",
+            "Pour le debugging"
+          ],
+          "reponse": "Pour que React identifie les changements efficacement",
+          "explication": "Les keys aident l'algorithme de réconciliation de React à identifier quels éléments ont changé, été ajoutés ou supprimés, optimisant le re-rendu du DOM."
+        }
+      ]
+    },
+    {
+      "numero": 2,
+      "titre": "Hooks : useState, useEffect et Hooks Personnalisés",
+      "introduction": "Les Hooks (React 16.8+) permettent d'utiliser le state et les effets de bord dans les composants fonctionnels.",
+      "sections": [
+        {
+          "titre": "useState et useEffect",
+          "contenu": "```jsx\nimport { useState, useEffect } from 'react';\n\nfunction Counter() {\n  const [count, setCount] = useState(0);\n  const [users, setUsers] = useState([]);\n  const [loading, setLoading] = useState(true);\n\n  // useEffect pour les side effects\n  useEffect(() => {\n    async function fetchUsers() {\n      setLoading(true);\n      const res = await fetch('/api/users');\n      setUsers(await res.json());\n      setLoading(false);\n    }\n    fetchUsers();\n  }, []); // [] = exécuté une seule fois au montage\n\n  // Cleanup\n  useEffect(() => {\n    const timer = setInterval(() => setCount(c => c + 1), 1000);\n    return () => clearInterval(timer); // Cleanup au démontage\n  }, []);\n\n  return <div>{loading ? 'Chargement...' : `${users.length} utilisateurs`}</div>;\n}\n```",
+          "points_cles": [
+            "useState retourne [valeur, setter] — le setter déclenche un re-rendu",
+            "useEffect avec [] = componentDidMount, sans [] = chaque rendu, [dep] = quand dep change",
+            "Toujours nettoyer les timers/subscriptions dans le return de useEffect",
+            "Le setter de useState peut prendre une fonction : setState(prev => prev + 1)"
+          ],
+          "source": "React.dev — Hooks",
+          "exemple": "// Hook personnalisé\nfunction useLocalStorage(key, initialValue) {\n  const [value, setValue] = useState(() => {\n    const saved = localStorage.getItem(key);\n    return saved ? JSON.parse(saved) : initialValue;\n  });\n  useEffect(() => { localStorage.setItem(key, JSON.stringify(value)); }, [key, value]);\n  return [value, setValue];\n}"
+        }
+      ],
+      "exercice": {
+        "titre": "Hook useDebounce personnalisé",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Créez un hook useDebounce(value, delay) qui retarde les mises à jour, et un composant de recherche qui l'utilise.",
+        "solution": "function useDebounce(value, delay = 300) {\n  const [debounced, setDebounced] = useState(value);\n  useEffect(() => {\n    const timer = setTimeout(() => setDebounced(value), delay);\n    return () => clearTimeout(timer);\n  }, [value, delay]);\n  return debounced;\n}\n\nfunction SearchBar() {\n  const [query, setQuery] = useState('');\n  const debouncedQuery = useDebounce(query, 500);\n  const [results, setResults] = useState([]);\n\n  useEffect(() => {\n    if (debouncedQuery) {\n      fetch(`/api/search?q=${debouncedQuery}`)\n        .then(r => r.json()).then(setResults);\n    }\n  }, [debouncedQuery]);\n\n  return <input value={query} onChange={e => setQuery(e.target.value)} />;\n}",
+        "criteres": [
+          "✓ Cleanup du timeout",
+          "✓ Hook réutilisable",
+          "✓ Intégration avec fetch"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quand useEffect avec un tableau de dépendances vide [] s'exécute-t-il ?",
+          "options": [
+            "À chaque rendu",
+            "Une seule fois au montage",
+            "Jamais",
+            "Au démontage"
+          ],
+          "reponse": "Une seule fois au montage",
+          "explication": "Un tableau de dépendances vide [] signifie que l'effet n'a aucune dépendance et ne s'exécute donc qu'une seule fois, après le premier rendu (équivalent de componentDidMount)."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "titre": "State Management et Context API",
+      "introduction": "Pour le state partagé entre composants, React propose Context API et des hooks comme useReducer.",
+      "sections": [
+        {
+          "titre": "useReducer et Context",
+          "contenu": "```jsx\nimport { createContext, useContext, useReducer } from 'react';\n\n// Reducer\nconst cartReducer = (state, action) => {\n  switch (action.type) {\n    case 'ADD': return [...state, action.payload];\n    case 'REMOVE': return state.filter(item => item.id !== action.payload);\n    case 'CLEAR': return [];\n    default: return state;\n  }\n};\n\n// Context\nconst CartContext = createContext();\n\nfunction CartProvider({ children }) {\n  const [cart, dispatch] = useReducer(cartReducer, []);\n  return (\n    <CartContext.Provider value={{ cart, dispatch }}>\n      {children}\n    </CartContext.Provider>\n  );\n}\n\n// Utilisation\nfunction ProductCard({ product }) {\n  const { dispatch } = useContext(CartContext);\n  return <button onClick={() => dispatch({ type: 'ADD', payload: product })}>\n    Ajouter\n  </button>;\n}\n```",
+          "points_cles": [
+            "useReducer est préféré à useState pour le state complexe avec plusieurs sous-valeurs",
+            "Context évite le prop drilling mais peut causer des re-rendus inutiles",
+            "Séparer le state et dispatch dans deux contextes pour optimiser",
+            "Pour du state global complexe, considérer Zustand ou Redux Toolkit"
+          ],
+          "source": "React.dev — Scaling Up with Reducer and Context",
+          "exemple": "// Hook personnalisé pour le Context\nfunction useCart() {\n  const context = useContext(CartContext);\n  if (!context) throw new Error('useCart doit être dans CartProvider');\n  return context;\n}"
+        }
+      ],
+      "exercice": {
+        "titre": "Store de thème avec Context",
+        "difficulte": "Intermédiaire",
+        "duree": "35 min",
+        "enonce": "Créez un ThemeProvider avec Context qui gère le mode clair/sombre, les couleurs, et persiste le choix en localStorage.",
+        "solution": "// ThemeProvider avec persistance localStorage",
+        "criteres": [
+          "✓ Context + useReducer",
+          "✓ Persistance localStorage",
+          "✓ Toggle clair/sombre"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quand utiliser useReducer plutôt que useState ?",
+          "options": [
+            "Toujours",
+            "Pour le state complexe avec logique de mise à jour",
+            "Jamais",
+            "Seulement avec Context"
+          ],
+          "reponse": "Pour le state complexe avec logique de mise à jour",
+          "explication": "useReducer est préféré quand le state contient plusieurs sous-valeurs liées, ou quand la logique de mise à jour est complexe avec plusieurs actions possibles."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "titre": "Performance : useMemo, useCallback et React.memo",
+      "introduction": "Optimiser les performances React passe par la mémorisation et l'évitement des re-rendus inutiles.",
+      "sections": [
+        {
+          "titre": "Techniques d'Optimisation",
+          "contenu": "```jsx\nimport { useMemo, useCallback, memo } from 'react';\n\n// React.memo — éviter re-rendu si props inchangées\nconst TodoItem = memo(function TodoItem({ todo, onToggle }) {\n  console.log(`Rendu: ${todo.text}`);\n  return <li onClick={() => onToggle(todo.id)}>{todo.text}</li>;\n});\n\nfunction TodoList({ todos }) {\n  // useCallback — mémoriser la fonction\n  const handleToggle = useCallback((id) => {\n    setTodos(prev => prev.map(t => t.id === id ? { ...t, done: !t.done } : t));\n  }, []);\n\n  // useMemo — mémoriser un calcul coûteux\n  const stats = useMemo(() => ({\n    total: todos.length,\n    done: todos.filter(t => t.done).length,\n    remaining: todos.filter(t => !t.done).length\n  }), [todos]);\n\n  return todos.map(todo => (\n    <TodoItem key={todo.id} todo={todo} onToggle={handleToggle} />\n  ));\n}\n```",
+          "points_cles": [
+            "React.memo empêche le re-rendu si les props n'ont pas changé (shallow comparison)",
+            "useCallback mémorise une fonction pour éviter de recréer la référence",
+            "useMemo mémorise le résultat d'un calcul coûteux",
+            "N'optimiser que quand un problème de performance est mesuré (profiler d'abord)"
+          ],
+          "source": "React.dev — Performance",
+          "exemple": "// React DevTools Profiler pour mesurer les re-rendus"
+        }
+      ],
+      "exercice": {
+        "titre": "Liste Virtualisée Performante",
+        "difficulte": "Avancé",
+        "duree": "50 min",
+        "enonce": "Optimisez une grande liste de 10 000 éléments avec virtualisation, mémorisation et lazy loading.",
+        "solution": "// Utilisation de react-window pour la virtualisation",
+        "criteres": [
+          "✓ Virtualisation des éléments",
+          "✓ Mémorisation correcte",
+          "✓ Lazy loading des données"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Quand faut-il utiliser React.memo() ?",
+          "options": [
+            "Sur tous les composants",
+            "Quand un composant re-rend souvent avec les mêmes props",
+            "Jamais",
+            "Seulement sur les composants classe"
+          ],
+          "reponse": "Quand un composant re-rend souvent avec les mêmes props",
+          "explication": "React.memo est utile quand un composant se re-rend fréquemment mais ses props ne changent pas souvent. L'appliquer partout peut être contre-productif (coût de la comparaison)."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "titre": "Routing, Forms et Intégration API",
+      "introduction": "Construire une application React complète nécessite le routing (React Router), la gestion de formulaires et l'intégration avec des APIs backend.",
+      "sections": [
+        {
+          "titre": "React Router et Formulaires",
+          "contenu": "```jsx\nimport { BrowserRouter, Routes, Route, Link, useNavigate, useParams } from 'react-router-dom';\n\nfunction App() {\n  return (\n    <BrowserRouter>\n      <nav>\n        <Link to='/'>Accueil</Link>\n        <Link to='/about'>À propos</Link>\n      </nav>\n      <Routes>\n        <Route path='/' element={<Home />} />\n        <Route path='/users/:id' element={<UserProfile />} />\n        <Route path='*' element={<NotFound />} />\n      </Routes>\n    </BrowserRouter>\n  );\n}\n\nfunction UserProfile() {\n  const { id } = useParams();\n  const navigate = useNavigate();\n  // ...\n}\n\n// Formulaire contrôlé\nfunction LoginForm() {\n  const [form, setForm] = useState({ email: '', password: '' });\n  \n  const handleChange = e => {\n    setForm(prev => ({ ...prev, [e.target.name]: e.target.value }));\n  };\n  \n  const handleSubmit = async e => {\n    e.preventDefault();\n    const res = await fetch('/api/login', {\n      method: 'POST',\n      headers: { 'Content-Type': 'application/json' },\n      body: JSON.stringify(form)\n    });\n  };\n  \n  return (\n    <form onSubmit={handleSubmit}>\n      <input name='email' value={form.email} onChange={handleChange} />\n      <input name='password' type='password' value={form.password} onChange={handleChange} />\n      <button type='submit'>Connexion</button>\n    </form>\n  );\n}\n```",
+          "points_cles": [
+            "React Router v6 utilise Routes/Route au lieu de Switch",
+            "useParams() pour les paramètres d'URL, useNavigate() pour la navigation programmatique",
+            "Les formulaires contrôlés stockent la valeur dans le state React",
+            "e.preventDefault() empêche le rechargement de page sur submit"
+          ],
+          "source": "React Router Documentation",
+          "exemple": "// Route protégée\nfunction ProtectedRoute({ children }) {\n  const { user } = useAuth();\n  return user ? children : <Navigate to='/login' />;\n}"
+        }
+      ],
+      "exercice": {
+        "titre": "Application CRUD Complète",
+        "difficulte": "Avancé",
+        "duree": "90 min",
+        "enonce": "Créez une application React complète avec : routing (accueil, liste, détail, formulaire), CRUD via API REST, gestion d'erreurs et loading states.",
+        "solution": "// Application CRUD complète avec React Router",
+        "criteres": [
+          "✓ Routing avec paramètres dynamiques",
+          "✓ CRUD complet via fetch",
+          "✓ Gestion loading/error states",
+          "✓ Navigation programmatique"
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Comment empêcher le rechargement de page lors de la soumission d'un formulaire React ?",
+          "options": [
+            "return false",
+            "e.preventDefault()",
+            "e.stopPropagation()",
+            "form.noValidate = true"
+          ],
+          "reponse": "e.preventDefault()",
+          "explication": "e.preventDefault() dans le handler onSubmit empêche le comportement par défaut du navigateur qui est de recharger la page lors de la soumission d'un formulaire."
+        }
+      ]
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Quelle est la différence entre le Virtual DOM et le Real DOM ?",
+      "reponse": "Le Virtual DOM est une représentation JavaScript légère du DOM réel. React compare (diff) le nouveau Virtual DOM avec le précédent et applique uniquement les changements nécessaires au DOM réel (réconciliation). C'est plus performant que de manipuler directement le DOM."
+    },
+    {
+      "question": "Expliquez le flux de données unidirectionnel en React",
+      "reponse": "En React, les données circulent du parent vers l'enfant via les props (top-down). Pour communiquer vers le parent, on passe des callbacks en props. Cela rend le flux de données prévisible et le debugging plus facile."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "React Documentation",
+      "url": "https://react.dev/",
+      "type": "documentation"
+    },
+    {
+      "nom": "Next.js Learn",
+      "url": "https://nextjs.org/learn",
+      "type": "tutoriel"
+    },
+    {
+      "nom": "Epic React (Kent C. Dodds)",
+      "url": "https://epicreact.dev/",
+      "type": "cours avancé"
+    }
+  ]
+}

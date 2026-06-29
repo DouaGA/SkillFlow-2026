@@ -1,0 +1,102 @@
+@import './_designTokens.scss';
+
+.portalWrapper {
+  background-color: #F4F7FE;
+  min-height: 100vh;
+  font-family: 'DM Sans', sans-serif;
+  color: #1B2559;
+}
+
+/* ─── CONTENT AREA ─── */
+.mainArea {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.tabContent {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+  .navBar { padding: 4px 8px; overflow-x: auto; justify-content: flex-start; }
+  .navItem { min-width: 70px; padding: 6px 8px; }
+}
+
+/* ─── GUIDE MANAGER ─── */
+.guideContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-radius: 16px;
+  padding: 24px 32px;
+  margin-top: 32px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  border-left: 4px solid #4318FF;
+  animation: fadeIn 0.5s ease-out;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 20px;
+  }
+}
+
+.guideContent {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.guideIcon {
+  background: #F4F7FE;
+  color: #4318FF;
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.guideText {
+  h3 {
+    margin: 0 0 4px 0;
+    color: #1B2559;
+    font-size: 1.1rem;
+    font-weight: 700;
+  }
+  
+  p {
+    margin: 0;
+    color: #A3AED0;
+    font-size: 0.9rem;
+  }
+}
+
+.guideBtn {
+  display: flex;
+  align-items: center;
+  background: #4318FF;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: 0.95rem;
+
+  &:hover {
+    background: #3311CC;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(67, 24, 255, 0.2);
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "SkillFlow Navigation Extensions",
+    "id": "5a7d4e3c-2b1f-4d8a-9c5e-1f2d3e4f5a6b",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "0000000-0000-0000-0000-000000000000"
+    },
+    "webApiPermissionRequests": [
+      
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/skillflow-navbar.sppkg"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "df2abf5c-b56e-4405-b5b2-dc12cb8b6b5d",
+  "alias": "ManagerPortalWebPart",
+  "componentType": "WebPart",
+
+  "version": "*",
+  "manifestVersion": 2,
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "f6708e7d-439a-4b55-a890-9befec1755e1", 
+    "group": { "default": "SkillFlow" },
+    "title": { "default": "SkillFlow - Manager Portal" },
+    "description": { "default": "ManagerPortal description" },
+    "officeFabricIconFontName": "Page",
+    "properties": {
+      "description": "ManagerPortal"
+    }
+  }]
+}

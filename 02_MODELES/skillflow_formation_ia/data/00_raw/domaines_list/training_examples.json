@@ -1,0 +1,92 @@
+[
+  {
+    "instruction": "Génère une formation complète sur Python",
+    "output": "# Formation sur Python\n\n## Présentation\nPython est un domaine important dans la catégorie Informatique.\n\n## Objectifs\n- Maîtriser les fondamentaux de Python\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Python"
+  },
+  {
+    "instruction": "Génère une formation complète sur JavaScript",
+    "output": "# Formation sur JavaScript\n\n## Présentation\nJavaScript est un domaine important dans la catégorie Informatique.\n\n## Objectifs\n- Maîtriser les fondamentaux de JavaScript\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "JavaScript"
+  },
+  {
+    "instruction": "Génère une formation complète sur Boulangerie",
+    "output": "# Formation sur Boulangerie\n\n## Présentation\nBoulangerie est un domaine important dans la catégorie Artisanat.\n\n## Objectifs\n- Maîtriser les fondamentaux de Boulangerie\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Boulangerie"
+  },
+  {
+    "instruction": "Génère une formation complète sur Pâtisserie",
+    "output": "# Formation sur Pâtisserie\n\n## Présentation\nPâtisserie est un domaine important dans la catégorie Artisanat.\n\n## Objectifs\n- Maîtriser les fondamentaux de Pâtisserie\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Pâtisserie"
+  },
+  {
+    "instruction": "Génère une formation complète sur Marketing digital",
+    "output": "# Formation sur Marketing digital\n\n## Présentation\nMarketing digital est un domaine important dans la catégorie Business.\n\n## Objectifs\n- Maîtriser les fondamentaux de Marketing digital\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Marketing digital"
+  },
+  {
+    "instruction": "Génère une formation complète sur Gestion de projet",
+    "output": "# Formation sur Gestion de projet\n\n## Présentation\nGestion de projet est un domaine important dans la catégorie Management.\n\n## Objectifs\n- Maîtriser les fondamentaux de Gestion de projet\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Gestion de projet"
+  },
+  {
+    "instruction": "Génère une formation complète sur Coiffure",
+    "output": "# Formation sur Coiffure\n\n## Présentation\nCoiffure est un domaine important dans la catégorie Artisanat.\n\n## Objectifs\n- Maîtriser les fondamentaux de Coiffure\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Coiffure"
+  },
+  {
+    "instruction": "Génère une formation complète sur Anglais",
+    "output": "# Formation sur Anglais\n\n## Présentation\nAnglais est un domaine important dans la catégorie Langues.\n\n## Objectifs\n- Maîtriser les fondamentaux de Anglais\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Anglais"
+  },
+  {
+    "instruction": "Génère une formation complète sur Cybersécurité",
+    "output": "# Formation sur Cybersécurité\n\n## Présentation\nCybersécurité est un domaine important dans la catégorie Informatique.\n\n## Objectifs\n- Maîtriser les fondamentaux de Cybersécurité\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Cybersécurité"
+  },
+  {
+    "instruction": "Génère une formation complète sur Data Science",
+    "output": "# Formation sur Data Science\n\n## Présentation\nData Science est un domaine important dans la catégorie Informatique.\n\n## Objectifs\n- Maîtriser les fondamentaux de Data Science\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Data Science"
+  },
+  {
+    "instruction": "Génère une formation complète sur UX Design",
+    "output": "# Formation sur UX Design\n\n## Présentation\nUX Design est un domaine important dans la catégorie Design.\n\n## Objectifs\n- Maîtriser les fondamentaux de UX Design\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "UX Design"
+  },
+  {
+    "instruction": "Génère une formation complète sur Comptabilité",
+    "output": "# Formation sur Comptabilité\n\n## Présentation\nComptabilité est un domaine important dans la catégorie Finance.\n\n## Objectifs\n- Maîtriser les fondamentaux de Comptabilité\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Comptabilité"
+  },
+  {
+    "instruction": "Génère une formation complète sur Ressources humaines",
+    "output": "# Formation sur Ressources humaines\n\n## Présentation\nRessources humaines est un domaine important dans la catégorie Management.\n\n## Objectifs\n- Maîtriser les fondamentaux de Ressources humaines\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Ressources humaines"
+  },
+  {
+    "instruction": "Génère une formation complète sur Machine Learning",
+    "output": "# Formation sur Machine Learning\n\n## Présentation\nMachine Learning est un domaine important dans la catégorie Informatique.\n\n## Objectifs\n- Maîtriser les fondamentaux de Machine Learning\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "Machine Learning"
+  },
+  {
+    "instruction": "Génère une formation complète sur DevOps",
+    "output": "# Formation sur DevOps\n\n## Présentation\nDevOps est un domaine important dans la catégorie Informatique.\n\n## Objectifs\n- Maîtriser les fondamentaux de DevOps\n- Appliquer les techniques essentielles\n\n## Programme\n1. Introduction\n2. Concepts clés\n3. Mise en pratique\n4. Projet final",
+    "type": "formation",
+    "domaine": "DevOps"
+  }
+]

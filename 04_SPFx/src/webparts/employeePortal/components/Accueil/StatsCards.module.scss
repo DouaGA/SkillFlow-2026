@@ -1,0 +1,69 @@
+@import '../../../../shared/styles/designTokens';
+@import '../../../../shared/styles/animations';
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: $sf-space-6;
+  margin-bottom: $sf-space-8;
+}
+
+.card {
+  background: $sf-white;
+  padding: $sf-space-8;
+  border-radius: $sf-radius-xl;
+  border: 1px solid $sf-border;
+  text-align: center;
+  transition: all $sf-transition-base;
+  animation: fadeInUp 0.5s ease backwards;
+
+  &:nth-child(1) { animation-delay: 0.1s; }
+  &:nth-child(2) { animation-delay: 0.2s; }
+  &:nth-child(3) { animation-delay: 0.3s; }
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $sf-shadow-card-hover;
+    border-color: $sf-light;
+  }
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: $sf-space-3;
+}
+
+.value {
+  font-size: $sf-font-size-2xl;
+  font-weight: 700;
+  color: $sf-text;
+  margin-bottom: $sf-space-1;
+}
+
+.label {
+  font-size: $sf-font-size-sm;
+  color: $sf-text-muted;
+}
+
+.budgetBar {
+  width: 100%;
+  height: 8px;
+  background: $sf-border;
+  border-radius: $sf-radius-full;
+  margin-top: $sf-space-4;
+  overflow: hidden;
+}
+
+.budgetFill {
+  height: 100%;
+  border-radius: $sf-radius-full;
+  transition: width $sf-transition-slow;
+}
+
+.budgetFillNormal {
+  background: $sf-brand;
+}
+
+.budgetFillWarning {
+  background: $sf-muted;
+}

@@ -1,0 +1,147 @@
+@import '../_designTokens.scss';
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease;
+}
+
+.modalContent {
+  background-color: rgba($sf-surface, 0.95);
+  backdrop-filter: blur(16px);
+  padding: $sf-space-10;
+  border-radius: $sf-radius-3xl;
+  max-width: 600px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: $sf-shadow-elevated;
+  border: 1px solid rgba($sf-border, 0.5);
+  animation: fadeInUp 0.3s ease;
+}
+
+.closeButton {
+  position: absolute;
+  top: $sf-space-4;
+  right: $sf-space-4;
+  background: transparent;
+  color: $sf-text-muted;
+  border: none;
+  font-size: $sf-font-size-2xl;
+  cursor: pointer;
+  border-radius: $sf-radius-full;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all $sf-transition-fast;
+
+  &:hover {
+    background: $sf-bg-hover;
+    color: $sf-text;
+  }
+}
+
+.modalTitle {
+  margin: 0 0 $sf-space-6 0;
+  font-size: $sf-font-size-xl;
+  font-weight: $sf-font-weight-bold;
+  color: $sf-text;
+  letter-spacing: -0.01em;
+}
+
+.formGroup {
+  margin-bottom: $sf-space-5;
+
+  label {
+    display: block;
+    font-size: $sf-font-size-sm;
+    font-weight: $sf-font-weight-medium;
+    color: $sf-text;
+    margin-bottom: $sf-space-2;
+  }
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $sf-space-4;
+}
+
+.input {
+  width: 100%;
+  padding: $sf-space-3 $sf-space-4;
+  font-family: $sf-font-family;
+  font-size: $sf-font-size-sm;
+  color: $sf-text;
+  background-color: rgba($sf-bg-hover, 0.5);
+  border: 1px solid $sf-border;
+  border-radius: $sf-radius-lg;
+  transition: all $sf-transition-base;
+  outline: none;
+
+  &:hover {
+    border-color: $sf-border-strong;
+  }
+
+  &:focus {
+    border-color: $sf-primary;
+    box-shadow: 0 0 0 2px $sf-light-pale;
+  }
+
+  &::placeholder {
+    color: $sf-text-muted;
+  }
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: flex-end;
+  gap: $sf-space-3;
+  margin-top: $sf-space-8;
+  padding-top: $sf-space-6;
+  border-top: 1px solid $sf-border;
+}
+
+.cancelButton {
+  padding: $sf-space-3 $sf-space-6;
+  background-color: transparent;
+  color: $sf-text;
+  font-weight: $sf-font-weight-medium;
+  border: 1px solid $sf-border-strong;
+  border-radius: $sf-radius-full;
+  cursor: pointer;
+  transition: all $sf-transition-fast;
+
+  &:hover {
+    background-color: $sf-bg-subtle;
+  }
+}
+
+.submitButton {
+  padding: $sf-space-3 $sf-space-6;
+  background: linear-gradient(135deg, $sf-brand 0%, $sf-brand-dark 100%);
+  color: $sf-white;
+  font-weight: $sf-font-weight-medium;
+  border: 1px solid transparent;
+  border-radius: $sf-radius-full;
+  cursor: pointer;
+  transition: all $sf-transition-fast;
+  box-shadow: $sf-shadow-button;
+
+  &:hover {
+    transform: translateY(-1px);
+    box-shadow: $sf-shadow-md;
+  }
+}

@@ -1,0 +1,136 @@
+@import '../_beeExpertTokens.scss';
+
+.container {
+  animation: fadeIn 0.5s ease-out;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1B2559;
+  margin: 0 0 24px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav {
+  display: flex;
+  background: white;
+  padding: 6px;
+  border-radius: 16px;
+  border: 1px solid #E9EDF7;
+  width: fit-content;
+  margin-bottom: 32px;
+  gap: 4px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.tabButton {
+  border: none;
+  background: transparent;
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 14px;
+  color: #A3AED0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+
+  &:hover {
+    color: #1B2559;
+    background: #F4F7FE;
+  }
+
+  &.active {
+    background: #0A192F;
+    color: white;
+    box-shadow: 0 4px 10px rgba(10, 25, 47, 0.2);
+  }
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 0;
+  color: #1B2559;
+  font-weight: 700;
+  gap: 16px;
+
+  &::before {
+    content: '';
+    width: 40px;
+    height: 40px;
+    border: 4px solid #F4F7FE;
+    border-top: 4px solid #F5A623;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+  }
+}
+
+.error {
+  padding: 40px;
+  background: #FFF5F5;
+  border: 1px solid #FED7D7;
+  border-radius: 20px;
+  color: #C53030;
+  text-align: center;
+}
+
+.retryButton {
+  margin-top: 16px;
+  background: #C53030;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 40px;
+  background: white;
+  border-radius: 20px;
+  border: 1px dashed #E9EDF7;
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 48px;
+  color: #A3AED0;
+  margin-bottom: 20px;
+}
+
+.emptyText {
+  color: #707EAE;
+  font-weight: 500;
+  font-size: 16px;
+  max-width: 300px;
+  line-height: 1.5;
+}
+
+.formationsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}

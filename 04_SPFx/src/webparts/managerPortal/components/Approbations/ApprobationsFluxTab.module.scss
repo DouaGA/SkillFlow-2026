@@ -1,0 +1,397 @@
+@import '../_designTokens.scss';
+
+.container {
+  padding: 24px;
+  background-color: #f4f7fe;
+  min-height: 100vh;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.headerFlex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.viewToggle {
+  background: #F4F7FE;
+  padding: 4px;
+  border-radius: 12px;
+  display: flex;
+  gap: 4px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1B2559;
+  margin-bottom: 25px;
+}
+
+.bulkBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 25px;
+  background: #1B2559;
+  color: white;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 20px rgba(27, 37, 89, 0.2);
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.filterGroup {
+  display: flex;
+  gap: 12px;
+  
+  select {
+    padding: 10px 16px;
+    border-radius: 10px;
+    border: 1px solid #E2E8F0;
+    background: white;
+    color: #1B2559;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+    min-width: 160px;
+    
+    &:focus {
+      border-color: #1B2559;
+    }
+  }
+}
+
+.refreshBtn {
+  background: white;
+  border: 1px solid #E2E8F0;
+  color: #4A5568;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s;
+  &:hover { background: #F7FAFC; border-color: #CBD5E0; transform: translateY(-1px); }
+}
+
+.approbationsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.listHeader {
+  display: flex;
+  align-items: center;
+  padding: 12px 20px;
+  background: #F8FAFF;
+  border-radius: 10px;
+  color: #718096;
+  font-weight: 700;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.approbationCard {
+  background: white;
+  border: 1px solid #F1F5F9;
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+
+  &:hover {
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+    border-color: #E2E8F0;
+    transform: translateX(4px);
+  }
+
+  &.selected {
+    border-color: #1B2559;
+    background: #F8FAFF;
+    box-shadow: 0 4px 12px rgba(27, 37, 89, 0.05);
+  }
+
+  h4 {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1B2559;
+  }
+}
+
+.subInfo {
+  font-size: 13px;
+  color: #718096;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.etape {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+  display: inline-block;
+  
+  &.etape-Manager { background: #E6FAF5; color: #05CD99; }
+  &.etape-Admin { background: #FFF9E9; color: #F5A623; }
+  &.etape-Employe { background: #F4F7FE; color: #1B2559; }
+}
+
+.detailBtn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 12px;
+  color: #A3AED0;
+  transition: all 0.2s;
+  &:hover { background: #F4F7FE; color: #1B2559; transform: scale(1.1); }
+}
+
+.empty {
+  text-align: center;
+  padding: 80px 0;
+  color: #A3AED0;
+  font-weight: 500;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 0;
+  color: #1B2559;
+  font-weight: 700;
+  font-size: 18px;
+  gap: 15px;
+  
+  &::before {
+    content: '';
+    width: 24px;
+    height: 24px;
+    border: 3px solid #E2E8F0;
+    border-top-color: #1B2559;
+    border-radius: 50%;
+    animation: rotate 0.8s linear infinite;
+  }
+}
+
+@keyframes rotate { to { transform: rotate(360deg); } }
+
+.error {
+  background: #FFF5F5;
+  color: #E53E3E;
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  border: 1px solid #FED7D7;
+}
+
+// Modal Styles
+.modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.modalContent {
+  background: white;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25);
+  animation: modalIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes modalIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.closeButton {
+  position: absolute;
+  top: 20px; right: 20px;
+  background: none; border: none; font-size: 20px;
+  cursor: pointer; color: #A3AED0;
+  &:hover { color: #1B2559; }
+}
+
+// Missing modal detail styles
+.approbationDetails {
+  margin: 24px 0;
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+  
+  & > div {
+    display: flex;
+    flex-direction: column;
+    
+    label {
+      font-weight: 700;
+      color: #1B2559;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+    
+    span {
+      color: #718096;
+      font-size: 14px;
+    }
+  }
+}
+
+.commentary {
+  margin-top: 20px;
+  padding: 16px;
+  background: #F4F7FE;
+  border-radius: 12px;
+  border-left: 4px solid #1B2559;
+  
+  label {
+    font-weight: 700;
+    color: #1B2559;
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+  }
+  
+  textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #E2E8F0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    resize: vertical;
+    min-height: 100px;
+    
+    &:focus {
+      outline: none;
+      border-color: #1B2559;
+      box-shadow: 0 0 0 3px rgba(27, 37, 89, 0.1);
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 24px;
+  justify-content: flex-end;
+}
+
+.approveButton {
+  padding: 12px 24px;
+  background: #05CD99;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  
+  &:hover {
+    background: #04a878;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(5, 205, 153, 0.3);
+  }
+  
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.rejectButton {
+  padding: 12px 24px;
+  background: #F44336;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  
+  &:hover {
+    background: #d32f2f;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(244, 67, 54, 0.3);
+  }
+  
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.cancelButton {
+  padding: 12px 24px;
+  background: #E2E8F0;
+  color: #1B2559;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+  
+  &:hover {
+    background: #cbd5e0;
+  }
+}
+
+.actionForm {
+  background: #F8FAFF;
+  padding: 16px;
+  border-radius: 12px;
+  margin-top: 16px;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.inputError {
+  border: 2px solid #EE5D50 !important;
+  background-color: #FFF5F5 !important;
+}

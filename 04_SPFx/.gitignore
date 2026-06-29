@@ -1,0 +1,61 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependency directories
+node_modules
+venv
+env
+.env
+.venv
+
+# Build generated files
+dist
+lib
+release
+solution
+temp
+*.sppkg
+.heft
+*.zip
+teams/
+release/
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# Python
+__pycache__
+*.py[cod]
+*$py.class
+*.egg-info
+.pytest_cache
+.streamlit/
+
+# OSX
+.DS_Store
+
+# Visual Studio files
+.ntvs_analysis.dat
+.vs
+bin
+obj
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+
+# Resx Generated Code
+*.resx.ts
+
+# Styles Generated Code
+*.scss.ts
+
+# Backup and temp files
+*.bak
+*.tmp
+backup/
+temp/

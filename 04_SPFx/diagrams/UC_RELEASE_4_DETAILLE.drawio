@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19" version="20.0">
+    <diagram id="usecase_r4" name="Release 4 - Use Cases Détaillés">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                
+                <!-- Titre -->
+                <mxCell id="titre" value="Release 4 - Gestion Complète Formation et Demandes" style="text;html=1;fontSize=16;fontStyle=1;align=center;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="20" width="1000" height="30" as="geometry" />
+                </mxCell>
+                
+                <!-- Acteurs -->
+                <mxCell id="actor1" value="Employee" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="150" width="30" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="actor2" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="350" width="30" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="actor3" value="RH/Formateur" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="550" width="30" height="60" as="geometry" />
+                </mxCell>
+                
+                <!-- Portail Employé -->
+                <mxCell id="portail_emp" value="Portail Employé" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#0066cc;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="80" width="300" height="320" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc1" value="Rechercher Formation" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffff99;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="120" y="110" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc2" value="Consulter Programmes" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffff99;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="230" y="110" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc3" value="S'inscrire Formation" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="120" y="210" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc4" value="Consulter Horaires" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="230" y="210" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc5" value="Télécharger Ressources" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="120" y="310" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc6" value="Soumettre Évaluation" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="230" y="310" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <!-- Portail Manager -->
+                <mxCell id="portail_mgr" value="Portail Manager" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f4d9b8;strokeColor=#8b6f47;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="420" y="80" width="300" height="320" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc7" value="Valider Demandes" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffff99;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="460" y="110" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc8" value="Consulter Budget" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="570" y="110" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc9" value="Approuver Financement" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ccffcc;strokeColor=#000000;" vertex="1" parent="1">
+                    <mxGeometry x="460" y="210" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc10" value="Modifier Approbation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="570" y="210" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc11" value="Générer Rapports" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffff99;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="460" y="310" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc12" value="Exporter Données" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="570" y="310" width="100" height="60" as="geometry" />
+                </mxCell>
+                
+                <!-- Portail RH/Formateur -->
+                <mxCell id="portail_rh" value="Portail RH/Formateur" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6d5e6;strokeColor:#cc66cc;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="760" y="80" width="360" height="320" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc13" value="Gérer Catalogue" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffff99;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="810" y="110" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc14" value="Ajouter Formation" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="910" y="110" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc15" value="Modifier Formation" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="1010" y="110" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc16" value="Accéder Ressources" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffff99;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="810" y="210" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc17" value="Gérer Formateurs" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="910" y="210" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc18" value="Générer Analytics" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffff99;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="1010" y="210" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc19" value="Exporter Rapports" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="810" y="310" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="uc20" value="Certifier Apprentissage" style="ellipse;whiteSpace=wrap;html=1;fillColor:#ffffff;strokeColor:#000000;" vertex="1" parent="1">
+                    <mxGeometry x="910" y="310" width="90" height="60" as="geometry" />
+                </mxCell>
+                
+                <!-- Connections Employee -->
+                <mxCell id="conn1" edge="1" parent="1" source="actor1" target="uc1">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="conn2" edge="1" parent="1" source="actor1" target="uc2">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="conn3" edge="1" parent="1" source="actor1" target="uc3">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Connections Manager -->
+                <mxCell id="conn4" edge="1" parent="1" source="actor2" target="uc7">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="conn5" edge="1" parent="1" source="actor2" target="uc9">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="conn6" edge="1" parent="1" source="actor2" target="uc11">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Connections RH/Formateur -->
+                <mxCell id="conn7" edge="1" parent="1" source="actor3" target="uc13">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="conn8" edge="1" parent="1" source="actor3" target="uc16">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="conn9" edge="1" parent="1" source="actor3" target="uc18">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Include relationships -->
+                <mxCell id="incl1" value="include" edge="1" parent="1" source="uc1" target="uc2" style="dashed=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="incl2" value="include" edge="1" parent="1" source="uc3" target="uc4" style="dashed=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="incl3" value="include" edge="1" parent="1" source="uc7" target="uc8" style="dashed=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="incl4" value="include" edge="1" parent="1" source="uc13" target="uc14" style="dashed=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <!-- Extend relationships -->
+                <mxCell id="ext1" value="extend" edge="1" parent="1" source="uc1" target="uc4" style="dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="ext2" value="extend" edge="1" parent="1" source="uc9" target="uc10" style="dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="ext3" value="extend" edge="1" parent="1" source="uc13" target="uc15" style="dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="ext4" value="extend" edge="1" parent="1" source="uc13" target="uc17" style="dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                
+                <mxCell id="ext5" value="extend" edge="1" parent="1" source="uc18" target="uc19" style="dashed=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

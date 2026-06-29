@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925623",
+    "cle": "docker",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Docker — Conteneurisation et Déploiement",
+  "domaine": "tech",
+  "niveau": "intermédiaire",
+  "description": "Docker est une plateforme de conteneurisation qui permet d'empaqueter des applications avec toutes leurs dépendances dans des conteneurs légers, portables et reproductibles. Docker révolutionne le déploiement en éliminant le 'ça marche sur ma machine' grâce à l'isolation des environnements.",
+  "urls_sources": [
+    "https://docs.docker.com/",
+    "https://hub.docker.com/",
+    "https://docs.docker.com/compose/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux Docker",
+      "introduction": "Comprendre les images, conteneurs, Dockerfile et les commandes essentielles.",
+      "sections": [
+        {
+          "titre": "Images et Conteneurs",
+          "contenu": "```dockerfile\n# Dockerfile pour une app Python\nFROM python:3.11-slim\nWORKDIR /app\nCOPY requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\nCOPY . .\nEXPOSE 8000\nCMD [\"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\"]\n```\n\n```bash\n# Commandes essentielles\ndocker build -t mon-app:latest .\ndocker run -d -p 8000:8000 --name api mon-app\ndocker ps                    # Lister les conteneurs\ndocker logs api              # Voir les logs\ndocker exec -it api bash     # Shell dans le conteneur\ndocker stop api && docker rm api\n```",
+          "points_cles": [
+            "Les images sont immuables et composées de couches (layers)",
+            "COPY requirements.txt avant COPY . pour utiliser le cache de build",
+            "Utiliser des images slim/alpine pour réduire la taille",
+            "-d pour détaché, -p pour mapper les ports, --name pour nommer"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Fondamentaux Docker' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Fondamentaux Docker', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Fondamentaux Docker",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Fondamentaux Docker' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Fondamentaux Docker.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Docker Compose et Multi-Services",
+      "introduction": "Docker Compose orchestre plusieurs conteneurs avec un fichier YAML.",
+      "sections": [
+        {
+          "titre": "Docker Compose",
+          "contenu": "```yaml\n# docker-compose.yml\nversion: '3.8'\nservices:\n  api:\n    build: .\n    ports:\n      - \"8000:8000\"\n    environment:\n      - DATABASE_URL=postgresql://user:pass@db:5432/mydb\n    depends_on:\n      - db\n      - redis\n  \n  db:\n    image: postgres:15\n    volumes:\n      - pgdata:/var/lib/postgresql/data\n    environment:\n      POSTGRES_PASSWORD: pass\n  \n  redis:\n    image: redis:7-alpine\n\nvolumes:\n  pgdata:\n```\n\n```bash\ndocker-compose up -d         # Démarrer tous les services\ndocker-compose logs -f api   # Suivre les logs\ndocker-compose down -v       # Arrêter et supprimer les volumes\n```",
+          "points_cles": [
+            "depends_on contrôle l'ordre de démarrage (pas la disponibilité)",
+            "Les volumes persistent les données entre les redémarrages",
+            "Les services communiquent par nom de service (DNS interne)",
+            "docker-compose.override.yml pour les configs de développement"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Docker Compose et Multi-Services' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Docker Compose et Multi-Services', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Docker Compose et Multi-Services",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Docker Compose et Multi-Services' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Docker Compose et Multi-Services.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Bonnes Pratiques et Production",
+      "introduction": "Optimisations pour des images légères, sécurisées et performantes en production.",
+      "sections": [
+        {
+          "titre": "Multi-stage Build et Sécurité",
+          "contenu": "```dockerfile\n# Multi-stage build\nFROM node:18 AS builder\nWORKDIR /app\nCOPY package*.json .\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=builder /app/dist /usr/share/nginx/html\nEXPOSE 80\n```",
+          "points_cles": [
+            "Multi-stage réduit la taille finale (pas de devDependencies)",
+            "Utiliser des images officielles et les scanner (docker scout)",
+            "Ne jamais inclure de secrets dans les images (utiliser des env vars)",
+            "Healthcheck pour la surveillance : HEALTHCHECK CMD curl -f http://localhost/health"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Bonnes Pratiques et Production' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Bonnes Pratiques et Production', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Bonnes Pratiques et Production",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Bonnes Pratiques et Production' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Bonnes Pratiques et Production.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Docker",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Docker."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://docs.docker.com/",
+      "type": "documentation"
+    }
+  ]
+}

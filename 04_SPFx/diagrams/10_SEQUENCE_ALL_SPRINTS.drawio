@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-04-19T00:00:00.000Z" agent="5.0" etag="seq_sprint_complete" version="20.0.0" type="device">
+  <diagram id="seq_all_sprints" name="Sequence Diagrams - All Sprints Complete">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title -->
+        <mxCell id="title" value="SKILLFLOW Complete Workflow Sequence - All Sprints" style="text;html=1;fontSize=18;fontStyle=1;align=center;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="250" y="10" width="900" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Participants/Actors -->
+        <!-- Employee -->
+        <mxCell id="emp" value="Employee" style="shape=box;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor=#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="60" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="emp_line" value="" style="line;strokeWidth=2;direction=south;html=1" vertex="1" parent="1">
+          <mxGeometry x="160" y="100" width="1" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- Manager -->
+        <mxCell id="mgr" value="Manager" style="shape=box;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="280" y="60" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="mgr_line" value="" style="line;strokeWidth=2;direction=south;html=1" vertex="1" parent="1">
+          <mxGeometry x="320" y="100" width="1" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- RH -->
+        <mxCell id="rh" value="RH" style="shape=box;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="440" y="60" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="rh_line" value="" style="line;strokeWidth=2;direction=south;html=1" vertex="1" parent="1">
+          <mxGeometry x="480" y="100" width="1" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- Admin -->
+        <mxCell id="admin" value="Admin" style="shape=box;whiteSpace=wrap;html=1;fillColor=#d4e6f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="600" y="60" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_line" value="" style="line;strokeWidth=2;direction=south;html=1" vertex="1" parent="1">
+          <mxGeometry x="640" y="100" width="1" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- System -->
+        <mxCell id="system_box" value="System/Services" style="shape=box;whiteSpace=wrap;html=1;fillColor=#ecf0f1;strokeColor:#2c3e50;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="760" y="60" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_line" value="" style="line;strokeWidth=2;direction=south;html=1" vertex="1" parent="1">
+          <mxGeometry x="810" y="100" width="1" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- Power Automate -->
+        <mxCell id="pa_box" value="Power Automate" style="shape=box;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#f39c12;strokeWidth=2;fontSize=11;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="920" y="60" width="100" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="pa_line" value="" style="line;strokeWidth=2;direction=south;html=1" vertex="1" parent="1">
+          <mxGeometry x="970" y="100" width="1" height="800" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SPRINT 1.2: Power Automate Workflows ============ -->
+
+        <mxCell id="section1" value="SPRINT 1.2: Power Automate Configuration Workflow" style="text;html=1;fontSize=12;fontStyle=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="120" y="120" width="800" height="20" as="geometry" />
+        </mxCell>
+
+        <!-- Sequence 1: W1 - Session Created -->
+        <mxCell id="seq1_1" value="1. Session Created (W1 Flow)" style="text;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="120" y="150" width="250" height="15" as="geometry" />
+        </mxCell>
+
+        <!-- Arrow: Admin creates session -->
+        <mxCell id="msg1" value="Create Session" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=9" edge="1" parent="1" source="admin_line" target="sys_line">
+          <mxGeometry x="10" y="10" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="175" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Arrow: System triggers PA -->
+        <mxCell id="msg2" value="HTTP Trigger: Session Data" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=9;dashed=0" edge="1" parent="1" source="sys_line" target="pa_line">
+          <mxGeometry x="10" y="10" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="205" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Arrow: PA sends email -->
+        <mxCell id="msg3" value="Email Formateur with Session Info" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;fontSize=9" edge="1" parent="1" source="pa_line" target="sys_line">
+          <mxGeometry x="10" y="10" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- ============ SPRINT 2.1: Documentation ============ -->
+
+        <mxCell id="section2" value="SPRINT 2.1: Documentation & Diagram Generation" style="text;html=1;fontSize=12;fontStyle=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="120" y="280" width="800" height="20" as="geometry" />
+        </mxCell>
+
+        <mxCell id="seq2_desc" value="All diagrams (.drawio files) created with comprehensive documentation" style="text;html=1;fontSize=10;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="120" y="310" width="800" height="15" as="geometry" />
+        </mxCell>
+
+        <!-- ============ SPRINT 3.1-3.5: Advanced Workflows ============ -->
+
+        <mxCell id="section3" value="SPRINT 3.1-3.5: Advanced PA + Power BI + AI/Chatbot" style="text;html=1;fontSize=12;fontStyle=1;align=left;verticalAlign=top;fillColor=none;strokeColor=none" vertex="1" parent="1">
+          <mxGeometry x="120" y="350" width="800" height="20" as="geometry" />
+        

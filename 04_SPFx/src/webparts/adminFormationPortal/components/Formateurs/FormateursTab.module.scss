@@ -1,0 +1,129 @@
+@import '../_beeExpertTokens.scss';
+@import '../../../../shared/styles/animations';
+
+.tabContainer {
+  animation: fadeUp 0.5s ease-out;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.pageTitle {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+  color: $bee-ink;
+  letter-spacing: -0.02em;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.statMini {
+  @include glass-panel;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+  @include transition-premium;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: $bee-shadow-lg;
+  }
+
+  .accentBar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 4px;
+    height: 100%;
+  }
+
+  .iconBox {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .label {
+    font-size: 13px;
+    font-weight: 700;
+    color: $bee-ink-muted;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .value {
+    font-size: 24px;
+    font-weight: 900;
+    color: $bee-ink;
+    margin-top: 4px;
+  }
+}
+
+.searchWrapper {
+  position: relative;
+  flex: 1;
+  min-width: 300px;
+  
+  .searchIcon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: $bee-gray-400;
+  }
+
+  .searchInput {
+    width: 100%;
+    padding: 14px 14px 14px 48px;
+    border-radius: $bee-radius-lg;
+    border: 1px solid $bee-border;
+    font-size: 14px;
+    font-family: $bee-font;
+    @include transition-premium;
+    background: white;
+
+    &:focus {
+      outline: none;
+      border-color: $bee-gold;
+      box-shadow: 0 0 0 4px rgba($bee-gold, 0.1);
+    }
+  }
+}
+
+.addBtn {
+  background: $bee-gold;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: $bee-radius-full;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  @include transition-premium;
+  box-shadow: 0 4px 12px rgba($bee-gold, 0.2);
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba($bee-gold, 0.3);
+  }
+}

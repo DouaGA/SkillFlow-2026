@@ -1,0 +1,97 @@
+{
+  "title": "React: Fondamentaux & Hooks",
+  "icon": "🎓",
+  "domain": "tech",
+  "level": "Débutant",
+  "description": "Maîtriser React avec les hooks modernes, gestion d'état et composants fonctionnels.",
+  "chapters": [
+    {
+      "title": "Components & JSX",
+      "objectives": [
+        "Maîtriser: Components & JSX",
+        "Approfondir les concepts"
+      ],
+      "key_concepts": [
+        "Components",
+        "&",
+        "JSX"
+      ],
+      "sections": [
+        {
+          "title": "Contenu",
+          "content": "React utilise JSX pour décrire l'interface. Les composants sont des fonctions JavaScript qui retournent du JSX. JSX se compile en appels React.createElement(). Les props permettent de passer des données aux composants enfants. React re-rend un composant quand ses props ou state changent. Le Virtual DOM optimise les mises à jour du DOM réel.",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    },
+    {
+      "title": "Hooks: useState & useEffect",
+      "objectives": [
+        "Maîtriser: Hooks: useState & useEffect",
+        "Approfondir les concepts"
+      ],
+      "key_concepts": [
+        "Hooks:",
+        "useState",
+        "&",
+        "useEffect"
+      ],
+      "sections": [
+        {
+          "title": "Contenu",
+          "content": "useState permet d'ajouter l'état local aux composants fonctionnels. useEffect exécute du code après le rendu. Les dependencies array contrôlent quand useEffect s'exécute. useEffect retourne une fonction de cleanup pour éviter les fuites mémoire. Les règles des Hooks doivent être respectées: appels au top level, pas conditionnel.",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    },
+    {
+      "title": "Gestion d'État Avancée",
+      "objectives": [
+        "Maîtriser: Gestion d'État Avancée",
+        "Approfondir les concepts"
+      ],
+      "key_concepts": [
+        "Gestion",
+        "d'État",
+        "Avancée"
+      ],
+      "sections": [
+        {
+          "title": "Contenu",
+          "content": "useReducer gère l'état complexe avec actions. useContext partage l'état sans prop drilling. Le context API est gratuit et intégré. Pour les gros états, Redux ou Zustand sont populaires. Les patterns comme Lifting State Up aident à organiser les données.",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    },
+    {
+      "title": "Performance & Optimisation",
+      "objectives": [
+        "Maîtriser: Performance & Optimisation",
+        "Approfondir les concepts"
+      ],
+      "key_concepts": [
+        "Performance",
+        "&",
+        "Optimisation"
+      ],
+      "sections": [
+        {
+          "title": "Contenu",
+          "content": "React.memo mémoïse les composants. useMemo cache les calculs coûteux. useCallback garde les fonctions stables. Code splitting avec React.lazy() charge dynamiquement. Les DevTools de React aident à détecter les re-renders inutiles.",
+          "code": ""
+        }
+      ],
+      "exercises": [],
+      "common_errors": []
+    }
+  ],
+  "resources": {},
+  "quiz": [],
+  "schedule": []
+}

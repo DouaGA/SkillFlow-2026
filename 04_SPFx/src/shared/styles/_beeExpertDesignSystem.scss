@@ -1,0 +1,175 @@
+// BeeExpert — Central Design System for SkillFlow (Modernisée 2026)
+// ═══════════════════════════════════════════════════════════════════════════════
+
+// ─── Primary Colors ────────────────────────────────────────────────────────────
+$be-navy: #0F172A;          // Navy professionnel
+$be-navy-light: #1E293B;
+$be-navy-dark: #0C0E16;
+
+$be-gold: #6366F1;        // Indigo (remplace gold vif)
+$be-gold-hover: #4F46E5;  // Indigo hover
+$be-gold-pale: #EEF2FF;   // Soft indigo
+$be-gold-light: #818CF8;  // Light indigo
+
+// ─── Shadows ──────────────────────────────────────────────────────────────────
+$be-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+$be-shadow-card: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+$be-shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+$be-shadow-premium: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+
+// ─── Radius ───────────────────────────────────────────────────────────────────
+$be-radius-sm: 8px;
+$be-radius-md: 12px;
+$be-radius-lg: 20px;
+$be-radius-full: 9999px;
+
+// Aliases for compatibility
+$be-orange:       $be-gold;
+$be-orange-hover: $be-gold-hover;
+$sf-orange:       $be-gold;
+$sf-orange-hover: $be-gold-hover;
+
+$bee-radius-lg:   $be-radius-lg;
+$bee-radius-md:   $be-radius-md;
+$bee-radius-sm:   $be-radius-sm;
+
+
+$be-white: #FFFFFF;
+$be-bg: #F4F7FE;            // Global background
+$be-surface: #FFFFFF;       // Card background
+
+// ─── Secondary / Semantic ──────────────────────────────────────────────────────
+$be-gray-50: #F8F9FA;
+$be-gray-100: #F1F5F9;
+$be-gray-200: #E2E8F0;
+$be-gray-400: #94A3B8;
+$be-gray-600: #475569;
+$be-gray-800: #1E293B;
+
+$be-success: #05CD99;
+$be-success-bg: #E6FAF5;
+$be-warning: #FFB547;
+$be-warning-bg: #FFF8EC;
+$be-danger: #EE5D50;
+$be-danger-bg: #FEE9E7;
+$be-info: #4318FF;
+$be-info-bg: #EEE9FF;
+
+// ─── Mixins ───────────────────────────────────────────────────────────────────
+@mixin card-modern {
+  background: $be-surface;
+  border-radius: $be-radius-md;
+  box-shadow: $be-shadow-card;
+  border: 1px solid $be-gray-100;
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  &:hover {
+    box-shadow: $be-shadow-lg;
+    transform: translateY(-2px);
+  }
+}
+
+@mixin floating-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: $be-gold;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px 0 rgba(245, 166, 35, 0.39);
+  cursor: pointer;
+  border: none;
+  z-index: 1000;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: $be-gold-hover;
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 6px 20px rgba(245, 166, 35, 0.5);
+  }
+}
+
+@mixin modal-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  animation: fadeIn 0.2s ease;
+
+  .modal-content {
+    background: $be-white;
+    width: 600px;
+    max-width: 90%;
+    border-radius: $be-radius-lg;
+    overflow: hidden;
+    box-shadow: $be-shadow-premium;
+    animation: slideUp 0.3s ease;
+  }
+
+  header {
+    background: $be-navy;
+    padding: 20px 24px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    h3 { margin: 0; font-size: 18px; }
+  }
+
+  body {
+    padding: 24px;
+  }
+
+  footer {
+    padding: 16px 24px;
+    border-top: 1px solid $be-gray-100;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+  }
+}
+
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes slideUp { from { transform: translateY(20px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+
+// ─── Semantic Mixins ────────────────────────────────────────────────────────
+@mixin be-status-badge {
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: $be-gold-pale;
+  color: $be-gold;
+  border: 1px solid rgba(245, 166, 35, 0.1);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@mixin be-icon-box($size: 44px) {
+  width: $size;
+  height: $size;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #F4F7FE;
+  color: $be-gold;
+  border: 1px solid #E0E5F2;
+  transition: all 0.2s ease;
+}

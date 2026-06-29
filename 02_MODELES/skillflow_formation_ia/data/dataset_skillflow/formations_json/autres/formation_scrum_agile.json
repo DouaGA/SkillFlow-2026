@@ -1,0 +1,67 @@
+{
+  "titre": "Scrum et Agilité en Entreprise",
+  "description": "Maîtrisez le framework Scrum et les pratiques agiles pour mener des projets innovants et livrer de la valeur en continu.",
+  "objectifs": [
+    "Comprendre et appliquer le framework Scrum",
+    "Gérer un backlog et planifier les sprints",
+    "Faciliter les cérémonies agiles",
+    "Se préparer à la certification PSM I"
+  ],
+  "niveau": "Débutant",
+  "duree_estimee_heures": 20,
+  "domaine": "autres",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://www.scrumguides.org",
+      "titre": "Le Guide Scrum Officiel"
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/results?search_query=scrum+basics",
+      "titre": "Introduction à l'Agilité"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Manifeste Agile et principes",
+      "description": "Les fondements de la culture agile.",
+      "sections": [
+        {
+          "titre": "Les 4 valeurs fondamentales",
+          "contenu": "Le Manifeste Agile, rédigé en 2001, repose sur quatre piliers : \n1. **Les individus et leurs interactions** plus que les processus et les outils. \n2. **Des logiciels opérationnels** plus qu’une documentation exhaustive. \n3. **La collaboration avec les clients** plus que la négociation contractuelle. \n4. **L’adaptation au changement** plus que le suivi d’un plan.\n\nCes valeurs visent à redonner de l'agilité aux équipes face à des environnements complexes et changeants."
+        },
+        {
+          "titre": "Culture agile vs traditionnel (Waterfall)",
+          "contenu": "Dans une approche traditionnelle (Waterfall), on planifie tout au début et on livre à la fin. C'est risqué car le besoin peut changer. \n\nL'Agilité prône une approche itérative et incrémentale. On livre de petites fonctionnalités régulièrement. Cela permet de réduire les risques, d'obtenir du feedback rapide et de s'assurer que le produit final correspond réellement aux besoins des utilisateurs."
+        }
+      ]
+    },
+    {
+      "titre": "Framework Scrum",
+      "description": "Rôles, événements et artefacts.",
+      "sections": [
+        {
+          "titre": "Les 3 rôles Scrum",
+          "contenu": "Une équipe Scrum se compose de : \n- **Le Product Owner (PO)** : Il définit la vision du produit et priorise le backlog pour maximiser la valeur métier.\n- **Le Scrum Master (SM)** : Il est le garant du framework. Il aide l'équipe à supprimer les obstacles et facilite les cérémonies.\n- **L'Équipe de Développement** : Des professionnels pluridisciplinaires qui créent l'incrément de produit à chaque sprint."
+        },
+        {
+          "titre": "Cérémonies Scrum",
+          "contenu": "Le rythme Scrum est scandé par des événements fixes : \n- **Sprint Planning** : Pour définir ce qui sera fait durant le sprint.\n- **Daily Scrum** : 15 min chaque matin pour synchroniser l'équipe.\n- **Sprint Review** : Pour présenter l'incrément au client et recueillir ses feedbacks.\n- **Sprint Retrospective** : Pour que l'équipe s'améliore sur ses processus de travail."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel rôle est responsable de la priorisation du Product Backlog ?",
+      "reponses": [
+        { "texte": "Le Product Owner", "correct": true },
+        { "texte": "Le Scrum Master", "correct": false },
+        { "texte": "Le Chef de Projet", "correct": false },
+        { "texte": "L'Équipe de dev", "correct": false }
+      ],
+      "explication": "Le Product Owner possède la vision 'Business' et décide de l'ordre des éléments pour apporter le plus de valeur."
+    }
+  ]
+}

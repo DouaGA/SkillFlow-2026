@@ -1,0 +1,512 @@
+{
+  "titre": "Marketing Digital - Stratégies et Outils 2026",
+  "description": "Guide complet du marketing digital couvrant la stratégie, les outils (SEO, SEA, social media) et l'analyse de performance.",
+  "domaine": "business",
+  "format": "business",
+  "date_generation": "2026-03-25T13:35:33.377000",
+  "sources": {
+    "kaggle": {
+      "dataset_id": "abhishek14398/marketing-course",
+      "url": "https://www.kaggle.com/datasets/abhishek14398/marketing-course"
+    },
+    "wikipedia": {
+      "url": "https://fr.wikipedia.org/wiki/Marketing_digital"
+    },
+    "livres": [
+      {
+        "titre": "Marketing Management",
+        "auteur": "Philip Kotler",
+        "url": "https://www.pearson.com/"
+      },
+      {
+        "titre": "Traction",
+        "auteur": "Gabriel Weinberg",
+        "url": "https://www.tractionbook.com/"
+      },
+      {
+        "titre": "Growth Hacking",
+        "auteur": "Sean Ellis",
+        "url": ""
+      }
+    ],
+    "documentation_officielle": [
+      {
+        "titre": "Google Analytics",
+        "url": "https://analytics.google.com/"
+      },
+      {
+        "titre": "HubSpot Academy",
+        "url": "https://academy.hubspot.com/"
+      },
+      {
+        "titre": "Shoply Blog",
+        "url": "https://www.shopify.com/blog/"
+      }
+    ],
+    "tutoriels_video": [
+      {
+        "titre": "Growth Tribes",
+        "url": "https://www.youtube.com/@growthtribes"
+      },
+      {
+        "titre": "Brian Dean - Backlinko",
+        "url": "https://www.youtube.com/@Backlinko"
+      },
+      {
+        "titre": "Neil Patel",
+        "url": "https://www.youtube.com/@NeilPatel"
+      }
+    ],
+    "communautes": [
+      {
+        "titre": "Marketing Stack",
+        "url": "https://www.producthunt.com/"
+      },
+      {
+        "titre": "Growth Hackers",
+        "url": "https://growthhackers.com/"
+      },
+      {
+        "titre": "SEO Forum",
+        "url": "https://www.seoquantum.org/"
+      }
+    ]
+  },
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Fondamentaux du Domaine",
+      "sections": [
+        [
+          "Fondamentaux du Domaine",
+          "Présentation des concepts clés de Fondamentaux du Domaine.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Fondamentaux du Domaine",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Fondamentaux du Domaine.",
+          "solution": "Solution détaillée pour Fondamentaux du Domaine."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Fondamentaux du Domaine",
+        "Pièges courants en Fondamentaux du Domaine"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Fondamentaux du Domaine",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_1",
+        "concept_application_1",
+        "concept_avance_1"
+      ]
+    },
+    {
+      "titre": "Chapitre 2 - Outils et Méthodologies",
+      "sections": [
+        [
+          "Outils et Méthodologies",
+          "Présentation des concepts clés de Outils et Méthodologies.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 2 - Outils et Méthodologies",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Outils et Méthodologies.",
+          "solution": "Solution détaillée pour Outils et Méthodologies."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Outils et Méthodologies",
+        "Pièges courants en Outils et Méthodologies"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Outils et Méthodologies",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_2",
+        "concept_application_2",
+        "concept_avance_2"
+      ]
+    },
+    {
+      "titre": "Chapitre 3 - Stratégies et Analyse",
+      "sections": [
+        [
+          "Stratégies et Analyse",
+          "Présentation des concepts clés de Stratégies et Analyse.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 3 - Stratégies et Analyse",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Stratégies et Analyse.",
+          "solution": "Solution détaillée pour Stratégies et Analyse."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Stratégies et Analyse",
+        "Pièges courants en Stratégies et Analyse"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Stratégies et Analyse",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_3",
+        "concept_application_3",
+        "concept_avance_3"
+      ]
+    },
+    {
+      "titre": "Chapitre 4 - Études de Cas",
+      "sections": [
+        [
+          "Études de Cas",
+          "Présentation des concepts clés de Études de Cas.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 4 - Études de Cas",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Études de Cas.",
+          "solution": "Solution détaillée pour Études de Cas."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Études de Cas",
+        "Pièges courants en Études de Cas"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Études de Cas",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_4",
+        "concept_application_4",
+        "concept_avance_4"
+      ]
+    },
+    {
+      "titre": "Chapitre 5 - Indicateurs de Performance",
+      "sections": [
+        [
+          "Indicateurs de Performance",
+          "Présentation des concepts clés de Indicateurs de Performance.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 5 - Indicateurs de Performance",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Indicateurs de Performance.",
+          "solution": "Solution détaillée pour Indicateurs de Performance."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Indicateurs de Performance",
+        "Pièges courants en Indicateurs de Performance"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Indicateurs de Performance",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_5",
+        "concept_application_5",
+        "concept_avance_5"
+      ]
+    },
+    {
+      "titre": "Chapitre 6 - Plan d'Action",
+      "sections": [
+        [
+          "Plan d'Action",
+          "Présentation des concepts clés de Plan d'Action.",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Les bases essentielles à maîtriser.",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Exemples concrets et applications.",
+          ""
+        ],
+        [
+          "Ressources et approfondissement",
+          "Liens et références pour progresser.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 6 - Plan d'Action",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Réalisez un exercice pratique sur Plan d'Action.",
+          "solution": "Solution détaillée pour Plan d'Action."
+        }
+      ],
+      "erreurs": [
+        "Erreur courante lors de Plan d'Action",
+        "Pièges courants en Plan d'Action"
+      ],
+      "objectifs": [
+        "Comprendre les concepts du Plan d'Action",
+        "Savoir appliquer ces concepts correctement",
+        "Maîtriser les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "concept_core_6",
+        "concept_application_6",
+        "concept_avance_6"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Question fondamentale du domaine 1 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 2 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 3 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 4 ?",
+      "Réponse détaillée et précise."
+    ],
+    [
+      "Question fondamentale du domaine 5 ?",
+      "Réponse détaillée et précise."
+    ]
+  ],
+  "ressources": {
+    "livres": [
+      {
+        "titre": "Marketing Management",
+        "auteur": "Philip Kotler",
+        "url": "https://www.pearson.com/"
+      },
+      {
+        "titre": "Traction",
+        "auteur": "Gabriel Weinberg",
+        "url": "https://www.tractionbook.com/"
+      },
+      {
+        "titre": "Growth Hacking",
+        "auteur": "Sean Ellis",
+        "url": ""
+      }
+    ],
+    "tutoriels_video": [
+      {
+        "titre": "Growth Tribes",
+        "url": "https://www.youtube.com/@growthtribes"
+      },
+      {
+        "titre": "Brian Dean - Backlinko",
+        "url": "https://www.youtube.com/@Backlinko"
+      },
+      {
+        "titre": "Neil Patel",
+        "url": "https://www.youtube.com/@NeilPatel"
+      }
+    ],
+    "communautes": [
+      {
+        "titre": "Marketing Stack",
+        "url": "https://www.producthunt.com/"
+      },
+      {
+        "titre": "Growth Hackers",
+        "url": "https://growthhackers.com/"
+      },
+      {
+        "titre": "SEO Forum",
+        "url": "https://www.seoquantum.org/"
+      }
+    ],
+    "outils": []
+  },
+  "lexique": {
+    "terme_1": "Définition du terme 1 dans le contexte du domaine.",
+    "terme_2": "Définition du terme 2 dans le contexte du domaine.",
+    "terme_3": "Définition du terme 3 dans le contexte du domaine.",
+    "terme_4": "Définition du terme 4 dans le contexte du domaine.",
+    "terme_5": "Définition du terme 5 dans le contexte du domaine.",
+    "terme_6": "Définition du terme 6 dans le contexte du domaine.",
+    "terme_7": "Définition du terme 7 dans le contexte du domaine.",
+    "terme_8": "Définition du terme 8 dans le contexte du domaine.",
+    "terme_9": "Définition du terme 9 dans le contexte du domaine.",
+    "terme_10": "Définition du terme 10 dans le contexte du domaine."
+  },
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Fondamentaux du Domaine",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 2",
+      "Outils et Méthodologies",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 3",
+      "Stratégies et Analyse",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 4",
+      "Études de Cas",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 5",
+      "Indicateurs de Performance",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 6",
+      "Plan d'Action",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ],
+    [
+      "Jour 7",
+      "Tendances Actuelles",
+      [
+        "Théorie",
+        "Pratique",
+        "Exercices"
+      ]
+    ]
+  ]
+}

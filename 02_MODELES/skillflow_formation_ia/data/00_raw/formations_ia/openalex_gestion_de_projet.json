@@ -1,0 +1,322 @@
+{
+  "titre": "FORMATION openalex_gestion de projet - Niveau Intermédiaire",
+  "description": "Ressource OpenAlex pour gestion de projet",
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Gestion de projets",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Vincent Giard, Lyon Insa - {\"L'ouvrage\": [0], 'fait': [1], 'le': [2, 13], 'point': [3], 'de': [4, 15, 18, 29, 31, 46, 52], 'toutes': [5], 'les': [6], 'techniques': [7, 41], 'et': [8, 33, 51], 'approches': [9], 'disponibles': [10], 'actuellement': [11], 'dans': [12], 'domaine': [14], 'la': [16, 25], 'gestion': [17, 30, 53], 'projets.': [19], 'Il': [20, 36], 'montre': [21], \"l'interaction\": [22], 'forte': [23], 'entre': [24], 'formulation': [26], \"d'un\": [27], 'probleme': [28], 'projet': [32, 50], 'sa': [34], 'resolution.': [35], 'traite': [37], 'en': [38], 'detail': [39], 'des': [40], \"d'ordonnancement,\": [42], \"d'analyse\": [43], 'du': [44, 49, 54], 'projet,': [45], 'suivi': [47], 'risque': [55], '(ce': [56], 'dernier': [57], 'theme': [58], 'est': [59], 'novateur)': [60]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Gestion de projets",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Gestion de projets",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Gestion de projets.",
+          "solution": "Explication complète sur Gestion de projets."
+        },
+        {
+          "titre": "Exercice 2 - Gestion de projets",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Gestion de projets.",
+          "solution": "Solution détaillée pour Gestion de projets."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Gestion de projets",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "gestion_de_projets"
+      ]
+    },
+    {
+      "titre": "Chapitre 2 - Management et gestion de projet : bilan et perspectives",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Christophe Midler - {'The': [0, 23, 52], 'main': [1], 'characteristics': [2], 'that': [3], 'define': [4], 'a': [5], 'modern': [6], 'project': [7, 27, 56], 'are': [8, 29, 62], 'given.': [9], 'An': [10], 'historical': [11], 'perspective': [12], 'leads': [13], 'to': [14, 55, 77, 81], 'recent': [15], 'evolution': [16, 33], 'factors': [17], 'and': [18, 47, 59, 71, 80], 'application': [19], 'domains': [20], 'of': [21, 26, 34, 40, 73, 84], 'projects.': [22], 'current': [24], 'trends': [25], 'organization': [28], 'examined': [30], 'with': [31, 64], 'the': [32, 37, 43, 48, 69, 78, 82], 'matrix': [35], 'organization,': [36], 'devel-': [38], 'opment': [39], 'concurent': [41], 'engineering,': [42], 'new': [44, 49], 'cooperation': [45], 'tools': [46, 53, 75], 'contractualization': [50], 'forms.': [51], 'devoted': [54], 'analysis,': [57], 'time': [58], 'cost': [60], 'control': [61], 'presented': [63], 'an': [65], 'emphasis': [66], 'given': [67], 'on': [68], 'role': [70], 'importance': [72], 'those': [74], 'according': [76], 'type': [79], 'phase': [83], 'project.': [85]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Management et gestion de projet : bilan et perspectives",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Management et gestion de projet : bilan et perspectives",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Management et gestion de projet : bilan et perspectives.",
+          "solution": "Explication complète sur Management et gestion de projet : bilan et perspectives."
+        },
+        {
+          "titre": "Exercice 2 - Management et gestion de projet : bilan et perspectives",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Management et gestion de projet : bilan et perspectives.",
+          "solution": "Solution détaillée pour Management et gestion de projet : bilan et perspectives."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Management et gestion de projet : bilan et perspectives",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "management_et_gestion_de_projet_:_bilan_et_perspectives"
+      ]
+    },
+    {
+      "titre": "Chapitre 3 - Gestion de projets en contexte public",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Bachir Mazouz - {'Les': [0, 89], 'projets': [1, 59, 83, 105, 148, 160, 182, 198], 'publics': [2], 'et': [3, 16, 33, 61, 99, 121, 126, 152, 171, 199], 'leurs': [4], 'gestionnaires': [5, 81, 115, 180], 'n’ont': [6], 'pas': [7], 'toujours': [8], 'bon': [9], 'écho': [10], 'auprès': [11], 'des': [12, 14, 17, 42, 56, 77, 80, 114, 132, 159], 'médias,': [13], 'citoyens': [15], 'experts': [18], 'en': [19, 28, 50, 63, 106, 165, 184], 'gestion': [20, 103, 146], 'de': [21, 30, 34, 46, 52, 58, 68, 82, 101, 104, 111, 141, 144, 147, 181, 194, 197, 204, 207], 'projets.': [22], 'Cela': [23], 'est': [24, 66, 134], 'encore': [25], 'plus': [26], 'vrai': [27], 'contexte': [29, 64, 107, 185], 'réformes': [31], 'administratives': [32], 'restrictions': [35], 'budgé\\xadtaires.': [36], 'Retards': [37], 'enregistrés': [38], 'dans': [39, 84, 92], 'la': [40, 102, 112, 145, 156, 192, 195], 'réception': [41], 'ouvrages': [43], 'publics,': [44], 'dépassements': [45], 'coûts': [47], 'ou': [48, 140], 'lacunes': [49], 'matière': [51], 'qualité': [53], ';': [54], 'l’efficacité': [55, 98], 'ges\\xadtionnaires': [57], 'conçus': [60], 'exécutés': [62], 'public': [65, 108], 'loin': [67], 'faire': [69], 'l’unanimité.': [70], 'Quelles': [71], 'sont': [72, 109], 'donc': [73, 190], 'les': [74, 85, 118, 167, 172, 179], 'véritables': [75], 'causes': [76], 'piètres': [78], 'per\\xadformances': [79], 'organisations': [86], 'publiques': [87, 170], '?': [88], 'études': [90], 'présentées': [91], 'cet': [93], 'ouvrage': [94, 188], 'collectif': [95], 'démontrent': [96], 'que': [97], 'l’efficience': [100], 'tributaires': [110], 'capacité': [113], 'à': [116, 155, 191, 200], 'adapter': [117], 'méthodologies,': [119], 'processus': [120], 'outils': [122], 'aux': [123, 127], 'spécificités': [124, 168], 'organisationnelles': [125, 169], 'particularités': [128, 173], 'sectorielles': [129, 174], 'publiques.': [130], 'Chacun': [131], 'chapitres': [133], 'construit': [135], 'autour': [136], 'd’une': [137, 139], 'conceptualisation': [138], 'plusieurs': [142], 'dimensions': [143], 'suivie': [149], 'd’illustrations': [150], 'empiriques': [151], 'd’enseignements': [153], 'utiles': [154], 'pratique': [157], 'tirés': [158], 'étudiés.': [161], 'L’approche': [162], 'andragogique': [163], 'met': [164], 'évidence': [166], 'dont': [175], 'doivent': [176], 'tenir': [177], 'compte': [178], 'menés': [183], 'public.': [186], 'Cet': [187], 'contribue': [189], 'démystification': [193], 'ges\\xadtion': [196], 'son': [201], 'institutionnalisation': [202], 'pour': [203], 'meilleures': [205], 'performances': [206], 'l’action': [208], 'publique.': [209]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Gestion de projets en contexte public",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Gestion de projets en contexte public",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Gestion de projets en contexte public.",
+          "solution": "Explication complète sur Gestion de projets en contexte public."
+        },
+        {
+          "titre": "Exercice 2 - Gestion de projets en contexte public",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Gestion de projets en contexte public.",
+          "solution": "Solution détaillée pour Gestion de projets en contexte public."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Gestion de projets en contexte public",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "gestion_de_projets_en_contexte_public"
+      ]
+    },
+    {
+      "titre": "Chapitre 4 - Évaluation du risque en gestion de projets",
+      "sections": [
+        [
+          "Introduction",
+          "Auteurs: Simon Bourdeau, Suzanne Rivard - {'La': [0], 'nature': [1], 'risquée': [2], 'de': [3, 6, 10, 15, 30, 32, 49, 96, 102, 104, 108, 110], 'certains': [4], 'types': [5], 'projets': [7, 16, 111], 'et': [8, 20, 84], \"l'importance\": [9], 'la': [11, 82, 85, 94], 'gestion': [12, 86, 109], 'du': [13, 87], 'risque': [14, 33, 88, 105], 'sont': [17], 'largement': [18], 'reconnues,': [19], 'ce': [21], 'quelque': [22], 'soit': [23], 'le': [24, 67, 72], 'domaine': [25, 37], \"d'activités.\": [26], 'Si': [27], 'des': [28, 43, 90], 'listes': [29], 'facteurs': [31, 103], 'propres': [34], 'à': [35], 'chaque': [36], 'ont': [38], 'été': [39], 'proposées': [40], 'au': [41, 70], 'fil': [42], 'ans,': [44], 'il': [45], \"n'existe\": [46], 'pas': [47, 60], \"d'instrument\": [48], 'mesure': [50, 83], 'générique': [51, 101], 'en': [52, 106], 'cette': [53, 62, 97], 'matière.': [54], 'Ce': [55], 'rapport': [56, 73], 'est': [57, 112], 'un': [58], 'premier': [59], 'dans': [61, 89], 'direction.': [63], 'Après': [64], 'avoir': [65], 'défini': [66], 'concept': [68], \"d'exposition\": [69], 'risque,': [71], 'présente': [74], 'les': [75], 'résultats': [76], \"d'une\": [77], 'recension': [78], \"d'études\": [79], 'portant': [80], 'sur': [81], 'domaines': [91], 'variés.': [92], 'À': [93], 'suite': [95], 'recension,': [98], 'une': [99], 'liste': [100], 'contexte': [107], 'présentée.': [113]}",
+          ""
+        ],
+        [
+          "Concepts fondamentaux",
+          "Point clé : Évaluation du risque en gestion de projets",
+          ""
+        ],
+        [
+          "Mise en pratique",
+          "Appliquer avec un exemple concret.",
+          ""
+        ],
+        [
+          "Résumé du chapitre",
+          "Points clés à retenir.",
+          ""
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Évaluation du risque en gestion de projets",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Répondez à la question sur Évaluation du risque en gestion de projets.",
+          "solution": "Explication complète sur Évaluation du risque en gestion de projets."
+        },
+        {
+          "titre": "Exercice 2 - Évaluation du risque en gestion de projets",
+          "difficulte": "Intermédiaire",
+          "duree": "60 min",
+          "enonce": "Mettez en œuvre le concept Évaluation du risque en gestion de projets.",
+          "solution": "Solution détaillée pour Évaluation du risque en gestion de projets."
+        }
+      ],
+      "erreurs": [
+        "Ignorer le contexte",
+        "Sauter les étapes d'analyse"
+      ],
+      "objectifs": [
+        "Maîtriser Évaluation du risque en gestion de projets",
+        "Appliquer le concept",
+        "Évaluer avec une étude de cas"
+      ],
+      "concepts_cles": [
+        "évaluation_du_risque_en_gestion_de_projets"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Question 1 ?",
+      "Réponse pour question 1."
+    ],
+    [
+      "Question 2 ?",
+      "Réponse pour question 2."
+    ],
+    [
+      "Question 3 ?",
+      "Réponse pour question 3."
+    ],
+    [
+      "Question 4 ?",
+      "Réponse pour question 4."
+    ],
+    [
+      "Question 5 ?",
+      "Réponse pour question 5."
+    ],
+    [
+      "Question 6 ?",
+      "Réponse pour question 6."
+    ],
+    [
+      "Question 7 ?",
+      "Réponse pour question 7."
+    ],
+    [
+      "Question 8 ?",
+      "Réponse pour question 8."
+    ],
+    [
+      "Question 9 ?",
+      "Réponse pour question 9."
+    ],
+    [
+      "Question 10 ?",
+      "Réponse pour question 10."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Module 1",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 2",
+      "Module 2",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 3",
+      "Module 3",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 4",
+      "Module 4",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 5",
+      "Module 5",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 6",
+      "Module 6",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ],
+    [
+      "Jour 7",
+      "Module 7",
+      [
+        "compétence1",
+        "compétence2"
+      ]
+    ]
+  ],
+  "meta": {
+    "source": "openalex",
+    "date_generation": "2026-03-25T10:52:09.364022Z"
+  }
+}

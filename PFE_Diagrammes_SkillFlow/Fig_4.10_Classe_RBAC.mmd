@@ -1,0 +1,98 @@
+classDiagram
+    %% --- Gestion Utilisateurs & RBAC ---
+    class Utilisateur {
+        <<abstract>>
+        +matricule: String
+        +nom_complet: String
+        +email: String
+        +statut_compte: String
+        +seConnecter(): boolean
+        +modifierMotDePasse(): void
+    }
+
+    class Administrateur {
+        +creerUtilisateur(data): Utilisateur
+        +desactiverUtilisateur(id): void
+        +creerRole(nom, description): Role
+        +assignerRole(utilisateur_id, role_id): void
+        +auditLogs(date_debut, date_fin): List
+    }
+
+    class Role {
+        +id_role: int
+        +nom_role: String
+        +niveau_privilege: int
+        +ajouterPermission(perm): void
+    }
+
+    class Permission {
+        +id_permission: int
+        +module_cible: String
+        +action_autorisee: String
+    }
+
+    %% --- Acteurs Métiers ---
+    class Employe {
+        +departement: String
+        +soumettreDemande(demande): void
+        +consulterChatbot(message): String
+        +televerserCertificat(chemin): void
+    }
+
+    class Manager {
+        +equipe_id: int
+        +approuverN1(demande): void
+        +rejeterN1(demande, motif): void
+    }
+
+    class ResponsableRH {
+        +perimetre_rh: String
+        +approuverN2(demande): void
+        +rejeterN2(demande, motif): void
+    }
+
+    %% --- Entités Métier Associées ---
+    class DemandeFormation {
+        +id_demande: int
+        +statut: String
+        +mettreAJourStatut(nouveauStatut): void
+    }
+
+    class SkillBotService {
+        +model_name: String
+        +analyserIntention(texte): String
+        +interrogerRAG(query): String
+    }
+
+    class OcrService {
+        +engine_type: String
+        +extraireTexte(document_blob): OcrResult
+    }
+
+    class OcrResult {
+        +nom_formation: String
+        +score_confiance: float
+    }
+
+    class CertificatCompetence {
+        +id_certif: int
+        +intitule: String
+        +date_validation: Date
+    }
+
+    %% --- Relations ---
+    Employe --|> Utilisateur : herite
+    Administrateur --|> Utilisateur : herite
+    Manager --|> Utilisateur : herite
+    ResponsableRH --|> Utilisateur : herite
+
+    Utilisateur "1" -- "1..*" Role : possede
+    Role "1" -- "1..*" Permission : englobe
+    Administrateur "1" -- "0..*" Utilisateur : gere_comptes
+    Administrateur "1" -- "0..*" Role : configure_acces
+
+    Employe "1" -- "0..*" DemandeFormation : initie
+    Employe "1" -- "0..*" CertificatCompetence : ajoute
+    OcrService "1" -- "1" OcrResult : produit
+    OcrResult "1" -- "1" CertificatCompetence : valide
+    SkillBotService "1" -- "0..*" Employe : assiste

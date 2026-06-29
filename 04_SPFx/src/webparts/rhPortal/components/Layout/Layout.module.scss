@@ -1,0 +1,78 @@
+@import '../_designTokens.scss';
+@import '../../../../shared/styles/animations';
+
+.outer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: $sf-gray-100;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+// ─── SUB NAVIGATION ──────────────────────────────
+.subNav {
+  background: white;
+  border-bottom: 1px solid $sf-gray-200;
+  padding: 0 24px;
+  position: sticky;
+  top: 64px;
+  z-index: 40;
+}
+
+.tabItems {
+  display: flex;
+  gap: 32px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.tabBtn {
+  background: transparent;
+  border: none;
+  padding: 16px 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: $sf-slate;
+  cursor: pointer;
+  position: relative;
+  white-space: nowrap;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+
+  &:hover {
+    color: $sf-navy;
+  }
+
+  &.activeTab {
+    color: $sf-navy;
+    font-weight: 600;
+
+    svg {
+      color: #F5A623;
+    }
+  }
+}
+
+.activeIndicator {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: #F5A623;
+  border-radius: 3px 3px 0 0;
+}
+
+// ─── MAIN CONTENT ───────────────────────────────────────
+.main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  background: $sf-gray-100;
+}

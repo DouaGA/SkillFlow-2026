@@ -1,0 +1,25 @@
+{
+    "sujet": "html",
+    "timestamp": "2026-04-01T12:46:02.942236",
+    "sources": {
+        "wikipedia_fr": {
+            "title": "Hypertext Markup Language",
+            "summary": "\n\nLe HyperText Markup Language, généralement abrégé HTML ou, dans sa dernière version, HTML5, est le langage de balisage conçu pour écrire les pages web. Il s'agit d'un format ouvert très utilisé en informatique.\n\nComme son nom l'indique, HTML permet d’écrire de l’hypertexte. Il permet aussi de structurer sémantiquement le texte, de créer des formulaires de saisie, d’inclure des ressources multimédias dont des images, des vidéos et des programmes informatiques. Il a été conçu pour créer des documents interopérables avec des équipements informatiques variés ; l’accessibilité du web est ainsi accrue en supportant des équipements destinés aux handicapés[1].\n\n",
+            "sections": []
+        },
+        "mdn": {
+            "title": "HTML : HyperText Markup Language",
+            "summary": "Cette page a Ã©tÃ© traduite Ã  partir de l'anglais par la\n          communautÃ©.\n          Vous pouvez contribuer en rejoignant la communautÃ© francophone sur\n            MDN Web Docs.",
+            "sections": [
+                {
+                    "title": "Tutoriels pour les dÃ©butantÂ·eÂ·s",
+                    "content": "Nos modules de base pour apprendre le dÃ©veloppement web proposent des tutoriels modernes et Ã  jour couvrant les fondamentaux de HTML.\n"
+                },
+                {
+                    "title": "Guides",
+                    "content": "Les guides HTML vous aident Ã  construire avec HTML sur le Web, couvrant des sujets comme les formulaires, CORS, le prÃ©chargement de contenu et les images rÃ©actives.\n"
+                }
+            ]
+        }
+    }
+}

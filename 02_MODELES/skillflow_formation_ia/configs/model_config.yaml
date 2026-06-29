@@ -1,0 +1,19 @@
+# Configuration du modèle
+model:
+  name: "tinyllama-formation-final"
+  path: "models/tinyllama-formation-final"
+  
+generation:
+  max_new_tokens: 500
+  temperature: 0.7
+  top_p: 0.9
+  top_k: 50
+  repetition_penalty: 1.1
+  do_sample: true
+  num_beams: 1  # 1 = sampling, >1 = beam search
+  
+# Paramètres de sécurité
+safety:
+  max_input_length: 512
+  bad_words: ["<unk>", "<pad>"]
+  remove_input_from_response: true

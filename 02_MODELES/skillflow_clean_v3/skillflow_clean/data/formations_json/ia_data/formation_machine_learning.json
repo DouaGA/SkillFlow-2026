@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925635",
+    "cle": "machine_learning",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Machine Learning — De la Théorie à la Pratique",
+  "domaine": "ia_data",
+  "niveau": "intermédiaire à avancé",
+  "description": "Le Machine Learning est une branche de l'intelligence artificielle qui permet aux systèmes d'apprendre à partir de données sans être explicitement programmés. Avec scikit-learn, TensorFlow et PyTorch, le ML est au cœur de la reconnaissance d'images, du NLP, des systèmes de recommandation et de la prédiction.",
+  "urls_sources": [
+    "https://scikit-learn.org/stable/",
+    "https://www.coursera.org/learn/machine-learning",
+    "https://www.kaggle.com/learn"
+  ],
+  "categories": [
+    "ia_data"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux du Machine Learning",
+      "introduction": "Comprendre les types d'apprentissage, le pipeline ML et les métriques d'évaluation.",
+      "sections": [
+        {
+          "titre": "Types d'Apprentissage et Pipeline ML",
+          "contenu": "Le Machine Learning se divise en trois paradigmes principaux :\n\n**1. Apprentissage Supervisé** — données étiquetées\n- Classification : prédire une catégorie (spam/pas spam, chat/chien)\n- Régression : prédire une valeur continue (prix, température)\n\n**2. Apprentissage Non-supervisé** — données non étiquetées\n- Clustering : K-Means, DBSCAN (segmentation clients)\n- Réduction de dimension : PCA, t-SNE (visualisation)\n\n**3. Apprentissage par Renforcement** — agent + environnement\n- L'agent apprend par récompenses/pénalités (jeux, robotique)\n\n```python\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.ensemble import RandomForestClassifier\nfrom sklearn.metrics import accuracy_score, classification_report\n\n# Pipeline ML complet\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)\n\nscaler = StandardScaler()\nX_train_scaled = scaler.fit_transform(X_train)\nX_test_scaled = scaler.transform(X_test)  # fit UNIQUEMENT sur train !\n\nmodel = RandomForestClassifier(n_estimators=100, random_state=42)\nmodel.fit(X_train_scaled, y_train)\ny_pred = model.predict(X_test_scaled)\n\nprint(f'Accuracy: {accuracy_score(y_test, y_pred):.2%}')\nprint(classification_report(y_test, y_pred))\n```",
+          "points_cles": [
+            "JAMAIS fit_transform sur les données de test (data leakage)",
+            "Train/Test Split : 80/20 ou 70/30 est standard",
+            "Random Forest est souvent un bon premier modèle (peu de tuning nécessaire)",
+            "La cross-validation (KFold) donne une estimation plus robuste que le simple split"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Fondamentaux du Machine Learning' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Fondamentaux du Machine Learning', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Fondamentaux du Machine Learning",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Fondamentaux du Machine Learning' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Fondamentaux du Machine Learning.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Algorithmes Classiques",
+      "introduction": "Régression linéaire, logistique, arbres de décision, SVM, K-Means et leurs cas d'usage.",
+      "sections": [
+        {
+          "titre": "Régression et Classification",
+          "contenu": "```python\n# Régression Linéaire\nfrom sklearn.linear_model import LinearRegression\nmodel = LinearRegression()\nmodel.fit(X_train, y_train)\nprint(f'R² Score: {model.score(X_test, y_test):.4f}')\nprint(f'Coefficients: {model.coef_}')\n\n# Régression Logistique (classification !)\nfrom sklearn.linear_model import LogisticRegression\nclf = LogisticRegression(max_iter=1000)\nclf.fit(X_train, y_train)\nprint(f'Accuracy: {clf.score(X_test, y_test):.2%}')\n\n# Random Forest avec tuning\nfrom sklearn.model_selection import GridSearchCV\nparam_grid = {\n    'n_estimators': [50, 100, 200],\n    'max_depth': [5, 10, None],\n    'min_samples_split': [2, 5, 10]\n}\ngrid = GridSearchCV(RandomForestClassifier(), param_grid, cv=5, scoring='accuracy')\ngrid.fit(X_train, y_train)\nprint(f'Best params: {grid.best_params_}')\nprint(f'Best score: {grid.best_score_:.2%}')\n```",
+          "points_cles": [
+            "La régression linéaire suppose une relation linéaire (vérifier avec les résidus)",
+            "La régression logistique est un algorithme de CLASSIFICATION malgré son nom",
+            "GridSearchCV teste toutes les combinaisons de paramètres avec cross-validation",
+            "Random Forest réduit l'overfitting par rapport à un seul arbre de décision"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Algorithmes Classiques' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Algorithmes Classiques', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Algorithmes Classiques",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Algorithmes Classiques' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Algorithmes Classiques.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Feature Engineering et Évaluation",
+      "introduction": "La qualité des features détermine la performance du modèle plus que le choix d'algorithme.",
+      "sections": [
+        {
+          "titre": "Préparation des Données",
+          "contenu": "```python\nimport pandas as pd\nfrom sklearn.preprocessing import LabelEncoder, OneHotEncoder\nfrom sklearn.impute import SimpleImputer\n\n# Gestion des valeurs manquantes\nimputer = SimpleImputer(strategy='median')\nX_num = imputer.fit_transform(X[['age', 'salaire']])\n\n# Encodage des catégories\n# One-Hot pour les catégories non-ordonnées\nX_encoded = pd.get_dummies(df, columns=['ville', 'statut'])\n\n# Feature importance avec Random Forest\nmodel.fit(X_train, y_train)\nimportance = pd.Series(model.feature_importances_, index=feature_names)\nprint(importance.sort_values(ascending=False).head(10))\n\n# Matrice de confusion\nfrom sklearn.metrics import confusion_matrix, ConfusionMatrixDisplay\ncm = confusion_matrix(y_test, y_pred)\nConfusionMatrixDisplay(cm).plot()\n```",
+          "points_cles": [
+            "Imputer les valeurs manquantes (médiane pour numérique, mode pour catégoriel)",
+            "One-Hot Encoding pour les variables catégorielles nominales",
+            "Feature importance identifie les variables les plus prédictives",
+            "La matrice de confusion montre les vrais/faux positifs et négatifs"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Feature Engineering et Évaluation' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Feature Engineering et Évaluation', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Feature Engineering et Évaluation",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Feature Engineering et Évaluation' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Feature Engineering et Évaluation.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Machine Learning",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Machine Learning."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://scikit-learn.org/stable/",
+      "type": "documentation"
+    }
+  ]
+}

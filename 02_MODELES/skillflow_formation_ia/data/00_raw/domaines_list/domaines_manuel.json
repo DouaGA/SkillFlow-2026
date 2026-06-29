@@ -1,0 +1,77 @@
+[
+  {
+    "nom": "Python",
+    "categorie": "Informatique",
+    "description": "Langage de programmation"
+  },
+  {
+    "nom": "JavaScript",
+    "categorie": "Informatique",
+    "description": "Langage de programmation web"
+  },
+  {
+    "nom": "Boulangerie",
+    "categorie": "Artisanat",
+    "description": "Fabrication du pain"
+  },
+  {
+    "nom": "Pâtisserie",
+    "categorie": "Artisanat",
+    "description": "Création de desserts"
+  },
+  {
+    "nom": "Marketing digital",
+    "categorie": "Business",
+    "description": "Marketing sur internet"
+  },
+  {
+    "nom": "Gestion de projet",
+    "categorie": "Management",
+    "description": "Méthodes Agile et Scrum"
+  },
+  {
+    "nom": "Coiffure",
+    "categorie": "Artisanat",
+    "description": "Techniques de coupe et coloration"
+  },
+  {
+    "nom": "Anglais",
+    "categorie": "Langues",
+    "description": "Langue anglaise"
+  },
+  {
+    "nom": "Cybersécurité",
+    "categorie": "Informatique",
+    "description": "Protection des systèmes"
+  },
+  {
+    "nom": "Data Science",
+    "categorie": "Informatique",
+    "description": "Analyse de données"
+  },
+  {
+    "nom": "UX Design",
+    "categorie": "Design",
+    "description": "Expérience utilisateur"
+  },
+  {
+    "nom": "Comptabilité",
+    "categorie": "Finance",
+    "description": "Gestion financière"
+  },
+  {
+    "nom": "Ressources humaines",
+    "categorie": "Management",
+    "description": "Gestion du personnel"
+  },
+  {
+    "nom": "Machine Learning",
+    "categorie": "Informatique",
+    "description": "Intelligence artificielle"
+  },
+  {
+    "nom": "DevOps",
+    "categorie": "Informatique",
+    "description": "Développement et ops"
+  }
+]

@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram id="UC_Sprint1_Expert" name="Use Cases Expert">
+    <mxGraphModel dx="1151" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="system" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Système SkillFlow (Module Formation)" vertex="1">
+          <mxGeometry height="750" width="850" x="150" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_gerer_cat" parent="system" style="ellipse;whiteSpace=wrap;html=1;fontStyle=2;fillColor=#f5f5f5;" value="Gérer Catalogue&#xa;&lt;&lt;abstract&gt;&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="310" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="emp" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Employé" vertex="1">
+          <mxGeometry height="80" width="40" x="40" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="mgr" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Manager" vertex="1">
+          <mxGeometry height="80" width="40" x="40" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="rh" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Service RH" vertex="1">
+          <mxGeometry height="80" width="40" x="1050" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_consulter" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Consulter Catalogue" vertex="1">
+          <mxGeometry height="50" width="150" x="250" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_rechercher" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" value="Filtrer/Rechercher" vertex="1">
+          <mxGeometry height="40" width="140" x="500" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_demander" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Soumettre Demande" vertex="1">
+          <mxGeometry height="50" width="150" x="250" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_motif" parent="1" style="ellipse;whiteSpace=wrap;html=1;dashed=1;" value="Saisir Motif &amp; Justificatif" vertex="1">
+          <mxGeometry height="40" width="150" x="500" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_gerer_dem" parent="1" style="ellipse;whiteSpace=wrap;html=1;fontStyle=2;fillColor=#f5f5f5;" value="Gérer Demande&#xa;&lt;&lt;abstract&gt;&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="500" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_dem_approuver_1" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Approuver Niv. 1" vertex="1">
+          <mxGeometry height="50" width="140" x="280" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_dem_approuver_2" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Approbation Finale" vertex="1">
+          <mxGeometry height="50" width="140" x="720" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_dem_refuser" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Refuser Demande" vertex="1">
+          <mxGeometry height="50" width="140" x="505" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_cat_ajouter" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Ajouter/Proposer Formation" vertex="1">
+          <mxGeometry height="50" width="160" x="280" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_cat_modifier" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Modifier Formation" vertex="1">
+          <mxGeometry height="50" width="150" x="500" y="670" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_cat_supprimer" parent="1" style="ellipse;whiteSpace=wrap;html=1;" value="Archiver/Supprimer" vertex="1">
+          <mxGeometry height="50" width="140" x="720" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="e_emp1" edge="1" parent="1" source="emp" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_consulter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_emp2" edge="1" parent="1" source="emp" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_demander">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mgr1" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_consulter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mgr2" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_dem_approuver_1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mgr3" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_dem_refuser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mgr4" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_cat_ajouter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rh1" edge="1" parent="1" source="rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_dem_approuver_2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rh2" edge="1" parent="1" source="rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_dem_refuser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rh3" edge="1" parent="1" source="rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_cat_ajouter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rh4" edge="1" parent="1" source="rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_cat_modifier">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_rh5" edge="1" parent="1" source="rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;" target="uc_cat_supprimer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_filtre" edge="1" parent="1" source="uc_rechercher" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;" target="uc_consulter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc_motif" edge="1" parent="1" source="uc_demander" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;" target="uc_motif">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_dem1" edge="1" parent="1" source="uc_dem_approuver_1" style="edgeStyle=none;html=1;endArrow=block;endFill=0;" target="uc_gerer_dem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_dem2" edge="1" parent="1" source="uc_dem_approuver_2" style="edgeStyle=none;html=1;endArrow=block;endFill=0;" target="uc_gerer_dem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_dem3" edge="1" parent="1" source="uc_dem_refuser" style="edgeStyle=none;html=1;endArrow=block;endFill=0;" target="uc_gerer_dem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_cat1" edge="1" parent="1" source="uc_cat_ajouter" style="edgeStyle=none;html=1;endArrow=block;endFill=0;" target="uc_gerer_cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_cat2" edge="1" parent="1" source="uc_cat_modifier" style="edgeStyle=none;html=1;endArrow=block;endFill=0;" target="uc_gerer_cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gen_cat3" edge="1" parent="1" source="uc_cat_supprimer" style="edgeStyle=none;html=1;endArrow=block;endFill=0;" target="uc_gerer_cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

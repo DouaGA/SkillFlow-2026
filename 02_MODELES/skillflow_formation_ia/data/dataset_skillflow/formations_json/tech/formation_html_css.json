@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925576",
+    "cle": "html_css",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "HTML/CSS — Développement Web Frontend",
+  "domaine": "tech",
+  "niveau": "débutant",
+  "description": "HTML5 et CSS3 sont les fondations du Web. HTML structure le contenu avec des balises sémantiques, CSS le stylise avec Flexbox, Grid, animations et responsive design. Maîtriser HTML/CSS est le prérequis de tout développeur web.",
+  "urls_sources": [
+    "https://developer.mozilla.org/fr/docs/Web/HTML",
+    "https://css-tricks.com/",
+    "https://web.dev/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "HTML5 Sémantique",
+      "introduction": "HTML5 introduit des éléments sémantiques (header, nav, main, section, article, footer) qui améliorent l'accessibilité et le SEO.",
+      "sections": [
+        {
+          "titre": "Structure HTML5",
+          "contenu": "```html\n<!DOCTYPE html>\n<html lang=\"fr\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>Mon Site</title>\n  <link rel=\"stylesheet\" href=\"styles.css\">\n</head>\n<body>\n  <header>\n    <nav><a href=\"/\">Accueil</a></nav>\n  </header>\n  <main>\n    <article>\n      <h1>Titre principal</h1>\n      <p>Contenu de l'article</p>\n    </article>\n  </main>\n  <footer>© 2024</footer>\n</body>\n</html>\n```",
+          "points_cles": [
+            "Utiliser les balises sémantiques pour l'accessibilité et le SEO",
+            "Un seul <h1> par page, hiérarchie h1→h6",
+            "meta viewport est obligatoire pour le responsive"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'HTML5 Sémantique' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'HTML5 Sémantique', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — HTML5 Sémantique",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'HTML5 Sémantique' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur HTML5 Sémantique.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "CSS Flexbox et Grid",
+      "introduction": "Flexbox pour les layouts 1D (alignement), Grid pour les layouts 2D (grilles complexes).",
+      "sections": [
+        {
+          "titre": "Flexbox et Grid Layout",
+          "contenu": "```css\n/* Flexbox — layout 1D */\n.navbar {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 1rem;\n}\n\n/* Grid — layout 2D */\n.dashboard {\n  display: grid;\n  grid-template-columns: 250px 1fr 300px;\n  grid-template-rows: auto 1fr auto;\n  gap: 1rem;\n  min-height: 100vh;\n}\n\n/* Responsive */\n@media (max-width: 768px) {\n  .dashboard {\n    grid-template-columns: 1fr;\n  }\n}\n```",
+          "points_cles": [
+            "Flexbox : justify-content (axe principal), align-items (axe transversal)",
+            "Grid : grid-template-columns/rows définit la grille",
+            "gap remplace les marges entre éléments flex/grid",
+            "Mobile-first : commencer par le mobile, ajouter les media queries pour desktop"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'CSS Flexbox et Grid' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'CSS Flexbox et Grid', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — CSS Flexbox et Grid",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'CSS Flexbox et Grid' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur CSS Flexbox et Grid.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Animations et Responsive Design",
+      "introduction": "Les animations CSS et le responsive design créent des expériences web modernes et adaptatives.",
+      "sections": [
+        {
+          "titre": "CSS Animations et Transitions",
+          "contenu": "```css\n/* Transition simple */\n.button {\n  background: #3b82f6;\n  transition: all 0.3s ease;\n}\n.button:hover {\n  background: #2563eb;\n  transform: translateY(-2px);\n  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);\n}\n\n/* Animation keyframes */\n@keyframes fadeIn {\n  from { opacity: 0; transform: translateY(20px); }\n  to { opacity: 1; transform: translateY(0); }\n}\n.card { animation: fadeIn 0.5s ease-out; }\n\n/* Variables CSS */\n:root {\n  --primary: #3b82f6;\n  --radius: 8px;\n}\n.btn { background: var(--primary); border-radius: var(--radius); }\n```",
+          "points_cles": [
+            "Les transitions animent entre deux états (hover, focus, active)",
+            "Les @keyframes permettent des animations complexes multi-étapes",
+            "Les variables CSS (--custom-property) centralisent les valeurs de design",
+            "prefers-reduced-motion respecte les préférences d'accessibilité"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Animations et Responsive Design' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Animations et Responsive Design', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Animations et Responsive Design",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Animations et Responsive Design' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Animations et Responsive Design.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de HTML/CSS",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser HTML/CSS."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://developer.mozilla.org/fr/docs/Web/HTML",
+      "type": "documentation"
+    }
+  ]
+}

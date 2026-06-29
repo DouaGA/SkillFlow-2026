@@ -1,0 +1,67 @@
+{
+  "titre": "Gestion de Projet Professionnelle",
+  "description": "Apprenez les méthodologies de gestion de projet (Waterfall, Agile, Hybride) pour mener vos équipes vers le succès.",
+  "objectifs": [
+    "Maîtriser le cycle de vie d'un projet",
+    "Utiliser les outils de planification (Gantt, PERT)",
+    "Gérer les risques et les budgets",
+    "Communiquer efficacement avec les parties prenantes"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 25,
+  "domaine": "autres",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://www.pmi.org",
+      "titre": "Project Management Institute (PMBOK)"
+    },
+    {
+      "type": "video",
+      "url": "https://www.youtube.com/results?search_query=project+management+tutorial",
+      "titre": "Cours complet de gestion de projet"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "Initialisation du Projet",
+      "description": "Définir le périmètre et les objectifs.",
+      "sections": [
+        {
+          "titre": "La Charte de Projet",
+          "contenu": "La charte de projet est le document officiel qui autorise l'existence du projet. Elle définit les objectifs de haut niveau, nomme le chef de projet et identifie les contraintes majeures. Sans charte validée, un projet n'a pas de légitimité organisationnelle."
+        },
+        {
+          "titre": "Analyse des parties prenantes",
+          "contenu": "Identifier qui est impacté par le projet est crucial. On utilise souvent une matrice Pouvoir/Intérêt pour classer les parties prenantes et définir une stratégie de communication adaptée à chacune d'elles."
+        }
+      ]
+    },
+    {
+      "titre": "Planification et Exécution",
+      "description": "Organiser le travail et suivre l'avancement.",
+      "sections": [
+        {
+          "titre": "Le Diagramme de Gantt",
+          "contenu": "Le Gantt est l'outil visuel par excellence pour planifier les tâches dans le temps. Il permet de visualiser le chemin critique, c'est-à-dire la suite de tâches dont le retard impacterait la date de fin globale du projet."
+        },
+        {
+          "titre": "Gestion des risques",
+          "contenu": "Gérer un projet, c'est gérer l'incertitude. Il faut identifier les risques potentiels, évaluer leur probabilité et leur impact, puis définir des plans d'atténuation ou de contingence."
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quel outil permet de visualiser le planning et les dépendances entre les tâches ?",
+      "reponses": [
+        { "texte": "Le diagramme de Gantt", "correct": true },
+        { "texte": "Le brainstorming", "correct": false },
+        { "texte": "La charte projet", "correct": false },
+        { "texte": "Le budget", "correct": false }
+      ],
+      "explication": "Le Gantt affiche les tâches sur une barre de temps et montre les liens de dépendance entre elles."
+    }
+  ]
+}

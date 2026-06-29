@@ -1,0 +1,62 @@
+.accueil {
+  padding: 20px;
+}
+
+.welcomeBanner {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.welcomeContent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.greeting {
+  flex: 1;
+  min-width: 300px;
+}
+
+.greeting h1 {
+  font-size: 28px;
+  margin: 0 0 10px 0;
+  font-weight: 600;
+}
+
+.greeting h1 span {
+  color: #ffd700;
+}
+
+.greeting p {
+  font-size: 16px;
+  margin: 0;
+  opacity: 0.95;
+}
+
+.staticsBanner {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.stat {
+  text-align: center;
+}
+
+.label {
+  font-size: 14px;
+  opacity: 0.8;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.value {
+  font-size: 32px;
+  font-weight: bold;
+  display: block;
+}

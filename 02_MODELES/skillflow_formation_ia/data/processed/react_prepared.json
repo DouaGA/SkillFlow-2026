@@ -1,0 +1,66 @@
+{
+    "meta": {
+        "version": "1.0",
+        "date": "2026-04-01T12:46:32.257731",
+        "sujet": "react",
+        "source_fichier": "react_raw.json"
+    },
+    "sujet": "react",
+    "titre": "REACT — Formation Complète",
+    "description": "React (aussi appelé React.js ou ReactJS) est une bibliothèque open source JavaScript pour créer des interfaces utilisateurs. Elle est maintenue par Meta (anciennement Facebook) ainsi que par une communauté de développeurs individuels et d'entreprises depuis 2013. Le but principal de cette bibliothèque est de faciliter la création d'application web monopage, via la création de composants dépendant d'un état et générant une page (ou portion) HTML à chaque changement d'état. React est une bibliot",
+    "chapitres": [
+        {
+            "titre": "Introduction et fondamentaux",
+            "contenu": "React (aussi appelé React.js ou ReactJS) est une bibliothèque open source JavaScript pour créer des interfaces utilisateurs. Elle est maintenue par Meta (anciennement Facebook) ainsi que par une communauté de développeurs individuels et d'entreprises depuis 2013. Le but principal de cette bibliothèque est de faciliter la création d'application web monopage, via la création de composants dépendant d'un état et générant une page (ou portion) HTML à chaque changement d'état. React est une bibliothèque qui ne gère que l'interface de l'application, cette interface étant considérée comme la vue dans le modèle MVC. Elle peut ainsi être utilisée avec une autre bibliothèque ou un framework MVC comme AngularJS. La bibliothèque se démarque de ses concurrents par sa flexibilité et ses performances, en travaillant avec un DOM virtuel et en ne mettant à jour le rendu dans le navigateur qu'en cas de nécessité. Cette page a Ã©tÃ© traduite Ã partir de l'anglais par la communautÃ©. Vous pouvez contribuer en rejoignant la communautÃ© francophone sur MDN Web Docs.",
+            "sections": [],
+            "concepts_cles": []
+        },
+        {
+            "titre": "Concepts clés et approfondissements",
+            "contenu": "## Bonjour React Comme l'indique son slogan officiel, React est une bibliothÃ¨que de construction d'interfaces utilisateur. React n'est pas un framework ; il n'est mÃªme pas exclusif pour le web. Il peut Ãªtre utilisÃ© avec d'autres bibliothÃ¨ques pour s'afficher dans diffÃ©rents environnements. Par exemple, React Native peut Ãªtre utilisÃ© pour construire des applications mobiles. Afin de crÃ©er pour le Web, les dÃ©veloppeuses et dÃ©veloppeurs utilisent React en tandem avec ReactDOM. React et ReactDOM sont souv ## Cas d'utilisation Contrairement aux autres frameworks abordÃ©s dans ce module, React n'applique pas de rÃ¨gles strictes de convention de code ou d'organisation des fichiers. Cela permet aux Ã©quipes de dÃ©veloppement d'appliquer les conventions qui leur conviennent le mieux et d'adopter React comme elles le souhaitent. Avec React il est possible de crÃ©er un seul bouton, quelques Ã©lÃ©ments d'une interface ou bien toute l'interface utilisateur d'une application. Tandis que React peut Ãªtre utilisÃ© pour des petit ## Comment React utilise-t-il JavaScript ? React utilise bon nombre des fonctionnalitÃ©s modernes de JavaScript. Sa plus grande diffÃ©rence par rapport Ã JavaScript vient de l'utilisation de la syntaxe JSX. JSX Ã©tend la syntaxe de JavaScript afin que du code de type HTML puisse cohabiter. Par exemple : Cette constante d'en-tÃªte est connue sous le nom d'expression JSX. React peut l'utiliser pour afficher la balise dans notre application. Supposons que nous souhaitions envelopper notre titre dans une balise , pour des raiso",
+            "concepts_cles": [
+                "construction",
+                "slogan",
+                "indique",
+                "autres",
+                "applique",
+                "plus",
+                "module",
+                "nombre",
+                "frameworks",
+                "dans"
+            ]
+        }
+    ],
+    "quiz": [
+        {
+            "question": "Qu'est-ce que react ?",
+            "reponse": ""
+        },
+        {
+            "question": "Quels sont les avantages de react ?",
+            "reponse": ""
+        },
+        {
+            "question": "Comment bien démarrer avec react ?",
+            "reponse": ""
+        }
+    ],
+    "ressources": [
+        {
+            "nom": "React",
+            "type": "WIKIPEDIA_FR",
+            "disponible": true
+        },
+        {
+            "nom": "DÃ©marrer avec React",
+            "type": "MDN",
+            "disponible": true
+        }
+    ],
+    "statistiques": {
+        "nb_sources": 2,
+        "nb_chapitres": 2,
+        "nb_quiz": 3
+    }
+}

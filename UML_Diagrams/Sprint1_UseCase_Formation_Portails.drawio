@@ -1,0 +1,127 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0">
+  <diagram id="UC_Sprint1_Portails" name="Use Cases Portails">
+    <mxGraphModel dx="1069" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="emp" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Employé" vertex="1">
+          <mxGeometry height="80" width="40" x="40" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="mgr" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Manager" vertex="1">
+          <mxGeometry height="80" width="40" x="40" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="rh" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="RH" vertex="1">
+          <mxGeometry height="80" width="40" x="1050" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="portail_emp" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Portail Employé" vertex="1">
+          <mxGeometry height="260" width="370" x="180" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_consulter" parent="portail_emp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Consulter le catalogue" vertex="1">
+          <mxGeometry height="50" width="140" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_filtrer" parent="portail_emp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Filtrer le catalogue" vertex="1">
+          <mxGeometry height="40" width="140" x="210" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_details" parent="portail_emp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Voir détail formation" vertex="1">
+          <mxGeometry height="40" width="140" x="210" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_soumettre" parent="portail_emp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Soumettre une demande" vertex="1">
+          <mxGeometry height="50" width="150" x="20" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_motif" parent="portail_emp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Saisir motif justificatif" vertex="1">
+          <mxGeometry height="40" width="140" x="210" y="145" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_suivre" parent="portail_emp" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Suivre l&#39;état demande" vertex="1">
+          <mxGeometry height="40" width="140" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ext1" edge="1" parent="portail_emp" source="uc_filtrer" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_consulter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext2" edge="1" parent="portail_emp" source="uc_details" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_consulter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc1" edge="1" parent="portail_emp" source="uc_soumettre" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_motif">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="portail_mgr" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Portail Manager" vertex="1">
+          <mxGeometry height="230" width="370" x="160" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_voir_demandes" parent="portail_mgr" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Voir demandes collaborateurs" vertex="1">
+          <mxGeometry height="50" width="160" x="20" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_approuver_mgr" parent="portail_mgr" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Approuver / Rejeter demande" vertex="1">
+          <mxGeometry height="50" width="160" x="20" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_proposer" parent="portail_mgr" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Proposer une formation" vertex="1">
+          <mxGeometry height="40" width="160" x="20" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_notif_mgr" parent="portail_mgr" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Recevoir notification" vertex="1">
+          <mxGeometry height="40" width="140" x="210" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="inc2" edge="1" parent="portail_mgr" source="uc_approuver_mgr" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_notif_mgr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="portail_rh" parent="1" style="swimlane;whiteSpace=wrap;html=1;startSize=23;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Portail RH" vertex="1">
+          <mxGeometry height="350" width="400" x="580" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_approuver_rh" parent="portail_rh" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Approuver finale (Niveau 2)" vertex="1">
+          <mxGeometry height="50" width="160" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_conf_rh" parent="portail_rh" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Vérifier conformité" vertex="1">
+          <mxGeometry height="40" width="150" x="220" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_conf_budget" parent="portail_rh" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Vérifier budget" vertex="1">
+          <mxGeometry height="40" width="150" x="220" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_gerer_cat" parent="portail_rh" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Gérer catalogue de formations" vertex="1">
+          <mxGeometry height="50" width="170" x="20" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_publier_cat" parent="portail_rh" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Publier formation" vertex="1">
+          <mxGeometry height="40" width="150" x="220" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="uc_archiver_cat" parent="portail_rh" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Archiver / Modifier" vertex="1">
+          <mxGeometry height="40" width="150" x="220" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="inc3" edge="1" parent="portail_rh" source="uc_approuver_rh" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_conf_rh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="inc4" edge="1" parent="portail_rh" source="uc_approuver_rh" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_conf_budget">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext3" edge="1" parent="portail_rh" source="uc_publier_cat" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_gerer_cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ext4" edge="1" parent="portail_rh" source="uc_archiver_cat" style="edgeStyle=none;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#3366ff;" target="uc_gerer_cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_e1" edge="1" parent="1" source="emp" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_consulter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_e2" edge="1" parent="1" source="emp" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_soumettre">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_e3" edge="1" parent="1" source="emp" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_suivre">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_m1" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_voir_demandes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_m2" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_approuver_mgr">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_m3" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_proposer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_m4" edge="1" parent="1" source="mgr" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_consulter">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_rh1" edge="1" parent="1" source="rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_approuver_rh">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_rh2" edge="1" parent="1" source="rh" style="edgeStyle=none;html=1;endArrow=none;endFill=0;strokeColor=#666666;" target="uc_gerer_cat">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

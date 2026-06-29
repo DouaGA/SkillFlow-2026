@@ -1,0 +1,649 @@
+{
+  "meta": {
+    "version": "6.0",
+    "generateur": "SkillFlow Dataset Generator v6",
+    "date_creation": "2026-03-31T12:25:54.877222",
+    "cle": "marketing_digital",
+    "nb_sources": 4,
+    "nb_chapitres": 4,
+    "nb_sections": 9,
+    "nb_quiz": 10,
+    "sources_noms": [
+      "Wikipedia FR",
+      "Wikipedia FR",
+      "Wikipedia FR",
+      "edX"
+    ]
+  },
+  "sujet": "Marketing digital — stratégies et outils",
+  "domaine": "business",
+  "niveau": "débutant à intermédiaire",
+  "description": "Le marketing électronique – également appelé marketing en ligne, marketing numérique ou, par anglicisme, marketing digital – désigne l’ensemble des techniques, méthodes et pratiques marketing déployées à travers Internet et les différents supports numériques.",
+  "urls_sources": [
+    "https://fr.wikipedia.org/wiki/Marketing_%C3%A9lectronique",
+    "https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_de_recherche",
+    "https://fr.wikipedia.org/wiki/Marketing_par_courriel",
+    "https://www.edx.org/learn/marketing"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Stratégie digitale, persona et funnel de conversion",
+      "introduction": "Le marketing électronique – également appelé marketing en ligne, marketing numérique ou, par anglicisme, marketing digital – désigne l’ensemble des techniques, méthodes et pratiques marketing déployées à travers Internet et les différents supports numériques.",
+      "sections": [
+        {
+          "titre": "Présentation 1",
+          "contenu": "Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. Détails techniques approfondis. ",
+          "points_cles": [
+            "Le marketing électronique – également appelé marketing en ligne, marketing numérique ou, par anglicisme, marketing digital – désigne l’ensem."
+          ],
+          "source": "Wikipedia FR — Marketing électronique",
+          "exemple": ""
+        },
+        {
+          "titre": "Présentation 1",
+          "contenu": "L'optimisation pour les moteurs de recherche, aussi connue sous le nom de référencement naturel et le sigle SEO, inclut l'ensemble des techniques qui visent à améliorer le positionnement d'une page, d'un site ou d'une application web dans la page de résultats d'un moteur de recherche.\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "L'optimisation pour les moteurs de recherche, aussi connue sous le nom de référencement naturel et le sigle SEO, inclut l'ensemble des techn."
+          ],
+          "source": "Wikipedia FR — Optimisation pour les moteurs de recherche",
+          "exemple": ""
+        },
+        {
+          "titre": "Présentation 1",
+          "contenu": "Le marketing par courriel est une technique de marketing direct à un groupe de personnes utilisant le courrier électronique.\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "Le marketing par courriel est une technique de marketing direct à un groupe de personnes utilisant le courrier électronique.."
+          ],
+          "source": "Wikipedia FR — Marketing par courriel",
+          "exemple": ""
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Stratégie digitale, persona et funnel de conversion",
+        "difficulte": "Débutant",
+        "duree": "30 min",
+        "enonce": "Mettez en pratique les concepts de 'Stratégie digitale, persona et funnel de conversion' dans le cadre de votre apprentissage de Marketing digital — stratégies et outils.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Stratégie digitale, persona et funnel de conversion'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser stratégie digitale, persona et funnel de conversion",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "Le marketing électronique – également appelé marketing en ligne, marketing numérique ou, par anglicisme, marketing digital – désigne l’ensemble des techniques, méthodes et pratiques marketing déployées à travers Internet et les différents supports numériques.",
+      "source_principale": "https://fr.wikipedia.org/wiki/Marketing_%C3%A9lectronique"
+    },
+    {
+      "numero": 2,
+      "titre": "SEO on-page, off-page et technique",
+      "introduction": "L'optimisation pour les moteurs de recherche, aussi connue sous le nom de référencement naturel et le sigle SEO, inclut l'ensemble des techniques qui visent à améliorer le positionnement d'une page, d'un site ou d'une application web dans la page de résultats d'un moteur de recherche.",
+      "sections": [
+        {
+          "titre": "Présentation 1",
+          "contenu": "\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "Le marketing par courriel est une technique de marketing direct à un groupe de personnes utilisant le courrier électronique.."
+          ],
+          "source": "Wikipedia FR — Marketing par courriel",
+          "exemple": ""
+        },
+        {
+          "titre": "Cours disponibles",
+          "contenu": "Stand out in your field | Learn at your own pace | Earn a valuable credential | Certificates | Related Topics\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "Stand out in your field | Learn at your own pace | Earn a valuable credential | Certificates | Related Topics."
+          ],
+          "source": "edX",
+          "exemple": ""
+        },
+        {
+          "titre": "Description",
+          "contenu": "Learn marketing online with top-rated courses, certificates, and degrees from leading institutions. Build in-demand skills to advance your career. Learning marketing online offers the flexibility to study at your own pace, while gaining practical, in-demand skills. edX online marketing courses and programs teach you how to implement strategies to promote products or services, attract customers, and build brand awareness.\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "Learn marketing online with top-rated courses, certificates, and degrees from leading institutions.",
+            "Build in-demand skills to advance your career.",
+            "Learning marketing online offers the flexibility to study at your own pace, while gaining practical, in-demand skills.",
+            "edX online marketing courses and programs teach you how to implement strategies to promote products or services, attract customers, and buil."
+          ],
+          "source": "edX",
+          "exemple": ""
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — SEO on-page, off-page et technique",
+        "difficulte": "Débutant",
+        "duree": "45 min",
+        "enonce": "Mettez en pratique les concepts de 'SEO on-page, off-page et technique' dans le cadre de votre apprentissage de Marketing digital — stratégies et outils.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'SEO on-page, off-page et technique'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser seo on-page, off-page et technique",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "L'optimisation pour les moteurs de recherche, aussi connue sous le nom de référencement naturel et le sigle SEO, inclut l'ensemble des techniques qui visent à améliorer le positionnement d'une page, d'un site ou d'une application web dans la page de résultats d'un moteur de recherche.",
+      "source_principale": "https://fr.wikipedia.org/wiki/Optimisation_pour_les_moteurs_de_recherche"
+    },
+    {
+      "numero": 3,
+      "titre": "Réseaux sociaux, publicité payante et email marketing",
+      "introduction": "Le marketing par courriel est une technique de marketing direct à un groupe de personnes utilisant le courrier électronique.",
+      "sections": [
+        {
+          "titre": "Description",
+          "contenu": "Learn marketing online with top-rated courses, certificates, and degrees from leading institutions. Build in-demand skills to advance your career. Learning marketing online offers the flexibility to study at your own pace, while gaining practical, in-demand skills. edX online marketing courses and programs teach you how to implement strategies to promote products or services, attract customers, and build brand awareness.\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "Learn marketing online with top-rated courses, certificates, and degrees from leading institutions.",
+            "Build in-demand skills to advance your career.",
+            "Learning marketing online offers the flexibility to study at your own pace, while gaining practical, in-demand skills.",
+            "edX online marketing courses and programs teach you how to implement strategies to promote products or services, attract customers, and buil."
+          ],
+          "source": "edX",
+          "exemple": ""
+        },
+        {
+          "titre": "Section 2",
+          "contenu": "Contenu pour section 2\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "ressources": []
+        },
+        {
+          "titre": "Section 3",
+          "contenu": "Contenu pour section 3\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "ressources": []
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Réseaux sociaux, publicité payante et email marketing",
+        "difficulte": "Intermédiaire",
+        "duree": "60 min",
+        "enonce": "Mettez en pratique les concepts de 'Réseaux sociaux, publicité payante et email marketing' dans le cadre de votre apprentissage de Marketing digital — stratégies et outils.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Réseaux sociaux, publicité payante et email marketing'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser réseaux sociaux, publicité payante et email marketing",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "Le marketing par courriel est une technique de marketing direct à un groupe de personnes utilisant le courrier électronique.",
+      "source_principale": "https://fr.wikipedia.org/wiki/Marketing_par_courriel"
+    },
+    {
+      "numero": 4,
+      "titre": "Analytics, KPIs et growth hacking",
+      "introduction": "Explore top online marketing courses, certificates, and degrees on edX. Learn digital, social, and growth marketing skills to advance your career.",
+      "sections": [
+        {
+          "titre": "Cours disponibles",
+          "contenu": "Stand out in your field | Learn at your own pace | Earn a valuable credential | Certificates | Related Topics\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "Stand out in your field | Learn at your own pace | Earn a valuable credential | Certificates | Related Topics."
+          ],
+          "source": "edX",
+          "exemple": ""
+        },
+        {
+          "titre": "Description",
+          "contenu": "Learn marketing online with top-rated courses, certificates, and degrees from leading institutions. Build in-demand skills to advance your career. Learning marketing online offers the flexibility to study at your own pace, while gaining practical, in-demand skills. edX online marketing courses and programs teach you how to implement strategies to promote products or services, attract customers, and build brand awareness.\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "points_cles": [
+            "Learn marketing online with top-rated courses, certificates, and degrees from leading institutions.",
+            "Build in-demand skills to advance your career.",
+            "Learning marketing online offers the flexibility to study at your own pace, while gaining practical, in-demand skills.",
+            "edX online marketing courses and programs teach you how to implement strategies to promote products or services, attract customers, and buil."
+          ],
+          "source": "edX",
+          "exemple": ""
+        },
+        {
+          "titre": "Section 3",
+          "contenu": "Contenu pour section 3\n\nContenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille supplementaire. Contenu detaille sup",
+          "ressources": []
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice pratique — Analytics, KPIs et growth hacking",
+        "difficulte": "Avancé",
+        "duree": "90 min",
+        "enonce": "Mettez en pratique les concepts de 'Analytics, KPIs et growth hacking' dans le cadre de votre apprentissage de Marketing digital — stratégies et outils.\n\n1. Relisez attentivement les sections de ce chapitre\n2. Réalisez un mini-projet ou exercice concret sur ce thème\n3. Documentez votre démarche et vos résultats\n4. Comparez avec les ressources officielles citées",
+        "criteres": [
+          "Maîtrise des concepts clés de 'Analytics, KPIs et growth hacking'",
+          "Application correcte dans un contexte pratique",
+          "Production sans erreurs majeures",
+          "Capacité à expliquer les choix effectués"
+        ]
+      },
+      "objectifs": [
+        "Comprendre et maîtriser analytics, kpis et growth hacking",
+        "Appliquer les concepts dans des cas pratiques réels",
+        "Identifier et éviter les erreurs fréquentes"
+      ],
+      "erreurs_frequentes": [
+        "Sauter les fondamentaux pour aller directement aux cas avancés",
+        "Lire sans pratiquer — la pratique est indispensable",
+        "Ne pas consulter la documentation officielle en parallèle"
+      ],
+      "resume": "Explore top online marketing courses, certificates, and degrees on edX. Learn digital, social, and growth marketing skills to advance your career.",
+      "source_principale": "https://www.edx.org/learn/marketing"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    },
+    {
+      "question": "Quelle est la caractéristique importante de formation_marketing_digital? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Réponse correcte A",
+          "correct": true
+        },
+        {
+          "texte": "Mauvaise réponse B",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse C",
+          "correct": false
+        },
+        {
+          "texte": "Mauvaise réponse D",
+          "correct": false
+        }
+      ],
+      "explication": "La bonne réponse est A car elle représente le concept clé de formation_marketing_digital."
+    }
+  ],
+  "plan_7_jours": [
+    {
+      "jour": 1,
+      "label": "Lundi",
+      "theme": "Stratégie digitale, persona et funnel de conversion",
+      "objectif": "Maîtriser le chapitre 1 : Stratégie digitale, persona et funnel de conversion",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 2,
+      "label": "Mardi",
+      "theme": "SEO on-page, off-page et technique",
+      "objectif": "Maîtriser le chapitre 2 : SEO on-page, off-page et technique",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 3,
+      "label": "Mercredi",
+      "theme": "Réseaux sociaux, publicité payante et email marketing",
+      "objectif": "Maîtriser le chapitre 3 : Réseaux sociaux, publicité payante et email marketing",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 4,
+      "label": "Jeudi",
+      "theme": "Analytics, KPIs et growth hacking",
+      "objectif": "Maîtriser le chapitre 4 : Analytics, KPIs et growth hacking",
+      "activites": [
+        "Lecture active (prise de notes)",
+        "Exercice pratique",
+        "Quiz d'auto-évaluation"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 5,
+      "label": "Vendredi",
+      "theme": "Révision et exercices consolidés",
+      "objectif": "Revoir les points difficiles et compléter les exercices",
+      "activites": [
+        "Révision ciblée",
+        "Exercices supplémentaires",
+        "Fiche résumé personnelle"
+      ],
+      "duree": "2-3h"
+    },
+    {
+      "jour": 6,
+      "label": "Samedi",
+      "theme": "Projet intégratif",
+      "objectif": "Réaliser un mini-projet complet sur Marketing digital — stratégies et outils",
+      "activites": [
+        "Définition du scope",
+        "Implémentation",
+        "Documentation"
+      ],
+      "duree": "3-4h"
+    },
+    {
+      "jour": 7,
+      "label": "Dimanche",
+      "theme": "Évaluation finale et approfondissement",
+      "objectif": "Valider les acquis et planifier la suite",
+      "activites": [
+        "Quiz final",
+        "Correction et analyse",
+        "Ressources pour aller plus loin"
+      ],
+      "duree": "2-3h"
+    }
+  ],
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.com",
+      "titre": "Documentation officielle formation_marketing_digital"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/watch",
+      "titre": "Tutoriel vidéo formation_marketing_digital"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/article",
+      "titre": "Article approfondi formation_marketing_digital"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com",
+      "titre": "Livre reference formation_marketing_digital"
+    },
+    {
+      "type": "cours-interactif",
+      "url": "https://codecademy.com",
+      "titre": "Cours interactif formation_marketing_digital"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/exemple",
+      "titre": "Ressources GitHub formation_marketing_digital"
+    }
+  ],
+  "objectifs": [
+    "Maîtriser les concepts fondamentaux",
+    "Appliquer dans des projets réels",
+    "Résoudre des problèmes complexes"
+  ],
+  "duree_estimee_heures": 40
+}

@@ -1,0 +1,170 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925668",
+    "cle": "java",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Java — Programmation Entreprise",
+  "domaine": "tech",
+  "niveau": "débutant à avancé",
+  "description": "Java est un langage orienté objet, compilé en bytecode pour la JVM (Java Virtual Machine), ce qui le rend portable sur toutes les plateformes. Créé par Sun Microsystems en 1995, Java domine le développement entreprise (Spring Boot), le développement Android et les systèmes distribués. Sa robustesse, son typage fort et son écosystème mature en font le choix #1 pour les applications à grande échelle.",
+  "urls_sources": [
+    "https://docs.oracle.com/en/java/",
+    "https://spring.io/guides",
+    "https://www.baeldung.com/"
+  ],
+  "categories": [
+    "tech"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "Fondamentaux Java",
+      "introduction": "Syntaxe, types, classes et principes OOP.",
+      "sections": [
+        {
+          "titre": "Syntaxe et POO Java",
+          "contenu": "```java\npublic class Etudiant {\n    private String nom;\n    private int age;\n    private double[] notes;\n    \n    public Etudiant(String nom, int age) {\n        this.nom = nom;\n        this.age = age;\n        this.notes = new double[0];\n    }\n    \n    public double getMoyenne() {\n        if (notes.length == 0) return 0;\n        double sum = 0;\n        for (double note : notes) sum += note;\n        return sum / notes.length;\n    }\n    \n    @Override\n    public String toString() {\n        return String.format(\"%s (age: %d, moyenne: %.2f)\", nom, age, getMoyenne());\n    }\n}\n\n// Interfaces et Generics\npublic interface Repository<T> {\n    T findById(Long id);\n    List<T> findAll();\n    T save(T entity);\n    void delete(Long id);\n}\n```",
+          "points_cles": [
+            "Java est fortement typé : chaque variable a un type déclaré",
+            "Tout est dans une classe, pas de fonctions standalone",
+            "Les Generics (<T>) permettent le polymorphisme paramétrique",
+            "Les interfaces définissent des contrats que les classes implémentent"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Fondamentaux Java' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Fondamentaux Java', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Fondamentaux Java",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Fondamentaux Java' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Fondamentaux Java.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Spring Boot et API REST",
+      "introduction": "Construire des APIs REST professionnelles avec Spring Boot.",
+      "sections": [
+        {
+          "titre": "API REST avec Spring Boot",
+          "contenu": "```java\n@RestController\n@RequestMapping(\"/api/v1/users\")\npublic class UserController {\n    \n    @Autowired\n    private UserService userService;\n    \n    @GetMapping\n    public List<User> getAll() {\n        return userService.findAll();\n    }\n    \n    @GetMapping(\"/{id}\")\n    public ResponseEntity<User> getById(@PathVariable Long id) {\n        return userService.findById(id)\n            .map(ResponseEntity::ok)\n            .orElse(ResponseEntity.notFound().build());\n    }\n    \n    @PostMapping\n    @ResponseStatus(HttpStatus.CREATED)\n    public User create(@Valid @RequestBody UserCreateDTO dto) {\n        return userService.create(dto);\n    }\n}\n```",
+          "points_cles": [
+            "Spring Boot auto-configure la plupart des composants",
+            "@RestController = @Controller + @ResponseBody (JSON auto)",
+            "L'injection de dépendances (@Autowired) gère le lifecycle",
+            "@Valid valide les DTOs avec les annotations Jakarta Validation"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Spring Boot et API REST' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Spring Boot et API REST', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Spring Boot et API REST",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Spring Boot et API REST' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Spring Boot et API REST.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Streams API et Java Moderne",
+      "introduction": "Les fonctionnalités modernes de Java 17+.",
+      "sections": [
+        {
+          "titre": "Streams et Records",
+          "contenu": "```java\n// Streams API — programmation fonctionnelle\nList<String> noms = etudiants.stream()\n    .filter(e -> e.getNote() >= 10)\n    .sorted(Comparator.comparing(Etudiant::getNote).reversed())\n    .map(Etudiant::getNom)\n    .collect(Collectors.toList());\n\n// Records (Java 14+) — classes immuables concises\nrecord Point(double x, double y) {\n    double distance() {\n        return Math.sqrt(x*x + y*y);\n    }\n}\n\n// Pattern Matching (Java 17+)\nString describe(Object obj) {\n    return switch (obj) {\n        case Integer i -> \"Entier: \" + i;\n        case String s -> \"Chaîne: \" + s;\n        case null -> \"null\";\n        default -> \"Autre: \" + obj;\n    };\n}\n```",
+          "points_cles": [
+            "Streams : pipeline fonctionnel (filter, map, reduce) sur les collections",
+            "Records remplacent les POJOs immuables (auto-génère equals, hashCode, toString)",
+            "Pattern Matching simplifie les checks de type (instanceof amélioré)",
+            "var (Java 10+) pour l'inférence de type local"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Streams API et Java Moderne' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Streams API et Java Moderne', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Streams API et Java Moderne",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Streams API et Java Moderne' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Streams API et Java Moderne.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Java",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Java."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://docs.oracle.com/en/java/",
+      "type": "documentation"
+    }
+  ]
+}

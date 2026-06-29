@@ -1,0 +1,125 @@
+classDiagram
+    class Employe {
+        +employe_id: int
+        +nom_complet: String
+        +email_pro: String
+        +azure_ad_id: String
+        +departement: String
+        +poste: String
+        +profil_competences: String
+        +budget_annuel: float
+        +budget_restant: float
+        +consulterCatalogue(): List
+        +afficherRecommandations(): List
+        +mettreAJourInterets(JSON): void
+        +soumettreFeedback(id, details): void
+    }
+
+    class MoteurRecommandationIA {
+        +poids_competences: float
+        +poids_budget: float
+        +poids_social: float
+        +recommander(employe_id, top_n): List
+        -calculerScoresHybrides(): void
+        -filtrerExclusions(exclusions): List
+    }
+
+    class Recommandation {
+        +id_reco: int
+        +formation_id: int
+        +score_matching: float
+        +motif_ia: String
+        +priorite: PrioriteRecommandation
+        +date_generation: Date
+        +justifierChoix(): String
+        +marquerLue(): void
+    }
+
+    class Formation {
+        +formation_id: int
+        +titre: String
+        +code_unique: String
+        +description_longue: String
+        +domaine: String
+        +prix_reel: float
+        +places_disponibles: int
+        +est_publie: boolean
+        +statut: StatutFormation
+        +publier(): void
+        +archiver(): void
+        +calculerROI_Previsionnel(): float
+        +majStockPlaces(nb): void
+    }
+
+    class DemandeAjoutCatalogue {
+        +proposal_id: int
+        +manager_id: int
+        +titre_propose: String
+        +domaine: String
+        +prix_estime: float
+        +justification_business: String
+        +statut: StatutProposition
+        +date_soumission: Date
+        +soumettre(): bool
+        +setDecision(statut, commentaire): void
+        +getDetailsTechniques(): JSON
+    }
+
+    class ResponsableRH {
+        +rh_id: int
+        +nom_complet: String
+        +evaluerProposition(id): void
+        +validerEntreeCatalogue(id): void
+        +rejeterProposition(id, raison): void
+        +publierCatalogue(): void
+        +auditerUtilisateurs(): Report
+    }
+
+    class Manager {
+        +manager_id: int
+        +nom_complet: String
+        +code_dept: String
+        +budget_equipe_dispo: float
+        +soumettreDemandeAjout(JSON): void
+        +consulterEtatPropositions(): List
+        +validerBesoinFormation(id): bool
+        +getTableauBordEquipe(): JSON
+    }
+
+    %% --- Enumerations ---
+    class PrioriteRecommandation {
+        <<enumeration>>
+        HAUTE
+        MOYENNE
+        BASSE
+    }
+
+    class StatutFormation {
+        <<enumeration>>
+        COLLECT
+        ACCEPT
+        VALID
+        REFUSE
+        ARCHIVE
+    }
+
+    class StatutProposition {
+        <<enumeration>>
+        EN_COLLECTE
+        EN_REVISION
+        ACCEPTE
+        REFUSE
+    }
+
+    %% --- Relations ---
+    Employe "1" -- "0..*" Recommandation : consulte
+    MoteurRecommandationIA "1" -- "0..*" Recommandation : genere
+    Recommandation "0..*" -- "1" Formation : reference
+    DemandeAjoutCatalogue "0..1" -- "1" Formation : cree
+    ResponsableRH "1" -- "0..*" DemandeAjoutCatalogue : decide
+    Manager "1" -- "0..*" DemandeAjoutCatalogue : initie
+
+    %% --- Dependances ---
+    Recommandation ..> PrioriteRecommandation : utilise
+    Formation ..> StatutFormation : utilise
+    DemandeAjoutCatalogue ..> StatutProposition : utilise

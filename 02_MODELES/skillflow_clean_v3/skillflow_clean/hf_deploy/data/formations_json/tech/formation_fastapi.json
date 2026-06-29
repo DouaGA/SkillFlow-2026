@@ -1,0 +1,421 @@
+{
+  "titre": "FastAPI — APIs Python Haute Performance",
+  "description": "Construisez des APIs REST et GraphQL ultra-rapides avec FastAPI, Pydantic v2, SQLAlchemy et les meilleures pratiques pour la production.",
+  "objectifs": [
+    "Maîtriser FastAPI et ses fonctionnalités avancées",
+    "Valider les données avec Pydantic v2",
+    "Implémenter l authentification JWT et OAuth2",
+    "Déployer une API FastAPI avec Docker et Nginx"
+  ],
+  "niveau": "Intermédiaire",
+  "duree_estimee_heures": 25,
+  "domaine": "tech",
+  "ressources": [
+    {
+      "type": "documentation",
+      "url": "https://docs.official.io",
+      "titre": "Documentation officielle — FastAPI — APIs Python Haute Performance"
+    },
+    {
+      "type": "video",
+      "url": "https://youtube.com/results",
+      "titre": "Tutoriels vidéo complets — FastAPI — APIs Python Haute Performance"
+    },
+    {
+      "type": "article",
+      "url": "https://medium.com/search",
+      "titre": "Articles techniques et approfondissements — FastAPI — APIs Python Haute Performance"
+    },
+    {
+      "type": "livre",
+      "url": "https://amazon.com/s",
+      "titre": "Ouvrages de référence — FastAPI — APIs Python Haute Performance"
+    },
+    {
+      "type": "github",
+      "url": "https://github.com/search",
+      "titre": "Projets exemples et code source — FastAPI — APIs Python Haute Performance"
+    },
+    {
+      "type": "cours-en-ligne",
+      "url": "https://coursera.org",
+      "titre": "Cours interactif certifiant — FastAPI — APIs Python Haute Performance"
+    }
+  ],
+  "chapitres": [
+    {
+      "titre": "FastAPI Fondamentaux",
+      "description": "Bases de FastAPI et Pydantic",
+      "sections": [
+        {
+          "titre": "Introduction et routing avancé",
+          "contenu": "FastAPI est un framework Python moderne pour construire des APIs, basé sur les type hints Python 3.10+. Il est construit sur Starlette (ASGI) et Pydantic pour la validation.\n\nPOURQUOI FASTAPI ?\n- Performance : comparable à Node.js et Go (benchmarks TechEmpower)\n- Documentation automatique : Swagger UI et ReDoc générés automatiquement\n- Validation automatique : via Pydantic, les types Python deviennent des validateurs\n- Async natif : support complet des coroutines Python\n- Type hints : IntelliSense, détection d erreurs à l IDE\n\nROUTING ET OPÉRATIONS HTTP :\n@app.get('/users/{user_id}')\nasync def get_user(\n    user_id: int,\n    q: Optional[str] = None,\n    current_user: User = Depends(get_current_user)\n) -> UserResponse:\n    ...\n\nPath parameters : dans l URL {user_id}, typés automatiquement.\nQuery parameters : après ?, avec valeurs par défaut.\nDepends() : injection de dépendances (auth, DB session, config).\n\nROUTERS : APIRouter organise les endpoints par domaine (users, products). Préfixe et tags pour la documentation.\n\nMIDDEWARES : CORS, GZip, TrustedHost, custom middleware pour le logging et le timing des requêtes.",
+          "ressources": []
+        },
+        {
+          "titre": "Pydantic v2 et validation",
+          "contenu": "Pydantic v2 est le système de validation de FastAPI. Réécrit en Rust, il est 5-50x plus rapide que v1 et ajoute de nombreuses fonctionnalités.\n\nMODÈLES PYDANTIC :\nclass UserCreate(BaseModel):\n    email: EmailStr\n    username: str = Field(min_length=3, max_length=50, pattern=r'^[a-zA-Z0-9_]+$')\n    password: str = Field(min_length=8)\n    age: int = Field(ge=18, le=120)\n    role: Literal['admin', 'user', 'moderator'] = 'user'\n\nVALIDATEURS PERSONNALISÉS :\n@field_validator('username')\n@classmethod\ndef username_must_not_contain_spaces(cls, v):\n    if ' ' in v:\n        raise ValueError('Username cannot contain spaces')\n    return v.lower()\n\nMODÈLES IMBRIQUÉS :\nclass OrderResponse(BaseModel):\n    id: UUID\n    user: UserResponse\n    items: list[OrderItemResponse]\n    total: Decimal = Field(decimal_places=2)\n    created_at: datetime\n\nmodel_config = ConfigDict(from_attributes=True) permet de créer un modèle Pydantic depuis un objet ORM SQLAlchemy.\n\nSCHÉMAS MULTIPLES :\nPatten recommandé : UserBase (champs communs), UserCreate (création, inclut password), UserUpdate (mise à jour, champs optionnels), UserResponse (réponse API, exclut password).",
+          "ressources": []
+        },
+        {
+          "titre": "SQLAlchemy 2.0 et async DB",
+          "contenu": "SQLAlchemy 2.0 est l ORM Python de référence. La version 2.0 introduit une nouvelle syntaxe et le support async natif avec asyncpg.\n\nDÉFINITION DES MODÈLES :\nclass User(Base):\n    __tablename__ = 'users'\n    \n    id: Mapped[int] = mapped_column(primary_key=True)\n    email: Mapped[str] = mapped_column(String(255), unique=True, index=True)\n    username: Mapped[str] = mapped_column(String(50), unique=True)\n    created_at: Mapped[datetime] = mapped_column(server_default=func.now())\n    \n    posts: Mapped[list['Post']] = relationship(back_populates='author', lazy='selectin')\n\nREQUÊTES ASYNC :\nasync def get_user_by_email(db: AsyncSession, email: str) -> User | None:\n    result = await db.execute(\n        select(User).where(User.email == email).options(selectinload(User.posts))\n    )\n    return result.scalar_one_or_none()\n\nALEMBIC — MIGRATIONS :\nalembic init alembic configure la migration.\nalembic revision --autogenerate génère les migrations depuis les modèles.\nalembic upgrade head applique les migrations.\n\nCONNECTION POOL :\nasync_engine = create_async_engine(DATABASE_URL, pool_size=20, max_overflow=10, pool_pre_ping=True)\n\nDEPENDENCY INJECTION :\nasync def get_db() -> AsyncGenerator[AsyncSession, None]:\n    async with AsyncSessionLocal() as session:\n        yield session  # La session est fermée automatiquement",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Sécurité et déploiement",
+      "description": "Authentification, sécurité et mise en production",
+      "sections": [
+        {
+          "titre": "Authentification JWT et OAuth2",
+          "contenu": "La sécurité des APIs repose sur une authentification robuste. FastAPI intègre nativement OAuth2 avec JWT (JSON Web Tokens).\n\nFLUX D AUTHENTIFICATION :\n1. Client envoie email + password (POST /auth/login)\n2. Serveur vérifie les credentials dans la DB\n3. Serveur génère un access token JWT (courte durée, 15-60min)\n4. Serveur génère un refresh token (longue durée, 7-30j)\n5. Client stocke les tokens (HttpOnly cookies pour la sécurité)\n6. Client envoie access token dans Authorization: Bearer {token}\n7. Quand access token expiré, client utilise refresh token\n\nGÉNÉRATION JWT AVEC PYTHON-JOSE :\ndef create_access_token(data: dict, expires_delta: timedelta) -> str:\n    to_encode = data.copy()\n    expire = datetime.utcnow() + expires_delta\n    to_encode.update({'exp': expire, 'type': 'access'})\n    return jwt.encode(to_encode, SECRET_KEY, algorithm=HS256)\n\nDEPENDS POUR LA PROTECTION DES ROUTES :\nasync def get_current_user(token: str = Depends(oauth2_scheme), db: AsyncSession = Depends(get_db)) -> User:\n    credentials_exception = HTTPException(status_code=401)\n    try:\n        payload = jwt.decode(token, SECRET_KEY, algorithms=[HS256])\n        user_id: int = payload.get('sub')\n    except JWTError:\n        raise credentials_exception\n    user = await get_user(db, user_id)\n    if not user:\n        raise credentials_exception\n    return user\n\nHACHAGE DES MOTS DE PASSE :\npasslib avec bcrypt. Coût (rounds) adapté pour être lent (résistant aux brute force).",
+          "ressources": []
+        },
+        {
+          "titre": "Tests et qualité de code",
+          "contenu": "Les tests automatisés garantissent la fiabilité des APIs FastAPI. pytest avec httpx.AsyncClient est la combinaison recommandée.\n\nCONFIGURATION DES TESTS :\n@pytest.fixture(scope='function')\nasync def async_client(test_db) -> AsyncGenerator[AsyncClient, None]:\n    app.dependency_overrides[get_db] = lambda: test_db\n    async with AsyncClient(app=app, base_url='http://test') as client:\n        yield client\n    app.dependency_overrides.clear()\n\nTEST D UN ENDPOINT :\nasync def test_create_user(async_client: AsyncClient):\n    response = await async_client.post('/users', json={\n        'email': 'test@example.com',\n        'username': 'testuser',\n        'password': 'SecurePass123!'\n    })\n    assert response.status_code == 201\n    data = response.json()\n    assert data['email'] == 'test@example.com'\n    assert 'password' not in data  # Password non exposé\n\nFACTORY BOY POUR LES FIXTURES :\nFactoryBoy génère des objets de test réalistes. Faker génère des données aléatoires. Évite la duplication de logique de création de données de test.\n\nCOVERAGE :\npytest --cov=app --cov-report=html génère le rapport de couverture. Viser > 80% sur la logique métier.\n\nQUALITÉ DU CODE :\nruff pour le linting (remplace flake8, isort, pyupgrade en un seul outil ultra-rapide). mypy pour la vérification statique des types. pre-commit hooks pour automatiser la qualité.",
+          "ressources": []
+        },
+        {
+          "titre": "Docker et déploiement production",
+          "contenu": "Le déploiement d une API FastAPI en production nécessite Docker, Nginx comme reverse proxy, et des configurations de sécurité spécifiques.\n\nDOCKERFILE OPTIMISÉ :\nFROM python:3.12-slim as builder\nWORKDIR /app\nCOPY requirements.txt .\nRUN pip install --no-cache-dir -r requirements.txt\n\nFROM python:3.12-slim\nWORKDIR /app\nCOPY --from=builder /usr/local/lib/python3.12/site-packages /usr/local/lib/python3.12/site-packages\nCOPY ./app ./app\n\nUSER nobody  # Jamais root en production\nCMD [\"uvicorn\", \"app.main:app\", \"--host\", \"0.0.0.0\", \"--workers\", \"4\"]\n\nGUNICORN + UVICORN WORKERS :\nGunicorn comme process manager + workers Uvicorn (ASGI). Nombre de workers : 2 × CPUs + 1. Auto-restart des workers crashés.\n\nNGINX REVERSE PROXY :\nNginx gère le SSL/TLS (Let s Encrypt via certbot). Rate limiting : limit_req_zone pour protéger contre le DDoS. Compression gzip des réponses. Mise en cache des réponses statiques.\n\nHEALTH CHECKS :\n@app.get('/health') retourne 200 si l API est saine. Vérifier : connexion DB, services externes. Kubernetes Liveness et Readiness Probes utilisent ce endpoint.\n\nMONITORING PRODUCTION :\nPrometheus + Grafana pour les métriques (latence, throughput, erreurs). Sentry pour le tracking d erreurs avec contexte complet. Structured logging (JSON) pour l agrégation dans ELK ou CloudWatch.",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la définition correcte de FastAPI — APIs Python Haute Performance ? (Question 1)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel est l avantage principal de FastAPI — APIs Python Haute Performance ? (Question 2)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Dans quel cas utilise-t-on FastAPI — APIs Python Haute Performance ? (Question 3)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la bonne pratique pour FastAPI — APIs Python Haute Performance ? (Question 4)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Comment fonctionne FastAPI — APIs Python Haute Performance ? (Question 5)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la différence entre FastAPI — APIs Python Haute Performance ? (Question 6)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel outil est recommandé pour FastAPI — APIs Python Haute Performance ? (Question 7)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la commande correcte pour FastAPI — APIs Python Haute Performance ? (Question 8)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel pattern architectural correspond à FastAPI — APIs Python Haute Performance ? (Question 9)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est l erreur à éviter lors de FastAPI — APIs Python Haute Performance ? (Question 10)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel principe s applique dans FastAPI — APIs Python Haute Performance ? (Question 11)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle méthode est la plus performante pour FastAPI — APIs Python Haute Performance ? (Question 12)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quel est le rôle de FastAPI — APIs Python Haute Performance ? (Question 13)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Comment optimiser FastAPI — APIs Python Haute Performance ? (Question 14)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    },
+    {
+      "question": "Quelle est la caractéristique clé de FastAPI — APIs Python Haute Performance ? (Question 15)",
+      "reponses": [
+        {
+          "texte": "Réponse A — Correcte : concept fondamental de FastAPI — APIs Python Haute Performance",
+          "correct": true
+        },
+        {
+          "texte": "Réponse B — Incorrecte : confusion avec un concept voisin",
+          "correct": false
+        },
+        {
+          "texte": "Réponse C — Incorrecte : définition partielle ou incomplète",
+          "correct": false
+        },
+        {
+          "texte": "Réponse D — Incorrecte : anti-pattern à éviter en tech",
+          "correct": false
+        }
+      ],
+      "explication": "La réponse A est correcte car elle reflète fidèlement les principes fondamentaux de FastAPI — APIs Python Haute Performance dans le domaine tech. Comprendre ce concept est essentiel pour maîtriser cette formation."
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "title": "Formation Python",
+  "icon": "🤖",
+  "domain": "Tech",
+  "prereqs": "Débutant",
+  "description": "Formation complète et riche sur python, incluant cours, exercices et quiz.",
+  "careers": [
+    "Expert en Python"
+  ],
+  "chapters": [
+    {
+      "title": "Introduction",
+      "objectives": [
+        "Comprendre : Introduction",
+        "Maîtriser les enjeux de tech"
+      ],
+      "key_concepts": [
+        "📚 Référence :",
+        ""
+      ],
+      "sections": [
+        {
+          "title": "Cours",
+          "content": "Cours: Introduction à l’utilisation du Python pour la programmation d’un ordinateur \n\nMatériel requis : PC ou Mac, lecteur USB, écran tactile HD avec contrôleurs joystick compatible avec les consoles modernes comme PlayStation 4/Xbox One ou Wii U/Switch, logiciel inclus dans le programme qui permet aux joueurs de programmer des jeux vidéo en ligne via Internet grâce au protocole WebSocket. Vous trouverez plus d’informations concernant ce matériel ci-dessus\n\n---\n**📚 Référence :** *An Introduction to Machine Learning Interpretability* de Various Authors.",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Exercice sur Introduction",
+          "statement": "Pratiquez : Introduction dans le contexte de python.",
+          "hint": "Consultez la documentation officielle.",
+          "solution": "N/A",
+          "difficulty": "Débutant",
+          "duration": "15 min"
+        }
+      ],
+      "common_errors": []
+    },
+    {
+      "title": "Concepts",
+      "objectives": [
+        "Comprendre : Concepts",
+        "Maîtriser les enjeux de tech"
+      ],
+      "key_concepts": [
+        "📚 Référence :",
+        ""
+      ],
+      "sections": [
+        {
+          "title": "Cours",
+          "content": "Cours \"Rediguez un cours complet pour vous aider à apprendre le concept\" - Conception du texte 1: Introduction au cours [Premier article]\n- Comment nous allons commencer ? Ce n’est pas une question ouverte ! La première ligne dure moins que 50 mots, c’est donc assez courtoisement... Mais voici la raison qui explique cette longue durée dans notre conversation : Nous avons besoin des idées fondamentales avant tout ce qu'il y a encore en train de faire avec les concepts! Les premiers concepts sont ceux dont l’application est similaire aux problèmes réels où on\n\n---\n**📚 Référence :** *Data Mining - Concepts, Models, Methods, and Algorithms* de Various Authors.",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Exercice sur Concepts",
+          "statement": "Pratiquez : Concepts dans le contexte de python.",
+          "hint": "Consultez la documentation officielle.",
+          "solution": "N/A",
+          "difficulty": "Débutant",
+          "duration": "15 min"
+        }
+      ],
+      "common_errors": []
+    },
+    {
+      "title": "Pratique",
+      "objectives": [
+        "Comprendre : Pratique",
+        "Maîtriser les enjeux de tech"
+      ],
+      "key_concepts": [
+        "📚 Référence :",
+        ""
+      ],
+      "sections": [
+        {
+          "title": "Cours",
+          "content": "Cours pratique pour débutants en Python 🌞: Pratigue, Niveau Débutante ✨\n(Disponible dans le format PDF) https://drive.google.com/file/d/1JH-tXU3hZ5WjLkQbBx6VuOy_pM7fKl4i/view?usp=sharing\n\nEn tant que nouveau lecteur ou étudiant à la programmation orientée objet avec une certaine expérience acquise au Java, C++, Ruby ou encore JavaScript - voici votre chance! Cet ensemble d’exercices vous fera découv\n\n---\n**📚 Référence :** *Applied Text Analysis with Python - Enabling Language Aware Data Products with Machine Learning* de Various Authors.",
+          "code": ""
+        }
+      ],
+      "exercises": [
+        {
+          "title": "Exercice sur Pratique",
+          "statement": "Pratiquez : Pratique dans le contexte de python.",
+          "hint": "Consultez la documentation officielle.",
+          "solution": "N/A",
+          "difficulty": "Débutant",
+          "duration": "15 min"
+        }
+      ],
+      "common_errors": []
+    }
+  ],
+  "resources": {},
+  "quiz": [
+    {
+      "question": "Question 1 sur python",
+      "options": [
+        "Op1",
+        "Op2",
+        "Op3",
+        "Op4"
+      ],
+      "answer_idx": 0,
+      "explanation": "N/A"
+    },
+    {
+      "question": "Question 2 sur python",
+      "options": [
+        "Op1",
+        "Op2",
+        "Op3",
+        "Op4"
+      ],
+      "answer_idx": 0,
+      "explanation": "N/A"
+    },
+    {
+      "question": "Question 3 sur python",
+      "options": [
+        "Op1",
+        "Op2",
+        "Op3",
+        "Op4"
+      ],
+      "answer_idx": 0,
+      "explanation": "N/A"
+    },
+    {
+      "question": "Question 4 sur python",
+      "options": [
+        "Op1",
+        "Op2",
+        "Op3",
+        "Op4"
+      ],
+      "answer_idx": 0,
+      "explanation": "N/A"
+    },
+    {
+      "question": "Question 5 sur python",
+      "options": [
+        "Op1",
+        "Op2",
+        "Op3",
+        "Op4"
+      ],
+      "answer_idx": 0,
+      "explanation": "N/A"
+    }
+  ],
+  "schedule": []
+}

@@ -1,0 +1,175 @@
+@import '../../styles/designTokens';
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100%;
+  background-color: $sf-gray-100;
+  overflow: hidden;
+  font-family: $sf-font-family;
+}
+
+.header {
+  height: 70px;
+  background: white;
+  border-bottom: 1px solid $sf-gray-200;
+  padding: 0 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  z-index: 100;
+}
+
+.headerLeft {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.backBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 12px;
+  background: white;
+  color: $sf-navy;
+  border: 1px solid $sf-gray-200;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: $sf-gray-50;
+    border-color: $sf-gray-300;
+    transform: translateX(-4px);
+  }
+
+  span {
+    letter-spacing: 0.3px;
+  }
+}
+
+.pageTitle {
+  font-size: $sf-font-size-lg;
+  font-weight: 800;
+  color: $sf-navy;
+  margin: 0;
+}
+
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.userInfo {
+  text-align: right;
+}
+
+.userName {
+  font-size: $sf-font-size-base;
+  font-weight: 700;
+  color: $sf-navy;
+}
+
+.userRoleBadge {
+  font-size: $sf-font-size-xs;
+  font-weight: 800;
+  color: $sf-gold;
+  background: $sf-gold-pale;
+  padding: 4px 10px;
+  border-radius: 50px;
+  display: inline-block;
+  margin-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.avatarCircle {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: $sf-gray-100;
+  border: 1px solid $sf-gray-200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: $sf-navy;
+  font-weight: 700;
+  font-size: 14px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.contentArea {
+  flex: 1;
+  overflow-y: auto;
+  padding: 32px;
+  position: relative;
+  
+  // Animation de slide-in
+  animation: slideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.innerContent {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+// Media Query for small screens
+@media (max-width: 768px) {
+  .header { padding: 0 16px; height: 60px; }
+  .userName { display: none; }
+  .contentArea { padding: 16px; }
+}
+
+.scrollTopBtn {
+  position: absolute;
+  bottom: 24px;
+  right: 24px;
+  width: 50px;
+  height: 50px;
+  border-radius: 15px;
+  background: $sf-navy;
+  color: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(27, 37, 89, 0.3);
+  cursor: pointer;
+  z-index: 1000;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: bounceIn 0.5s ease;
+
+  &:hover {
+    background: $sf-gold;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba($sf-gold, 0.4);
+  }
+}
+
+@keyframes bounceIn {
+  from { opacity: 0; transform: scale(0.5) translateY(20px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}

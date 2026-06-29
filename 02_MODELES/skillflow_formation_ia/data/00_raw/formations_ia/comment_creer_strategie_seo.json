@@ -1,0 +1,124 @@
+{
+  "titre": "Comment créer une stratégie SEO ? 5 étapes pour améliorer votre visibilité en ligne",
+  "description": "Le SEO (Search Engine Optimization) est essentiel pour attirer du trafic qualifié sur votre site web. Une bonne stratégie SEO combine optimisation technique, contenu de qualité et acquisition de liens, permettant d'améliorer durablement votre positionnement dans les résultats de recherche Google.",
+  "chapitres": [
+    {
+      "titre": "Les bases du SEO : comprendre les moteurs de recherche",
+      "sections": [
+        ["Qu'est-ce que le SEO ?", "Le SEO désigne l'ensemble des techniques permettant d'optimiser un site web pour qu'il soit mieux référencé par les moteurs de recherche comme Google. Contrairement au SEA (Search Engine Advertising), le SEO est gratuit mais nécessite du temps pour produire des résultats.", ""],
+        ["Comment fonctionnent les moteurs de recherche ?", "Les moteurs utilisent des algorithmes complexes (comme celui de Google, Panda, Penguin, Hummingbird) pour analyser le contenu, la structure technique et la popularité des sites. Ils privilégient les sites utiles, rapides et sécurisés.", ""],
+        ["Les avantages du SEO", "Une bonne stratégie SEO génère du trafic qualifié et durable, améliore la notoriété de la marque et peut réduire les coûts publicitaires. Selon une étude SEMrush, 53% du trafic web provient des recherches organiques.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Analysez votre site actuel",
+          "difficulte": "Débutant",
+          "duree": "15 min",
+          "enonce": "Utilisez l'outil Google Search Console pour vérifier l'indexation de votre site. Notez le nombre de pages indexées et les erreurs éventuelles.",
+          "solution": "Connectez-vous à Google Search Console, allez dans 'Couverture' et vérifiez les pages indexées. Idéalement, toutes vos pages importantes devraient être indexées."
+        }
+      ],
+      "erreurs": ["Se concentrer uniquement sur les mots-clés sans penser à l'expérience utilisateur", "Ignorer la recherche mobile", "Utiliser des techniques de black hat SEO"],
+      "objectifs": ["Comprendre les principes fondamentaux du SEO", "Connaître les avantages d'une stratégie SEO"],
+      "concepts_cles": ["Algorithmes Google", "Référencement naturel", "Trafic organique", "Black hat SEO"]
+    },
+    {
+      "titre": "Audit SEO : évaluer votre site web",
+      "sections": [
+        ["Étape 1 : Analyse technique", "Vérifiez la vitesse de chargement (objectif <3 secondes), la compatibilité mobile, l'utilisation du HTTPS et l'absence d'erreurs 404. Utilisez des outils comme GTmetrix ou PageSpeed Insights.", ""],
+        ["Étape 2 : Audit de contenu", "Évaluez la qualité et la pertinence de votre contenu. Vérifiez la densité des mots-clés, la longueur des articles (idéal 1500-2000 mots) et l'utilisation de balises H1-H6.", ""],
+        ["Étape 3 : Analyse des backlinks", "Utilisez des outils comme Ahrefs ou Moz pour analyser votre profil de liens entrants. Privilégiez les liens de qualité provenant de sites autoritaires dans votre domaine.", ""],
+        ["Étape 4 : Étude de la concurrence", "Analysez les sites concurrents : leurs mots-clés, leur structure, leurs backlinks. Cela vous donnera des insights pour votre propre stratégie.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Réalisez un audit rapide",
+          "difficulte": "Intermédiaire",
+          "duree": "45 min",
+          "enonce": "Créez un tableau Excel avec les colonnes : Aspect technique | État actuel | Actions à mener. Remplissez-le pour votre site.",
+          "solution": "Exemple : Vitesse de chargement | 5 secondes | Optimiser les images et utiliser la compression GZIP."
+        }
+      ],
+      "erreurs": ["Sous-estimer l'importance de la vitesse de chargement", "Ne pas analyser la concurrence", "Ignorer les erreurs techniques"],
+      "objectifs": ["Savoir réaliser un audit SEO complet", "Identifier les points d'amélioration prioritaires"],
+      "concepts_cles": ["Audit technique", "Backlinks", "Profil de liens", "Analyse concurrentielle"]
+    },
+    {
+      "titre": "Recherche de mots-clés : la base de votre stratégie",
+      "sections": [
+        ["Comprendre les mots-clés", "Les mots-clés sont les termes que les internautes tapent dans Google. Ils se divisent en mots-clés de tête (génériques, volume élevé), de milieu (plus spécifiques) et de longue traîne (phrases complètes, intention claire).", ""],
+        ["Outils de recherche de mots-clés", "Utilisez Google Keyword Planner (gratuit), SEMrush, Ahrefs ou Answer The Public. Ces outils vous donnent le volume de recherche, la difficulté et les suggestions de mots-clés.", ""],
+        ["Analyse de l'intention de recherche", "Déterminez si l'internaute cherche de l'information (intention informative), à acheter (commerciale) ou à naviguer vers un site spécifique. Adaptez votre contenu en conséquence.", ""],
+        ["Mots-clés primaires et secondaires", "Choisissez 1-2 mots-clés principaux par page et 3-4 secondaires. Intégrez-les naturellement dans le titre, les H1-H2, l'introduction et la conclusion.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Trouvez vos mots-clés principaux",
+          "difficulte": "Débutant",
+          "duree": "30 min",
+          "enonce": "Pour votre activité, listez 10 mots-clés potentiels. Utilisez Google Trends pour vérifier leur tendance.",
+          "solution": "Exemple : Pour un boulanger, mots-clés : 'recette pain maison' (longue traîne), 'boulangerie' (tête), 'pain au levain' (milieu)."
+        }
+      ],
+      "erreurs": ["Se focaliser sur des mots-clés trop concurrentiels", "Keyword stuffing (sur-optimisation)", "Ignorer l'intention de recherche"],
+      "objectifs": ["Maîtriser la recherche de mots-clés", "Comprendre l'importance de l'intention de recherche"],
+      "concepts_cles": ["Mots-clés de tête", "Longue traîne", "Intention de recherche", "Keyword Planner"]
+    },
+    {
+      "titre": "Optimisation on-page : améliorer votre contenu",
+      "sections": [
+        ["Structure du contenu", "Utilisez une structure logique avec H1 (unique), H2 pour les sections principales, H3 pour les sous-sections. Le contenu doit être scannable avec des listes, tableaux et images.", ""],
+        ["Optimisation des balises", "Rédigez des title tags (50-60 caractères) et meta descriptions (150-160 caractères) attractifs incluant vos mots-clés. Utilisez des URLs propres et descriptives.", ""],
+        ["Contenu de qualité", "Créez du contenu utile, original et approfondi. Intégrez des données, études de cas et exemples concrets. Le EAT (Expertise, Authoritativeness, Trustworthiness) est crucial pour Google.", ""],
+        ["Optimisation technique", "Améliorez l'expérience utilisateur avec un design responsive, une navigation intuitive et des temps de chargement rapides. Utilisez le schema markup pour enrichir les résultats de recherche.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Optimisez une page existante",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "Prenez une page de votre site et améliorez son title tag, sa meta description et ajoutez des balises H2-H3 manquantes.",
+          "solution": "Avant : Title 'Contact' - Après : Title 'Contactez notre équipe SEO - Agence WebExpert'"
+        }
+      ],
+      "erreurs": ["Contenu dupliqué", "Titres trop longs ou trop courts", "Manque d'optimisation mobile"],
+      "objectifs": ["Savoir optimiser le contenu pour le SEO", "Comprendre l'importance du EAT"],
+      "concepts_cles": ["Balises H1-H6", "Schema markup", "EAT", "Contenu scannable"]
+    },
+    {
+      "titre": "Stratégie off-page : acquisition de backlinks",
+      "sections": [
+        ["Importance des backlinks", "Les liens entrants sont un signal de confiance pour Google. Un profil de liens naturel et diversifié améliore significativement le positionnement.", ""],
+        ["Techniques d'acquisition", "Créez du contenu linkable (guides ultimes, infographies), participez à des partenariats, rédigez des guest posts sur des sites autoritaires et utilisez les réseaux sociaux pour amplifier la visibilité.", ""],
+        ["Outils et stratégies", "Utilisez des outils comme BuzzSumo pour identifier le contenu viral, Ahrefs pour l'analyse de backlinks. Misez sur le link earning plutôt que le link building agressif.", ""],
+        ["Suivi et analyse", "Surveillez vos backlinks avec des outils comme Moz ou Majestic. Analysez la qualité (DA/PA), l'ancre et la diversité des domaines référents.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice : Analysez votre profil de backlinks",
+          "difficulte": "Avancé",
+          "duree": "45 min",
+          "enonce": "Utilisez un outil gratuit comme Ubersuggest pour analyser les 10 principaux backlinks de votre site concurrent.",
+          "solution": "Notez les types de sites (blogs, annuaires, forums) et la diversité des ancres."
+        }
+      ],
+      "erreurs": ["Acheter des liens de mauvaise qualité", "Ignorer la diversité des ancres", "Ne pas surveiller les backlinks toxiques"],
+      "objectifs": ["Comprendre l'importance des backlinks", "Savoir acquérir des liens de qualité"],
+      "concepts_cles": ["Link earning", "Guest posting", "Domain Authority", "Profil de liens"]
+    }
+  ],
+  "quiz": [
+    ["Quelle est la différence entre SEO et SEA ?", "Le SEO est gratuit et vise le référencement naturel, tandis que le SEA est payant et utilise les annonces Google Ads."],
+    ["Quel outil utiliser pour analyser les mots-clés ?", "Google Keyword Planner (gratuit), SEMrush ou Ahrefs pour des analyses plus poussées."],
+    ["Qu'est-ce que l'EAT en SEO ?", "Expertise, Authoritativeness, Trustworthiness - critères de qualité évalués par Google pour le contenu."],
+    ["Pourquoi les backlinks sont-ils importants ?", "Ils sont un signal de confiance pour les moteurs de recherche et améliorent le positionnement."],
+    ["Quelle est la longueur idéale d'un title tag ?", "Entre 50 et 60 caractères pour un affichage optimal dans les résultats de recherche."]
+  ],
+  "plan_jours": [
+    ["Jour 1", "Les bases du SEO et audit initial", ["Définition SEO", "Fonctionnement Google", "Audit technique rapide"]],
+    ["Jour 2", "Recherche de mots-clés", ["Outils de recherche", "Analyse d'intention", "Sélection mots-clés"]],
+    ["Jour 3", "Optimisation on-page", ["Structure contenu", "Balises meta", "Amélioration EAT"]],
+    ["Jour 4", "Stratégie off-page", ["Acquisition backlinks", "Guest posting", "Analyse profil liens"]],
+    ["Jour 5", "Suivi et optimisation continue", ["Outils de suivi", "Analyse résultats", "Ajustements stratégie"]]
+  ]
+}

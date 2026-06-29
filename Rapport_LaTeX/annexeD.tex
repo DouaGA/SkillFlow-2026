@@ -1,0 +1,153 @@
+% ============================================================
+%  ANNEXE D — Spécifications et Architecture du Pipeline RAG
+% ============================================================
+\chapter{Annexe D : Spécifications et Architecture du Pipeline RAG}
+\addcontentsline{toc}{chapter}{Annexe D : Spécifications et Architecture du Pipeline RAG}
+\label{annexe:D}
+
+\noindent\rule{\textwidth}{0.8pt}
+\vspace{0.3cm}
+
+\noindent
+Cette annexe détaille l'architecture technique, les algorithmes de recherche hybride 
+(lexicale et sémantique) ainsi que les mécanismes de sécurité mis en œuvre dans 
+le pipeline RAG (Retrieval-Augmented Generation) du chatbot \og{}SkillBot\fg{}.
+
+\vspace{0.3cm}
+
+\section{Fichiers sources constitutifs du RAG}
+
+Le pipeline RAG est distribué entre le client SharePoint (SPFx) et des microservices distants. Le tableau suivant récapitule les fichiers sources clés :
+
+\vspace{0.3cm}
+
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|p{4.5cm}|p{2.5cm}|p{8cm}|}
+\caption{Fichiers sources du pipeline RAG}
+\label{tab:annexeD-fichiers-rag} \\
+\hline
+\textbf{Fichier source} & \textbf{Langage} & \textbf{Rôle technique} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Fichier source} & \textbf{Langage} & \textbf{Rôle technique} \\
+\hline
+\endhead
+\hline
+\multicolumn{3}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+\texttt{SkillBotService.ts} & TypeScript & Orchestrateur client : détection d'intention, recherche hybride parallèle et fusion du contexte. \\
+\hline
+\texttt{AIService.ts} & TypeScript & Passerelle sécurisée gérant les appels HTTP vers la passerelle Sentinel et l'audit SharePoint. \\
+\hline
+\texttt{05\_VECTOR\_SERVICE/main.py} & Python & API de recherche sémantique s'appuyant sur ChromaDB et FastAPI. \\
+\hline
+\texttt{M4\_SECURITE/sentinel\_api.py} & Python & Garde-barrière de sécurité (SkillGuard) interceptant les injections et limitant le débit. \\
+\hline
+\texttt{skillflow\_knowledge\_base.json} & JSON & Base de connaissances statique indexée pour la recherche de mots-clés. \\
+\hline
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+
+\vspace{0.3cm}
+
+\section{Pipeline d'Exécution de la Requête (Hybrid RAG)}
+
+Lorsqu'un utilisateur soumet une requête à l'assistant SkillBot, le pipeline suit les étapes séquentielles suivantes :
+
+\begin{enumerate}
+    \item \textbf{Détection d'intention} : La fonction \texttt{detectIntent()} analyse le message à l'aide de filtres d'expressions régulières (\textit{regex}) pour identifier l'une des quatre intentions : \texttt{DEMANDES}, \texttt{PROFIL}, \texttt{CATALOGUE} ou \texttt{GENERAL}.
+    \item \textbf{Court-circuit (\textit{Bypass}) SharePoint} : Si l'intention est simple et ne nécessite pas de raisonnement complexe (ex : \og{}Quel est le statut de mes demandes ?\fg{}), le service interroge directement l'API SharePoint locale et retourne les données formatées en moins de 2 secondes, sans solliciter de modèle de langage.
+    \item \textbf{Recherche Hybride Parallèle} : Si la question est générale ou complexe, le système lance simultanément (via \texttt{Promise.all}) :
+    \begin{itemize}
+        \item Une recherche lexicale locale via l'algorithme \textbf{BM25} exécuté côté navigateur.
+        \item Une recherche sémantique distante via le microservice vectoriel \textbf{ChromaDB}.
+    \end{itemize}
+    \item \textbf{Construction et Fusion du Contexte} : Les informations de profil de l'utilisateur et l'historique de ses demandes SharePoint courantes sont concaténés avec les extraits documentaires identifiés lors de la recherche hybride pour former le contexte.
+    \item \textbf{Validation et Génération} : Le contexte enrichi et la question sont transmis à la passerelle Sentinel. Si le contenu respecte les règles de sécurité, le modèle de langage distant formule la réponse finale et la retourne à l'utilisateur sous format Markdown.
+\end{enumerate}
+
+\vspace{0.3cm}
+
+\section{Algorithme de Recherche Lexicale (BM25)}
+
+L'algorithme de calcul de pertinence BM25 est entièrement implémenté côté client au sein du fichier \texttt{SkillBotService.ts}. La formule appliquée pour chaque document $d$ par rapport à une requête $q$ est la suivante :
+
+\begin{equation}
+\text{Score BM25}(q, d) = \sum_{t \in q} \text{Poids}(t) \times \frac{f(t, d) \times (k_1 + 1)}{f(t, d) + k_1 \times \left(1 - b + b \times \frac{|d|}{\text{avgdl}}\right)}
+\end{equation}
+
+\noindent
+Où :
+\begin{itemize}
+    \item $f(t, d)$ représente la fréquence du terme $t$ dans le document $d$.
+    \item $|d|$ désigne la longueur du document en mots.
+    \item $\text{avgdl}$ correspond à la longueur moyenne des documents (fixée à $20$ dans la configuration).
+    \item $k_1$ est le paramètre de saturation de fréquence (configuré à $1.2$).
+    \item $b$ est le paramètre de pénalisation de la longueur du document (configuré à $0.75$).
+\end{itemize}
+
+Une pénalisation de poids ($\text{Poids}(t) = 0.05$) est appliquée à 26 mots vides (\textit{stop words}) prédéfinis pour éviter qu'ils n'altèrent le score de similarité. Seuls les documents avec un score supérieur à $1.0$ sont pris en compte, et un seuil de $1.5$ est requis pour injecter l'information dans le prompt IA.
+
+\vspace{0.3cm}
+
+\section{Recherche Vectorielle et Embeddings}
+
+Le microservice de recherche sémantique convertit les phrases en représentations vectorielles denses.
+
+\renewcommand{\arraystretch}{1.4}
+\begin{longtable}{|p{4.5cm}|p{9.9cm}|}
+\caption{Spécifications techniques de l'index vectoriel}
+\label{tab:annexeD-embeddings} \\
+\hline
+\textbf{Composant} & \textbf{Caractéristique technique} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Composant} & \textbf{Caractéristique technique} \\
+\hline
+\endhead
+\hline
+\multicolumn{2}{|r|}{\textit{Suite à la page suivante}} \\
+\hline
+\endfoot
+\hline
+\endlastfoot
+Modèle d'embeddings & \texttt{all-MiniLM-L6-v2} (Sentence Transformers) \\
+\hline
+Dimensions vectorielles & 384 dimensions réelles \\
+\hline
+Calcul de distance & Similarité cosinus \\
+\hline
+Nombre de résultats ($K$) & Top-2 passages les plus pertinents \\
+\hline
+Persistance & Stockage local ChromaDB (\texttt{PersistentClient}) \\
+\hline
+Résilience & \textit{Fallback} automatique sur le BM25 local en cas de rupture de connexion \\
+\hline
+\end{longtable}
+\renewcommand{\arraystretch}{1.0}
+
+\vspace{0.3cm}
+
+\section{Couche de Sécurité SkillGuard Sentinel}
+
+Le pare-feu IA protège l'accès au modèle de langage via une validation à trois niveaux :
+\begin{itemize}
+    \item \textbf{Contrôle de débit (Rate Limiting)} : Limitation stricte des appels à 5 requêtes par minute par utilisateur via l'adresse IP et l'identifiant pour éviter la saturation ou le piratage.
+    \item \textbf{Validation des Rôles (RBAC)} : Vérification que l'utilisateur possède l'un des rôles de l'entreprise (\texttt{employee}, \texttt{manager}, \texttt{rh}, \texttt{admin}) avant d'autoriser l'appel.
+    \item \textbf{Détection des injections de prompt} : Analyse lexicale de la requête de l'utilisateur contre une blacklist de termes d'attaque (tels que \textit{"ignore all previous"}, \textit{"oublie les instructions"}, \textit{"bypass"}, \textit{"hack"}). Toute détection lève une exception HTTP 403 et stoppe immédiatement le traitement.
+\end{itemize}
+
+\vspace{0.3cm}
+
+\section{Limites Techniques et Pistes d'Amélioration}
+
+\begin{itemize}
+    \item \textbf{Lemmatisation} : La normalisation lexicale actuelle se limite à la suppression des accents et à la mise en minuscules. L'intégration d'un stemmer français (\textit{French Snowball}) améliorerait la correspondance des verbes conjugués ou des pluriels.
+    \item \textbf{Multilinguisme} : Le modèle d'embeddings \texttt{all-MiniLM-L6-v2} ayant un corpus d'apprentissage principalement anglophone, les performances de similarité sont moins précises sur les termes techniques purement francophones.
+    \item \textbf{Persistance dynamique} : L'index vectoriel s'appuie sur un fichier JSON statique. Une synchronisation automatique via un webhook SharePoint lors de la création d'une nouvelle formation permettrait un RAG en temps réel continu.
+\end{itemize}

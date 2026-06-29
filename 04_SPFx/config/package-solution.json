@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "skillflow-employes-client-side-solution",
+    "id": "e4613ad8-14f6-40f9-8578-d7bf0459636b",
+    "version": "1.0.0.14",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.20.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "skillflow-employes description"
+      },
+      "longDescription": {
+        "default": "skillflow-employes description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "skillflow-employes Feature",
+        "description": "The feature that activates elements of the skillflow-employes solution.",
+        "id": "870e2fb9-9710-4c5e-aad8-158d79e206d7",
+        "version": "1.0.0.13"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/skillflow-employes.sppkg"
+  }
+}

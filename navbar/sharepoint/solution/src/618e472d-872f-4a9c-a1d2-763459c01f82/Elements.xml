@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+
+  <!-- Script Link to initialize navbar on every page -->
+  <CustomAction 
+    Id="SkillFlowNavScriptLink"
+    Name="SkillFlowNavInitializer"
+    Title="SkillFlow Navigation Initializer"
+    Location="ScriptLink"
+    Sequence="100">
+    <ScriptLink Language="javascript" Src="~site/_catalogs/clientsidecomponents/initialize-navbar.js" OnDemand="false" />
+  </CustomAction>
+
+  <!-- Application Customizer Custom Action -->
+  <CustomAction 
+    Id="SkillFlowNavCustomAction"
+    Name="SkillFlowNavApplicationCustomizer"
+    Title="SkillFlow Navigation"
+    Location="ClientSideExtension.ApplicationCustomizer"
+    ClientSideComponentId="618e472d-872f-4a9c-a1d2-763459c01f82"
+    ClientSideComponentProperties="{}">
+  </CustomAction>
+
+</Elements>

@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "version": "1.0",
+        "date": "2026-04-01T12:46:32.245666",
+        "sujet": "data_science",
+        "source_fichier": "data_science_raw.json"
+    },
+    "sujet": "data_science",
+    "titre": "DATA_SCIENCE — Formation Complète",
+    "description": "La science des données (en anglais : data science) est un domaine interdisciplinaire qui utilise les mathématiques, les statistiques, le calcul scientifique, les méthodes scientifiques, les process, les algorithmes et les systèmes informatiques automatisés pour extraire et extrapoler des connaissances à partir de grandes quantités de données brutes, structurées ou non,,. Elle est souvent associée aux données massives, à l'analyse des données, aux techniques d'apprentissage automatique",
+    "chapitres": [
+        {
+            "titre": "Introduction et fondamentaux",
+            "contenu": "La science des données (en anglais : data science) est un domaine interdisciplinaire qui utilise les mathématiques, les statistiques, le calcul scientifique, les méthodes scientifiques, les process, les algorithmes et les systèmes informatiques automatisés pour extraire et extrapoler des connaissances à partir de grandes quantités de données brutes, structurées ou non,,. Elle est souvent associée aux données massives, à l'analyse des données, aux techniques d'apprentissage automatique comme l’apprentissage automatique (machine learning) et l'apprentissage profond (deep learning).",
+            "sections": [],
+            "concepts_cles": []
+        }
+    ],
+    "quiz": [
+        {
+            "question": "Qu'est-ce que data_science ?",
+            "reponse": ""
+        },
+        {
+            "question": "Quels sont les avantages de data_science ?",
+            "reponse": ""
+        },
+        {
+            "question": "Comment bien démarrer avec data_science ?",
+            "reponse": ""
+        }
+    ],
+    "ressources": [
+        {
+            "nom": "Science des données",
+            "type": "WIKIPEDIA_FR",
+            "disponible": true
+        }
+    ],
+    "statistiques": {
+        "nb_sources": 1,
+        "nb_chapitres": 1,
+        "nb_quiz": 3
+    }
+}

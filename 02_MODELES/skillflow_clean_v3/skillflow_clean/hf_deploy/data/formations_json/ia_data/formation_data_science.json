@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "version": "7.0",
+    "generateur": "SkillFlow Real Data Generator v7",
+    "date_creation": "2026-04-11T20:32:02.925644",
+    "cle": "data_science",
+    "nb_chapitres": 3,
+    "nb_sections": 3,
+    "nb_quiz": 3
+  },
+  "sujet": "Data Science — Analyse et Visualisation de Données",
+  "domaine": "ia_data",
+  "niveau": "intermédiaire",
+  "description": "La Data Science combine statistiques, programmation et expertise métier pour extraire des insights des données. Avec Python (Pandas, NumPy, Matplotlib, Seaborn), les data scientists transforment des données brutes en décisions business éclairées.",
+  "urls_sources": [
+    "https://pandas.pydata.org/docs/",
+    "https://numpy.org/doc/",
+    "https://matplotlib.org/",
+    "https://www.kaggle.com/"
+  ],
+  "categories": [
+    "ia_data"
+  ],
+  "chapitres": [
+    {
+      "numero": 1,
+      "titre": "NumPy et Pandas : Manipulation de Données",
+      "introduction": "NumPy pour le calcul numérique, Pandas pour l'analyse tabulaire.",
+      "sections": [
+        {
+          "titre": "NumPy et Pandas Essentials",
+          "contenu": "```python\nimport numpy as np\nimport pandas as pd\n\n# NumPy — calcul vectorisé\narr = np.array([1, 2, 3, 4, 5])\nprint(arr * 2)        # [2, 4, 6, 8, 10] — vectorisé\nprint(np.mean(arr))   # 3.0\nmatrice = np.random.randn(3, 4)  # Matrice 3x4 gaussienne\n\n# Pandas — analyse de données\ndf = pd.read_csv('ventes.csv')\nprint(df.shape)       # (1000, 8)\nprint(df.describe())  # Statistiques descriptives\nprint(df.isnull().sum())  # Valeurs manquantes par colonne\n\n# Nettoyage\ndf = df.dropna(subset=['prix'])  # Supprimer NaN dans prix\ndf['date'] = pd.to_datetime(df['date'])  # Convertir en datetime\ndf['mois'] = df['date'].dt.month  # Extraire le mois\n\n# Agrégation\nventes_par_mois = df.groupby('mois')['montant'].agg(['sum', 'mean', 'count'])\n```",
+          "points_cles": [
+            "NumPy est 50x plus rapide que les listes Python pour le calcul numérique",
+            "Pandas DataFrame = tableau 2D avec colonnes nommées et index",
+            "Toujours vérifier les types (dtypes) et les valeurs manquantes en premier",
+            "groupby + agg est l'équivalent de GROUP BY en SQL"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'NumPy et Pandas : Manipulation de Données' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'NumPy et Pandas : Manipulation de Données', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — NumPy et Pandas : Manipulation de Données",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'NumPy et Pandas : Manipulation de Données' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur NumPy et Pandas : Manipulation de Données.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 2,
+      "titre": "Visualisation : Matplotlib et Seaborn",
+      "introduction": "Créer des graphiques informatifs et esthétiques pour communiquer les insights.",
+      "sections": [
+        {
+          "titre": "Graphiques et Visualisation",
+          "contenu": "```python\nimport matplotlib.pyplot as plt\nimport seaborn as sns\n\n# Style\nsns.set_theme(style='whitegrid')\n\nfig, axes = plt.subplots(2, 2, figsize=(12, 8))\n\n# Histogramme\naxes[0,0].hist(df['prix'], bins=30, color='steelblue', edgecolor='white')\naxes[0,0].set_title('Distribution des Prix')\n\n# Scatter plot\nsns.scatterplot(data=df, x='surface', y='prix', hue='ville', ax=axes[0,1])\n\n# Box plot\nsns.boxplot(data=df, x='categorie', y='prix', ax=axes[1,0])\n\n# Heatmap de corrélation\ncorr = df.select_dtypes(include='number').corr()\nsns.heatmap(corr, annot=True, cmap='coolwarm', ax=axes[1,1])\n\nplt.tight_layout()\nplt.savefig('analyse.png', dpi=150)\nplt.show()\n```",
+          "points_cles": [
+            "Matplotlib pour le contrôle fin, Seaborn pour la beauté et les stats",
+            "Histogramme : distribution. Scatter : relation entre 2 variables",
+            "Box plot : médiane, quartiles, outliers. Heatmap : corrélations",
+            "Toujours ajouter titres, labels et légendes aux graphiques"
+          ],
+          "source": "SkillFlow",
+          "exemple": ""
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Visualisation : Matplotlib et Seaborn' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Visualisation : Matplotlib et Seaborn', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Visualisation : Matplotlib et Seaborn",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Visualisation : Matplotlib et Seaborn' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Visualisation : Matplotlib et Seaborn.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    },
+    {
+      "numero": 3,
+      "titre": "Analyse Exploratoire et Storytelling",
+      "introduction": "L'EDA (Exploratory Data Analysis) est la première étape de tout projet data.",
+      "sections": [
+        {
+          "titre": "Pipeline d'Analyse",
+          "contenu": "Date : Mar 30, 2026 Version : 3.0.2 Download documentation : Zipped HTML Previous versions : Documentation of previous pandas versions is available at\n pandas.pydata.org . Useful links :\n Binary Installers |\n Source Repository |\n Issues & Ideas |\n Q&A Support |\n Mailing List pandas is an open source, BSD-licensed library providing high-performance,\neasy-to-use data structures and data analysis tools for the Python \nprogramming language. New to pandas ? Check out the getting started guides. They contain an\nintroduction to pandas’ main concepts and links to additional tutorials.\n\nThe user guide provides in-depth information on the\nkey concepts of pandas with useful background information and explanation. The reference guide contains a detailed description of\nthe pandas API. The reference describes how the methods work and which parameters can\nbe used. It assumes that you have an understanding of the key concepts. Saw a typo in the documentation? Want to improve\nexisting functionalities? The contributing guidelines will guide\nyou through the process of improving pandas. &copy 2026, pandas via NumFOCUS, Inc. Hosted by OVHcloud . Built with the PyData Sphinx Theme 0.16.1.",
+          "points_cles": [
+            "1. Comprendre la données (shape, types, missing)",
+            "2. Nettoyer (imputer, convertir, supprimer)",
+            "3. Explorer (distributions, corrélations, outliers)",
+            "4. Communiquer (visualisations, storytelling)"
+          ],
+          "source": "SkillFlow",
+          "exemple": "",
+          "source_enrichissement": "Scrapling (web scraping)"
+        }
+      ],
+      "quiz": [
+        {
+          "question": "Quel concept est le plus important dans 'Analyse Exploratoire et Storytelling' ?",
+          "options": [
+            "Le premier concept",
+            "Tous les concepts sont interconnectés",
+            "Aucun",
+            "Seulement le dernier"
+          ],
+          "reponse": "Tous les concepts sont interconnectés",
+          "explication": "Dans 'Analyse Exploratoire et Storytelling', les concepts sont complémentaires et forment un ensemble cohérent."
+        }
+      ],
+      "exercice": {
+        "titre": "Exercice Pratique — Analyse Exploratoire et Storytelling",
+        "difficulte": "Intermédiaire",
+        "duree": "30 min",
+        "enonce": "Appliquez les concepts de 'Analyse Exploratoire et Storytelling' dans un mini-projet pratique.",
+        "solution": "La solution utilise les techniques apprises dans le chapitre sur Analyse Exploratoire et Storytelling.",
+        "criteres": [
+          "✓ Application correcte des concepts",
+          "✓ Code fonctionnel",
+          "✓ Bonnes pratiques respectées"
+        ]
+      }
+    }
+  ],
+  "quiz_global": [
+    {
+      "question": "Résumez les concepts fondamentaux de Data Science",
+      "reponse": "Les concepts fondamentaux couvrent les bases théoriques et pratiques nécessaires pour maîtriser Data Science."
+    }
+  ],
+  "ressources": [
+    {
+      "nom": "Documentation officielle",
+      "url": "https://pandas.pydata.org/docs/",
+      "type": "documentation"
+    }
+  ]
+}

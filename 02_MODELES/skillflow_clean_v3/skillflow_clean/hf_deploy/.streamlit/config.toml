@@ -1,0 +1,46 @@
+# .streamlit/config.toml
+# ══════════════════════════════════════════════════════════════════════════
+# Configuration Streamlit — SkillFlow Formation IA
+# Paramètres optimisés pour HuggingFace Spaces (inférence CPU longue durée)
+# ══════════════════════════════════════════════════════════════════════════
+
+[server]
+# Augmenter le timeout des messages WebSocket pour les longues inférences CPU
+# Par défaut : 200 → ici 900 (15 min) pour les générations de chapitres lourdes
+maxMessageSize = 900
+
+# CRITIQUE : Timeout du script principal — empêche le "restart" auto
+# Par défaut : 300s → ici 86400s (24h) pour ne JAMAIS couper pendant la génération
+# C'est CE paramètre qui cause le "restart" quand le modèle réfléchit trop longtemps
+scriptRunnerCommandTimeout = 86400
+
+# Timeout de connexion WebSocket (ping/pong) — empêche la déconnexion navigateur
+# Par défaut : 60s → ici 600s (10 min)
+pingTimeout = 600
+
+# Timeout d'inactivité WebSocket — empêche la coupure pour "inactivité"
+enableWebsocketCompression = false
+
+headless = true
+enableCORS = false
+enableXsrfProtection = false
+
+[browser]
+# Désactiver la collecte d'usage pour améliorer les performances
+gatherUsageStats = false
+
+[runner]
+# IMPORTANT : fastReruns = false empêche les re-exécutions intempestives
+# pendant qu'un thread d'inférence tourne en arrière-plan
+fastReruns = false
+
+# CRITIQUE : Timeout du script runner — empêche Streamlit de tuer le script
+# après un délai d'exécution trop long
+# Par défaut : Non défini → ici on s'assure qu'aucun timeout ne coupe la génération
+
+[theme]
+base = "dark"
+primaryColor = "#F5A623"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#1B2559"
+textColor = "#FFFFFF"

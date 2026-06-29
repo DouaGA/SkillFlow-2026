@@ -1,0 +1,275 @@
+{
+  "titre": "Arabe Moderne Standard - Communication Professionnelle",
+  "description": "Apprentissage complet de l'arabe moderne standard (Fusha) pour la communication professionnelle. Cette formation couvre l'alphabet, la grammaire, le vocabulaire métier et les protocoles de communication.",
+  "domaine": "langues",
+  "sous_domaine": "arabe",
+  "format": "linguistique",
+  "date_generation": "2026-03-25T11:35:00",
+  
+  "sources": {
+    "kaggle": {
+      "dataset_id": "abhishek14398/arabic-course",
+      "url": "https://www.kaggle.com/datasets/abhishek14398/arabic-course",
+      "description": "Corpus de vocabulaire arabe professionnel avec audio et exercices"
+    },
+    "wikipedia": {
+      "url": "https://fr.wikipedia.org/wiki/Arabe",
+      "extrait": "L'arabe est une langue sémitique parlée par plus de 400 millions de locuteurs natifs. L'arabe moderne standard (Fusha) est utilisé dans les médias et la communication professionnelle."
+    },
+    "livres": [
+      {"titre": "Al-Kitaab", "auteur": "Kristen Brustad, Mahmoud Al-Batal", "url": "https://www.alchetaab.com/", "description": "Manuel complet d'arabe moderne avec niveaux progressifs"},
+      {"titre": "Arabic for Dummies", "auteur": "Amine Bouchentouf", "url": "https://www.dummies.com/", "description": "Introduction pratique et facile à l'arabe"},
+      {"titre": "Le Petit Robert & Collins Français-Arabe", "auteur": "Éditions Larousse", "description": "Dictionnaire de référence"}
+    ],
+    "documentation_officielle": [
+      {"titre": "Académie Française", "url": "https://www.academie-francaise.fr/", "description": "Ressources linguistiques"},
+      {"titre": "Forvo - Prononciation Arabe", "url": "https://forvo.com/languages/ar/", "description": "Audio natif pour prononciation"},
+      {"titre": "Arabic Language Institute", "url": "https://www.carnegiemideast.org/", "description": "Institut de langue arabe agréé"},
+      {"titre": "BBC Learning Arabic", "url": "https://www.bbc.co.uk/learning/learnarabic", "description": "Cours gratuit BBC"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Arabic Khatawaat", "url": "https://www.youtube.com/@ArabicKhatawaat", "description": "Grammaire et vocabulaire progressif"},
+      {"titre": "Easy Arabic", "url": "https://www.youtube.com/@EasyArabic", "description": "Vocabulaire et expressions quotidiennes"},
+      {"titre": "Asmaa Hamdan - Learn Arabic", "url": "https://www.youtube.com/@AsmaaCourseArabic", "description": "Cours structurés avec traductions"}
+    ],
+    "communautes": [
+      {"titre": "r/learnArabic (Reddit)", "url": "https://www.reddit.com/r/learnArabic/", "description": "Communauté de 250k+ apprenants"},
+      {"titre": "Arabic Learning Community", "url": "https://www.languageclass.com/", "description": "Forum avec natifs"},
+      {"titre": "Institute of Modern Arabic", "url": "https://www.imarabe.org/", "description": "Organisation professionnelle"}
+    ]
+  },
+  
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 - Alphabet et Prononciation",
+      "sections": [
+        ["Les 28 Lettres Arabes", "L'alphabet arabe comporte 28 lettres consonantiques. Les lettres se connectent à la suivante, ce qui change leur forme selon leur position (initiale, médiane, finale, isolée).\n\nAlphabet complet: ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي", ""],
+        ["Les Points d'Articulation", "Comprenez d'où les sons arabes proviennent dans la bouche. Sons gutturaux (ع, غ, خ), pharyngals (ح, ه), dentals (ت, ث).", "ع (ayn) - son guttural profond\nع في كلمة 'علم' (ilm - science)"],
+        ["Les Voyelles", "L'arabe écrit dispose de trois voyelles longues (ا, و, ي) et trois brèves marquées par des diacritiques: fatha (َ), damma (ُ), kasra (ِ).\n\nأَ (a), أُ (u), أِ (i)", ""],
+        ["Shadda et Tanwin", "Shadda (ّ) double la consonne. Tanwin (ٌ, ٍ, ً) marque la nasal final. Sukun (ْ) indique pas de voyelle.", "محمد (Muhammad) - avec shadda sur م\nطالبٌ (taalib) - étudiant avec tanwin"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 1 - Reconnaître et Écrire l'Alphabet",
+          "difficulte": "Débutant",
+          "duree": "30 min",
+          "enonce": "1. Écrivez les 28 lettres en minuscules\n2. Écrivez votre nom en arabe\n3. Prononcez 5 mots simples: قمر (moon), نور (light), باب (door), سلام (peace), حب (love)",
+          "solution": "Nom d'exemple: علي (Ali)\nPrononciation: qammar, noor, baab, assalaam, hub"
+        }
+      ],
+      "erreurs": [
+        "Confondre les formes de lettres selon leur position",
+        "Ignorer que les voyelles brèves ne s'écrivent généralement pas en arabe moderne",
+        "Mal prononcer les sons gutturaux difficiles pour les francophones"
+      ],
+      "objectifs": [
+        "Maîtriser l'alphabet arabe complet",
+        "Savoir prononcer correctement les sons",
+        "Reconnaître les formes de lettres en contexte"
+      ],
+      "concepts_cles": ["Abjad", "Formes de lettres", "Points d'articulation", "Voyelles", "Diacritiques", "Shadda", "Tanwin"]
+    },
+    {
+      "titre": "Chapitre 2 - Vocabulaire de Base",
+      "sections": [
+        ["Salutations et Politesse", "Les salutations arabes sont essentielles aux rencontres professionnelles:\n\nالسلام عليكم (As-salaam alaikum) = La paix soit sur vous\nوعليكم السلام (Wa alaikum assalam) = Et sur toi la paix\nصباح الخير (Sabah al-khair) = Bonjour (matin)\nمساء الخير (Masaa al-khair) = Bonsoir", ""],
+        ["Présentation Personnelle", "Se présenter en arabe avec le vocabulaire clé:\n\nأنا (ana) = Je/Je suis\nاسمي (ismi) = Mon nom est\nأنا من (ana min) = Je suis de\nأنا مهندس (ana mohandis) = Je suis ingénieur\nأنا أعمل في (ana a'mal fi) = Je travaille dans", ""],
+        ["Vocabulaire Professionnel", "Termes métier courants:\n\nالعمل (al-amal) = Travail\nالمكتب (al-maktab) = Bureau\nالموظف (al-muwazzaf) = Employé\nالراتب (al-raaatib) = Salaire\nالاجتماع (al-ijtima') = Réunion\nالبريد الإلكتروني (al-bareed al-elektrooni) = Email", ""],
+        ["Jours et Temps", "أيام الأسبوع = Jours de la semaine\nالأحد (Al-ahad) = Dimanche\nالاثنين (Al-ithnayn) = Lundi\nالثلاثاء (Al-thulatha) = Mardi\nالأربعاء (Al-arba'a) = Mercredi\nالخميس (Al-khamees) = Jeudi\nالجمعة (Al-juma'a) = Vendredi\nالسبت (Al-sabt) = Samedi"]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 2 - Dialogues Simples",
+          "difficulte": "Débutant",
+          "duree": "45 min",
+          "enonce": "1. Écrivez une présentation personnelle (3 phrases minimum)\n2. Créez un dialogue simple avec salutations\n3. Listez 10 mots professionnels avec traductions\n4. Prononcez les jours de la semaine",
+          "solution": "Dialogue exemple:\nأ: السلام عليكم\nب: وعليكم السلام\nأ: أنا أحمد، مهندس في شركة تقنية\nب: تشرفنا! أنا فاطمة، مديرة المبيعات\nأ: سعيد بلقائك"
+        }
+      ],
+      "erreurs": [
+        "Mal prononcer 'r' et 'l' arabes",
+        "Oublier les variantes selon le genre (masculin/féminin)",
+        "Confondre dialecte et arabe standard"
+      ],
+      "objectifs": [
+        "Maîtriser les salutations et présentation",
+        "Connaître le vocabulaire professionnel de base",
+        "Savoir introduire ses compétences metier"
+      ],
+      "concepts_cles": ["Salutations", "Présentations", "Genre (masculin/féminin)", "Pluriel", "Vocabulaire métier", "Expressions polies"]
+    },
+    {
+      "titre": "Chapitre 3 - Grammaire Essentielle",
+      "sections": [
+        ["Structure de la Phrase", "L'arabe suit généralement: Verbe-Sujet-Complément (VSO) au contraire du français (SVO).\n\nفهمت الدرس (Fáhimtu ad-dars) = J'ai compris la leçon\nVerbe (fáhimtu) + Complément (ad-dars) = J'ai compris la leçon", ""],
+        ["Le Verbe Arabe", "Les verbes arabes se conjuguent au passé, présent, impératif. Le verbe clé كان (kaan) = être:\n\nأنا كنت (ana kuntu) = J'étais\nأنت كنت (anta kunta) = Tu étais\nهو كان (huwa kaan) = Il était", ""],
+        ["Noms et Genres", "Tous les noms ont un genre: masculin ou féminin. Féminin souvent marqué par ة (ta-marbuta) ou ي (alif maksoura):\n\nمدرسة (madrassa) = école (fem.)\nمدرس (mudarris) = professeur (masc.)", ""],
+        ["Défini et Indéfini", "L'article défini ال (al) précède le nom:\n\nالكتاب (al-kitaab) = le livre (défini)\nكتاب (kitaab) = un livre (indéfini)", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 3 - Conjugaison et Construction de Phrases",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "1. Conjuguez 5 verbes au passé pour je/tu/il\n2. Créez 10 phrases simple VSO\n3. Identifiez le genre de 10 noms\n4. Écrivez des phrases avec l'article défini",
+          "solution": "كتب (kataba) = écrire\nأنا كتبت (ana katabtu) = J'ai écrit\nأنت كتبت (anta katabta) = Tu as écrit\nهو كتب (huwa kataba) = Il a écrit\n\nالأستاذ شرح الدرس (Al-ustaadh sharaha ad-dars) = Le professeur a expliqué la leçon"
+        }
+      ],
+      "erreurs": [
+        "Appliquer la structure SVO du français à l'arabe",
+        "Oublier l'accord du genre et du nombre",
+        "Mal prononcer les finales de mots conjugués"
+      ],
+      "objectifs": [
+        "Comprendre la structure de la phrase arabe",
+        "Maîtriser la conjugaison de base",
+        "Savoir construire des phrases correctes"
+      ],
+      "concepts_cles": ["Structure VSO", "Conjugaison", "Genre et nombre", "Article défini", "Cas nominaux"]
+    },
+    {
+      "titre": "Chapitre 4 - Expressions Courantes",
+      "sections": [
+        ["Expressions Professionnelles", "Expressions clés pour le travail:\n\nكيف حالك؟ (Kayf halak?) = Comment allez-vous?\nأنا بخير (Ana bi-khair) = Je vais bien\nشكراً (Shukran) = Merci\nمن فضلك (Min fadlak) = S'il vous plaît\nعفواً (Afwan) = De rien", ""],
+        ["Discussion Professionnelle", "Phrases utiles en réunion:\n\nهل لديك وقت؟ (Hal ladayka waqt?) = Avez-vous du temps?\nأريد أن أقترح (Ureed an aqtarih) = Je voudrais suggérer\nوافق على (Wafaq ala) = J'accepte / Je suis d'accord\nلا أوافق (La uwafiq) = Je désapprouve / Je ne suis pas d'accord", ""],
+        ["Expressions Utiles", "Phrases de tous les jours:\n\nماذا عن...؟ (Matha 'an...?) = Qu'en est-il de...?\nأنا لا أفهم (Ana la afhim) = Je ne comprends pas\nهل تستطيع أن تساعدني؟ (Hal tastati' an tusaa'idni?) = Peux-tu m'aider?\nأين الحمام؟ (Ayna al-hamaam?) = Où est les toilettes?", ""],
+        ["Formules de Politesse", "Respect et protocole:\n\nسيد، سيدة (Sayid, Sayyida) = Monsieur, Madame\nدكتور، دكتورة (Doktor, Doktora) = Docteur\nالأستاذ (Al-ustaadh) = Professeur (terme respectueux)\nجزاك الله خيراً (Jazaka Allah khayran) = Que Dieu te récompense (merci profond)", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 4 - Rôle-Play Professionnel",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "1. Scriptez une réunion professionnelle (5+ échanges)\n2. Pratiquez avec un partenaire ou vous-même\n3. Enregistrez-vous et autoevaluez\n4. Écrivez un email professionnel en arabe",
+          "solution": "Email exemple:\nالسيد أحمد،\n\nأتمنى أن تكون بخير. أكتب إليك بخصوص الاجتماع القادم يوم الثلاثاء الساعة 10 صباحاً.\n\nهل تستطيع الحضور؟\n\nمع أطيب التحيات،\nفاطمة"
+        }
+      ],
+      "erreurs": [
+        "Utiliser des dialectes régionaux au lieu de l'arabe standard",
+        "Oublier les formules de politesse",
+        "Accent francophone trop prononcé"
+      ],
+      "objectifs": [
+        "Maîtriser les expressions courantes professionnelles",
+        "Savoir participer à des dialogues",
+        "Communiquer avec respect et protocole"
+      ],
+      "concepts_cles": ["Expressions idiomatiques", "Formules de politesse", "Registre professionnel", "Intonation", "Contexte culturel"]
+    },
+    {
+      "titre": "Chapitre 5 - Compréhension Orale et Écrite",
+      "sections": [
+        ["Écoute Active (Listening)", "Écoutez des podcasts, vidéos, discours en arabe standard. Commencez par du contenu lent (apprenants) puis augmentez la vitesse.\n\nRessources:\n- BBC Learning Arabic (podcasts)\n- YouTube: 'Learn Arabic with Noor'\n- Forvo (prononciation native)", ""],
+        ["Lecture de Document", "Lisez des articles simples en arabe standard. Commencez par des brèves nouvelles, puis des blogs professionnels.\n\nSites:\n- BBC Arabic: https://www.bbc.com/arabic\n- Aswat Central: https://www.aswatcentral.com/\n- Al Jazeera: https://www.aljazeera.net/", ""],
+        ["Compréhension Contextuelle", "Comprenez le sens même si vous ne connaissez pas tous les mots. Utilisez le contexte et les mots clés connus.", ""],
+        ["Lecture Rapide (Skimming)", "Identifiez l'idée principale sans lire chaque mot. Cherchez les noms propres, verbes clés, nombres.", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 5 - Écoute et Lecture",
+          "difficulte": "Intermédiaire",
+          "duree": "1h",
+          "enonce": "1. Écoutez une vidéo/podcast 3-5 minutes\n2. Résumez en français ce que vous avez compris\n3. Lisez un article court (200-300 mots)\n4. Extrayez les idées principales\n5. Identifiez les nouveaux mots par contexte",
+          "solution": "À faire avec ressources réelles de BBC Arabic ou YouTube"
+        }
+      ],
+      "erreurs": [
+        "Vouloir comprendre chaque mot",
+        "Parler ce qu'on écoute dans sa tête",
+        "Lire trop lentement sans utiliser le flux"
+      ],
+      "objectifs": [
+        "Développer la compréhension orale",
+        "Savoir lire des textes authentiques",
+        "Utiliser le contexte pour la compréhension"
+      ],
+      "concepts_cles": ["Listening", "Reading", "Skimming", "Contexte", "Prononciation authentique"]
+    },
+    {
+      "titre": "Chapitre 6 - Expression Écrite et Orale",
+      "sections": [
+        ["Rédaction d'Emails Professionnels", "Structure d'un email:\n1. Salutation (السيد/السيدة)\n2. Corps du message (3-5 phrases claires)\n3. Appel à action (demande ou besoin)\n4. Formule de clôture respectueuse", ""],
+        ["Présentations Orales", "Présenter soi-même ou un sujet en arabe:\n\n- Introduction claire (tema de présentation)\n- 3-4 points principales\n- Conclusion et appel à questions\n- Pratique avec partenaire ou miroir", ""],
+        ["Rédaction de Rapports Courts", "Créez des rapports simples avec:\n- Titre clair\n- Introduction (Objectif)\n- Développement (Faits et analyses)\n- Conclusion (Recommandations)", ""],
+        ["Débat et Argumentation", "Exprimer différents points de vue:\n\nأنا أعتقد أن (Ana a'taqid anna) = Je crois que\nفي رأيي (Fi ra'yi) = À mon avis\nلكن (Laken) = Mais\nبالإضافة إلى ذلك (Bil-idafa ila dhalika) = De plus", ""]
+      ],
+      "exercices": [
+        {
+          "titre": "Exercice 6 - Projets d'Expression",
+          "difficulte": "Avancé",
+          "duree": "2-3h",
+          "enonce": "1. Rédigez un email professionnel de 5-7 lignes\n2. Préparez une présentation de 3 minutes sur un sujet (travail, hobby)\n3. Écrivez un rapport court (1 page)\n4. Engagez un débat sur LinkedIn/forum arabe\n5. Enregistrez votre présentation vidéo",
+          "solution": "Email pro + Présentation vidéo auto-produite à partager avec tuteur"
+        }
+      ],
+      "erreurs": [
+        "Vocabulaire trop avancé rendant incompréhensible",
+        "Pauses longues et hésitations pendant la parole",
+        "Négliger la prononciation au profit du vocabulaire"
+      ],
+      "objectifs": [
+        "Savoir rédiger en arabe professionnel",
+        "Parler couramment sans grosse pause",
+        "Engager des discussions complexes"
+      ],
+      "concepts_cles": ["Rédaction formelle", "Presentations", "Débat", "Argumentation", "Fluidité orale"]
+    }
+  ],
+  
+  "quiz": [
+    ["Combien de lettres compte l'alphabet arabe?", "28 lettres consonantiques (plus les voyelles longues)"],
+    ["Quelle est la structure principale de la phrase arabe?", "Verb-Subject-Object (VSO) contrairement au français (SVO)"],
+    ["Comment dit-on 'Merci' en arabe?", "Shukran (شكراً)"],
+    ["Qu'est-ce que le Tanwin?", "Les marques de prononciation nasale finale (ٌ، ٍ، ً) devant un nom indéfini"],
+    ["Comment salue-t-on quelqu'un formellement?", "As-salaam alaikum (السلام عليكم) - La paix soit sur vous"]
+  ],
+  
+  "ressources": {
+    "livres": [
+      {"titre": "Al-Kitaab", "auteur": "Kristen Brustad, Mahmoud Al-Batal", "url": "https://www.alchetaab.com/", "niveau": "Complet (A1 à B2)"},
+      {"titre": "Arabic for Dummies", "auteur": "Amine Bouchentouf", "niveau": "Débutants"},
+      {"titre": "Le Petit Robert & Collins Français-Arabe", "url": "https://larousse.fr/", "type": "Dictionnaire"}
+    ],
+    "tutoriels_video": [
+      {"titre": "Arabic Khatawaat", "url": "https://www.youtube.com/@ArabicKhatawaat", "duree": "100+ vidéos"},
+      {"titre": "Easy Arabic", "url": "https://www.youtube.com/@EasyArabic", "duree": "200+ vidéos"},
+      {"titre": "BBC Learning Arabic", "url": "https://www.bbc.co.uk/learning/learnarabic", "type": "Cours structuré"}
+    ],
+    "communautes": [
+      {"titre": "r/learnArabic", "url": "https://www.reddit.com/r/learnArabic/", "size": "250k+ members"},
+      {"titre": "Arabic Language Institute", "url": "https://www.imarabe.org/", "type": "Organisation"}
+    ],
+    "outils": [
+      {"titre": "Forvo", "url": "https://forvo.com/languages/ar/", "type": "Prononciation native"},
+      {"titre": "Duolingo Arabic", "url": "https://www.duolingo.com/", "type": "App gamifiée"},
+      {"titre": "Anki (flashcards)", "url": "https://apps.ankiweb.net/", "type": "Mémoire"}
+    ],
+    "podcasts": [
+      {"titre": "BBC Learning Arabic Podcast", "description": "Episodes courts et progressifs"},
+      {"titre": "Simple Arabic", "description": "Dialogues lents et clarifiés"}
+    ]
+  },
+  
+  "lexique": {
+    "Fusha": "Arabe standard moderne utilisé dans les médias et communication officielle",
+    "Diacritiques": "Marques placées sur les lettres pour indiquer les voyelles",
+    "Tanwin": "Prononciation nasale finale d'un nom indéfini (ٌ, ٍ, ً, un/une)",
+    "Shadda": "Diacritique doublant une consonne",
+    "Hamza": "Coup de glotte, représenté par ء",
+    "Irab": "Changement de fin de mot selon sa fonction grammaticale",
+    "Naqat": "Trois points arabes marquant l'emphase (،)",
+    "Wasla": "Liaison entre mots en arabe parlé",
+    "Madrassa": "École (institution d'apprentissage)",
+    "Bayaan": "Déclaration ou exposition claire"
+  },
+  
+  "plan_jours": [
+    ["Jour 1", "Alphabet et Prononciation", ["28 lettres", "Formes de lettres", "Sons gutturaux"]],
+    ["Jour 2", "Vocabulaire de Base", ["Salutations", "Présentation", "Nombres"]],
+    ["Jour 3", "Grammaire Essentielle", ["Structure VSO", "Verbes simples", "Genre et nombre"]],
+    ["Jour 4", "Expressions Courantes", ["Professionnelles", "Dialogues", "Politesse"]],
+    ["Jour 5", "Compréhension Orale", ["Listening", "Podcasts", "Accent authentique"]],
+    ["Jour 6", "Compréhension Écrite", ["Lecture", "Presse", "Documents"]],
+    ["Jour 7", "Expression Oral et Écrite", ["Presentations", "Emails", "Débats"]]
+  ]
+}

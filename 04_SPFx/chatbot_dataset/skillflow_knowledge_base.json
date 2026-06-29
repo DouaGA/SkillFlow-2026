@@ -1,0 +1,182 @@
+[
+  {
+    "category": "Général_SkillFlow",
+    "question": "Qu'est-ce que SkillFlow IA 2026 ?",
+    "answer": "SkillFlow IA 2026 est la plateforme centralisée et intelligente de notre entreprise dédiée à la gestion des compétences (GPEC), de la formation continue, et de la progression des carrières. Elle intègre des flux automatisés (Power Automate), de la data visualisation (Power BI) et de la gamification pour rendre l'apprentissage engageant.",
+    "tags": ["présentation", "concept", "définition"]
+  },
+  {
+    "category": "Général_SkillFlow",
+    "question": "Quels sont les différents portails de la plateforme et à qui s'adressent-ils ?",
+    "answer": "La plateforme comporte 4 grands portails : 1) Le Portail Employé (pour les collaborateurs, pour se former et suivre leurs badges). 2) Le Portail Manager (pour les chefs d'équipe, pour valider les demandes et suivre les compétences). 3) Le Portail RH (pour l'administration du catalogue, des budgets et la vue globale). 4) Le Portail Admin (réservé au support IT pour la gestion technique des accès et de la sécurité).",
+    "tags": ["portails", "accès", "rôles"]
+  },
+  {
+    "category": "Employé_Catalogue",
+    "question": "Comment puis-je consulter le catalogue des formations disponibles ?",
+    "answer": "Sur votre Portail Employé, cliquez sur l'onglet 'Catalogue'. Vous y trouverez la liste complète de toutes les formations. Vous pouvez utiliser la barre de recherche et les filtres (par catégorie, par durée ou par compétence visée) pour trouver la formation qui vous correspond le mieux.",
+    "tags": ["catalogue", "recherche", "filtres"]
+  },
+  {
+    "category": "Employé_Catalogue",
+    "question": "Est-ce qu'on y trouve des formations en e-learning ou uniquement en présentiel ?",
+    "answer": "SkillFlow gère des formations sous plusieurs formats : 'Présentiel', 'Distanciel' (e-learning ou visio Teams), et 'Hybride'. Le format (ou modalité) est toujours précisé sur la fiche de la session avant que vous ne vous inscriviez.",
+    "tags": ["format", "e-learning", "présentiel", "hybride"]
+  },
+  {
+    "category": "Employé_Inscription_Workflow",
+    "question": "Quelle est la procédure exacte pour m'inscrire à une formation ?",
+    "answer": "1) Allez dans le 'Catalogue'. 2) Cliquez sur la formation choisie. 3) Dans l'onglet 'Sessions', choisissez une date qui vous convient et cliquez sur 'S'inscrire'. 4) Un formulaire (Pop-up) s'ouvre : vous pouvez y ajouter un commentaire pour justifier votre demande auprès de votre manager. 5) Confirmez. Votre demande passe alors à l'état 'En attente'.",
+    "tags": ["inscription", "procédure", "demande"]
+  },
+  {
+    "category": "Employé_Inscription_Workflow",
+    "question": "Que se passe-t-il après avoir cliqué sur s'inscrire ? Est-ce automatique ?",
+    "answer": "Non, l'inscription n'est pas immédiate. Le système déclenche automatiquement un flux Power Automate. Votre Manager reçoit une notification (Teams/Email) lui demandant de valider votre demande. Si la formation engage un budget important, une validation RH supplémentaire peut être requise.",
+    "tags": ["workflow", "validation", "power automate"]
+  },
+  {
+    "category": "Employé_Inscription_Workflow",
+    "question": "Comment puis-je annuler une demande d'inscription que je viens de faire ?",
+    "answer": "Tant que votre demande est au statut 'En attente', vous pouvez l'annuler depuis l'onglet 'Mes Formations'. Si elle a déjà été approuvée, vous devez soit utiliser le bouton 'Annuler participation' s'il est disponible (selon les règles RH), soit contacter directement votre Manager ou le Formateur pour vous désister.",
+    "tags": ["annulation", "désinscription"]
+  },
+  {
+    "category": "Employé_Inscription_Workflow",
+    "question": "Combien de temps mon manager a-t-il pour valider ma demande ?",
+    "answer": "Généralement, une relance automatique est configurée au bout de 48h à 72h (via Power Automate) si le manager n'a pas traité la demande. Si le délai expire avant la date de la session sans réponse, la demande peut être auto-annulée ou escaladée aux RH selon la politique en vigueur.",
+    "tags": ["délai", "sla", "validation"]
+  },
+  {
+    "category": "Employé_Suivi",
+    "question": "Où voir le statut de mes demandes de formation (Acceptée, Refusée, En attente) ?",
+    "answer": "Tout est centralisé dans l'onglet 'Mes Formations' du Portail Employé. Vous y avez un tableau de bord personnel affichant des étiquettes de couleur pour chaque demande : Jaune pour 'En attente', Vert pour 'Acceptée', Rouge pour 'Refusée', et Gris pour 'Terminée'.",
+    "tags": ["statut", "suivi", "mes formations"]
+  },
+  {
+    "category": "Employé_Suivi",
+    "question": "Où trouver le lien Teams (ou l'adresse de la salle) pour ma formation de demain ?",
+    "answer": "Dès que votre demande est 'Acceptée', les détails de la session, incluant le lien Microsoft Teams ou l'adresse physique de la salle, seront visibles dans la fiche détaillée de votre formation sous 'Mes Formations'. Vous recevrez également une invitation Outlook.",
+    "tags": ["lien", "salle", "convocation", "teams"]
+  },
+  {
+    "category": "Manager_Validation",
+    "question": "En tant que Manager, où dois-je aller pour valider ou refuser les formations de mes collaborateurs ?",
+    "answer": "Sur le Portail Manager, rendez-vous dans la section 'Demandes en attente' ou 'Suivi Équipe'. Un tableau répertorie toutes les demandes de vos employés. Vous y trouverez des boutons d'action rapide 'Approuver' et 'Refuser'. Vous pourrez aussi y ajouter un commentaire de décision.",
+    "tags": ["manager", "validation", "équipe"]
+  },
+  {
+    "category": "Manager_Validation",
+    "question": "Si je refuse la demande de formation d'un employé, est-il prévenu ?",
+    "answer": "Oui, absolument. Si vous cliquez sur 'Refuser', une boîte de dialogue vous proposera (ou obligera) à laisser un commentaire explicatif. Dès validation, un email automatisé via Power Automate informe le collaborateur du refus et de votre motif.",
+    "tags": ["refus", "notification", "communication"]
+  },
+  {
+    "category": "Manager_GPEC",
+    "question": "Qu'est-ce que l'onglet GPEC sur le portail Manager ?",
+    "answer": "La section GPEC (Gestion Prévisionnelle des Emplois et des Compétences) est un outil stratégique. Elle permet au manager de visualiser le radar de compétences de son équipe, d'identifier les 'Skills Gap' (compétences manquantes) pour un poste donné, et de recommander proactivement des formations pertinentes.",
+    "tags": ["gpec", "radar", "skills gap", "évaluation"]
+  },
+  {
+    "category": "RH_Catalogue",
+    "question": "Comment le département RH met-il à jour le catalogue de formations ?",
+    "answer": "Sur le Portail RH, les administrateurs Formation peuvent accéder au gestionnaire de catalogue. Via un formulaire dédié (lié à une liste SharePoint globale), ils peuvent créer, modifier, ou archiver des programmes de formation, ajuster la description, les catégories, et lier les compétences correspondantes.",
+    "tags": ["rh", "gestion catalogue", "création"]
+  },
+  {
+    "category": "RH_Sessions",
+    "question": "Comment les RH planifient-elles une nouvelle session pour une formation existante ?",
+    "answer": "Toujours sur le Portail RH, en ouvrant les détails d'une formation du catalogue, l'équipe RH ou l'Admin peut ajouter une nouvelle 'Session' en précisant la date de début, date de fin, la capacité maximale d'inscrits, le formateur assigné, et le format (Distanciel/Présentiel).",
+    "tags": ["planification", "session", "date", "capacité"]
+  },
+  {
+    "category": "Certifications_Diplomes",
+    "question": "À quel moment le certificat de formation m'est-il délivré ?",
+    "answer": "Le certificat est généré automatiquement dès que la session passe au statut 'Terminée' (action généralement réalisée par le formateur ou l'admin une fois la présence validée). Le processus Power Automate se charge de créer le PDF.",
+    "tags": ["certificat", "diplôme", "délivrance"]
+  },
+  {
+    "category": "Certifications_Diplomes",
+    "question": "Où est-ce que je peux télécharger mes anciens certificats ?",
+    "answer": "Sur votre Portail Employé, une section 'Mes Certifications' (ou 'Achievements') répertorie toutes vos formations achevées. Vous y trouverez un bouton de téléchargement (icône PDF) pour récupérer officiellement votre document nominatif.",
+    "tags": ["téléchargement", "pdf", "mes certifications"]
+  },
+  {
+    "category": "Gamification_Badges",
+    "question": "C'est quoi ces histoires de badges sur SkillFlow ?",
+    "answer": "Pour rendre l'apprentissage plus ludique (Gamification), SkillFlow octroie des Badges (par ex : Novice, Intermédiaire, Expert, ou 'BeeExpert') chaque fois que vous terminez des formations spécifiques ou que vous validez un certain volume de compétences. Vos badges s'affichent sur votre profil.",
+    "tags": ["gamification", "badges", "niveaux", "expert"]
+  },
+  {
+    "category": "Gamification_Recompenses",
+    "question": "J'ai entendu parler d'un système de récompense hebdomadaire ou budgétaire, comment ça marche ?",
+    "answer": "Oui ! SkillFlow possède un outil de 'Weekly Budget Rewards'. Un workflow Power Automate analyse l'engagement hebdomadaire des équipes. Les collaborateurs complétant leurs cursus rapidement peuvent se voir attribuer des points bonus ou débloquer des budgets de formation supplémentaires pour des sessions Premium.",
+    "tags": ["récompenses", "budget", "weekly", "points"]
+  },
+  {
+    "category": "Analytique_PowerBI",
+    "question": "Où trouve-t-on le dashboard de pilotage Power BI unifié ?",
+    "answer": "Le tableau de bord Power BI est embarqué prioritairamente sur les portails RH et Manager. Il a été conçu avec un affichage web fluide (défilement vertical sans sous-onglets encombrants) et respecte le design system 'Navy and Gold' de la plateforme.",
+    "tags": ["power bi", "dashboard", "accès"]
+  },
+  {
+    "category": "Analytique_PowerBI",
+    "question": "Quelles sont les données que je peux analyser sur Power BI en tant que RH ?",
+    "answer": "Le dashboard unifié inclut plusieurs pages de report consolidées : 1) Le ROI des formations (Retour sur Investissement, budget consommé vs alloué). 2) La GPEC Globale (évolution des compétences de l'entreprise). 3) La Satisfaction (résultats des évaluations à chaud/froid).",
+    "tags": ["statistiques", "kpi", "roi", "satisfaction", "budget"]
+  },
+  {
+    "category": "Admin_Technique",
+    "question": "En tant qu'Admin, comment chercher et gérer les accès d'un utilisateur spécifique ?",
+    "answer": "Le Portail Admin dispose d'un 'User Management Tab' (Centre de recherche utilisateur). Ce module sécurisé (AdminGuard) permet de chercher n'importe quel profil d'employé via l'API Graph/SharePoint, de voir ses groupes de permissions (Employé, Manager, RH) et de les modifier si nécessaire.",
+    "tags": ["admin", "recherche utilisateur", "permissions", "sécurité"]
+  },
+  {
+    "category": "Support_Technique",
+    "question": "Je veux m'inscrire mais le portail affiche une erreur SharePoint, que dois-je faire ?",
+    "answer": "Prenez une capture d'écran du message d'erreur (souvent lié à des permissions de liste SharePoint). Rendez-vous dans la section 'Aide' ou contactez l'informatique en leur précisant votre erreur. En attendant, patientez et rafraîchissez la page dans quelques minutes.",
+    "tags": ["bug", "erreur", "support", "sharepoint"]
+  },
+  {
+    "category": "Support_Informations",
+    "question": "L'IA de ce chatbot (c'est-à-dire toi) a accès à mes données personnelles ?",
+    "answer": "Mon rôle principal en tant que chatbot SkillFlow est de vous guider sur les processus et de puiser dans la base de connaissances du catalogue. Je ne modifie pas vos données manuellement, et je vous indique uniquement les statistiques générales et les démarches à suivre. Vos informations (RH, Managers) restent sécurisées via votre compte Microsoft 365.",
+    "tags": ["ia", "confidentialité", "données"]
+  },
+  {
+    "category": "Workflow_Fin_de_session",
+    "question": "Qui marque une session de formation comme 'Terminée' pour que je reçoive mon certificat ?",
+    "answer": "C'est généralement le Formateur (à la fin de sa classe) ou l'administrateur RH qui valide la liste finale de présence. Une fois ce statut mis à jour dans le système, le flux de diplôme se déclenche instantanément pour tous les participants présents.",
+    "tags": ["clôture", "fin de session", "présence"]
+  },
+  {
+    "category": "Manager_Demande_Hors_Catalogue",
+    "question": "Un membre de mon équipe a besoin d'une formation qui n'est pas dans le catalogue, est-ce possible ?",
+    "answer": "Dans le processus actuel de SkillFlow IA 2026, si la formation est absente, l'employé ou le manager peut soumettre une 'Demande de formation hors-catalogue' (ou un ticket de suggestion au service RH). Les RH évalueront alors la pertinence d'ajouter ce cours à la prochaine révision du catalogue.",
+    "tags": ["hors catalogue", "suggestion", "demande spéciale"]
+  },
+  {
+    "category": "Général_SkillFlow",
+    "question": "Puis-je accéder à SkillFlow depuis mon téléphone mobile ?",
+    "answer": "Oui. SkillFlow est construit avec une architecture responsive (notamment grâce au framework SPFx et aux styles modernisés). Les portails s'adaptent à la taille de votre écran pour que vous puissiez suivre vos parcours de formation en mobilité.",
+    "tags": ["mobile", "responsive", "téléphone"]
+  },
+  {
+    "category": "Manager_Budget",
+    "question": "Comment suivre la consommation du budget alloué à mon département ?",
+    "answer": "Le portail Manager donne un accès à un widget budgétaire ou un accès restreint aux KPIs budgétaires du dashboard Power BI. Vous pourrez y voir le montant total alloué (Budget Initial), le montant engagé (formations acceptées) et le solde restant.",
+    "tags": ["budget départment", "suivi financier", "coût"]
+  },
+  {
+    "category": "Employé_Evaluation",
+    "question": "Dois-je faire quelque chose une fois la formation terminée ?",
+    "answer": "Oui. Souvent, SkillFlow va déclencher l'envoi d'un court formulaire d'évaluation à chaud (satisfaction sur le formateur, le contenu, la salle). Il est fortement recommandé de le remplir, car vos retours alimentent directement les statistiques Power BI des RH pour améliorer le catalogue.",
+    "tags": ["évaluation à chaud", "satisfaction", "feedback"]
+  },
+  {
+    "category": "Employé_Catalogue",
+    "question": "Quelles sont les thématiques principales du catalogue de SkillFlow ?",
+    "answer": "Le catalogue est très vaste et couvre des domaines variés comme : les Soft Skills (Management, Communication), les Hard Skills (IT, Langages de programmation, Cyber Sécurité), les formations réglementaires liées à votre métier, et les formations aux outils internes (notamment la suite Microsoft 365).",
+    "tags": ["thématiques", "sujets", "soft skills", "hard skills"]
+  }
+]

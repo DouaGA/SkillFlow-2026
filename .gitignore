@@ -1,0 +1,125 @@
+# =============================================================
+# SkillFlow 2026 — .gitignore
+# =============================================================
+
+# ======= 🔒 SECRETS & CREDENTIALS (CRITICAL) =======
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# ======= 🐍 Python =======
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+*.whl
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ======= 🐍 Python Virtual Environments =======
+venv/
+.venv/
+venv_main/
+env/
+ENV/
+
+# ======= 📦 Node.js / SPFx =======
+node_modules/
+lib/
+dist/
+temp/
+release/
+*.sppkg
+.npmrc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# ======= 🏗️ SPFx Build Artifacts =======
+sharepoint/solution/
+*.tsbuildinfo
+
+# ======= 💻 IDE & Editor =======
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.claude/
+.mcp.json
+*.code-workspace
+
+# ======= 🖥️ OS Files =======
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+
+# ======= 🤖 Large Files / ML Models =======
+*.zip
+*.tar.gz
+*.tar.bz2
+*.rar
+*.7z
+*vosk-model*
+poppler-*/
+*checkpoint*
+*tinyllama-formation*
+*finetuned*
+*.dll
+*.so
+*.dylib
+*.bin
+*.onnx
+*.h5
+*.pt
+*.pth
+*.safetensors
+
+# ======= 🧪 Debug & Temporary =======
+debug_*.json
+test_chat.json
+final_test.json
+id_test.json
+*.log
+build_log.txt
+scratch/
+*.tmp
+.cache/
+**/.cache/
+
+# ======= 💾 Backups =======
+BACKUP_*/
+backup/
+BACKUP_DELETE_*/
+
+# ======= 📊 Generated Files =======
+*.pptx
+guides_pdf/
+*.pdf
+
+# ======= 🐳 Docker =======
+.docker/
+
+# ======= 📝 LaTeX Build =======
+Rapport_LaTeX/*.aux
+Rapport_LaTeX/*.log
+Rapport_LaTeX/*.out
+Rapport_LaTeX/*.toc
+Rapport_LaTeX/*.lof
+Rapport_LaTeX/*.lot
+Rapport_LaTeX/*.fls
+Rapport_LaTeX/*.fdb_latexmk
+Rapport_LaTeX/*.synctex.gz
+Rapport_LaTeX/*.bbl
+Rapport_LaTeX/*.blg

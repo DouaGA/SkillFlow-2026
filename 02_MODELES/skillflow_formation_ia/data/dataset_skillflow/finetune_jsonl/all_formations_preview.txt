@@ -1,0 +1,18 @@
+PREVIEW: 21 formations prêtes pour finetune
+======================================================================
+
+Formation 1: Finance d'entreprise et marchés financiers
+Chapitres: 4
+
+Formation 2: Gestion de projet — méthodes agiles et classiques
+Chapitres: 4
+
+Formation 3: Marketing digital — stratégies et outils
+Chapitres: 4
+
+Formation 4: UX/UI design — conception d'interfaces centrée utilisateur
+Chapitres: 4
+
+Formation 5: Data science — analyse et science des données
+Chapitres: 4
+

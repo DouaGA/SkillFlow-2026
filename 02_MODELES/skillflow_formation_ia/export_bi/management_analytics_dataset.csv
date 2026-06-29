@@ -1,0 +1,201 @@
+﻿ID_Demande;Date_Soumission;Departement;Domaine;Budget_Demande;Budget_Approuve;Statut_Final;Jours_Validation
+DEM-001;2026-04-10;Ressources Humaines;Management;740;0;En Attente Manager;
+DEM-002;2026-01-13;Finance;Soft Skills;2790;2790;Approuvee;12
+DEM-003;2025-10-30;Production;Management;2180;2180;Approuvee;1
+DEM-004;2025-12-01;Ressources Humaines;Marketing;1390;1390;Approuvee;3
+DEM-005;2026-02-24;Ressources Humaines;IT & Cloud;520;0;En Attente RH;
+DEM-006;2025-12-18;Finance;Management;2860;2860;Approuvee;1
+DEM-007;2026-03-23;Marketing;Management;860;860;Approuvee;15
+DEM-008;2025-11-06;Production;Soft Skills;630;0;En Attente RH;
+DEM-009;2025-12-14;Commercial;Marketing;2980;2980;Approuvee;15
+DEM-010;2026-04-24;Ressources Humaines;Marketing;2510;0;En Attente RH;
+DEM-011;2026-03-25;DSI;Soft Skills;2180;0;En Attente Manager;
+DEM-012;2025-11-30;DSI;IT & Cloud;2850;2850;Approuvee;9
+DEM-013;2025-12-20;DSI;IT & Cloud;1800;0;Rejetee;10
+DEM-014;2026-01-02;Commercial;Finance;2450;0;En Attente RH;
+DEM-015;2025-12-19;Marketing;Soft Skills;2110;2110;Approuvee;7
+DEM-016;2026-01-31;Finance;IT & Cloud;1950;1950;Approuvee;3
+DEM-017;2026-04-24;Production;IT & Cloud;2930;2930;Approuvee;4
+DEM-018;2026-03-27;DSI;IT & Cloud;1170;0;En Attente Manager;
+DEM-019;2026-03-19;Production;Management;500;0;En Attente RH;
+DEM-020;2026-02-14;Commercial;Soft Skills;880;0;En Attente RH;
+DEM-021;2026-02-24;DSI;Finance;1550;0;En Attente Manager;
+DEM-022;2025-11-19;DSI;Marketing;710;0;Rejetee;6
+DEM-023;2025-12-14;Production;Finance;740;0;Rejetee;5
+DEM-024;2026-02-14;Ressources Humaines;Management;2160;0;En Attente Manager;
+DEM-025;2025-11-26;Finance;Finance;600;600;Approuvee;6
+DEM-026;2026-04-21;Ressources Humaines;Data & AI;2730;2730;Approuvee;10
+DEM-027;2026-03-13;Marketing;Management;2110;0;Rejetee;12
+DEM-028;2026-04-04;Production;IT & Cloud;2690;2690;Approuvee;1
+DEM-029;2025-11-25;Finance;IT & Cloud;290;0;En Attente RH;
+DEM-030;2026-03-06;Finance;Marketing;2260;0;Rejetee;7
+DEM-031;2026-02-20;Production;IT & Cloud;2570;0;Rejetee;12
+DEM-032;2026-04-14;Marketing;Management;670;0;En Attente RH;
+DEM-033;2025-12-18;Ressources Humaines;Finance;1010;1010;Approuvee;2
+DEM-034;2026-04-26;Commercial;IT & Cloud;2180;0;En Attente RH;
+DEM-035;2025-11-13;Ressources Humaines;Marketing;1490;0;En Attente RH;
+DEM-036;2026-04-17;Marketing;IT & Cloud;520;0;En Attente Manager;
+DEM-037;2025-12-15;Production;Soft Skills;2420;0;En Attente RH;
+DEM-038;2025-11-24;Production;IT & Cloud;2840;0;Rejetee;15
+DEM-039;2026-04-04;Ressources Humaines;Marketing;1550;1550;Approuvee;5
+DEM-040;2025-12-19;Production;IT & Cloud;1090;0;En Attente Manager;
+DEM-041;2026-02-19;DSI;Soft Skills;2280;0;En Attente RH;
+DEM-042;2026-03-27;Marketing;Finance;530;530;Approuvee;14
+DEM-043;2026-04-12;Ressources Humaines;Data & AI;1110;0;En Attente Manager;
+DEM-044;2026-02-20;DSI;IT & Cloud;1800;0;En Attente RH;
+DEM-045;2025-12-28;Marketing;Management;420;0;Rejetee;4
+DEM-046;2026-04-06;Marketing;IT & Cloud;2050;0;Rejetee;6
+DEM-047;2026-03-14;Ressources Humaines;Data & AI;1420;0;Rejetee;14
+DEM-048;2026-03-16;Finance;Soft Skills;1150;0;Rejetee;8
+DEM-049;2026-02-08;Ressources Humaines;Data & AI;590;0;Rejetee;13
+DEM-050;2026-02-26;Ressources Humaines;IT & Cloud;880;880;Approuvee;6
+DEM-051;2026-01-15;DSI;Data & AI;1540;0;En Attente Manager;
+DEM-052;2025-12-27;Commercial;Soft Skills;2570;0;Rejetee;12
+DEM-053;2026-01-10;Ressources Humaines;Finance;2210;0;En Attente RH;
+DEM-054;2025-12-05;DSI;Soft Skills;730;730;Approuvee;5
+DEM-055;2026-01-31;DSI;Management;450;450;Approuvee;15
+DEM-056;2026-01-08;DSI;Data & AI;530;0;Rejetee;2
+DEM-057;2026-02-20;Ressources Humaines;IT & Cloud;1210;0;En Attente Manager;
+DEM-058;2026-03-07;Ressources Humaines;Finance;1320;0;Rejetee;14
+DEM-059;2025-11-12;Finance;Soft Skills;740;0;En Attente RH;
+DEM-060;2026-04-04;Finance;Management;1870;0;En Attente RH;
+DEM-061;2026-01-26;Ressources Humaines;Finance;2790;2790;Approuvee;15
+DEM-062;2026-04-25;Ressources Humaines;IT & Cloud;2020;2020;Approuvee;6
+DEM-063;2025-12-23;DSI;Marketing;590;590;Approuvee;9
+DEM-064;2026-04-03;Commercial;Marketing;1360;0;Rejetee;4
+DEM-065;2026-01-16;Ressources Humaines;Data & AI;720;720;Approuvee;15
+DEM-066;2026-02-25;Ressources Humaines;Management;1630;0;En Attente RH;
+DEM-067;2025-12-04;DSI;Soft Skills;730;730;Approuvee;2
+DEM-068;2026-01-28;DSI;Management;1810;0;En Attente Manager;
+DEM-069;2026-01-03;Production;Soft Skills;1790;0;En Attente Manager;
+DEM-070;2025-11-19;DSI;Soft Skills;640;640;Approuvee;9
+DEM-071;2026-04-24;Ressources Humaines;Data & AI;1120;0;Rejetee;10
+DEM-072;2026-04-05;Ressources Humaines;Management;2850;2850;Approuvee;6
+DEM-073;2025-10-29;DSI;Management;2460;0;En Attente Manager;
+DEM-074;2026-04-04;Finance;Management;1680;0;En Attente RH;
+DEM-075;2026-03-08;Ressources Humaines;Marketing;960;0;En Attente Manager;
+DEM-076;2025-12-13;DSI;Marketing;500;0;En Attente Manager;
+DEM-077;2026-01-07;Production;Marketing;830;830;Approuvee;12
+DEM-078;2026-01-08;Finance;Marketing;1750;1750;Approuvee;10
+DEM-079;2026-02-05;Commercial;IT & Cloud;300;0;En Attente Manager;
+DEM-080;2026-02-16;Commercial;Soft Skills;1590;0;En Attente Manager;
+DEM-081;2025-12-26;DSI;Marketing;1110;0;En Attente Manager;
+DEM-082;2026-03-05;DSI;Management;2940;0;En Attente RH;
+DEM-083;2025-11-02;Production;Soft Skills;2310;0;En Attente Manager;
+DEM-084;2026-01-31;Marketing;Finance;980;980;Approuvee;12
+DEM-085;2026-02-05;Commercial;Soft Skills;2090;0;Rejetee;2
+DEM-086;2025-12-18;Production;IT & Cloud;300;300;Approuvee;12
+DEM-087;2025-11-04;Production;Soft Skills;1850;0;En Attente Manager;
+DEM-088;2026-01-28;Commercial;Data & AI;2350;0;En Attente Manager;
+DEM-089;2026-02-07;Marketing;Data & AI;1150;1150;Approuvee;5
+DEM-090;2026-04-18;Ressources Humaines;Data & AI;2200;0;En Attente RH;
+DEM-091;2026-02-27;Ressources Humaines;Management;1530;0;Rejetee;2
+DEM-092;2025-11-26;Production;IT & Cloud;2460;0;Rejetee;5
+DEM-093;2026-04-10;Commercial;Management;1910;0;En Attente RH;
+DEM-094;2025-11-11;DSI;Data & AI;1560;0;Rejetee;10
+DEM-095;2026-03-03;Ressources Humaines;IT & Cloud;820;0;En Attente RH;
+DEM-096;2025-12-11;Commercial;Marketing;1660;0;En Attente Manager;
+DEM-097;2026-02-26;Production;IT & Cloud;750;750;Approuvee;3
+DEM-098;2026-04-26;Commercial;Management;2150;0;En Attente Manager;
+DEM-099;2025-12-15;Ressources Humaines;Marketing;300;0;Rejetee;11
+DEM-100;2026-02-26;Commercial;IT & Cloud;1140;1140;Approuvee;10
+DEM-101;2026-04-24;Production;Data & AI;580;580;Approuvee;7
+DEM-102;2026-02-08;Marketing;IT & Cloud;750;0;Rejetee;7
+DEM-103;2026-01-15;Commercial;Marketing;2330;2330;Approuvee;10
+DEM-104;2026-04-19;Production;Management;1110;0;En Attente RH;
+DEM-105;2025-12-15;Marketing;Marketing;300;0;Rejetee;3
+DEM-106;2026-04-23;Production;Marketing;1360;0;En Attente RH;
+DEM-107;2026-01-04;DSI;Data & AI;2140;0;En Attente Manager;
+DEM-108;2026-02-25;Ressources Humaines;Marketing;940;0;Rejetee;5
+DEM-109;2026-03-21;Finance;Management;2300;0;En Attente Manager;
+DEM-110;2025-12-29;Ressources Humaines;Soft Skills;2360;0;Rejetee;13
+DEM-111;2025-11-08;Ressources Humaines;Marketing;460;460;Approuvee;4
+DEM-112;2025-11-26;Marketing;Finance;620;620;Approuvee;8
+DEM-113;2026-01-04;Commercial;Management;1580;0;Rejetee;6
+DEM-114;2026-03-18;Ressources Humaines;Finance;1900;0;En Attente RH;
+DEM-115;2025-11-27;DSI;Management;2390;0;En Attente Manager;
+DEM-116;2026-03-14;Finance;Management;1580;0;Rejetee;15
+DEM-117;2025-11-25;Commercial;Management;1040;0;En Attente Manager;
+DEM-118;2026-02-23;Finance;IT & Cloud;970;0;Rejetee;15
+DEM-119;2026-02-15;Marketing;Data & AI;1880;0;Rejetee;8
+DEM-120;2026-02-14;Ressources Humaines;Marketing;970;0;En Attente Manager;
+DEM-121;2025-12-18;Finance;Finance;2990;2990;Approuvee;8
+DEM-122;2026-04-19;DSI;Finance;1330;0;En Attente Manager;
+DEM-123;2026-01-13;Ressources Humaines;IT & Cloud;2010;0;En Attente Manager;
+DEM-124;2025-12-17;Commercial;Marketing;830;0;Rejetee;15
+DEM-125;2025-12-18;Ressources Humaines;Marketing;1540;0;En Attente Manager;
+DEM-126;2025-11-11;Commercial;Finance;2810;0;En Attente Manager;
+DEM-127;2026-04-15;Marketing;IT & Cloud;1300;1300;Approuvee;15
+DEM-128;2026-02-10;Finance;IT & Cloud;2760;0;En Attente RH;
+DEM-129;2026-03-22;Ressources Humaines;Management;410;0;En Attente RH;
+DEM-130;2026-01-03;Production;Marketing;2810;0;Rejetee;11
+DEM-131;2025-12-06;Marketing;IT & Cloud;2290;0;Rejetee;12
+DEM-132;2025-12-28;Ressources Humaines;Soft Skills;1430;0;En Attente Manager;
+DEM-133;2025-12-20;Commercial;Finance;890;0;En Attente RH;
+DEM-134;2025-12-17;Ressources Humaines;Soft Skills;1200;0;En Attente Manager;
+DEM-135;2025-11-23;DSI;Finance;2940;2940;Approuvee;5
+DEM-136;2026-04-04;Commercial;Data & AI;2210;0;En Attente RH;
+DEM-137;2025-11-27;Marketing;Data & AI;2530;2530;Approuvee;5
+DEM-138;2025-11-20;Finance;Data & AI;2000;0;En Attente Manager;
+DEM-139;2026-04-25;DSI;Soft Skills;2130;0;En Attente RH;
+DEM-140;2026-03-03;Marketing;Data & AI;1520;0;En Attente Manager;
+DEM-141;2025-12-16;Marketing;Management;1250;0;Rejetee;12
+DEM-142;2026-03-24;Ressources Humaines;Management;1070;0;En Attente RH;
+DEM-143;2026-03-11;Commercial;Marketing;2690;0;En Attente RH;
+DEM-144;2025-11-27;Commercial;Data & AI;660;0;En Attente RH;
+DEM-145;2026-02-03;Finance;Marketing;2860;0;Rejetee;9
+DEM-146;2026-03-09;Marketing;IT & Cloud;2710;0;En Attente RH;
+DEM-147;2026-02-05;Marketing;Soft Skills;2570;0;Rejetee;9
+DEM-148;2025-11-27;Ressources Humaines;Data & AI;1620;1620;Approuvee;3
+DEM-149;2026-01-11;Commercial;Management;770;0;Rejetee;15
+DEM-150;2026-04-03;Production;Marketing;910;0;En Attente Manager;
+DEM-151;2025-12-21;Production;Soft Skills;1500;1500;Approuvee;3
+DEM-152;2026-02-21;Ressources Humaines;IT & Cloud;1400;1400;Approuvee;11
+DEM-153;2026-03-23;Ressources Humaines;Data & AI;1760;0;En Attente Manager;
+DEM-154;2025-11-28;Finance;Finance;2020;2020;Approuvee;12
+DEM-155;2026-03-04;Marketing;Soft Skills;600;0;En Attente RH;
+DEM-156;2025-11-18;Ressources Humaines;Marketing;2550;2550;Approuvee;1
+DEM-157;2026-03-30;Commercial;Data & AI;2740;0;En Attente RH;
+DEM-158;2026-01-26;Marketing;Data & AI;1820;0;En Attente Manager;
+DEM-159;2026-01-04;Marketing;Data & AI;1520;0;Rejetee;7
+DEM-160;2026-01-31;Ressources Humaines;Marketing;2470;0;En Attente Manager;
+DEM-161;2025-11-13;Commercial;Finance;2650;2650;Approuvee;7
+DEM-162;2026-03-02;Production;Data & AI;960;0;En Attente RH;
+DEM-163;2025-11-18;Commercial;Finance;550;550;Approuvee;6
+DEM-164;2026-03-17;Production;Marketing;2440;2440;Approuvee;15
+DEM-165;2026-04-19;Marketing;Finance;1710;0;Rejetee;5
+DEM-166;2026-03-07;Finance;Finance;1970;1970;Approuvee;4
+DEM-167;2025-12-04;Production;Marketing;1160;1160;Approuvee;15
+DEM-168;2026-04-21;Ressources Humaines;Finance;2620;0;En Attente Manager;
+DEM-169;2025-12-11;Production;Finance;2370;0;Rejetee;11
+DEM-170;2025-12-21;Commercial;IT & Cloud;610;0;Rejetee;13
+DEM-171;2026-03-03;Marketing;Soft Skills;940;0;En Attente Manager;
+DEM-172;2026-01-16;DSI;Finance;2980;0;En Attente Manager;
+DEM-173;2026-01-07;Production;Finance;1880;0;En Attente RH;
+DEM-174;2025-12-18;Commercial;Marketing;2790;0;En Attente Manager;
+DEM-175;2025-12-24;Marketing;Soft Skills;2960;0;En Attente Manager;
+DEM-176;2026-03-15;Marketing;Management;210;0;En Attente Manager;
+DEM-177;2026-04-26;Ressources Humaines;Data & AI;1670;0;Rejetee;2
+DEM-178;2026-02-07;Ressources Humaines;Marketing;1130;0;En Attente Manager;
+DEM-179;2026-02-22;Commercial;Management;1210;0;En Attente Manager;
+DEM-180;2025-12-16;Finance;Finance;1900;1900;Approuvee;2
+DEM-181;2026-02-20;Finance;IT & Cloud;1720;0;En Attente Manager;
+DEM-182;2026-03-24;Marketing;IT & Cloud;2310;0;Rejetee;4
+DEM-183;2026-04-16;Ressources Humaines;Management;770;0;En Attente RH;
+DEM-184;2026-02-24;Production;Finance;1420;1420;Approuvee;10
+DEM-185;2025-12-24;Ressources Humaines;IT & Cloud;1660;0;Rejetee;7
+DEM-186;2025-12-30;Finance;IT & Cloud;2520;0;Rejetee;8
+DEM-187;2025-12-07;DSI;Finance;3000;3000;Approuvee;3
+DEM-188;2026-02-28;Marketing;Data & AI;1280;0;En Attente RH;
+DEM-189;2026-01-27;DSI;Management;2090;0;Rejetee;12
+DEM-190;2025-12-27;Finance;Management;1040;0;En Attente RH;
+DEM-191;2026-01-13;DSI;Management;1630;0;En Attente RH;
+DEM-192;2026-04-02;Commercial;IT & Cloud;440;440;Approuvee;12
+DEM-193;2026-04-02;DSI;IT & Cloud;2980;0;En Attente RH;
+DEM-194;2026-01-06;DSI;IT & Cloud;1440;0;En Attente RH;
+DEM-195;2026-03-26;DSI;Management;2880;2880;Approuvee;3
+DEM-196;2025-12-09;Commercial;Management;330;0;En Attente RH;
+DEM-197;2025-11-28;Production;Management;1680;0;En Attente Manager;
+DEM-198;2025-11-27;Production;Management;1070;1070;Approuvee;4
+DEM-199;2026-02-18;Finance;IT & Cloud;1200;0;En Attente RH;
+DEM-200;2025-12-02;Finance;Management;800;800;Approuvee;14

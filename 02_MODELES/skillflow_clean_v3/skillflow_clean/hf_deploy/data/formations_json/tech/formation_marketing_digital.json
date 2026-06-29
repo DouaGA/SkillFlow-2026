@@ -1,0 +1,57 @@
+{
+  "titre": "Marketing Digital — Stratégies et Leviers de Croissance",
+  "description": "Apprenez à concevoir et piloter des campagnes marketing efficaces : SEO, SEA, Social Media, Emailing et Analytics.",
+  "objectifs": [
+    "Comprendre le parcours client digital (Customer Journey)",
+    "Maîtriser le référencement naturel (SEO) et payant (SEA)",
+    "Bâtir une stratégie de contenu sur les réseaux sociaux",
+    "Analyser les performances via Google Analytics et Key Performance Indicators (KPIs)"
+  ],
+  "niveau": "Débutant",
+  "duree_estimee_heures": 30,
+  "domaine": "business",
+  "ressources": [
+    {"type": "video", "url": "https://www.youtube.com/@HubSpotAcademy", "titre": "HubSpot Academy (YouTube)"},
+    {"type": "livre", "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Misc.%20Programming/Digital%20Marketing%20for%20Dummies.pdf", "titre": "Digital Marketing for Dummies (Reference)"}
+  ],
+  "chapitres": [
+    {
+      "titre": "Fondamentaux et Stratégie",
+      "description": "Introduction au marketing digital moderne",
+      "sections": [
+        {
+          "titre": "Le Mix Marketing Digital (4P vs 4C)",
+          "contenu": "Le passage du marketing traditionnel au digital implique de passer du produit (Product) au client (Customer). On parle des 4C : Client, Cost, Convenience, Communication.\n\nLE TUNNEL DE VENTE (AIDA) :\n- Attention : Attirer le prospect.\n- Interest : Susciter l'intérêt pour la solution.\n- Desire : Créer le désir de possession.\n- Action : Convertir en client.",
+          "ressources": []
+        }
+      ]
+    },
+    {
+      "titre": "Acquisition de Trafic (SEO & SEA)",
+      "description": "Comment être visible sur les moteurs de recherche",
+      "sections": [
+        {
+          "titre": "Référencement Naturel (SEO)",
+          "contenu": "Le SEO (Search Engine Optimization) repose sur trois piliers :\n1. **Technique** : Vitesse du site, mobile-friendly, structure des URLs.\n2. **Contenu** : Mots-clés pertinents, intention de recherche, balises H1-H3.\n3. **Netlinking** : Autorité du domaine via les backlinks de qualité.",
+          "ressources": []
+        },
+        {
+          "titre": "Publicité Payante (SEA)",
+          "contenu": "Le SEA (Search Engine Advertising) avec Google Ads permet une visibilité immédiate via des enchères sur des mots-clés. Le score de qualité (Quality Score) est crucial pour payer moins cher et être mieux placé.",
+          "ressources": []
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Que signifie SEO ?",
+      "reponses": [
+        {"texte": "Search Engine Optimization", "correct": true},
+        {"texte": "Search Engine Operation", "correct": false},
+        {"texte": "Social Engagement Optimization", "correct": false}
+      ],
+      "explication": "Le SEO est l'art d'optimiser un site pour les moteurs de recherche."
+    }
+  ]
+}

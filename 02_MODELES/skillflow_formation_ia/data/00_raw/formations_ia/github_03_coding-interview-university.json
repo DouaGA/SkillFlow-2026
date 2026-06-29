@@ -1,0 +1,25 @@
+{
+  "titre": "coding-interview-university",
+  "description": "A complete computer science study plan to become a software engineer.",
+  "domaine": "informatique",
+  "sous_domaine": "coding-interview-university",
+  "format": "technique",
+  "niveau": "intermédiaire",
+  "source": "github",
+  "url_source": "https://github.com/jwasham/coding-interview-university",
+  "date_collecte": "2026-03-25T15:52:14.998281",
+  "chapitres": [],
+  "quiz": [],
+  "ressources": {
+    "liens": [
+      "https://github.com/jwasham/coding-interview-university"
+    ],
+    "tutoriels_video": []
+  },
+  "plan_jours": [],
+  "stats": {
+    "stars": 338235,
+    "forks": 81627,
+    "contributors": "https://api.github.com/repos/jwasham/coding-interview-university/contributors"
+  }
+}

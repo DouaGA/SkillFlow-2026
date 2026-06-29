@@ -1,0 +1,1843 @@
+{
+  "an_introduction_to_machine_learning_interpretability": {
+    "titre": "An Introduction to Machine Learning Interpretability",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur An Introduction to Machine Learning Interpretability."
+  },
+  "applied_text_analysis_with_python___enabling_language_aware_data_products_with_machine_learning": {
+    "titre": "Applied Text Analysis with Python - Enabling Language Aware Data Products with Machine Learning",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Applied Text Analysis with Python - Enabling Language Aware Data Products with Machine Learning."
+  },
+  "bayesian_networks_and_influence_diagrams_a_guide_to_construction_and_analysis": {
+    "titre": "Bayesian Networks and Influence Diagrams A Guide to Construction and Analysis",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Bayesian Networks and Influence Diagrams A Guide to Construction and Analysis."
+  },
+  "big_data__data_mining_and_machine_learning": {
+    "titre": "Big Data, Data Mining and Machine Learning",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Big Data, Data Mining and Machine Learning."
+  },
+  "collaborative_filtering": {
+    "titre": "Collaborative filtering",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Collaborative filtering."
+  },
+  "collective_intelligence_in_action": {
+    "titre": "Collective Intelligence in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Collective Intelligence in Action."
+  },
+  "collective_intelligence": {
+    "titre": "Collective Intelligence",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Collective Intelligence."
+  },
+  "computational_intelligence": {
+    "titre": "Computational Intelligence",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Computational Intelligence."
+  },
+  "data_mining___practical_machine_learning_tools_and_techniques": {
+    "titre": "Data Mining - Practical Machine Learning Tools and Techniques",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Data Mining - Practical Machine Learning Tools and Techniques."
+  },
+  "deep_learning_cookbook___practical_recipes_to_get_started_quickly": {
+    "titre": "Deep Learning Cookbook - Practical Recipes to Get Started Quickly",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Deep Learning Cookbook - Practical Recipes to Get Started Quickly."
+  },
+  "deep_learning_for_search": {
+    "titre": "Deep Learning for Search",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Deep Learning for Search."
+  },
+  "deep_learning_with_python": {
+    "titre": "Deep Learning with Python",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Deep Learning with Python."
+  },
+  "feature_engineering_for_machine_learning___principles_and_techniques_for_data_scientists": {
+    "titre": "Feature Engineering for Machine Learning - Principles and Techniques for Data Scientists",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Feature Engineering for Machine Learning - Principles and Techniques for Data Scientists."
+  },
+  "grokking_deep_learning": {
+    "titre": "Grokking Deep Learning",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Grokking Deep Learning."
+  },
+  "machine_learning_cheat_sheet": {
+    "titre": "Machine Learning Cheat Sheet",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Machine Learning Cheat Sheet."
+  },
+  "machine_learning_for_hackers": {
+    "titre": "Machine Learning for Hackers",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Machine Learning for Hackers."
+  },
+  "machine_learning_with_python_cookbook___practical_solutions_from_preprocessing_to_deep_learning": {
+    "titre": "Machine Learning with Python Cookbook - Practical Solutions from Preprocessing to Deep Learning",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Machine Learning with Python Cookbook - Practical Solutions from Preprocessing to Deep Learning."
+  },
+  "natural_language_annotation_for_machine_learning": {
+    "titre": "Natural Language Annotation for Machine Learning",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Natural Language Annotation for Machine Learning."
+  },
+  "natural_language_processing_in_action___understanding__analyzing__and_generating_text_with_python": {
+    "titre": "Natural Language Processing in Action - Understanding, analyzing, and generating text with Python",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Natural Language Processing in Action - Understanding, analyzing, and generating text with Python."
+  },
+  "natural_language_processing_with_pytorch___build_intelligent_language_applications_using_deep_learning": {
+    "titre": "Natural Language Processing with PyTorch - Build Intelligent Language Applications Using Deep Learning",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Natural Language Processing with PyTorch - Build Intelligent Language Applications Using Deep Learning."
+  },
+  "practical_machine_learning_tools_and_techniques": {
+    "titre": "Practical Machine Learning Tools and Techniques",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Practical Machine Learning Tools and Techniques."
+  },
+  "practical_recommender_systems": {
+    "titre": "Practical Recommender Systems",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Practical Recommender Systems."
+  },
+  "hands_on_machine_learning_with_scikit_learn__keras__and_tensorflow__updated_release_": {
+    "titre": "Hands On Machine Learning with Scikit Learn, Keras, and Tensorflow (Updated Release)",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Hands On Machine Learning with Scikit Learn, Keras, and Tensorflow (Updated Release)."
+  },
+  "hands_on_machine_learning_with_scikit_learn__keras_and_tensorflow": {
+    "titre": "Hands-On Machine Learning with Scikit Learn, Keras and TensorFlow",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Hands-On Machine Learning with Scikit Learn, Keras and TensorFlow."
+  },
+  "machine_learning_with_tensorflow": {
+    "titre": "Machine Learning with TensorFlow",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur Machine Learning with TensorFlow."
+  },
+  "tensorflow_for_machine_intelligence___a_hands_on_introduction_to_learning_algorithms": {
+    "titre": "TensorFlow for Machine Intelligence - A Hands-On Introduction to Learning Algorithms",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur TensorFlow for Machine Intelligence - A Hands-On Introduction to Learning Algorithms."
+  },
+  "the_lion_way___machine_learning_plus_intelligent_optimization": {
+    "titre": "The Lion Way - Machine Learning plus Intelligent Optimization",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/AI%20&%20Machine%20Learning%20(Deep%20Learning,%20NLP,%20etc.",
+    "categorie": "AI & ML",
+    "resume": "Ouvrage de référence sur The Lion Way - Machine Learning plus Intelligent Optimization."
+  },
+  "agile_analytics": {
+    "titre": "Agile Analytics",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Agile%20Analytics.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Agile Analytics."
+  },
+  "agile_business_intelligence": {
+    "titre": "Agile Business Intelligence",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Agile%20Business%20Intelligence.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Agile Business Intelligence."
+  },
+  "agile_estimating_and_planning": {
+    "titre": "Agile Estimating and Planning",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Agile%20Estimating%20and%20Planning.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Agile Estimating and Planning."
+  },
+  "agile_methods___large_scale_development__refactoring__testing__and_estimation": {
+    "titre": "Agile Methods - Large-Scale Development, Refactoring, Testing, and Estimation",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Agile%20Methods%20-%20Large-Scale%20Development,%20Refactoring,%20Testing,%20and%20Estimation.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Agile Methods - Large-Scale Development, Refactoring, Testing, and Estimation."
+  },
+  "agile_retrospectives___making_good_teams_great": {
+    "titre": "Agile Retrospectives - Making Good Teams Great",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Agile%20Retrospectives%20-%20Making%20Good%20Teams%20Great.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Agile Retrospectives - Making Good Teams Great."
+  },
+  "agile_testing___a_practical_guide_for_testers_and_agile_teams": {
+    "titre": "Agile Testing - A Practical Guide for Testers and Agile Teams",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Agile%20Testing%20-%20A%20Practical%20Guide%20for%20Testers%20and%20Agile%20Teams.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Agile Testing - A Practical Guide for Testers and Agile Teams."
+  },
+  "agile_for_everybody___creating_fast__flexible__and_customer_first_organizations": {
+    "titre": "Agile for Everybody - Creating Fast, Flexible, and Customer First Organizations",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Agile%20for%20Everybody%20-%20Creating%20Fast,%20Flexible,%20and%20Customer%20First%20Organizations.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Agile for Everybody - Creating Fast, Flexible, and Customer First Organizations."
+  },
+  "clean_code___a_handbook_of_agile_software_craftsmanship": {
+    "titre": "Clean Code - A Handbook of Agile Software Craftsmanship",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Clean%20Code%20-%20A%20Handbook%20of%20Agile%20Software%20Craftsmanship.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Clean Code - A Handbook of Agile Software Craftsmanship."
+  },
+  "coaching_agile_teams_a_companion_for_scrummasters__agile_coaches__and_project_managers_in_transition": {
+    "titre": "Coaching Agile Teams A Companion for ScrumMasters, Agile Coaches, and Project Managers in Transition",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Coaching%20Agile%20Teams%20A%20Companion%20for%20ScrumMasters,%20Agile%20Coaches,%20and%20Project%20Managers%20in%20Transition.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Coaching Agile Teams A Companion for ScrumMasters, Agile Coaches, and Project Managers in Transition."
+  },
+  "management_3_0___leading_agile_development": {
+    "titre": "Management 3.0 - Leading Agile Development",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Agile%20Methodologies/Management%203.0%20-%20Leading%20Agile%20Development.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Management 3.0 - Leading Agile Development."
+  },
+  "angualrjs_fundamentals": {
+    "titre": "AngualrJS Fundamentals",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Angular/AngualrJS%20Fundamentals.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur AngualrJS Fundamentals."
+  },
+  "angular_in_action": {
+    "titre": "Angular in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Angular/Angular%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Angular in Action."
+  },
+  "angularjs": {
+    "titre": "AngularJS",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Angular/AngularJS.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur AngularJS."
+  },
+  "testing_angular_applications": {
+    "titre": "Testing Angular Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Angular/Testing%20Angular%20Applications.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Testing Angular Applications."
+  },
+  "apache_sqoop_cookbook": {
+    "titre": "Apache Sqoop Cookbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Sqoop%20Cookbook.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Apache Sqoop Cookbook."
+  },
+  "getting_started_with_storm": {
+    "titre": "Getting Started with Storm",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Getting%20Started%20with%20Storm.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Getting Started with Storm."
+  },
+  "zookeeper___distributed_process_coordination": {
+    "titre": "ZooKeeper - Distributed process coordination",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/ZooKeeper%20-%20Distributed%20process%20coordination.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur ZooKeeper - Distributed process coordination."
+  },
+  "architecting_modern_data_platforms___a_guide_to_enterprise_hadoop_at_scale": {
+    "titre": "Architecting Modern Data Platforms - A Guide To Enterprise Hadoop At Scale",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Hadoop/Architecting%20Modern%20Data%20Platforms%20-%20A%20Guide%20To%20Enterprise%20Hadoop%20At%20Scale.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Architecting Modern Data Platforms - A Guide To Enterprise Hadoop At Scale."
+  },
+  "hadoop___the_definitive_guide": {
+    "titre": "Hadoop - The Definitive Guide",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Hadoop/Hadoop%20-%20The%20Definitive%20Guide.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Hadoop - The Definitive Guide."
+  },
+  "hadoop_in_the_enterprise___architecture___a_guide_to_successful_integration": {
+    "titre": "Hadoop in the Enterprise - Architecture - A Guide to Successful Integration",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Hadoop/Hadoop%20in%20the%20Enterprise%20-%20Architecture%20-%20A%20Guide%20to%20Successful%20Integration.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Hadoop in the Enterprise - Architecture - A Guide to Successful Integration."
+  },
+  "kafka___real_time_data_and_stream_processing_at_scale": {
+    "titre": "Kafka - Real Time Data and Stream Processing at Scale",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Kafka/Kafka%20-%20The%20Definitive%20Guide%20-%20Real%20Time%20Data%20and%20Stream%20Processing%20at%20Scale.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Kafka - Real Time Data and Stream Processing at Scale."
+  },
+  "kafka___the_definitive_guide": {
+    "titre": "Kafka - The Definitive Guide",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Kafka/Kafka%20-%20The%20Definitive%20Guide.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Kafka - The Definitive Guide."
+  },
+  "kafka_streams_in_action___real_time_apps_and_microservices_with_the_kafka_streaming_api": {
+    "titre": "Kafka Streams in Action - Real time apps and microservices with the Kafka Streaming API",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Kafka/Kafka%20Streams%20in%20Action%20-%20Real%20time%20apps%20and%20microservices%20with%20the%20Kafka%20Streaming%20API.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Kafka Streams in Action - Real time apps and microservices with the Kafka Streaming API."
+  },
+  "advanced_analytics_with_spark___patterns_for_learning_from_data_at_scale": {
+    "titre": "Advanced Analytics with Spark - Patterns for Learning from Data at Scale",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Spark/Advanced%20Analytics%20with%20Spark%20-%20Patterns%20for%20Learning%20from%20Data%20at%20Scale.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Advanced Analytics with Spark - Patterns for Learning from Data at Scale."
+  },
+  "big_data_analytics_with_spark___a_practitioner_s_guide_to_using_spark_for_large_scale_data_analysis": {
+    "titre": "Big Data Analytics with Spark - A Practitioner's Guide to Using Spark for Large Scale Data Analysis",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Spark/Big%20Data%20Analytics%20with%20Spark%20-%20A%20Practitioner's%20Guide%20to%20Using%20Spark%20for%20Large%20Scale%20Data%20Analysis.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Big Data Analytics with Spark - A Practitioner's Guide to Using Spark for Large Scale Data Analysis."
+  },
+  "graph_algorithms___practical_examples_in_apache_spark_and_neo4j": {
+    "titre": "Graph Algorithms - Practical Examples in Apache Spark and Neo4j",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Spark/Graph%20Algorithms%20-%20Practical%20Examples%20in%20Apache%20Spark%20and%20Neo4j.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Graph Algorithms - Practical Examples in Apache Spark and Neo4j."
+  },
+  "learning_spark": {
+    "titre": "Learning Spark",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Spark/Learning%20Spark.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Learning Spark."
+  },
+  "spark___the_definitive_guide___big_data_processing_made_simple": {
+    "titre": "Spark - The Definitive Guide - Big Data Processing Made Simple",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Spark/Spark%20-%20The%20Definitive%20Guide%20-%20Big%20Data%20Processing%20Made%20Simple.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Spark - The Definitive Guide - Big Data Processing Made Simple."
+  },
+  "spark_in_action": {
+    "titre": "Spark in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Apache%20*/Apache%20Spark/Spark%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Spark in Action."
+  },
+  "a_workflow_approach_to_stream_processing": {
+    "titre": "A Workflow Approach to Stream Processing",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Big%20Data/A%20Workflow%20Approach%20to%20Stream%20Processing.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur A Workflow Approach to Stream Processing."
+  },
+  "big_data_for_dummies": {
+    "titre": "Big Data For Dummies",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Big%20Data/Big%20Data%20For%20Dummies.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Big Data For Dummies."
+  },
+  "big_data_glossary": {
+    "titre": "Big Data Glossary",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Big%20Data/Big%20Data%20Glossary.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Big Data Glossary."
+  },
+  "mapreduce_design_patterns___building_effective_algorithms_and_analytics_for_hadoop_and_other_systems": {
+    "titre": "MapReduce Design Patterns - Building Effective Algorithms and Analytics for Hadoop and Other Systems",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Big%20Data/MapReduce%20Design%20Patterns%20-%20Building%20Effective%20Algorithms%20and%20Analytics%20for%20Hadoop%20and%20Other%20Systems.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur MapReduce Design Patterns - Building Effective Algorithms and Analytics for Hadoop and Other Systems."
+  },
+  "privacy_and_big_data": {
+    "titre": "Privacy and Big Data",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Big%20Data/Privacy%20and%20Big%20Data.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Privacy and Big Data."
+  },
+  "the_enterprise_big_data_lake___delivering_the_promise_of_big_data_and_data_science": {
+    "titre": "The Enterprise Big Data Lake - Delivering the Promise of Big Data and Data Science",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Big%20Data/The%20Enterprise%20Big%20Data%20Lake%20-%20Delivering%20the%20Promise%20of%20Big%20Data%20and%20Data%20Science.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur The Enterprise Big Data Lake - Delivering the Promise of Big Data and Data Science."
+  },
+  "algorithmic_graph_theory_and_sage": {
+    "titre": "Algorithmic Graph Theory and Sage",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Algorithmic%20Graph%20Theory%20and%20Sage.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Algorithmic Graph Theory and Sage."
+  },
+  "algorithms_for_interviews": {
+    "titre": "Algorithms for Interviews",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Algorithms%20for%20Interviews.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Algorithms for Interviews."
+  },
+  "category_theory_for_computer_science": {
+    "titre": "Category Theory for Computer Science",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Category%20Theory%20for%20Computer%20Science.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Category Theory for Computer Science."
+  },
+  "code_complete___a_practical_handbook_of_software_construction": {
+    "titre": "Code Complete - A Practical Handbook of Software Construction",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Code%20Complete%20-%20A%20Practical%20Handbook%20of%20Software%20Construction.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Code Complete - A Practical Handbook of Software Construction."
+  },
+  "interview_preparations_kit___software_engineer": {
+    "titre": "Interview Preparations Kit - Software Engineer",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Interview%20Preparations%20Kit%20-%20Software%20Engineer.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Interview Preparations Kit - Software Engineer."
+  },
+  "jurans_quality_handbook": {
+    "titre": "Jurans Quality Handbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Jurans%20Quality%20Handbook.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Jurans Quality Handbook."
+  },
+  "schema_matching_and_mapping": {
+    "titre": "Schema Matching and Mapping",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Schema%20Matching%20and%20Mapping.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Schema Matching and Mapping."
+  },
+  "the_clean_coder___a_code_of_conduct_for_professional_programmers": {
+    "titre": "The Clean Coder - A Code of Conduct for Professional Programmers",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/The%20Clean%20Coder%20-%20A%20Code%20of%20Conduct%20for%20Professional%20Programmers.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Clean Coder - A Code of Conduct for Professional Programmers."
+  },
+  "the_pragmatic_programmer_from_journeyman_to_master": {
+    "titre": "The Pragmatic Programmer From Journeyman to Master",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/The%20Pragmatic%20Programmer%20From%20Journeyman%20to%20Master.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Pragmatic Programmer From Journeyman to Master."
+  },
+  "understanding_computation___from_simple_machines_to_impossible_programs": {
+    "titre": "Understanding Computation - From Simple Machines to Impossible Programs",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Computer%20Science/Understanding%20Computation%20-%20From%20Simple%20Machines%20to%20Impossible%20Programs.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Understanding Computation - From Simple Machines to Impossible Programs."
+  },
+  "programming_bitcoin___learn_how_to_program_bitcoin_from_scratch": {
+    "titre": "Programming Bitcoin - Learn How to Program Bitcoin from Scratch",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Crypto%20Currencies/Programming%20Bitcoin%20-%20Learn%20How%20to%20Program%20Bitcoin%20from%20Scratch.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Programming Bitcoin - Learn How to Program Bitcoin from Scratch."
+  },
+  "data_mining___foundations_and_intelligent_paradigms__volume_2__statistical__bayesian__time_series_and_other_theoretical_aspects": {
+    "titre": "Data Mining - Foundations and Intelligent Paradigms: Volume 2: Statistical, Bayesian, Time Series and other Theoretical Aspects",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/%20Data%20Mining%20-%20Foundations%20and%20Intelligent%20Paradigms:%20Volume%202:%20Statistical,%20Bayesian,%20Time%20Series%20and%20other%20Theoretical%20Aspects.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Mining - Foundations and Intelligent Paradigms: Volume 2: Statistical, Bayesian, Time Series and other Theoretical Aspects."
+  },
+  "21_recipes_for_mining_twitter": {
+    "titre": "21 Recipes for Mining Twitter",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/21%20Recipes%20for%20Mining%20Twitter.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur 21 Recipes for Mining Twitter."
+  },
+  "an_introduction_to_information_retreival": {
+    "titre": "An Introduction to Information Retreival",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/An%20Introduction%20to%20Information%20Retreival.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur An Introduction to Information Retreival."
+  },
+  "bad_data_handbook___cleaning_up_the_data_so_you_can_get_back_to_work": {
+    "titre": "Bad Data Handbook - Cleaning Up The Data So You Can Get Back To Work",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Bad%20Data%20Handbook%20-%20Cleaning%20Up%20The%20Data%20So%20You%20Can%20Get%20Back%20To%20Work.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Bad Data Handbook - Cleaning Up The Data So You Can Get Back To Work."
+  },
+  "business_intelligence_data_mining_and_optimization_for_decision_making": {
+    "titre": "Business Intelligence Data Mining and Optimization for Decision Making",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Business%20Intelligence%20Data%20Mining%20and%20Optimization%20for%20Decision%20Making.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Business Intelligence Data Mining and Optimization for Decision Making."
+  },
+  "create_a_data_driven_organization": {
+    "titre": "Create a Data Driven Organization",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Create%20a%20Data%20Driven%20Organization.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Create a Data Driven Organization."
+  },
+  "dark_web_exploring_and_data_mining_the_dark_side_of_the_web": {
+    "titre": "Dark Web Exploring and Data Mining the Dark Side of the Web",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Dark%20Web%20Exploring%20and%20Data%20Mining%20the%20Dark%20Side%20of%20the%20Web.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Dark Web Exploring and Data Mining the Dark Side of the Web."
+  },
+  "data_analysis_with_open_source_tools": {
+    "titre": "Data Analysis with Open Source Tools",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Analysis%20with%20Open%20Source%20Tools.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Analysis with Open Source Tools."
+  },
+  "data_mashups_in_r": {
+    "titre": "Data Mashups in R",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Mashups%20in%20R.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Mashups in R."
+  },
+  "data_mining___concepts__models__methods__and_algorithms": {
+    "titre": "Data Mining - Concepts, Models, Methods, and Algorithms",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Mining%20-%20Concepts,%20Models,%20Methods,%20and%20Algorithms.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Mining - Concepts, Models, Methods, and Algorithms."
+  },
+  "data_mining___foundations_and_intelligent_paradigms__volume_1__clustering__association_and_classification": {
+    "titre": "Data Mining - Foundations and Intelligent Paradigms: Volume 1: Clustering, Association and Classification",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Mining%20-%20Foundations%20and%20Intelligent%20Paradigms:%20Volume%201:%20Clustering,%20Association%20and%20Classification.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Mining - Foundations and Intelligent Paradigms: Volume 1: Clustering, Association and Classification."
+  },
+  "data_mining_concepts_and_techniques": {
+    "titre": "Data Mining Concepts and Techniques",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Mining%20Concepts%20and%20Techniques.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Mining Concepts and Techniques."
+  },
+  "data_mining_methods_for_recommender_systems": {
+    "titre": "Data Mining Methods for Recommender Systems",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Mining%20Methods%20for%20Recommender%20Systems.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Mining Methods for Recommender Systems."
+  },
+  "data_mining_and_statistics_for_decision_making": {
+    "titre": "Data Mining and Statistics for Decision Making",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Mining%20and%20Statistics%20for%20Decision%20Making.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Mining and Statistics for Decision Making."
+  },
+  "data_science_from_scratch": {
+    "titre": "Data Science from Scratch",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Science%20from%20Scratch.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Science from Scratch."
+  },
+  "data_source_handbook": {
+    "titre": "Data Source Handbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Source%20Handbook.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Source Handbook."
+  },
+  "data_stream_mining___a_practical_approach": {
+    "titre": "Data Stream Mining - A Practical Approach",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Stream%20Mining%20-%20A%20Practical%20Approach.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Stream Mining - A Practical Approach."
+  },
+  "decision_support_systems_for_business_intelligence": {
+    "titre": "Decision Support Systems For Business Intelligence",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Decision%20Support%20Systems%20For%20Business%20Intelligence.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Decision Support Systems For Business Intelligence."
+  },
+  "designing_data_intensive_applications___the_big_ideas_behind_reliable__scalable_and_maintainable_systems": {
+    "titre": "Designing Data-Intensive Applications - The Big Ideas Behind Reliable, Scalable and Maintainable Systems",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Designing%20Data-Intensive%20Applications%20-%20The%20Big%20Ideas%20Behind%20Reliable,%20Scalable%20and%20Maintainable%20Systems.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Designing Data-Intensive Applications - The Big Ideas Behind Reliable, Scalable and Maintainable Systems."
+  },
+  "designing_data_intensive_web_applications": {
+    "titre": "Designing Data-Intensive Web Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Designing%20Data-Intensive%20Web%20Applications.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Designing Data-Intensive Web Applications."
+  },
+  "emergent_web_intelligence_advanced_information_retrieval": {
+    "titre": "Emergent Web Intelligence Advanced Information Retrieval",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Emergent%20Web%20Intelligence%20Advanced%20Information%20Retrieval.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Emergent Web Intelligence Advanced Information Retrieval."
+  },
+  "foundations_for_architecting_data_solutions____managing_successful_data_projects": {
+    "titre": "Foundations for Architecting Data Solutions  - Managing Successful Data Projects",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Foundations%20for%20Architecting%20Data%20Solutions%20%20-%20Managing%20Successful%20Data%20Projects.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Foundations for Architecting Data Solutions  - Managing Successful Data Projects."
+  },
+  "innovations_in_classification__data_science__and_information_systems": {
+    "titre": "Innovations in Classification, Data Science, and Information Systems",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Innovations%20in%20Classification,%20Data%20Science,%20and%20Information%20Systems.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Innovations in Classification, Data Science, and Information Systems."
+  },
+  "mining_business_databases": {
+    "titre": "Mining Business Databases",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Mining%20Business%20Databases.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Mining Business Databases."
+  },
+  "mining_text_data": {
+    "titre": "Mining Text Data",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Mining%20Text%20Data.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Mining Text Data."
+  },
+  "mining_of_data_with_complex_structures": {
+    "titre": "Mining of Data with Complex Structures",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Mining%20of%20Data%20with%20Complex%20Structures.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Mining of Data with Complex Structures."
+  },
+  "mining_of_massive_datasets": {
+    "titre": "Mining of Massive Datasets",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Mining%20of%20Massive%20Datasets.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Mining of Massive Datasets."
+  },
+  "mining_the_social_web": {
+    "titre": "Mining the Social Web",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Mining%20the%20Social%20Web.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Mining the Social Web."
+  },
+  "modeling_with_data": {
+    "titre": "Modeling With Data",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Modeling%20With%20Data.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Modeling With Data."
+  },
+  "new_trends_in_computational_collective_intelligence": {
+    "titre": "New Trends in Computational Collective Intelligence",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/New%20Trends%20in%20Computational%20Collective%20Intelligence.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur New Trends in Computational Collective Intelligence."
+  },
+  "principles_of_data_quality": {
+    "titre": "Principles of Data Quality",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Principles%20of%20Data%20Quality.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Principles of Data Quality."
+  },
+  "python_for_data_analysis": {
+    "titre": "Python for Data Analysis",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Python%20for%20Data%20Analysis.pdf",
+    "categorie": "Python",
+    "resume": "Ouvrage de référence sur Python for Data Analysis."
+  },
+  "social_data_mining": {
+    "titre": "Social Data Mining",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Social%20Data%20Mining.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Social Data Mining."
+  },
+  "text_mining_classification__clustering__and_applications": {
+    "titre": "Text Mining Classification, Clustering, and Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Text%20Mining%20Classification,%20Clustering,%20and%20Applications.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Text Mining Classification, Clustering, and Applications."
+  },
+  "the_data_analytics_handbook": {
+    "titre": "The Data Analytics Handbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/The%20Data%20Analytics%20Handbook.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur The Data Analytics Handbook."
+  },
+  "the_data_science_book": {
+    "titre": "The Data Science Book",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/The%20Data%20Science%20Book.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur The Data Science Book."
+  },
+  "the_elements_of_statistical_learning___data_mining__inference__and_prediction": {
+    "titre": "The Elements of Statistical Learning - Data Mining, Inference, and Prediction",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/The%20Elements%20of%20Statistical%20Learning%20-%20Data%20Mining,%20Inference,%20and%20Prediction.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur The Elements of Statistical Learning - Data Mining, Inference, and Prediction."
+  },
+  "think_like_a_data_scientist__tackle_the_data_science_process_step_by_step": {
+    "titre": "Think Like a Data Scientist. Tackle the data science process step by step",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Think%20Like%20a%20Data%20Scientist.%20Tackle%20the%20data%20science%20process%20step%20by%20step.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Think Like a Data Scientist. Tackle the data science process step by step."
+  },
+  "web_data_mining": {
+    "titre": "Web Data Mining",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Web%20Data%20Mining.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Web Data Mining."
+  },
+  "web_information_retrieval": {
+    "titre": "Web Information Retrieval",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Web%20Information%20Retrieval.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Web Information Retrieval."
+  },
+  "web_mining_and_social_networking_techniques_and_applications": {
+    "titre": "Web Mining and Social Networking Techniques and Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Web%20Mining%20and%20Social%20Networking%20Techniques%20and%20Applications.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Web Mining and Social Networking Techniques and Applications."
+  },
+  "web_scraping_with_python___collecting_more_data_from_the_modern_web": {
+    "titre": "Web Scraping with Python - Collecting More Data from the Modern Web",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Web%20Scraping%20with%20Python%20-%20Collecting%20More%20Data%20from%20the%20Modern%20Web.pdf",
+    "categorie": "Python",
+    "resume": "Ouvrage de référence sur Web Scraping with Python - Collecting More Data from the Modern Web."
+  },
+  "beautiful_data": {
+    "titre": "Beautiful Data",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Visualization/Beautiful%20Data.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Beautiful Data."
+  },
+  "beautiful_visualization": {
+    "titre": "Beautiful Visualization",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Visualization/Beautiful%20Visualization.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Beautiful Visualization."
+  },
+  "designing_data_visualizations": {
+    "titre": "Designing Data Visualizations",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Visualization/Designing%20Data%20Visualizations.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Designing Data Visualizations."
+  },
+  "fundamentals_of_data_visualization___a_primer_on_making_informative_and_compelling_figures": {
+    "titre": "Fundamentals of Data Visualization - A Primer on Making Informative and Compelling Figures",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Visualization/Fundamentals%20of%20Data%20Visualization%20-%20A%20Primer%20on%20Making%20Informative%20and%20Compelling%20Figures.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Fundamentals of Data Visualization - A Primer on Making Informative and Compelling Figures."
+  },
+  "interactive_data_visualization_for_the_web": {
+    "titre": "Interactive Data Visualization for the Web",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Visualization/Interactive%20Data%20Visualization%20for%20the%20Web.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Interactive Data Visualization for the Web."
+  },
+  "visualizing_data": {
+    "titre": "Visualizing Data",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Data%20Mining,%20Science%20and%20Analysis/Data%20Visualization/Visualizing%20Data.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Visualizing Data."
+  },
+  "graph_databases": {
+    "titre": "Graph Databases",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Databases/Graph%20Databases.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Graph Databases."
+  },
+  "graphics_of_large_datasets": {
+    "titre": "Graphics of Large Datasets",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Databases/Graphics%20of%20Large%20Datasets.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Graphics of Large Datasets."
+  },
+  "mongodb___applied_design_patterns__practical_use_cases_with_the_leading_nosql_database": {
+    "titre": "MongoDB - Applied Design Patterns, Practical Use Cases with the Leading NoSQL Database",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmafdassaf/books-library/blob/master/Databases/MongoDB/MongoDB%20-%20Applied%20Design%20Patterns,%20Practical%20Use%20Cases%20with%20the%20Leading%20NoSQL%20Database.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur MongoDB - Applied Design Patterns, Practical Use Cases with the Leading NoSQL Database."
+  },
+  "mongodb___the_definitive_guide": {
+    "titre": "MongoDB - The Definitive Guide",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Databases/MongoDB/MongoDB%20-%20The%20Definitive%20Guide.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur MongoDB - The Definitive Guide."
+  },
+  "nosql_database_technology___a_survey_and_comparison_of_systems": {
+    "titre": "NoSQL Database Technology - A Survey and Comparison of Systems",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Databases/NoSQL%20Database%20Technology%20-%20A%20Survey%20and%20Comparison%20of%20Systems.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur NoSQL Database Technology - A Survey and Comparison of Systems."
+  },
+  "design_for_how_people_think___using_brain_science_to_build_better_products": {
+    "titre": "Design for How People Think - Using Brain Science to Build Better Products",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/Design%20for%20How%20People%20Think%20-%20Using%20Brain%20Science%20to%20Build%20Better%20Products.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Design for How People Think - Using Brain Science to Build Better Products."
+  },
+  "designing_interfaces___patterns_for_effective_interaction_design": {
+    "titre": "Designing Interfaces - Patterns for Effective Interaction Design",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/Designing%20Interfaces%20-%20Patterns%20for%20Effective%20Interaction%20Design.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Designing Interfaces - Patterns for Effective Interaction Design."
+  },
+  "designing_with_the_mind_in_mind_simple_guide_to_understanding_user_interface_design_rules": {
+    "titre": "Designing with the Mind in Mind Simple Guide to Understanding User Interface Design Rules",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/Designing%20with%20the%20Mind%20in%20Mind%20Simple%20Guide%20to%20Understanding%20User%20Interface%20Design%20Rules.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Designing with the Mind in Mind Simple Guide to Understanding User Interface Design Rules."
+  },
+  "global_ux_design_and_research_in_a_connected_world": {
+    "titre": "Global UX Design and Research in a Connected World",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/Global%20UX%20Design%20and%20Research%20in%20a%20Connected%20World.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Global UX Design and Research in a Connected World."
+  },
+  "responsive_web_design": {
+    "titre": "Responsive Web Design",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/Responsive%20Web%20Design.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Responsive Web Design."
+  },
+  "the_design_of_everyday_things": {
+    "titre": "The Design of Everyday Things",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/The%20Design%20of%20Everyday%20Things.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Design of Everyday Things."
+  },
+  "the_essential_guide_to_user_interface_design": {
+    "titre": "The Essential Guide to User Interface Design",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/The%20Essential%20Guide%20to%20User%20Interface%20Design.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Essential Guide to User Interface Design."
+  },
+  "the_grammar_of_graphics": {
+    "titre": "The Grammar of Graphics",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/The%20Grammar%20of%20Graphics.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Grammar of Graphics."
+  },
+  "the_principles_of_beautiful_web_design": {
+    "titre": "The Principles of Beautiful Web Design",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/The%20Principles%20of%20Beautiful%20Web%20Design.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Principles of Beautiful Web Design."
+  },
+  "user_interface_design_for_programmers": {
+    "titre": "User Interface Design for Programmers",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/User%20Interface%20Design%20for%20Programmers.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur User Interface Design for Programmers."
+  },
+  "user_story_mapping___discover_the_whole_story__build_the_right_product": {
+    "titre": "User Story Mapping - Discover the Whole Story, Build the Right Product",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Design/User%20Story%20Mapping%20-%20Discover%20the%20Whole%20Story,%20Build%20the%20Right%20Product.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur User Story Mapping - Discover the Whole Story, Build the Right Product."
+  },
+  "amazon_web_services_in_action": {
+    "titre": "Amazon Web Services in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Amazon Web Services in Action."
+  },
+  "cloud_native_patterns___designing_change_tolerant_software": {
+    "titre": "Cloud Native Patterns - Designing change tolerant software",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Cloud Native Patterns - Designing change tolerant software."
+  },
+  "docker_up_and_running": {
+    "titre": "Docker Up and Running",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Docker Up and Running."
+  },
+  "docker_in_action": {
+    "titre": "Docker in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Docker in Action."
+  },
+  "docker_in_practice": {
+    "titre": "Docker in Practice",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Docker in Practice."
+  },
+  "introduction_to_docker": {
+    "titre": "Introduction to Docker",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Introduction to Docker."
+  },
+  "jenkins_2_up_and_running___evolve_your_deployment_pipeline_for_next_generation_automation": {
+    "titre": "Jenkins 2 Up and Running - Evolve Your Deployment Pipeline for Next Generation Automation",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Jenkins 2 Up and Running - Evolve Your Deployment Pipeline for Next Generation Automation."
+  },
+  "cloud_native_devops_with_kubernetes": {
+    "titre": "Cloud Native DevOps with Kubernetes",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Cloud Native DevOps with Kubernetes."
+  },
+  "kubernetes_management_design_patterns_with_docker__coreos_linux__and_other_platforms": {
+    "titre": "Kubernetes Management Design Patterns With Docker, CoreOS Linux, and Other Platforms",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Kubernetes Management Design Patterns With Docker, CoreOS Linux, and Other Platforms."
+  },
+  "kubernetes_microservices_with_docker": {
+    "titre": "Kubernetes Microservices with Docker",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Kubernetes Microservices with Docker."
+  },
+  "kubernetes_in_action": {
+    "titre": "Kubernetes in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Kubernetes in Action."
+  },
+  "practical_cloud_security___a_guide_for_secure_design_and_deployment": {
+    "titre": "Practical Cloud Security - A Guide for Secure Design and Deployment",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Practical Cloud Security - A Guide for Secure Design and Deployment."
+  },
+  "prometheus___up___running___infrastructure_and_application_performance_monitoring": {
+    "titre": "Prometheus - Up & Running - Infrastructure and Application Performance Monitoring",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Prometheus - Up & Running - Infrastructure and Application Performance Monitoring."
+  },
+  "securing_devops___safe_services_in_the_cloud": {
+    "titre": "Securing Devops - Safe Services in the Cloud",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Securing Devops - Safe Services in the Cloud."
+  },
+  "site_reliability_engineering___how_google_runs_production_systems": {
+    "titre": "Site Reliability Engineering - How Google Runs Production Systems",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Site Reliability Engineering - How Google Runs Production Systems."
+  },
+  "the_devops_2_0_toolkit___automating_the_continuous_deployment_pipeline_with_containerized_microservices": {
+    "titre": "The DevOps 2.0 Toolkit - Automating the Continuous Deployment Pipeline with Containerized Microservices",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur The DevOps 2.0 Toolkit - Automating the Continuous Deployment Pipeline with Containerized Microservices."
+  },
+  "the_devops_adoption_playbook___a_guide_to_adopting_devops_in_a_multi_speed_it_enterprise": {
+    "titre": "The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur The DevOps Adoption Playbook - A Guide to Adopting DevOps in a Multi-Speed IT Enterprise."
+  },
+  "the_site_reliability_workbook___practical_ways_to_implement_sre": {
+    "titre": "The Site Reliability Workbook - Practical Ways to Implement SRE",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur The Site Reliability Workbook - Practical Ways to Implement SRE."
+  },
+  "using_aws_lambda_and_claudia_js": {
+    "titre": "Using AWS Lambda and Claudia.js",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/DevOps%20(Docker,%20Kubernetes,%20etc.",
+    "categorie": "DevOps",
+    "resume": "Ouvrage de référence sur Using AWS Lambda and Claudia.js."
+  },
+  "elasticsearch___the_definitive_guide": {
+    "titre": "Elasticsearch - The Definitive Guide",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Elasticsearch/Elasticsearch%20-%20The%20Definitive%20Guide.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Elasticsearch - The Definitive Guide."
+  },
+  "elasticsearch_in_action": {
+    "titre": "Elasticsearch in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Elasticsearch/Elasticsearch%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Elasticsearch in Action."
+  },
+  "relevant_search___with_applications_for_solr_and_elasticsearch": {
+    "titre": "Relevant Search - With applications for Solr and Elasticsearch",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Elasticsearch/Relevant%20Search%20-%20With%20applications%20for%20Solr%20and%20Elasticsearch.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Relevant Search - With applications for Solr and Elasticsearch."
+  },
+  "git___giant_undo_button": {
+    "titre": "Git - Giant Undo Button",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Git%20(Virsion%20Control",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Git - Giant Undo Button."
+  },
+  "git_internals": {
+    "titre": "Git Internals",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Git%20(Virsion%20Control",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Git Internals."
+  },
+  "pro_git": {
+    "titre": "Pro GIT",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Git%20(Virsion%20Control",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Pro GIT."
+  },
+  "version_control_by_example": {
+    "titre": "Version Control by Example",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Git%20(Virsion%20Control",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Version Control by Example."
+  },
+  "concurrency_in_go___tools_and_techniques_for_developers": {
+    "titre": "Concurrency in Go - Tools and Techniques for Developers",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Go/Concurrency%20in%20Go%20-%20Tools%20and%20Techniques%20for%20Developers.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Concurrency in Go - Tools and Techniques for Developers."
+  },
+  "learning_java": {
+    "titre": "Learning Java",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Java/Learning%20Java.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Learning Java."
+  },
+  "microservices_patterns___with_examples_in_java": {
+    "titre": "Microservices Patterns - With examples in Java",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Java/Microservices%20Patterns%20-%20With%20examples%20in%20Java.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Microservices Patterns - With examples in Java."
+  },
+  "modern_java_in_action___lambda__streams__functional_and_reactive_programming": {
+    "titre": "Modern Java in Action - Lambda, streams, functional and reactive programming",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Java/Modern%20Java%20in%20Action%20-%20Lambda,%20streams,%20functional%20and%20reactive%20programming.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Modern Java in Action - Lambda, streams, functional and reactive programming."
+  },
+  "data_structures_and_algorithms_with_javascript": {
+    "titre": "Data Structures and Algorithms with JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Data%20Structures%20and%20Algorithms%20with%20JavaScript.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Structures and Algorithms with JavaScript."
+  },
+  "data_wrangling_with_javascript": {
+    "titre": "Data Wrangling with JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Data%20Wrangling%20with%20JavaScript.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Data Wrangling with JavaScript."
+  },
+  "electron_in_action": {
+    "titre": "Electron in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Electron%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Electron in Action."
+  },
+  "essential_javascript_design_patterns": {
+    "titre": "Essential JavaScript Design Patterns",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Essential%20JavaScript%20Design%20Patterns.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Essential JavaScript Design Patterns."
+  },
+  "html5_and_javascript_web_apps": {
+    "titre": "HTML5 and JavaScript Web Apps",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/HTML5%20and%20JavaScript%20Web%20Apps.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur HTML5 and JavaScript Web Apps."
+  },
+  "high_performance_javascript": {
+    "titre": "High Performance JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/High%20Performance%20JavaScript.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur High Performance JavaScript."
+  },
+  "human_javascript": {
+    "titre": "Human JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Human%20JavaScript.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Human JavaScript."
+  },
+  "javascript_a_beginners_guide": {
+    "titre": "JavaScript A Beginners Guide",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/JavaScript%20A%20Beginners%20Guide%20.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur JavaScript A Beginners Guide."
+  },
+  "javascript_cookbook": {
+    "titre": "JavaScript Cookbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/JavaScript%20Cookbook.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur JavaScript Cookbook."
+  },
+  "javascript_patterns": {
+    "titre": "JavaScript Patterns",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/JavaScript%20Patterns.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur JavaScript Patterns."
+  },
+  "javascript_the_definitive_guide": {
+    "titre": "JavaScript The Definitive Guide",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/JavaScript%20The%20Definitive%20Guide.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur JavaScript The Definitive Guide."
+  },
+  "javascript_the_good_parts": {
+    "titre": "JavaScript The Good Parts",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/JavaScript%20The%20Good%20Parts.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur JavaScript The Good Parts."
+  },
+  "javascript_web_applications": {
+    "titre": "JavaScript Web Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/JavaScript%20Web%20Applications.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur JavaScript Web Applications."
+  },
+  "learn_functional_programming_by_implementing_sql_with_underscore_js_presentation": {
+    "titre": "Learn Functional Programming by Implementing SQL with Underscore.js Presentation",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Learn%20Functional%20Programming%20by%20Implementing%20SQL%20with%20Underscore.js%20Presentation.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Learn Functional Programming by Implementing SQL with Underscore.js Presentation."
+  },
+  "learning_javascript_design_patterns": {
+    "titre": "Learning JavaScript Design Patterns",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Learning%20JavaScript%20Design%20Patterns.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Learning JavaScript Design Patterns."
+  },
+  "maintainable_javascript": {
+    "titre": "Maintainable JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Maintainable%20JavaScript.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Maintainable JavaScript."
+  },
+  "mastering_modular_javascript": {
+    "titre": "Mastering Modular JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Mastering%20Modular%20JavaScript.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Mastering Modular JavaScript."
+  },
+  "pro_javascript_design_patterns": {
+    "titre": "Pro JavaScript Design Patterns",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Pro%20JavaScript%20Design%20Patterns.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Pro JavaScript Design Patterns."
+  },
+  "redux_in_action": {
+    "titre": "Redux in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Redux%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Redux in Action."
+  },
+  "rxjs_in_action": {
+    "titre": "Rxjs in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Rxjs%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Rxjs in Action."
+  },
+  "secrets_of_the_javascript_ninja": {
+    "titre": "Secrets of the JavaScript Ninja",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Secrets%20of%20the%20JavaScript%20Ninja.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Secrets of the JavaScript Ninja."
+  },
+  "testable_javascript": {
+    "titre": "Testable JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/JavaScript/Testable%20JavaScript.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Testable JavaScript."
+  },
+  "the_bastard_operator_from_hell": {
+    "titre": "The Bastard Operator From Hell",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Management/The%20Bastard%20Operator%20From%20Hell.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Bastard Operator From Hell."
+  },
+  "the_lean_startup___how_today_s_entrepreneurs_use_continuous_innovation_to_create_radically_successful_businesses": {
+    "titre": "The Lean Startup - How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Management/The%20Lean%20Startup%20-%20How%20Today's%20Entrepreneurs%20Use%20Continuous%20Innovation%20to%20Create%20Radically%20Successful%20Businesses.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Lean Startup - How Today's Entrepreneurs Use Continuous Innovation to Create Radically Successful Businesses."
+  },
+  "the_minto_pyramid_principle___logic_in_writing__thinking____problem_solving": {
+    "titre": "The Minto Pyramid Principle - Logic in Writing, Thinking, & Problem Solving",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Management/The%20Minto%20Pyramid%20Principle%20-%20Logic%20in%20Writing,%20Thinking,%20&%20Problem%20Solving.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Minto Pyramid Principle - Logic in Writing, Thinking, & Problem Solving."
+  },
+  "linear_algebra_explained_in_four_pages": {
+    "titre": "Linear Algebra Explained In Four Pages",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Math%20(Statistics,%20Linear%20Algebra,%20etc.",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Linear Algebra Explained In Four Pages."
+  },
+  "linear_algebra": {
+    "titre": "Linear Algebra",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Math%20(Statistics,%20Linear%20Algebra,%20etc.",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Linear Algebra."
+  },
+  "think_bayes___bayesian_statistics_made_simple": {
+    "titre": "Think Bayes - Bayesian Statistics Made Simple",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Math%20(Statistics,%20Linear%20Algebra,%20etc.",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Think Bayes - Bayesian Statistics Made Simple."
+  },
+  "think_stats___exploratory_data_analysis_in_python": {
+    "titre": "Think Stats - Exploratory Data Analysis in Python",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Math%20(Statistics,%20Linear%20Algebra,%20etc.",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Think Stats - Exploratory Data Analysis in Python."
+  },
+  "think_stats": {
+    "titre": "Think Stats",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Math%20(Statistics,%20Linear%20Algebra,%20etc.",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Think Stats."
+  },
+  "algorithms_to_live_by__the_computer_science_of_human_decisions": {
+    "titre": "Algorithms to Live By: The Computer Science of Human Decisions",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Algorithms%20to%20Live%20By:%20The%20Computer%20Science%20of%20Human%20Decisions.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Algorithms to Live By: The Computer Science of Human Decisions."
+  },
+  "anything_you_want___40_lessons_for_a_new_kind_of_entrepreneur": {
+    "titre": "Anything You Want - 40 Lessons for a New Kind of Entrepreneur",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Anything%20You%20Want%20-%2040%20Lessons%20for%20a%20New%20Kind%20of%20Entrepreneur.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Anything You Want - 40 Lessons for a New Kind of Entrepreneur."
+  },
+  "atomic_habits___an_easy___proven_way_to_build_good_habits___break_bad_ones": {
+    "titre": "Atomic Habits - An Easy & Proven Way to Build Good Habits & Break Bad Ones",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Atomic%20Habits%20-%20An%20Easy%20&%20Proven%20Way%20to%20Build%20Good%20Habits%20&%20Break%20Bad%20Ones.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Atomic Habits - An Easy & Proven Way to Build Good Habits & Break Bad Ones."
+  },
+  "business_adventures___twelve_classic_tales_from_the_world_of_wall_street": {
+    "titre": "Business Adventures - Twelve Classic Tales from the World of Wall Street",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Business%20Adventures%20-%20Twelve%20Classic%20Tales%20from%20the%20World%20of%20Wall%20Street.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Business Adventures - Twelve Classic Tales from the World of Wall Street."
+  },
+  "competing_against_luck___the_story_of_innovation_and_customer_choice": {
+    "titre": "Competing Against Luck - The Story of Innovation and Customer Choice",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Competing%20Against%20Luck%20-%20The%20Story%20of%20Innovation%20and%20Customer%20Choice.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Competing Against Luck - The Story of Innovation and Customer Choice."
+  },
+  "contagious___why_things_catch_on": {
+    "titre": "Contagious - Why Things Catch On",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Contagious%20-%20Why%20Things%20Catch%20On.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Contagious - Why Things Catch On."
+  },
+  "crossing_the_chasm___marketing_and_selling_disruptive_products_to_mainstream_customers": {
+    "titre": "Crossing the Chasm - Marketing and Selling Disruptive Products to Mainstream Customers",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Crossing%20the%20Chasm%20-%20Marketing%20and%20Selling%20Disruptive%20Products%20to%20Mainstream%20Customers.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Crossing the Chasm - Marketing and Selling Disruptive Products to Mainstream Customers."
+  },
+  "daily_rituals___how_great_minds_make_time__find_inspiration__and_get_to_work": {
+    "titre": "Daily Rituals - How Great Minds Make Time, Find Inspiration, and Get to Work",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Daily%20Rituals%20-%20How%20Great%20Minds%20Make%20Time,%20Find%20Inspiration,%20and%20Get%20to%20Work.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Daily Rituals - How Great Minds Make Time, Find Inspiration, and Get to Work."
+  },
+  "dealing_with_china___an_insider_unmasks_the_new_economic_superpower": {
+    "titre": "Dealing with China - An Insider Unmasks the New Economic Superpower",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Dealing%20with%20China%20-%20An%20Insider%20Unmasks%20the%20New%20Economic%20Superpower.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Dealing with China - An Insider Unmasks the New Economic Superpower."
+  },
+  "debugging_teams___better_productivity_through_collaboration": {
+    "titre": "Debugging Teams - Better Productivity through Collaboration",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Debugging%20Teams%20-%20Better%20Productivity%20through%20Collaboration.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Debugging Teams - Better Productivity through Collaboration."
+  },
+  "deep_work___rules_for_focused_success_in_a_distracted_world": {
+    "titre": "Deep Work - Rules for Focused Success in a Distracted World",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./Deep%20Work%20-%20Rules%20for%20Focused%20Success%20in%20a%20Distracted%20World.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Deep Work - Rules for Focused Success in a Distracted World."
+  },
+  "the_laws_of_simplicity": {
+    "titre": "The Laws of Simplicity",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc./The%20Laws%20of%20Simplicity.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The Laws of Simplicity."
+  },
+  "elixir_in_action": {
+    "titre": "Elixir in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc.%20Programming/Elixir%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Elixir in Action."
+  },
+  "reactive_applications_with_akka_net": {
+    "titre": "Reactive Applications with Akka.Net",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Misc.%20Programming/Reactive%20Applications%20with%20Akka.Net.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Reactive Applications with Akka.Net."
+  },
+  "building_hypermedia_apis_with_html5_and_node": {
+    "titre": "Building Hypermedia APIs with HTML5 and Node",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Node.js/Building%20Hypermedia%20APIs%20with%20HTML5%20and%20Node.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Building Hypermedia APIs with HTML5 and Node."
+  },
+  "node_up_and_running": {
+    "titre": "Node Up and Running",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Node.js/Node%20Up%20and%20Running.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Node Up and Running."
+  },
+  "node_for_front_end_developers": {
+    "titre": "Node for Front-End Developers",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Node.js/Node%20for%20Front-End%20Developers.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Node for Front-End Developers."
+  },
+  "node_js_in_action": {
+    "titre": "Node.js in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Node.js/Node.js%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Node.js in Action."
+  },
+  "classic_computer_science_problems_in_python": {
+    "titre": "Classic Computer Science Problems in Python",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Python/Classic%20Computer%20Science%20Problems%20in%20Python.pdf",
+    "categorie": "Python",
+    "resume": "Ouvrage de référence sur Classic Computer Science Problems in Python."
+  },
+  "learning_python___powerful_object_oriented_programming": {
+    "titre": "Learning Python - Powerful Object-Oriented Programming",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Python/Learning%20Python%20-%20Powerful%20Object-Oriented%20Programming.pdf",
+    "categorie": "Python",
+    "resume": "Ouvrage de référence sur Learning Python - Powerful Object-Oriented Programming."
+  },
+  "python_essential_reference": {
+    "titre": "Python Essential Reference",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Python/Python%20Essential%20Reference.pdf",
+    "categorie": "Python",
+    "resume": "Ouvrage de référence sur Python Essential Reference."
+  },
+  "think_python": {
+    "titre": "Think Python",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Python/Think%20Python.pdf",
+    "categorie": "Python",
+    "resume": "Ouvrage de référence sur Think Python."
+  },
+  "getting_started_with_rstudio": {
+    "titre": "Getting Started with RStudio",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/R/Getting%20Started%20with%20RStudio.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Getting Started with RStudio."
+  },
+  "react_native_in_action": {
+    "titre": "React Native in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/React/React%20Native%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur React Native in Action."
+  },
+  "redis_in_action": {
+    "titre": "Redis in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Redis/Redis%20in%20Action.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Redis in Action."
+  },
+  "mastering_regular_expressions": {
+    "titre": "Mastering Regular Expressions",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Reular%20Expressions/Mastering%20Regular%20Expressions.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Mastering Regular Expressions."
+  },
+  "regular_expression_pocket_reference": {
+    "titre": "Regular Expression Pocket Reference",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Reular%20Expressions/Regular%20Expression%20Pocket%20Reference.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Regular Expression Pocket Reference."
+  },
+  "regular_expressions_cookbook": {
+    "titre": "Regular Expressions Cookbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Reular%20Expressions/Regular%20Expressions%20Cookbook.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Regular Expressions Cookbook."
+  },
+  "a_developer_s_guide_to_the_semantic_web": {
+    "titre": "A Developer’s Guide to the Semantic Web",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/A%20Developer%E2%80%99s%20Guide%20to%20the%20Semantic%20Web.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur A Developer’s Guide to the Semantic Web."
+  },
+  "emergent_web_intelligence_advanced_semantic_technologies": {
+    "titre": "Emergent Web Intelligence Advanced Semantic Technologies",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Emergent%20Web%20Intelligence%20Advanced%20Semantic%20Technologies.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Emergent Web Intelligence Advanced Semantic Technologies."
+  },
+  "linked_data___evolving_the_web_into_a_global_data_space": {
+    "titre": "Linked Data - Evolving The Web Into A Global Data Space",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Linked%20Data%20-%20Evolving%20The%20Web%20Into%20A%20Global%20Data%20Space.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Linked Data - Evolving The Web Into A Global Data Space."
+  },
+  "linked_open_data___the_essentials": {
+    "titre": "Linked Open Data - The Essentials",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Linked%20Open%20Data%20-%20The%20Essentials.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Linked Open Data - The Essentials."
+  },
+  "practical_semantic_web_and_linked_data_applications": {
+    "titre": "Practical Semantic Web and Linked Data Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Practical%20Semantic%20Web%20and%20Linked%20Data%20Applications.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Practical Semantic Web and Linked Data Applications."
+  },
+  "programming_the_semantic_web": {
+    "titre": "Programming The Semantic Web",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Programming%20The%20Semantic%20Web.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Programming The Semantic Web."
+  },
+  "semantic_web_programming": {
+    "titre": "Semantic Web Programming",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Semantic%20Web%20Programming.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Semantic Web Programming."
+  },
+  "semantic_web_services_for_web_databases": {
+    "titre": "Semantic Web Services For Web Databases",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Semantic%20Web%20Services%20For%20Web%20Databases.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Semantic Web Services For Web Databases."
+  },
+  "semantic_web_services": {
+    "titre": "Semantic Web Services",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Semantic%20Web%20Services.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Semantic Web Services."
+  },
+  "semantic_web_technologies_for_business_intelligence": {
+    "titre": "Semantic Web Technologies for Business Intelligence",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Semantic%20Web%20Technologies%20for%20Business%20Intelligence.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Semantic Web Technologies for Business Intelligence."
+  },
+  "semantic_web_for_the_working_ontologist": {
+    "titre": "Semantic Web for the Working Ontologist",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Semantic%20Web/Semantic%20Web%20for%20the%20Working%20Ontologist.pdf",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Semantic Web for the Working Ontologist."
+  },
+  "api_design_cookbook": {
+    "titre": "API Design Cookbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/API%20Design%20Cookbook.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur API Design Cookbook."
+  },
+  "apis_a_strategy_guide": {
+    "titre": "APIs A Strategy Guide",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/APIs%20A%20Strategy%20Guide.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur APIs A Strategy Guide."
+  },
+  "building_evolutionary_architectures": {
+    "titre": "Building Evolutionary Architectures",
+    "auteur": "Various Authors",
+    "url": "https://github.com/ahmadassaf/research-library/blob/master/Software%20Engineering%20and%20Architecture/Building%20Evolutionary%20Architectures.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Building Evolutionary Architectures."
+  },
+  "building_adaptable_software_with_microservices": {
+    "titre": "Building Adaptable Software with Microservices",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Building%20Adaptable%20Software%20with%20Microservices.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Building Adaptable Software with Microservices."
+  },
+  "building_microservices": {
+    "titre": "Building Microservices",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Building%20Microservices.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Building Microservices."
+  },
+  "dependency_injection_principles__practices__and_patterns": {
+    "titre": "Dependency Injection Principles, Practices, and Patterns",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Dependency%20Injection%20Principles,%20Practices,%20and%20Patterns.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Dependency Injection Principles, Practices, and Patterns."
+  },
+  "facebook___a_focus_on_efficieny": {
+    "titre": "Facebook - A Focus on Efficieny",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Facebook%20-%20A%20Focus%20on%20Efficieny.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Facebook - A Focus on Efficieny."
+  },
+  "http___2_in_action": {
+    "titre": "HTTP - 2 in Action",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/HTTP%20-%202%20in%20Action.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur HTTP - 2 in Action."
+  },
+  "information_architecture_for_the_web_and_beyond": {
+    "titre": "Information Architecture For the Web and Beyond",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Information%20Architecture%20For%20the%20Web%20and%20Beyond.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Information Architecture For the Web and Beyond."
+  },
+  "microservices_designing_deploying": {
+    "titre": "Microservices Designing Deploying",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Microservices%20Designing%20Deploying.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Microservices Designing Deploying."
+  },
+  "production_ready_microservices": {
+    "titre": "Production Ready Microservices",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Production%20Ready%20Microservices.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Production Ready Microservices."
+  },
+  "reactive_design_patterns": {
+    "titre": "Reactive Design Patterns",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Reactive%20Design%20Patterns.pdf",
+    "categorie": "Software Engineering",
+    "resume": "Ouvrage de référence sur Reactive Design Patterns."
+  },
+  "streaming_data___understanding_the_real_time_pipeline": {
+    "titre": "Streaming Data - Understanding the Real Time Pipeline",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Software%20Engineering%20and%20Architecture/Streaming%20Data%20-%20Understanding%20the%20Real%20Time%20Pipeline.pdf",
+    "categorie": "Data Science",
+    "resume": "Ouvrage de référence sur Streaming Data - Understanding the Real Time Pipeline."
+  },
+  "css_flexbox": {
+    "titre": "CSS FlexBox",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur CSS FlexBox."
+  },
+  "css_in_depth": {
+    "titre": "CSS in Depth",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur CSS in Depth."
+  },
+  "developing_large_web_applications": {
+    "titre": "Developing Large Web Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Developing Large Web Applications."
+  },
+  "html5_architecture": {
+    "titre": "HTML5 Architecture",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur HTML5 Architecture."
+  },
+  "html5_canvas": {
+    "titre": "HTML5 Canvas",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur HTML5 Canvas."
+  },
+  "html5_cookbook": {
+    "titre": "HTML5 Cookbook",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur HTML5 Cookbook."
+  },
+  "identity_and_data_security_for_web_development_best_practices": {
+    "titre": "Identity and Data Security for Web Development Best Practices",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Identity and Data Security for Web Development Best Practices."
+  },
+  "making_isometric_social_real_time_games_with_html5_css3_and_javascript": {
+    "titre": "Making Isometric Social Real-Time Games with HTML5 CSS3 and JavaScript",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Making Isometric Social Real-Time Games with HTML5 CSS3 and JavaScript."
+  },
+  "pro_html5_programming": {
+    "titre": "Pro HTML5 Programming",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Pro HTML5 Programming."
+  },
+  "programming_html5_applications": {
+    "titre": "Programming HTML5 Applications",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Programming HTML5 Applications."
+  },
+  "restful_web_clients___enabling_reuse_through_hypermedia": {
+    "titre": "RESTful Web Clients - Enabling Reuse Through Hypermedia",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur RESTful Web Clients - Enabling Reuse Through Hypermedia."
+  },
+  "stunning_css3_a_project_based_guide_to_the_latest_in_css": {
+    "titre": "Stunning CSS3 A project-based guide to the latest in CSS",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Stunning CSS3 A project-based guide to the latest in CSS."
+  },
+  "the_css3_anthology": {
+    "titre": "The CSS3 Anthology",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur The CSS3 Anthology."
+  },
+  "web_development_recipes": {
+    "titre": "Web Development Recipes",
+    "auteur": "Various Authors",
+    "url": "https://github.com/HarshVadaliya/tech-books-library/blob/master/Web%20Development%20(HTML,%20CSS",
+    "categorie": "General Tech",
+    "resume": "Ouvrage de référence sur Web Development Recipes."
+  }
+}

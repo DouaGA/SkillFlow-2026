@@ -1,0 +1,33 @@
+// Script Power Query (M Language) - Pilotage Stratégique SkillFlow
+// Extraction des données de Gestion (Demandes, Budget, Sessions)
+
+let
+    // 1. Connexion au dataset de gestion opérationnelle
+    Source = Csv.Document(File.Contents("C:\Users\ASUS1\Desktop\PFE\SKILLFLOW_IA_2026\02_MODELES\skillflow_formation_ia\export_bi\management_analytics_dataset.csv"),[Delimiter=";", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+    
+    // 2. Promotion des en-têtes
+    #"En-têtes promus" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    
+    // 3. Typage des données métier
+    #"Type modifié" = Table.TransformColumnTypes(#"En-têtes promus",{
+        {"ID_Demande", type text}, 
+        {"Date_Soumission", type date}, 
+        {"Departement", type text}, 
+        {"Domaine", type text}, 
+        {"Budget_Demande", Int64.Type}, 
+        {"Budget_Approuve", Int64.Type}, 
+        {"Statut_Final", type text}, 
+        {"Jours_Validation", Int64.Type}
+    }),
+    
+    // 4. Calcul du Taux d'Acceptation par Département
+    #"Calcul ROI" = Table.AddColumn(#"Type modifié", "Est_Approuvee", each if [Statut_Final] = "Approuvee" then 1 else 0),
+    
+    // 5. Agrégation pour le Tableau de Bord
+    #"Groupement par Departement" = Table.Group(#"Calcul ROI", {"Departement"}, {
+        {"Total_Demandes", each Table.RowCount(_), Int64.Type},
+        {"Budget_Total_Alloue", each List.Sum([Budget_Approuve]), type number},
+        {"Delai_Moyen_Validation", each List.Average([Jours_Validation]), type number}
+    })
+in
+    #"Groupement par Departement"

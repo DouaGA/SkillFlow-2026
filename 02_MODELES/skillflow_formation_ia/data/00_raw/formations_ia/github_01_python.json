@@ -1,0 +1,25 @@
+{
+  "titre": "Python",
+  "description": "All Algorithms implemented in Python",
+  "domaine": "informatique",
+  "sous_domaine": "python",
+  "format": "technique",
+  "niveau": "intermédiaire",
+  "source": "github",
+  "url_source": "https://github.com/TheAlgorithms/Python",
+  "date_collecte": "2026-03-25T15:52:09.530141",
+  "chapitres": [],
+  "quiz": [],
+  "ressources": {
+    "liens": [
+      "https://github.com/TheAlgorithms/Python"
+    ],
+    "tutoriels_video": []
+  },
+  "plan_jours": [],
+  "stats": {
+    "stars": 219045,
+    "forks": 50239,
+    "contributors": "https://api.github.com/repos/TheAlgorithms/Python/contributors"
+  }
+}

@@ -1,0 +1,383 @@
+{
+  "name": "SkillFlow_Workflow_N8N",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "/n8n/skillflow",
+        "authentication": "none",
+        "httpMethod": "POST"
+      },
+      "id": "webhook_start",
+      "name": "Webhook - Bouton Site",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [100, 100]
+    },
+    {
+      "parameters": {
+        "jsCode": "const sujet = $input.first().json.sujet || 'Python';\nconst niveau = $input.first().json.niveau || 'Débutant';\nconst langue = $input.first().json.langue || 'fr';\n\nreturn {\n  json: {\n    sujet: sujet,\n    niveau: niveau,\n    langue: langue,\n    timestamp: new Date().toISOString(),\n    requestId: Math.random().toString(36).substring(7)\n  }\n};"
+      },
+      "id": "code_parse",
+      "name": "Code - Parse Input",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [300, 100]
+    },
+    {
+      "parameters": {
+        "url": "http://localhost:8001/api/v1/generate-formation",
+        "authentication": "none",
+        "method": "POST",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "sujet",
+              "value": "={{ $node.Code_Parse.json.sujet }}"
+            },
+            {
+              "name": "niveau",
+              "value": "={{ $node.Code_Parse.json.niveau }}"
+            },
+            {
+              "name": "temperature",
+              "value": "0.7"
+            },
+            {
+              "name": "langue",
+              "value": "={{ $node.Code_Parse.json.langue }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "http_skillflow",
+      "name": "HTTP - Call SkillFlow API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [500, 100]
+    },
+    {
+      "parameters": {
+        "jsCode": "const response = $input.first().json;\n\nif (response.status !== 'success') {\n  throw new Error('Erreur SkillFlow: ' + (response.message || 'Unknown'));\n}\n\nreturn {\n  json: {\n    formationId: response.formation_id,\n    domaine: response.domaine,\n    contenuResume: (response.contenu || '').substring(0, 1000),\n    chapitres: response.chapitres,\n    status: 'ready_for_orchestration'\n  }\n};"
+      },
+      "id": "code_analyse1",
+      "name": "Code - Analyse 1",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [700, 100]
+    },
+    {
+      "parameters": {
+        "jsCode": "const data = $input.first().json;\n\nreturn {\n  json: {\n    domaine: data.domaine,\n    contenuResume: data.contenuResume,\n    chapitres: data.chapitres,\n    prompt: `Organise cette formation en structure cohérente:\\n${data.contenuResume}`,\n    tools: ['generation', 'formatting', 'validation'],\n    maxTokens: 800\n  }\n};"
+      },
+      "id": "code_analyse2",
+      "name": "Code - Analyse 2",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [900, 100]
+    },
+    {
+      "parameters": {
+        "model": "tinyllama",
+        "baseURL": "http://localhost:11434",
+        "temperature": 0.5,
+        "maxTokens": 800,
+        "systemPrompt": "Tu es un orchestrateur IA pour générer des formations.\nTon rôle: analyser le contenu, organiser la structure,\nvalider la cohérence, préparer pour Agent 2.\n\nFormat réponse JSON:\n{\n  'structure_validee': true/false,\n  'chapitres_reorganises': [...],\n  'notes': '...'\n}",
+        "messages": {
+          "messageValues": [
+            {
+              "content": "={{ $node.Code_Analyse2.json.prompt }}"
+            }
+          ]
+        }
+      },
+      "id": "ollama_orchestrator",
+      "name": "🦙 Ollama - Orchestrator",
+      "type": "n8n-nodes-base.ollama",
+      "typeVersion": 1,
+      "position": [400, 300]
+    },
+    {
+      "parameters": {
+        "model": "mistral",
+        "baseURL": "http://localhost:11434",
+        "temperature": 0.8,
+        "maxTokens": 1200,
+        "systemPrompt": "Tu es un expert en création de formations structurées.\nGénère le contenu formaté en JSON avec:\n- chapitres détaillés\n- quiz associés\n- ressources\n- exercices pratiques\n\nFormat JSON strict et COMPACT requis.",
+        "messages": {
+          "messageValues": [
+            {
+              "content": "Génère la formation complète basée sur:\n\nDomaine: {{ $node.Code_Analyse2.json.domaine }}\nChapitres: {{ JSON.stringify($node.Code_Analyse2.json.chapitres) }}\nContenu: {{ $node.Code_Analyse2.json.contenu }}\n\nRetourne JSON structuré avec tous les détails."
+            }
+          ]
+        }
+      },
+      "id": "ollama_mistral",
+      "name": "🦙 Ollama - Mistral Generator",
+      "type": "n8n-nodes-base.ollama",
+      "typeVersion": 1,
+      "position": [600, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const mistralResponse = $input.first().json;\n\nlet contenu = typeof mistralResponse.choices?.[0]?.message?.content === 'string'\n  ? mistralResponse.choices[0].message.content\n  : JSON.stringify(mistralResponse);\n\nif (contenu.length > 5000) {\n  contenu = contenu.substring(0, 5000) + '...';\n}\n\ntry {\n  const json = JSON.parse(contenu);\n  return { json: json };\n} catch {\n  return { \n    json: { \n      formation_json: contenu.substring(0, 2000),\n      format: 'text'\n    } \n  };\n}"
+      },
+      "id": "code_format",
+      "name": "Code - Format Mistral",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [800, 300]
+    },
+    {
+      "parameters": {
+        "url": "http://localhost:8001/api/v1/save-dataset",
+        "authentication": "none",
+        "method": "POST",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "domaine",
+              "value": "={{ $node.Code_Analyse2.json.domaine }}"
+            },
+            {
+              "name": "formation_data",
+              "value": "={{ JSON.stringify($node.Code_Format.json).substring(0, 3000) }}"
+            },
+            {
+              "name": "timestamp",
+              "value": "={{ Date.now() }}"
+            },
+            {
+              "name": "source",
+              "value": "n8n_workflow"
+            },
+            {
+              "name": "workflow_id",
+              "value": "skillflow_final"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 30000
+        }
+      },
+      "id": "http_save",
+      "name": "HTTP - Save Dataset",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1000, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const formationData = $node.Code_Format.json;\nconst savedData = $input.first().json;\n\nreturn {\n  json: {\n    status: 'success',\n    message: 'Formation générée et sauvegardée',\n    formation: formationData,\n    fichier_sauvegarde: savedData.fichier,\n    workflow_complete: true,\n    duree_execution: new Date().toISOString(),\n    etapes: [\n      '✅ Détection sujet/niveau',\n      '✅ Appel SkillFlow API',\n      '✅ Analyse Orchestrateur',\n      '✅ Génération Mistral',\n      '✅ Sauvegarde dataset'\n    ]\n  }\n};"
+      },
+      "id": "code_assemble",
+      "name": "Code - Assemble",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1200, 300]
+    },
+    {
+      "parameters": {
+        "model": "tinyllama",
+        "baseURL": "http://localhost:11434",
+        "temperature": 0.6,
+        "maxTokens": 500,
+        "systemPrompt": "Tu es un expert en synthèse vocale et pédagogie.\nGénère un résumé TRÈS COURT (max 200 mots)\npour présentation VOCALE (pyttsx3/gTTS).\n\nFormat:\n- Intro: 1 phrase\n- Points clés: 2-3 bullets  \n- CTA: court\n\nCLAIR ET DIRECT.",
+        "messages": {
+          "messageValues": [
+            {
+              "content": "Résume pour présentation vocale:\n\n{{ $node.Code_Format.json.formation_json }}\n\nRetourne du texte clair, structuré, facile à prononcer en français."
+            }
+          ]
+        }
+      },
+      "id": "ollama_vocal",
+      "name": "🦙 Ollama - Vocal Script",
+      "type": "n8n-nodes-base.ollama",
+      "typeVersion": 1,
+      "position": [1100, 450]
+    },
+    {
+      "parameters": {
+        "url": "http://localhost:3000/api/callback",
+        "authentication": "none",
+        "method": "POST",
+        "sendBody": true,
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "requestId",
+              "value": "={{ $node.Code_Parse.json.requestId }}"
+            },
+            {
+              "name": "status",
+              "value": "success"
+            },typeof $node.Code_Assemble.json.formation === 'string' ? $node.Code_Assemble.json.formation.substring(0, 1000) : JSON.stringify($node.Code_Assemble.json.formation).substring(0, 1000) }}"
+            },
+            {
+              "name": "resume_vocal",
+              "value": "={{ typeof $node.Ollama_Vocal.json?.choices?.[0]?.message?.content === 'string' ? $node.Ollama_Vocal.json.choices[0].message.content.substring(0, 500) : 'Formation générée' }}"
+            },
+            {
+              "name": "dataset_url",
+              "value": "={{ $node.HTTP_Save.json.fichier || 'saved' }}"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 10000   "name": "timestamp",
+              "value": "={{ Date.now() }}"
+            }
+          ]
+        }
+      },
+      "id": "http_response",
+      "name": "HTTP - Response to Site",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1400, 300]
+    }
+  ],
+  "connections": {
+    "webhook_start": {
+      "main": [
+        [
+          {
+            "node": "code_parse",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code_parse": {
+      "main": [
+        [
+          {
+            "node": "http_skillflow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "http_skillflow": {
+      "main": [
+        [
+          {
+            "node": "code_analyse1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code_analyse1": {
+      "main": [
+        [
+          {
+            "node": "code_analyse2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code_analyse2": {
+      "main": [
+        [
+          {
+            "node": "ollama_orchestrator",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "ollama_vocal",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ollama_orchestrator": {
+      "main": [
+        [
+          {
+            "node": "ollama_mistral",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ollama_mistral": {
+      "main": [
+        [
+          {
+            "node": "code_format",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code_format": {
+      "main": [
+        [
+          {
+            "node": "http_save",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "http_save": {
+      "main": [
+        [
+          {
+            "node": "code_assemble",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "code_assemble": {
+      "main": [
+        [
+          {
+            "node": "http_response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "ollama_vocal": {
+      "main": [
+        [
+          {
+            "node": "http_response",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "timezone": "Europe/Paris"
+  },
+  "versionId": "1.0",
+  "meta": {
+    "instanceId": "1",
+    "templatesCount": 1
+  }
+}

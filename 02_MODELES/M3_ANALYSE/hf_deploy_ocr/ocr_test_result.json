@@ -1,0 +1,13 @@
+{
+  "success": true,
+  "fichier": "test.jpg",
+  "type_document": "inconnu",
+  "date_analyse": "2026-04-02T05:21:41.027975",
+  "confiance": 1.0,
+  "statut": "automatique",
+  "informations": {
+    "type_document": "inconnu",
+    "message": "Type de document non supporté",
+    "texte_brut": "TEST\n..."
+  }
+}

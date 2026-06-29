@@ -1,0 +1,360 @@
+@import '../../../../shared/styles/designTokens';
+@import '../../../../shared/styles/animations';
+
+.container {
+  padding: 32px;
+  animation: fadeUp 0.6s ease-out;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+
+  .titleSection {
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: $bee-navy;
+      margin: 0 0 8px 0;
+    }
+    p {
+      color: $bee-ink-muted;
+      margin: 0;
+      font-weight: 500;
+    }
+  }
+
+  .fiscalYear {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: white;
+    padding: 10px 20px;
+    border-radius: $bee-radius-full;
+    border: 1px solid $bee-border;
+    color: $bee-ink-muted;
+    font-size: 13px;
+    font-weight: 700;
+    box-shadow: $bee-shadow-sm;
+  }
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 40px;
+}
+
+.card {
+  @include glass-panel;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  position: relative;
+  overflow: hidden;
+
+  .iconBox {
+    width: 56px;
+    height: 56px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+    &.blue { background: rgba($bee-navy, 0.1); color: $bee-navy; }
+    &.teal { background: rgba($bee-teal, 0.1); color: $bee-teal; }
+    &.gold { background: rgba($bee-gold, 0.1); color: $bee-gold; }
+  }
+
+  .cardInfo {
+    .label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      color: $bee-ink-muted;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 4px;
+    }
+    .value {
+      font-size: 28px;
+      font-weight: 800;
+      color: $bee-navy;
+    }
+  }
+
+  .cardFooter {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    color: $bee-ink-muted;
+  }
+}
+
+.progressWrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  
+  .progressBar {
+    flex: 1;
+    height: 8px;
+    background: $bee-bg;
+    border-radius: 4px;
+    overflow: hidden;
+    
+    .fill {
+      height: 100%;
+      background: $bee-teal;
+      border-radius: 4px;
+      @include transition-premium;
+    }
+  }
+  
+  .progressText {
+    font-size: 12px;
+    font-weight: 800;
+    color: $bee-navy;
+    min-width: 35px;
+  }
+}
+
+.mainGrid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 32px;
+}
+
+.tableSection {
+  @include glass-panel;
+  padding: 0;
+  overflow: hidden;
+
+  .sectionHeader {
+    padding: 24px 32px;
+    border-bottom: 1px solid $bee-border-light;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+    h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: $bee-navy;
+    }
+  }
+}
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  
+  th {
+    padding: 16px 32px;
+    text-align: left;
+    font-size: 11px;
+    font-weight: 800;
+    color: $bee-ink-muted;
+    text-transform: uppercase;
+    background: $bee-bg;
+    border-bottom: 1px solid $bee-border-light;
+  }
+  
+  td {
+    padding: 20px 32px;
+    font-size: 14px;
+    border-bottom: 1px solid $bee-border-light;
+    
+    &.formationCell {
+      font-weight: 700;
+      color: $bee-navy;
+    }
+    
+    &.amount {
+      font-weight: 800;
+      color: $bee-navy;
+    }
+    
+    &.reward {
+      font-weight: 800;
+      color: $bee-teal;
+    }
+    
+    &.empty {
+      text-align: center;
+      padding: 60px;
+      color: $bee-ink-muted;
+      font-weight: 600;
+    }
+  }
+}
+
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.asideCard {
+  @include glass-panel;
+  padding: 24px;
+  
+  .asideHeader {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    
+    h3 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: $bee-navy;
+    }
+  }
+  
+  .deptInfo {
+    background: $bee-bg;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+    
+    .deptName {
+      display: block;
+      font-size: 18px;
+      font-weight: 800;
+      color: $bee-navy;
+      margin-bottom: 16px;
+    }
+    
+    .deptStats {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      
+      .statRow {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        font-weight: 600;
+        color: $bee-ink-muted;
+        
+        .statusOk {
+          color: $bee-teal;
+          font-weight: 800;
+        }
+      }
+    }
+  }
+  
+  .tip {
+    display: flex;
+    gap: 12px;
+    background: rgba($bee-navy, 0.03);
+    padding: 16px;
+    border-radius: 12px;
+    
+    svg { flex-shrink: 0; color: $bee-navy; }
+    
+    p {
+      margin: 0;
+      font-size: 12px;
+      line-height: 1.5;
+      color: $bee-ink-muted;
+      font-weight: 500;
+    }
+  }
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100px;
+  gap: 20px;
+  color: $bee-navy;
+  
+  .spin {
+    animation: rotate 2s linear infinite;
+  }
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ─── MODAL (BudgetModal) ─── */
+.modalOverlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: white;
+  border-radius: 20px;
+  width: 90%;
+  max-width: 600px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 32px;
+  border-bottom: 1px solid $bee-border-light;
+}
+
+.closeBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: $bee-ink-muted;
+  padding: 4px;
+  border-radius: 8px;
+  &:hover { background: $bee-bg; }
+}
+
+.modalLoading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px;
+  gap: 16px;
+  color: $bee-ink-muted;
+}
+
+.modalBody {
+  padding: 24px 32px;
+}
+
+.modalFooter {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 32px;
+  border-top: 1px solid $bee-border-light;
+  background: $bee-bg;
+  border-radius: 0 0 20px 20px;
+}

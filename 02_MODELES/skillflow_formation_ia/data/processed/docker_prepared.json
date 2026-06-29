@@ -1,0 +1,45 @@
+{
+    "meta": {
+        "version": "1.0",
+        "date": "2026-04-01T12:46:32.246676",
+        "sujet": "docker",
+        "source_fichier": "docker_raw.json"
+    },
+    "sujet": "docker",
+    "titre": "DOCKER — Formation Complète",
+    "description": "Un docker (/dɔ.kɛʁ/) ou débardeur est un ouvrier portuaire, travaillant dans les docks, employé au chargement et déchargement des navires arrivant ou quittant le port.",
+    "chapitres": [
+        {
+            "titre": "Introduction et fondamentaux",
+            "contenu": "Un docker (/dɔ.kɛʁ/) ou débardeur est un ouvrier portuaire, travaillant dans les docks, employé au chargement et déchargement des navires arrivant ou quittant le port.",
+            "sections": [],
+            "concepts_cles": []
+        }
+    ],
+    "quiz": [
+        {
+            "question": "Qu'est-ce que docker ?",
+            "reponse": ""
+        },
+        {
+            "question": "Quels sont les avantages de docker ?",
+            "reponse": ""
+        },
+        {
+            "question": "Comment bien démarrer avec docker ?",
+            "reponse": ""
+        }
+    ],
+    "ressources": [
+        {
+            "nom": "Docker",
+            "type": "WIKIPEDIA_FR",
+            "disponible": true
+        }
+    ],
+    "statistiques": {
+        "nb_sources": 1,
+        "nb_chapitres": 1,
+        "nb_quiz": 3
+    }
+}

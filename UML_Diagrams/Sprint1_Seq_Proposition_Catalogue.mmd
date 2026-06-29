@@ -1,0 +1,46 @@
+sequenceDiagram
+    autonumber
+    actor MGR as Utilisateur (Manager)
+    actor RH as Utilisateur (RH)
+    
+    participant PF as Vue (Portail React)
+    participant PNP as Contrôleur (Service PnPjs)
+    participant SP as Modèle (SharePoint DB)
+
+    rect rgb(255, 250, 240)
+        Note over MGR, SP: Phase 1 : Proposition de Formation par le Manager
+        MGR->>PF: Saisit les détails (Titre, Compétences, Budget) et clique "Proposer"
+        PF->>PNP: addPropositionCatalogue(Titre, Competences...)
+        
+        Note right of PNP: Le contrôleur prépare l'objet avec le statut "Brouillon"
+        PNP->>SP: POST /Catalogue_Formations
+        SP-->>PNP: 201 Created (Formation_ID)
+        PNP-->>PF: Succès (Nouvelle entrée Brouillon)
+        PF-->>MGR: Message "Proposition envoyée aux RH pour validation"
+    end
+
+    rect rgb(245, 245, 245)
+        Note over RH, SP: Phase 2 : Validation et Publication par les RH
+        RH->>PF: Ouvre la vue "Propositions Managers"
+        PF->>PNP: getPropositionsEnAttente()
+        PNP->>SP: GET /Catalogue_Formations?$filter=Statut eq 'Brouillon'
+        SP-->>PNP: JSON Array Data
+        PNP-->>PF: Données formatées
+        PF-->>RH: Affiche la liste des propositions
+        
+        alt La proposition est pertinente
+            RH->>PF: Modifie si besoin et clique "Valider et Publier"
+            PF->>PNP: validerProposition(Formation_ID, 'Actif')
+            PNP->>SP: PATCH /Catalogue_Formations
+            SP-->>PNP: 204 No Content
+            PNP-->>PF: Mise à jour réussie
+            PF-->>RH: Alerte "Formation publiée au catalogue officiel"
+        else La proposition est refusée
+            RH->>PF: Clique sur "Refuser"
+            PF->>PNP: validerProposition(Formation_ID, 'Rejetée')
+            PNP->>SP: PATCH /Catalogue_Formations
+            SP-->>PNP: 204 No Content
+            PNP-->>PF: Echec enregistré
+            PF-->>RH: Alerte "Proposition rejetée et archivée"
+        end
+    end

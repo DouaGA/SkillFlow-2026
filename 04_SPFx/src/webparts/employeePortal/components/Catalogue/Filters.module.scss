@@ -1,0 +1,29 @@
+@import '../../../../shared/styles/designTokens';
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: $sf-space-3;
+}
+
+.label {
+  font-size: $sf-font-size-sm;
+  color: $sf-text-muted;
+  font-weight: 500;
+}
+
+.select {
+  padding: $sf-space-2 $sf-space-4;
+  border: 1px solid $sf-border;
+  border-radius: $sf-radius-md;
+  font-size: $sf-font-size-sm;
+  background: $sf-white;
+  cursor: pointer;
+  outline: none;
+  min-width: 150px;
+  color: $sf-text;
+
+  &:focus {
+    border-color: $sf-brand;
+  }
+}

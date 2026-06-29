@@ -1,0 +1,292 @@
+.container {
+  padding: 24px;
+  background: transparent;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.titleArea {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+
+  h2 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 800;
+    color: #1B2559;
+  }
+
+  p {
+    margin: 4px 0 0 0;
+    color: #A3AED0;
+    font-size: 14px;
+  }
+}
+
+.iconBox {
+  width: 48px;
+  height: 48px;
+  background: white;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4318FF;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.searchBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 8px 16px;
+  border-radius: 12px;
+  width: 350px;
+  border: 1px solid #E9EDF7;
+
+  input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    color: #1B2559;
+
+    &::placeholder {
+      color: #A3AED0;
+    }
+  }
+}
+
+.tableContainer {
+  background: white;
+  border-radius: 20px;
+  padding: 10px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.02);
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+
+  th {
+    text-align: left;
+    padding: 16px;
+    color: #A3AED0;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: 700;
+    border-bottom: 1px solid #F4F7FE;
+  }
+
+  td {
+    padding: 20px 16px;
+    border-bottom: 1px solid #F4F7FE;
+    vertical-align: middle;
+  }
+
+  tr:last-child td {
+    border-bottom: none;
+  }
+}
+
+.date {
+  color: #1B2559;
+  font-weight: 600;
+}
+
+.employe {
+  .name {
+    color: #1B2559;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .email {
+    color: #A3AED0;
+    font-size: 13px;
+    margin-top: 2px;
+  }
+}
+
+.formation {
+  color: #1B2559;
+  font-weight: 600;
+  max-width: 250px;
+}
+
+.comment {
+  color: #707EAE;
+  font-size: 13px;
+  max-width: 300px;
+  font-style: italic;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 700;
+
+  &.approved {
+    background: #E6FAF5;
+    color: #05CD99;
+  }
+
+  &.rejected {
+    background: #FFECEE;
+    color: #EE5D50;
+  }
+
+  &.pending {
+    background: #FFF9EC;
+    color: #FFB547;
+  }
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 100px 1.5fr 1.2fr 1fr 140px;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #F4F7FE;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    background: #F9FAFF;
+  }
+
+  &:last-child {
+    border-bottom: none;
+  }
+}
+
+.dateCol {
+  color: #707EAE;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.userCol {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  .avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #4318FF;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 12px;
+  }
+
+  .userInfo {
+    .name {
+      color: #1B2559;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .email {
+      color: #A3AED0;
+      font-size: 11px;
+    }
+  }
+}
+
+.formationCol {
+  .title {
+    color: #1B2559;
+    font-weight: 700;
+    font-size: 14px;
+  }
+}
+
+.stepCol {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+
+  .label {
+    font-size: 10px;
+    color: #A3AED0;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+
+  .value {
+    font-size: 13px;
+    color: #4318FF;
+    font-weight: 600;
+  }
+}
+
+.statusCol {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+
+  &.manager {
+    background: #E6FFF5;
+    color: #01B574;
+  }
+
+  &.admin {
+    background: #E6F0FF;
+    color: #4318FF;
+  }
+
+  &.rejected {
+    background: #FFF0F0;
+    color: #EE5D50;
+  }
+
+  &.finished {
+    background: #F4F7FE;
+    color: #2B3674;
+  }
+}
+
+.loader, .empty {
+  text-align: center;
+  padding: 80px;
+  background: white;
+  border-radius: 24px;
+  margin-top: 20px;
+
+  h3 { color: #1B2559; margin-bottom: 8px; }
+  p { color: #A3AED0; }
+}
+
+.spin {
+  animation: spin 1s linear infinite;
+  color: #4318FF;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}

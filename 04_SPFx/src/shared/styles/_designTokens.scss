@@ -1,0 +1,210 @@
+// ============================================
+// SkillFlow — Palette officielle BeeExpert (Modernisée 2026)
+// ============================================
+
+// ─── Couleurs principales ───────────────────
+$sf-gold:         #6366F1;   // Indigo professionnel (remplace or vif)
+$sf-gold-hover:   #4F46E5;   // Indigo foncé pour hover
+$sf-gold-pale:    #EEF2FF;   // Soft indigo tint
+$sf-navy:         var(--sf-navy, #0F172A);   // Navy professionnel
+$sf-navy-mid:     var(--sf-navy-mid, #1E293B);   // Mid Navy
+$sf-navy-dark:    var(--sf-navy-dark, #0C0E16);   // Deepest Navy
+$sf-slate:        var(--sf-slate, #475569);   // Slate text
+$sf-white:        var(--sf-white, #FFFFFF);
+
+// Consolidate 'be-' and 'sf-' prefixes
+$be-gold:         $sf-gold;
+$be-gold-hover:   $sf-gold-hover;
+$be-navy:         $sf-navy;
+$be-navy-light:   $sf-navy-mid;
+$be-navy-dark:    #050C19;
+$be-white:        #FFFFFF;
+
+// Aliases for compatibility with legacy and portal scripts
+$sf-orange:       $sf-gold;
+$sf-orange-hover: $sf-gold-hover;
+$be-orange:       $sf-gold;
+$be-orange-hover: $sf-gold-hover;
+$bee-gold:        $sf-gold;
+$bee-gold-dark:   $sf-gold-hover;
+$bee-navy:        $sf-navy;
+
+// ─── Gris ──────────────────────────────────
+$sf-gray-50:        var(--sf-gray-50, #F8F9FA);
+$sf-gray-100:       var(--sf-gray-100, #F4F7FE);   // fond général
+$sf-gray-200:       var(--sf-gray-200, #E0E5F2);   // bordures
+$sf-gray-300:       var(--sf-gray-300, #D1D9E8);
+$sf-gray-400:       var(--sf-gray-400, #A3AED0);   // texte muted
+$sf-gray-500:       var(--sf-gray-500, #707EAE);
+$sf-gray-600:       var(--sf-gray-600, #475569);
+$sf-gray-700:       var(--sf-gray-700, #374151);
+$sf-gray-800:       var(--sf-gray-800, #1F2937);
+$sf-gray-900:       var(--sf-gray-900, #111827);
+
+// ─── États ─────────────────────────────────
+$sf-success:        #10B981;   // Émeraude
+$sf-success-bg:     #ECFDF5;   // Success background
+$sf-warning:        #F59E0B;   // Ambre (soft, not vulgar)
+$sf-warning-bg:     #FFFBEB;   // Warning background
+$sf-danger:         #EF4444;   // Rouge doux
+$sf-danger-bg:      #FEE2E2;   // Danger background
+$sf-info:           #6366F1;   // Indigo (harmonisé)
+$sf-info-bg:        #EEF2FF;   // Info background
+$sf-teal:           #06B6D4;   // Cyan professionnel
+$sf-teal-bg:        #ECFDFD;   // Teal background
+
+// Accent
+$sf-accent:         $sf-gold;
+$sf-accent-light:   rgba(99, 102, 241, 0.1);
+
+// Slate aliases for compatibility
+$sf-slate-50: $sf-gray-50;
+$sf-slate-100: $sf-gray-100;
+$sf-slate-200: $sf-gray-200;
+$sf-slate-300: $sf-gray-300;
+$sf-slate-400: $sf-gray-400;
+$sf-slate-500: $sf-gray-500;
+$sf-slate-600: $sf-gray-600;
+$sf-slate-700: $sf-gray-700;
+$sf-slate-800: $sf-gray-800;
+$sf-slate-900: $sf-gray-900;
+
+// ─── Typographie ───────────────────────────
+$sf-font-family:    'Plus Jakarta Sans', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+$sf-font-size-xs:   0.6875rem;  // 11px
+$sf-font-size-sm:   0.8125rem;  // 13px
+$sf-font-size-base: 0.875rem;   // 14px
+$sf-font-size-lg:   1rem;       // 16px
+$sf-font-size-xl:   1.125rem;   // 18px
+$sf-font-size-2xl:  1.25rem;    // 20px
+$sf-font-size-3xl:  1.5rem;
+$sf-font-size-4xl:  2rem;
+$sf-font-weight-normal:   400;
+$sf-font-weight-medium:   500;
+$sf-font-weight-semibold: 600;
+$sf-font-weight-bold:     700;
+$sf-font-weight-extrabold:800;
+
+// ─── Espacement ───────────────────────────
+$sf-space-1:  0.25rem;
+$sf-space-2:  0.5rem;
+$sf-space-3:  0.75rem;
+$sf-space-4:  1rem;
+$sf-space-5:  1.25rem;
+$sf-space-6:  1.5rem;
+$sf-space-8:  2rem;
+$sf-space-10: 2.5rem;
+$sf-space-12: 3rem;
+
+// ─── Border Radius ────────────────────────
+$sf-radius-sm:   0.375rem;
+$sf-radius-md:   0.5rem;
+$sf-radius-lg:   0.75rem;
+$sf-radius-xl:   1.25rem;
+$sf-radius-2xl:  1.5rem;
+$sf-radius-3xl:  2rem;
+$sf-radius-full: 9999px;
+
+// ─── Shadows ──────────────────────────────
+$sf-shadow-sm:        0 1px 2px 0 rgba(0, 0, 0, 0.05);
+$sf-shadow-card:      0 1px 3px 0 rgba(0, 0, 0, 0.06), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+$sf-shadow-card-hover: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 0 2px 4px -2px rgba(0, 0, 0, 0.05);
+$sf-shadow-elevated:  0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.04);
+$sf-shadow:           $sf-shadow-card;
+$sf-shadow-md:        $sf-shadow-card-hover;
+$sf-shadow-lg:        $sf-shadow-elevated;
+$sf-shadow-xl:        0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+$sf-shadow-2xl:       0 25px 50px -12px rgba(0, 0, 0, 0.25);
+$sf-shadow-header:    0 1px 3px 0 rgba(0, 0, 0, 0.1);
+
+$sf-shadow-button:    0 2px 4px rgba(0, 0, 0, 0.08);
+
+// ─── Transitions ──────────────────────────
+$sf-transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+$sf-transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+$sf-transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+
+// Legacy compatibility (BeeExpert Unification) 
+// 🚨 Keep at the bottom to ensure base variables are defined
+$sf-black: $sf-navy-dark;
+$sf-muted: #707EAE;
+$sf-light: #F4F7FE;
+$sf-brand: $sf-gold;
+$sf-brand-dark: $sf-gold-hover;
+
+// Core Legacy Aliases
+$color-teal:   #05CD99;
+$color-navy:   #0A192F;
+$bee-teal:     #05CD99;
+$bee-navy:     #0A192F;
+$shadow-sm:    $sf-shadow-sm;
+$shadow-md:    $sf-shadow-card-hover;
+$shadow-lg:    $sf-shadow-elevated;
+$font-family-base: $sf-font-family;
+$sf-teal-light: #E6FAF5;
+
+// --- Legacy Mixins ---
+@mixin glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(224, 229, 242, 0.6);
+  box-shadow: $sf-shadow-sm;
+}
+
+@mixin transition-premium {
+  transition: all 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@mixin card-modern {
+  background: white;
+  border-radius: 12px;
+  box-shadow: $sf-shadow-card;
+  transition: all 0.2s ease;
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: $sf-shadow-card-hover;
+  }
+}
+
+// Additional Legacy Variables (to fix build logs)
+$sf-text-muted: $sf-gray-500;
+$sf-border:     $sf-gray-200;
+$sf-text:       $sf-navy;
+$sf-bg:         $sf-gray-100;
+$sf-bg-subtle:  #F8F9FA;
+$sf-bg-hover:   #EEF2FF;
+$sf-indigo:     #0A192F;
+$sf-indigo-light: #EEF2FF;
+$sf-blue:       #0A192F;
+$sf-light-pale-solid: #F1F5F9;
+$sf-gradient-primary: linear-gradient(135deg, #0A192F 0%, #1B2A47 100%);
+$sf-gradient-vibrant: linear-gradient(135deg, #F5A623 0%, #D48C0A 100%);
+$sf-gradient-info:    linear-gradient(135deg, #0A192F 0%, #1B2A47 100%);
+$sf-gradient-success: linear-gradient(135deg, #05CD99 0%, #06D6A0 100%);
+$sf-gradient-warning: linear-gradient(135deg, #F5A623 0%, #FFB84D 100%);
+$sf-gradient-danger:  linear-gradient(135deg, #EE5D50 0%, #FF7669 100%);
+$sf-gradient-navy:    linear-gradient(135deg, #0A192F 0%, #1B2A47 100%);
+
+$bee-white: #FFFFFF;
+$bee-bg: $sf-gray-100;
+$bee-shadow-lg: $sf-shadow-elevated;
+$bee-shadow-md: $sf-shadow-card-hover;
+$bee-shadow-sm: $sf-shadow-sm;
+$bee-radius-xl: 1.25rem;
+$bee-radius-lg: 0.75rem;
+$bee-radius-full: 9999px;
+
+$bee-gray-100: $sf-gray-100;
+$bee-gray-200: $sf-gray-200;
+$bee-gray-400: $sf-gray-400;
+$bee-gray-500: $sf-gray-500;
+$bee-gray-600: $sf-gray-600;
+$bee-gold: #F5A623;
+$bee-gold-dark: #D48C0A;
+$bee-warn: #EE5D50;
+$bee-ink-muted: $sf-gray-500;
+$bee-border: $sf-gray-200;
+$be-gold-light: #FFB84D;
+$bee-border-light: #F1F5F9;
+$bee-radius: 8px;
+$sf-text-main: $sf-navy;

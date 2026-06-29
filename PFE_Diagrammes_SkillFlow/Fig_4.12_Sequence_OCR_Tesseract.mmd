@@ -1,0 +1,19 @@
+sequenceDiagram
+    autonumber
+    actor E as Employe
+    participant I as IHM (Profil / Certificats)
+    participant S as OcrService (TS)
+    participant AI as IA Engine (Python FastAPI - Tesseract)
+    participant SP as SharePoint (Profil Utilisateur)
+
+    E->>I: Selectionner image du certificat (PNG/JPG)
+    I->>S: Envoyer le fichier (Base64)
+    S->>AI: POST /api/v1/ocr/analyze
+    
+    Note over AI: Traitement par Tesseract OCR
+    AI-->>S: Retourne JSON (Nom formation, Date, Score)
+    
+    S-->>I: Afficher les donnees extraites pour verification
+    E->>I: Valider et Enregistrer
+    I->>SP: Mettre a jour les competences du profil
+    SP-->>I: Succes Profil mis a jour automatiquement

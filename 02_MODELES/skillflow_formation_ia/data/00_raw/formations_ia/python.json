@@ -1,0 +1,131 @@
+{
+  "titre": "PYTHON — Formation Complète",
+  "description": "Maîtrisez python de A à Z. Cette formation vous guide des fondamentaux jusqu'aux concepts avancés avec des exercices pratiques et des projets concrets.",
+  "chapitres": [
+    {
+      "titre": "Fondamentaux",
+      "sections": [
+        [
+          "Introduction à python",
+          "python est une technologie incontournable dans le développement moderne. Ce module vous présente les bases.",
+          "# Installation de python\n# Vérification de l'environnement\n# Premier programme\nprint('Hello python')"
+        ],
+        [
+          "Syntaxe de base",
+          "Les éléments fondamentaux de python : variables, types, structures de contrôle.",
+          "# Variables\nnom = 'exemple'\n# Condition\nif condition:\n    print('OK')\n# Boucle\nfor i in range(10):\n    print(i)"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Premiers pas avec {sujet}",
+          "difficulte": "Débutant",
+          "duree": "30 min",
+          "enonce": "Écrivez un programme simple qui affiche 'Hello World' avec python.",
+          "solution": "print('Hello World')  # Pour Python\nconsole.log('Hello World')  # Pour JS"
+        }
+      ],
+      "erreurs": [
+        "Erreurs de syntaxe courantes",
+        "Mauvaises pratiques d'organisation du code"
+      ],
+      "objectifs": [
+        "Comprendre les bases de python",
+        "Écrire des programmes simples avec python"
+      ],
+      "concepts_cles": [
+        "variables",
+        "fonctions",
+        "structures de contrôle",
+        "syntaxe"
+      ]
+    },
+    {
+      "titre": "Concepts Avancés",
+      "sections": [
+        [
+          "Programmation avancée en python",
+          "Approfondissez vos connaissances avec les concepts avancés de python.",
+          "# Classes et objets\nclass MaClasse:\n    pass\n# Gestion des exceptions\ntry:\n    pass\nexcept:\n    pass"
+        ],
+        [
+          "Bonnes pratiques",
+          "Écrire du code propre, maintenable et performant avec python.",
+          "# Principes SOLID\n# Tests unitaires\n# Documentation"
+        ]
+      ],
+      "exercices": [
+        {
+          "titre": "Projet intermédiaire",
+          "difficulte": "Intermédiaire",
+          "duree": "90 min",
+          "enonce": "Créez une petite application qui utilise les concepts avancés de python.",
+          "solution": "# Structure modulaire\n# Tests\n# Documentation"
+        }
+      ],
+      "erreurs": [
+        "Mauvaise gestion de la mémoire",
+        "Absence de tests",
+        "Code non documenté"
+      ],
+      "objectifs": [
+        "Maîtriser les concepts avancés de python",
+        "Appliquer les bonnes pratiques"
+      ],
+      "concepts_cles": [
+        "POO",
+        "exceptions",
+        "tests",
+        "documentation",
+        "design patterns"
+      ]
+    }
+  ],
+  "quiz": [
+    [
+      "Quels sont les types de données de base en python ?",
+      "Les types de base incluent les nombres, chaînes, booléens et structures de données (listes, dictionnaires)."
+    ],
+    [
+      "Comment gérer les erreurs en python ?",
+      "Avec des blocs try/except/catch pour capturer et traiter les exceptions."
+    ]
+  ],
+  "plan_jours": [
+    [
+      "Jour 1",
+      "Introduction et installation de python",
+      []
+    ],
+    [
+      "Jour 2",
+      "Syntaxe de base et structures",
+      []
+    ],
+    [
+      "Jour 3",
+      "Fonctions et modules",
+      []
+    ],
+    [
+      "Jour 4",
+      "Programmation orientée objet",
+      []
+    ],
+    [
+      "Jour 5",
+      "Gestion des erreurs et tests",
+      []
+    ],
+    [
+      "Jour 6",
+      "Projet pratique",
+      []
+    ],
+    [
+      "Jour 7",
+      "Finalisation et documentation",
+      []
+    ]
+  ]
+}
